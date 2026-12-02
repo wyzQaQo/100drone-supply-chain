@@ -4,9 +4,12 @@ import { useRef } from "react";
 import { motion, useScroll, useTransform } from "motion/react";
 import { Link } from "@/i18n/routing";
 import { ArrowRight } from "@phosphor-icons/react";
+import { useTranslations } from "next-intl";
+import { Headline } from "@/components/ui/Headline";
 
 export function OneContactCTA() {
   const ref = useRef<HTMLElement>(null);
+  const t = useTranslations("oneContact");
   const { scrollYProgress } = useScroll({
     target: ref,
     offset: ["start end", "end start"],
@@ -31,39 +34,20 @@ export function OneContactCTA() {
           </div>
 
           <h2 className="font-black text-4xl md:text-6xl lg:text-7xl leading-[0.9] tracking-[-0.03em] uppercase">
-            One Contact.
-            <br />
-            <span className="text-[#00D4FF]">Thousands</span> of Chinese
-            <br />
-            UAV Suppliers.
+            <Headline text={t("heroHeadline")} />
           </h2>
 
           <p className="mt-8 max-w-2xl mx-auto text-white/30 text-lg leading-relaxed">
-            Stop managing dozens of supplier relationships across different factories,
-            cities, and languages. Let 100Drone be your single point of contact for
-            China&apos;s entire UAV manufacturing ecosystem.
+            {t("heroSubtext")}
           </p>
 
           {/* Value props */}
           <div className="mt-12 grid grid-cols-1 sm:grid-cols-3 gap-6 text-left">
-            {[
-              {
-                title: "Your Engineering Office",
-                desc: "Technical translation, design review, and engineering support on the ground in China.",
-              },
-              {
-                title: "Your Quality Team",
-                desc: "On-site audits, in-line inspections, and pre-shipment quality verification.",
-              },
-              {
-                title: "Your Supply Chain Team",
-                desc: "Supplier management, production tracking, consolidation, and logistics.",
-              },
-            ].map((item) => (
+            {(t.raw("props") as { title: string; desc: string }[]).map((item) => (
               <div key={item.title} className="p-5 border border-white/[0.05] bg-white/[0.01]">
-                <h4 className="font-mono text-[10px] uppercase tracking-[0.15em] text-[#00D4FF]/50 mb-2">
+                <h3 className="font-mono text-[10px] uppercase tracking-[0.15em] text-[#00D4FF]/50 mb-2">
                   {item.title}
-                </h4>
+                </h3>
                 <p className="text-white/25 text-sm leading-relaxed">{item.desc}</p>
               </div>
             ))}
@@ -75,7 +59,7 @@ export function OneContactCTA() {
               href="/contact"
               className="group inline-flex items-center gap-3 px-10 py-4 bg-[#00D4FF] text-[#0A0A0A] font-bold text-sm uppercase tracking-[0.15em] hover:bg-[#00D4FF]/90 transition-all"
             >
-              Start Your RFQ
+              {t("cta")}
               <ArrowRight
                 size={18}
                 weight="bold"

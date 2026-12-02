@@ -5,6 +5,17 @@ import { motion, useScroll, useTransform } from "motion/react";
 import { ArrowRight } from "@phosphor-icons/react";
 import { Link } from "@/i18n/routing";
 import { SERVICES } from "@/lib/constants";
+import { useTranslations } from "next-intl";
+import { Headline } from "@/components/ui/Headline";
+
+/** Service id -> keys in the `services` namespace. */
+const SERVICE_KEYS: Record<string, { title: string; subtitle: string; desc: string; features: string }> = {
+  "components-sourcing": { title: "componentsSourcing", subtitle: "componentsSubtitle", desc: "componentsDesc", features: "componentsFeatures" },
+  "mechanical-parts": { title: "mechanicalParts", subtitle: "mechanicalSubtitle", desc: "mechanicalDesc", features: "mechanicalFeatures" },
+  "payload-integration": { title: "payloadIntegration", subtitle: "payloadSubtitle", desc: "payloadDesc", features: "payloadFeatures" },
+  "ground-support": { title: "groundSupport", subtitle: "groundSubtitle", desc: "groundDesc", features: "groundFeatures" },
+  "supplier-qualification": { title: "supplierQual", subtitle: "supplierQualSubtitle", desc: "supplierQualDesc", features: "supplierQualFeatures" },
+};
 
 const SERVICE_ICONS = {
   CircuitBoard: "M4 19h16M4 15h16M4 11h16M4 7h8",
@@ -16,6 +27,7 @@ const SERVICE_ICONS = {
 
 export function ServicesSection() {
   const ref = useRef<HTMLElement>(null);
+  const t = useTranslations("services");
 
   return (
     <section ref={ref} className="relative py-24 md:py-32 border-t border-white/[0.04]">
@@ -28,7 +40,7 @@ export function ServicesSection() {
             viewport={{ once: true }}
             className="font-mono text-[10px] uppercase tracking-[0.22em] text-[#00D4FF]/60"
           >
-            What We Do
+            {t("eyebrow")}
           </motion.span>
           <motion.h2
             initial={{ opacity: 0, y: 20 }}
@@ -36,9 +48,7 @@ export function ServicesSection() {
             viewport={{ once: true }}
             className="mt-4 font-black text-3xl md:text-5xl leading-[1.05] tracking-[-0.02em] uppercase max-w-3xl"
           >
-            Your Engineering
-            <br />
-            <span className="text-[#00D4FF]">Office in China</span>
+            <Headline text={t("headline")} />
           </motion.h2>
           <motion.p
             initial={{ opacity: 0 }}
@@ -47,8 +57,7 @@ export function ServicesSection() {
             transition={{ delay: 0.1 }}
             className="mt-4 text-white/40 max-w-xl text-lg"
           >
-            We don&apos;t just source parts — we are your supply chain team, quality
-            team, and engineering team on the ground in China.
+            {t("subtext")}
           </motion.p>
         </div>
 
@@ -80,16 +89,16 @@ export function ServicesSection() {
               </div>
 
               <h3 className="font-bold text-lg tracking-tight text-white/80 group-hover:text-white transition-colors mb-1">
-                {service.title}
+                {t(SERVICE_KEYS[service.id].title)}
               </h3>
               <p className="font-mono text-[9px] uppercase tracking-[0.15em] text-[#00D4FF]/30 mb-4">
-                {service.subtitle}
+                {t(SERVICE_KEYS[service.id].subtitle)}
               </p>
               <p className="text-white/30 text-sm leading-relaxed mb-6 flex-1">
-                {service.description}
+                {t(SERVICE_KEYS[service.id].desc)}
               </p>
               <ul className="space-y-2 mb-6">
-                {service.features.map((f) => (
+                {(t.raw(SERVICE_KEYS[service.id].features) as string[]).map((f) => (
                   <li key={f} className="flex items-start gap-2 text-white/40 text-xs">
                     <span className="text-[#00D4FF]/40 mt-0.5">+</span>
                     {f}
@@ -100,7 +109,7 @@ export function ServicesSection() {
                 href="/contact"
                 className="inline-flex items-center gap-1.5 font-mono text-[10px] uppercase tracking-[0.15em] text-[#00D4FF]/50 hover:text-[#00D4FF] transition-colors group/link"
               >
-                Inquire
+                {t("inquire")}
                 <ArrowRight size={12} className="group-hover/link:translate-x-1 transition-transform" />
               </Link>
             </motion.div>
@@ -132,18 +141,18 @@ export function ServicesSection() {
                     </svg>
                   </div>
                   <h3 className="font-bold text-lg tracking-tight text-white/80 group-hover:text-white transition-colors mb-1">
-                    {service.title}
+                    {t(SERVICE_KEYS[service.id].title)}
                   </h3>
                   <p className="font-mono text-[9px] uppercase tracking-[0.15em] text-[#00D4FF]/30 mb-4">
-                    {service.subtitle}
+                    {t(SERVICE_KEYS[service.id].subtitle)}
                   </p>
                   <p className="text-white/30 text-sm leading-relaxed mb-4">
-                    {service.description}
+                    {t(SERVICE_KEYS[service.id].desc)}
                   </p>
                 </div>
                 <div>
                   <ul className="space-y-2 mb-4">
-                    {service.features.map((f) => (
+                    {(t.raw(SERVICE_KEYS[service.id].features) as string[]).map((f) => (
                       <li key={f} className="flex items-start gap-2 text-white/40 text-sm">
                         <span className="text-[#00D4FF]/40 mt-0.5">+</span>
                         {f}
@@ -154,7 +163,7 @@ export function ServicesSection() {
                     href="/contact"
                     className="inline-flex items-center gap-1.5 font-mono text-[10px] uppercase tracking-[0.15em] text-[#00D4FF]/50 hover:text-[#00D4FF] transition-colors group/link"
                   >
-                    Inquire
+                    {t("inquire")}
                     <ArrowRight size={12} className="group-hover/link:translate-x-1 transition-transform" />
                   </Link>
                 </div>

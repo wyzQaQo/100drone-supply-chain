@@ -3,14 +3,15 @@ export const SITE = {
   tagline: "China UAV Supply Chain Partner",
   description:
     "Access China's complete UAV manufacturing ecosystem through a single partner. Components, engineering, sourcing, and quality control for global drone programs.",
-  url: "https://100drone.com",
-  email: "info@100drone.com",
+  url: "https://100uav.com",
+  email: "info@100uav.com",
   whatsapp: "+8613800000000",
   location: "Shenzhen, Guangdong, China",
   foundingYear: 2018,
 };
 
 export const NAV_ITEMS = [
+  { label: "Products", href: "/products" },
   { label: "Services", href: "/services" },
   { label: "Supply Chain", href: "/supply-chain" },
   { label: "About", href: "/about" },

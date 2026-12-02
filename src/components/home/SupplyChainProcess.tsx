@@ -2,6 +2,8 @@
 
 import { useRef, useEffect } from "react";
 import { motion, useScroll, useTransform, useInView } from "motion/react";
+import { useTranslations } from "next-intl";
+import { Headline } from "@/components/ui/Headline";
 
 const STEPS = [
   {
@@ -43,6 +45,7 @@ const STEPS = [
 
 export function SupplyChainProcess() {
   const ref = useRef<HTMLElement>(null);
+  const t = useTranslations("process");
   const { scrollYProgress } = useScroll({
     target: ref,
     offset: ["start end", "end start"],
@@ -59,7 +62,7 @@ export function SupplyChainProcess() {
             viewport={{ once: true }}
             className="font-mono text-[10px] uppercase tracking-[0.22em] text-[#00D4FF]/60"
           >
-            How It Works
+            {t("eyebrow")}
           </motion.span>
           <motion.h2
             initial={{ opacity: 0, y: 20 }}
@@ -67,9 +70,7 @@ export function SupplyChainProcess() {
             viewport={{ once: true }}
             className="mt-4 font-black text-3xl md:text-5xl leading-[1.05] tracking-[-0.02em] uppercase max-w-3xl"
           >
-            From Inquiry to
-            <br />
-            <span className="text-[#00D4FF]">Delivery</span>
+            <Headline text={t("headline")} />
           </motion.h2>
           <motion.p
             initial={{ opacity: 0 }}
@@ -78,7 +79,7 @@ export function SupplyChainProcess() {
             transition={{ delay: 0.1 }}
             className="mt-4 text-white/40 max-w-xl text-lg"
           >
-            Five steps. One point of contact. Zero supply chain headaches.
+            {t("subtext")}
           </motion.p>
         </div>
 
@@ -99,6 +100,7 @@ export function SupplyChainProcess() {
 }
 
 function StepCard({ step, index }: { step: (typeof STEPS)[0]; index: number }) {
+  const t = useTranslations("process");
   const ref = useRef<HTMLDivElement>(null);
   const isInView = useInView(ref, { once: true, margin: "-100px" });
   const isEven = index % 2 === 0;
@@ -121,12 +123,14 @@ function StepCard({ step, index }: { step: (typeof STEPS)[0]; index: number }) {
         <span className="font-mono text-[11px] text-[#00D4FF]/40 tracking-[0.2em]">
           {step.number}
         </span>
-        <h3 className="mt-2 font-bold text-xl text-white/80">{step.title}</h3>
+        <h3 className="mt-2 font-bold text-xl text-white/80">
+          {t(`steps.${index}.title`)}
+        </h3>
         <p className="mt-3 text-white/40 text-sm leading-relaxed max-w-sm md:ml-auto">
-          {step.description}
+          {t(`steps.${index}.desc`)}
         </p>
         <ul className={`mt-4 space-y-1.5 ${isEven ? "md:flex md:flex-col md:items-end" : ""}`}>
-          {step.details.map((d) => (
+          {(t.raw(`steps.${index}.details`) as string[]).map((d) => (
             <li key={d} className="flex items-center gap-2 text-white/25 text-xs">
               {!isEven && <span className="text-[#00D4FF]/30">+</span>}
               {d}

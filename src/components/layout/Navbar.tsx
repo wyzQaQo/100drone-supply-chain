@@ -6,9 +6,23 @@ import { motion, AnimatePresence } from "motion/react";
 import { List, X } from "@phosphor-icons/react";
 import { NAV_ITEMS, SITE } from "@/lib/constants";
 import { cn } from "@/lib/utils";
+import { useTranslations } from "next-intl";
 import { LanguageSwitcher } from "./LanguageSwitcher";
 
+/** Nav item href -> key in the `nav` message namespace. */
+const NAV_KEY: Record<string, string> = {
+  "/products": "products",
+  "/services": "services",
+  "/supply-chain": "supplyChain",
+  "/about": "about",
+  "/blog": "blog",
+  "/contact": "contact",
+};
+
 export function Navbar() {
+  // The header rendered English nav labels and CTA on every locale.
+  const tn = useTranslations("nav");
+  const tf = useTranslations("footer");
   const [scrolled, setScrolled] = useState(false);
   const [mobileOpen, setMobileOpen] = useState(false);
 
@@ -49,7 +63,7 @@ export function Navbar() {
               </span>
             </span>
             <span className="hidden md:block font-mono text-[10px] uppercase tracking-[0.18em] text-white/30 border-l border-white/10 pl-3">
-              Supply Chain
+              {tf("brandTag")}
             </span>
           </Link>
 
@@ -61,7 +75,7 @@ export function Navbar() {
                 href={item.href}
                 className="font-mono text-[11px] uppercase tracking-[0.15em] text-white/50 hover:text-[#00D4FF] transition-colors relative group"
               >
-                {item.label}
+                {tn(NAV_KEY[item.href])}
                 <span className="absolute -bottom-1 left-0 w-0 h-px bg-[#00D4FF] transition-all duration-300 group-hover:w-full" />
               </Link>
             ))}
@@ -70,7 +84,7 @@ export function Navbar() {
               href="/contact"
               className="font-mono text-[11px] uppercase tracking-[0.15em] px-4 py-2 border border-[#00D4FF]/30 text-[#00D4FF] hover:bg-[#00D4FF]/10 hover:border-[#00D4FF]/60 transition-all"
             >
-              RFQ / INQUIRE
+              {tn("rfq")}
             </Link>
           </div>
 
@@ -78,7 +92,7 @@ export function Navbar() {
           <button
             onClick={() => setMobileOpen(!mobileOpen)}
             className="lg:hidden text-white/60 hover:text-white transition-colors"
-            aria-label="Toggle menu"
+            aria-label={tf("toggleMenu")}
           >
             {mobileOpen ? <X size={24} weight="bold" /> : <List size={24} weight="bold" />}
           </button>
@@ -112,7 +126,7 @@ export function Navbar() {
                     onClick={() => setMobileOpen(false)}
                     className="font-mono text-lg uppercase tracking-[0.2em] text-white/70 hover:text-[#00D4FF] transition-colors"
                   >
-                    {item.label}
+                    {tn(NAV_KEY[item.href])}
                   </Link>
                 </motion.div>
               ))}
@@ -126,7 +140,7 @@ export function Navbar() {
                   onClick={() => setMobileOpen(false)}
                   className="font-mono text-sm uppercase tracking-[0.2em] px-6 py-3 border border-[#00D4FF]/40 text-[#00D4FF] hover:bg-[#00D4FF]/10 transition-all mt-4 inline-block"
                 >
-                  RFQ / Inquire
+                  {tn("rfq")}
                 </Link>
               </motion.div>
             </motion.nav>

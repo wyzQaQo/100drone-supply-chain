@@ -1,31 +1,80 @@
 import type { Metadata } from "next";
 import { constructMetadata } from "@/lib/metadata";
-import { MANUFACTURING_HUBS } from "@/lib/constants";
+import { getMessages } from "next-intl/server";
+import { MANUFACTURING_HUBS, SITE } from "@/lib/constants";
+import { getTranslations } from "next-intl/server";
+import { Headline } from "@/components/ui/Headline";
+import { StructuredData } from "@/components/seo/StructuredData";
+import { breadcrumbSchema, itemListSchema } from "@/lib/structured-data";
 
-export const metadata: Metadata = constructMetadata({
-  title: "China UAV Supply Chain Network",
-  description:
-    "Explore China's UAV manufacturing hubs: Shenzhen (electronics), Dongguan (CNC), Suzhou (carbon fiber), and Changzhou (wiring & batteries).",
-  path: "/supply-chain",
-});
+export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
+  const { locale } = await params;
+  // The `seo` namespace in src/i18n/messages/*.json already held translated
+  // titles and descriptions, but this page passed English literals, so all six
+  // locales rendered the same English metadata.
+  const t = (await getMessages({ locale })) as { seo: Record<string, string> };
+  return constructMetadata({
+    locale,
+    title: t.seo.supplyChainTitle,
+    description: t.seo.supplyChainDesc,
+    path: "/supply-chain",
+  });
+}
 
-export default function SupplyChainPage() {
+export default async function SupplyChainPage({
+  params,
+}: {
+  params: Promise<{ locale: string }>;
+}) {
+  const { locale } = await params;
+  const t = await getTranslations({ locale, namespace: "supplyChain" });
+
   return (
     <div className="pt-24 pb-16">
+      {/* Each manufacturing hub is a real place with a distinct capability, so
+          the page enumerates them as Place nodes. Without this the four cities
+          were only prose, and an answer engine asked "where in China are drone
+          carbon-fibre parts made" had no structured entity to quote. */}
+      <StructuredData
+        data={[
+          itemListSchema({
+            locale,
+            path: "/supply-chain",
+            name: "China UAV Manufacturing Hubs",
+            items: MANUFACTURING_HUBS.map((hub) => ({
+              "@type": "Place",
+              "@id": `${SITE.url}/${locale === "en" ? "" : locale + "/"}supply-chain#${hub.city.toLowerCase()}`,
+              name: `${hub.city}, China`,
+              description: hub.description,
+              address: {
+                "@type": "PostalAddress",
+                addressLocality: hub.city,
+                addressCountry: "CN",
+              },
+              additionalProperty: {
+                "@type": "PropertyValue",
+                name: "Manufacturing specialty",
+                value: hub.specialty,
+              },
+            })),
+          }),
+          breadcrumbSchema(locale, [
+            { name: "Home", path: "" },
+            { name: "Supply Chain", path: "/supply-chain" },
+          ]),
+        ]}
+      />
       <div className="max-w-[1400px] mx-auto px-6">
         {/* Header */}
         <div className="mb-20">
           <span className="font-mono text-[10px] uppercase tracking-[0.22em] text-[#00D4FF]/60">
-            Supply Chain
+            {t("eyebrow")}
           </span>
           <h1 className="mt-4 font-black text-3xl md:text-5xl lg:text-6xl leading-[1.05] tracking-[-0.02em] uppercase max-w-4xl">
-            China&apos;s UAV
-            <br />
-            <span className="text-[#00D4FF]">Manufacturing Hubs</span>
+            <Headline text={t("headline")} />
           </h1>
           <p className="mt-6 text-white/40 max-w-2xl text-lg leading-relaxed">
-            Each city in China&apos;s drone manufacturing belt specializes in different
-            capabilities. We know where to find the right factory for your requirements.
+            {t("subtext")}
           </p>
         </div>
 
@@ -41,10 +90,10 @@ export default function SupplyChainPage() {
                 <h2 className="font-bold text-2xl text-white/80">{hub.city}</h2>
               </div>
               <p className="font-mono text-[10px] uppercase tracking-[0.12em] text-[#00D4FF]/40 mb-4">
-                {hub.specialty}
+                {t(`hubs.${hub.city.toLowerCase()}.specialty`)}
               </p>
               <p className="text-white/30 text-base leading-relaxed">
-                {hub.description}
+                {t(`hubs.${hub.city.toLowerCase()}.description`)}
               </p>
             </div>
           ))}
@@ -53,39 +102,58 @@ export default function SupplyChainPage() {
         {/* Advantage summary */}
         <div className="border border-white/[0.06] bg-white/[0.01] p-8 md:p-12">
           <h2 className="font-bold text-xl text-white/70 mb-4">
-            The China Advantage
+            {t("advantage")}
           </h2>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-            <div>
-              <h3 className="font-mono text-[10px] uppercase tracking-[0.15em] text-[#00D4FF]/50 mb-2">
-                Cluster Effect
-              </h3>
-              <p className="text-white/35 text-sm leading-relaxed">
-                Manufacturers cluster geographically, creating dense networks of specialized
-                suppliers. A Shenzhen drone startup can prototype a complete UAV within weeks
-                using local suppliers alone.
-              </p>
-            </div>
-            <div>
-              <h3 className="font-mono text-[10px] uppercase tracking-[0.15em] text-[#00D4FF]/50 mb-2">
-                Scale & Speed
-              </h3>
-              <p className="text-white/35 text-sm leading-relaxed">
-                Chinese factories can scale from prototype to mass production faster than
-                anywhere else in the world. Tooling lead times, production ramp-up, and
-                cost-efficiency are unmatched.
-              </p>
-            </div>
-            <div>
-              <h3 className="font-mono text-[10px] uppercase tracking-[0.15em] text-[#00D4FF]/50 mb-2">
-                Complete Ecosystem
-              </h3>
-              <p className="text-white/35 text-sm leading-relaxed">
-                From raw materials to finished assemblies — every step of the supply chain
-                exists within a 200km radius. No other country offers this level of
-                manufacturing integration for UAV components.
-              </p>
-            </div>
+            {(["advantage1", "advantage2", "advantage3"] as const).map((key) => (
+              <div key={key}>
+                <h3 className="font-mono text-[10px] uppercase tracking-[0.15em] text-[#00D4FF]/50 mb-2">
+                  {t(`${key}.title`)}
+                </h3>
+                <p className="text-white/35 text-sm leading-relaxed">
+                  {t(`${key}.desc`)}
+                </p>
+              </div>
+            ))}
+          </div>
+        </div>
+
+        {/* Sourcing sequence. The hub cards say where the factories are; this
+            says what a buyer actually does with that, in the order they do it.
+            It is also the section that lifts the page past the 300-word floor
+            every locale sat below. */}
+        <div className="mt-24 grid grid-cols-1 lg:grid-cols-2 gap-12">
+          <div>
+            <h2 className="font-bold text-2xl text-white/70 mb-6">
+              {t("sourcingTitle")}
+            </h2>
+            <p className="text-white/35 leading-relaxed mb-6">
+              {t("sourcingLead")}
+            </p>
+            <ol className="space-y-4 text-white/35 leading-relaxed list-decimal list-inside">
+              {[1, 2, 3, 4].map((n) => (
+                <li key={n}>
+                  <span className="text-white/60">{t(`sourcingStep${n}Title`)}</span>{" "}
+                  {t(`sourcingStep${n}Body`)}
+                </li>
+              ))}
+            </ol>
+          </div>
+          <div>
+            <h2 className="font-bold text-2xl text-white/70 mb-6">
+              {t("verifyTitle")}
+            </h2>
+            <p className="text-white/35 leading-relaxed mb-6">
+              {t("verifyLead")}
+            </p>
+            <ul className="space-y-4 text-white/35 leading-relaxed list-disc list-inside">
+              {[1, 2, 3, 4].map((n) => (
+                <li key={n}>
+                  <span className="text-white/60">{t(`verify${n}Title`)}</span>{" "}
+                  {t(`verify${n}Body`)}
+                </li>
+              ))}
+            </ul>
           </div>
         </div>
       </div>

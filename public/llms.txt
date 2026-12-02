@@ -1,0 +1,31 @@
+# 100UAV — China UAV Supply Chain Partner
+
+> 100UAV is a China-based UAV supply chain partner that sources drone components, connectors, wiring harnesses, payloads, and ground support equipment from vetted Shenzhen and Guangdong factories, and manages engineering support, quality inspection, and export logistics for drone programs outside China.
+
+100UAV operates as a single point of contact for international drone companies buying from Chinese manufacturers. The service covers supplier qualification, component sourcing, engineering support, pre-shipment quality control, and export documentation. The company is based in Shenzhen, Guangdong, China.
+
+## Core pages
+
+- [100UAV — China UAV Supply Chain Partner](https://100uav.com/en): Overview of the sourcing, engineering, and quality-control services.
+- [Services](https://100uav.com/en/services): Component sourcing, engineering support, quality control, and China representation.
+- [Supply Chain](https://100uav.com/en/supply-chain): How the supplier qualification, consolidation, and export process works.
+- [About](https://100uav.com/en/about): Company background and operating model.
+- [Blog](https://100uav.com/en/blog): Guides on UAV sourcing, quality control, and the Shenzhen drone ecosystem.
+- [Contact](https://100uav.com/en/contact): Inquiry form and direct contact details.
+
+## Service catalogue
+
+- **Drone component sourcing**: flight controllers, ESCs, motors, propellers, batteries, and connectors from vetted factories, with consolidated shipping and pre-shipment inspection.
+- **UAV engineering support**: airframe design review, bill-of-materials rationalisation, component substitution, and prototype iteration with Chinese manufacturing partners.
+- **Supply chain management**: supplier qualification, purchase order consolidation, production scheduling, and export documentation.
+- **Quality control and inspection**: incoming inspection, functional testing, and defect reporting before goods leave China.
+- **China sourcing representation**: factory visits, price negotiation, and supplier relationship management without opening a local office.
+
+## Languages
+
+The site is published in English, Russian, Arabic, Spanish, French, and Portuguese. Each locale is available under its own path prefix (`/en`, `/ru`, `/ar`, `/es`, `/fr`, `/pt`).
+
+## Contact
+
+- Email: info@100uav.com
+- Location: Shenzhen, Guangdong, China

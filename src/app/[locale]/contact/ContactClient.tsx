@@ -3,25 +3,23 @@
 import { motion } from "motion/react";
 import { Envelope, WhatsappLogo, MapPin, ArrowRight } from "@phosphor-icons/react";
 import { SITE } from "@/lib/constants";
+import { useTranslations } from "next-intl";
+import { Headline } from "@/components/ui/Headline";
 
 export function ContactClient() {
+  const t = useTranslations("contact");
   return (
     <div className="max-w-[1400px] mx-auto px-6">
       {/* Header */}
       <div className="mb-16">
         <span className="font-mono text-[10px] uppercase tracking-[0.22em] text-[#00D4FF]/60">
-          Contact
+          {t("eyebrow")}
         </span>
         <h1 className="mt-4 font-black text-3xl md:text-5xl lg:text-6xl leading-[1.05] tracking-[-0.02em] uppercase max-w-4xl">
-          Start Your
-          <br />
-          <span className="text-[#00D4FF]">Supply Chain</span>
-          <br />
-          Journey
+          <Headline text={t("headline")} />
         </h1>
         <p className="mt-6 text-white/40 max-w-xl text-lg leading-relaxed">
-          Send us your requirements. We&apos;ll respond within 24 hours with a preliminary
-          supplier match and sourcing proposal.
+          {t("subtext")}
         </p>
       </div>
 
@@ -32,29 +30,29 @@ export function ContactClient() {
           animate={{ opacity: 1, y: 0 }}
           className="lg:col-span-3 p-8 md:p-10 border border-white/[0.06] bg-white/[0.01]"
         >
-          <h2 className="font-bold text-xl text-white/70 mb-8">RFQ Form</h2>
+          <h2 className="font-bold text-xl text-white/70 mb-8">{t("formTitle")}</h2>
 
           <form className="space-y-6" onSubmit={(e) => e.preventDefault()}>
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
               <div>
                 <label className="font-mono text-[9px] uppercase tracking-[0.15em] text-white/30 block mb-2">
-                  Name *
+                  {t("name")}
                 </label>
                 <input
                   type="text"
                   required
                   className="w-full bg-transparent border border-white/[0.08] px-4 py-3 text-sm text-white/70 focus:border-[#00D4FF]/40 focus:outline-none transition-colors placeholder:text-white/10"
-                  placeholder="Full name"
+                  placeholder={t("namePlaceholder")}
                 />
               </div>
               <div>
                 <label className="font-mono text-[9px] uppercase tracking-[0.15em] text-white/30 block mb-2">
-                  Company
+                  {t("company")}
                 </label>
                 <input
                   type="text"
                   className="w-full bg-transparent border border-white/[0.08] px-4 py-3 text-sm text-white/70 focus:border-[#00D4FF]/40 focus:outline-none transition-colors placeholder:text-white/10"
-                  placeholder="Company name"
+                  placeholder={t("companyPlaceholder")}
                 />
               </div>
             </div>
@@ -62,7 +60,7 @@ export function ContactClient() {
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
               <div>
                 <label className="font-mono text-[9px] uppercase tracking-[0.15em] text-white/30 block mb-2">
-                  Email *
+                  {t("email")}
                 </label>
                 <input
                   type="email"
@@ -73,7 +71,7 @@ export function ContactClient() {
               </div>
               <div>
                 <label className="font-mono text-[9px] uppercase tracking-[0.15em] text-white/30 block mb-2">
-                  Phone / WhatsApp
+                  {t("phoneWhatsapp")}
                 </label>
                 <input
                   type="tel"
@@ -85,28 +83,28 @@ export function ContactClient() {
 
             <div>
               <label className="font-mono text-[9px] uppercase tracking-[0.15em] text-white/30 block mb-2">
-                Service Needed
+                {t("serviceNeeded")}
               </label>
               <select className="w-full bg-[#0A0A0A] border border-white/[0.08] px-4 py-3 text-sm text-white/50 focus:border-[#00D4FF]/40 focus:outline-none transition-colors">
-                <option>Select a service...</option>
-                <option>UAV Components Sourcing</option>
-                <option>Mechanical Parts & Structures</option>
-                <option>Payload Integration Systems</option>
-                <option>Ground Support Equipment</option>
-                <option>Supplier Qualification & Management</option>
-                <option>Multiple Services / Other</option>
+                <option>{t("selectService")}</option>
+                <option>{t("serviceComponents")}</option>
+                <option>{t("serviceMechanical")}</option>
+                <option>{t("servicePayload")}</option>
+                <option>{t("serviceGround")}</option>
+                <option>{t("serviceSupplierQual")}</option>
+                <option>{t("serviceMultiple")}</option>
               </select>
             </div>
 
             <div>
               <label className="font-mono text-[9px] uppercase tracking-[0.15em] text-white/30 block mb-2">
-                Project Details *
+                {t("projectDetails")}
               </label>
               <textarea
                 rows={6}
                 required
                 className="w-full bg-transparent border border-white/[0.08] px-4 py-3 text-sm text-white/70 focus:border-[#00D4FF]/40 focus:outline-none transition-colors placeholder:text-white/10 resize-none"
-                placeholder="Describe your component, assembly, or project requirements. Include quantities, specifications, and timeline if available."
+                placeholder={t("projectPlaceholder")}
               />
             </div>
 
@@ -114,7 +112,7 @@ export function ContactClient() {
               type="submit"
               className="flex items-center gap-3 px-8 py-4 bg-[#00D4FF] text-[#0A0A0A] font-bold text-sm uppercase tracking-[0.15em] hover:bg-[#00D4FF]/90 transition-all group"
             >
-              Submit RFQ
+              {t("submitRfq")}
               <ArrowRight size={18} weight="bold" className="group-hover:translate-x-1.5 transition-transform" />
             </button>
           </form>
@@ -129,7 +127,7 @@ export function ContactClient() {
         >
           {/* Contact info */}
           <div className="p-8 border border-white/[0.06] bg-white/[0.01] space-y-6">
-            <h3 className="font-bold text-lg text-white/70 mb-2">Reach Us Directly</h3>
+            <h3 className="font-bold text-lg text-white/70 mb-2">{t("reachUs")}</h3>
 
             <a
               href={`mailto:${SITE.email}`}
@@ -139,7 +137,7 @@ export function ContactClient() {
                 <Envelope size={18} className="text-white/30 group-hover:text-[#00D4FF] transition-colors" />
               </div>
               <div>
-                <div className="font-mono text-[9px] uppercase tracking-[0.15em] text-white/20">Email</div>
+                <div className="font-mono text-[9px] uppercase tracking-[0.15em] text-white/20">{t("emailLabel")}</div>
                 <div className="text-sm mt-0.5">{SITE.email}</div>
               </div>
             </a>
@@ -154,8 +152,8 @@ export function ContactClient() {
                 <WhatsappLogo size={18} className="text-white/30 group-hover:text-[#4AF626] transition-colors" />
               </div>
               <div>
-                <div className="font-mono text-[9px] uppercase tracking-[0.15em] text-white/20">WhatsApp</div>
-                <div className="text-sm mt-0.5">Chat with us</div>
+                <div className="font-mono text-[9px] uppercase tracking-[0.15em] text-white/20">{t("whatsappLabel")}</div>
+                <div className="text-sm mt-0.5">{t("chatWithUs")}</div>
               </div>
             </a>
 
@@ -164,7 +162,7 @@ export function ContactClient() {
                 <MapPin size={18} className="text-white/20" />
               </div>
               <div>
-                <div className="font-mono text-[9px] uppercase tracking-[0.15em] text-white/20">Location</div>
+                <div className="font-mono text-[9px] uppercase tracking-[0.15em] text-white/20">{t("locationLabel")}</div>
                 <div className="text-sm mt-0.5">{SITE.location}</div>
               </div>
             </div>
@@ -173,12 +171,12 @@ export function ContactClient() {
           {/* Response time */}
           <div className="p-8 border border-[#00D4FF]/10 bg-[#00D4FF]/[0.02]">
             <div className="font-mono text-[9px] uppercase tracking-[0.15em] text-[#00D4FF]/40 mb-3">
-              Response Time
+              {t("responseTime")}
             </div>
             <div className="flex items-center gap-2 mb-4">
               <span className="w-2 h-2 rounded-full bg-[#4AF626] animate-terminal-blink" />
               <span className="font-mono text-[10px] text-[#4AF626]/70 tracking-[0.1em] uppercase">
-                Within 24 Hours
+                {t("within24")}
               </span>
             </div>
             <p className="text-white/25 text-sm leading-relaxed">
@@ -188,6 +186,48 @@ export function ContactClient() {
           </div>
         </motion.div>
       </div>
+
+      {/* The page carried 117 words of body copy — the thinnest URL on the site
+          and the one buyers land on last. These two sections answer the two
+          questions the form itself cannot: what to send, and what happens next. */}
+      <section className="mt-20 grid grid-cols-1 lg:grid-cols-2 gap-10">
+        <div>
+          <h2 className="font-black text-xl md:text-2xl uppercase tracking-[-0.01em] text-white/80 mb-6">
+            {t("rfqTitle")}
+          </h2>
+          <p className="text-white/40 leading-relaxed mb-5">
+            {t("rfqLead")}
+          </p>
+          <ul className="space-y-3">
+            {(t.raw("rfqItems") as string[]).map((item) => (
+              <li key={item} className="flex gap-3 text-sm text-white/40 leading-relaxed">
+                <span className="mt-2 w-1 h-1 rounded-full bg-[#00D4FF]/60 shrink-0" />
+                <span>{item}</span>
+              </li>
+            ))}
+          </ul>
+        </div>
+
+        <div>
+          <h2 className="font-black text-xl md:text-2xl uppercase tracking-[-0.01em] text-white/80 mb-6">
+            {t("processTitle")}
+          </h2>
+          <p className="text-white/40 leading-relaxed mb-5">
+            {t("processLead")}
+          </p>
+          <ol className="space-y-5">
+            {(t.raw("process") as { step: string; title: string; body: string }[]).map((s) => (
+              <li key={s.step} className="flex gap-4">
+                <span className="font-mono text-[10px] text-[#00D4FF]/50 pt-1 shrink-0">{s.step}</span>
+                <div>
+                  <h3 className="text-sm font-semibold text-white/70 mb-1">{s.title}</h3>
+                  <p className="text-sm text-white/35 leading-relaxed">{s.body}</p>
+                </div>
+              </li>
+            ))}
+          </ol>
+        </div>
+      </section>
     </div>
   );
 }

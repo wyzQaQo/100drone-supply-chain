@@ -1,7 +1,7 @@
 "use client";
 
 import { usePathname, useRouter } from "@/i18n/routing";
-import { useLocale } from "next-intl";
+import { useLocale, useTranslations } from "next-intl";
 import { useState, useRef, useEffect } from "react";
 import { motion, AnimatePresence } from "motion/react";
 import { Globe } from "@phosphor-icons/react";
@@ -27,6 +27,7 @@ const LOCALE_NAMES: Record<string, string> = {
 
 export function LanguageSwitcher() {
   const locale = useLocale();
+  const t = useTranslations("common");
   const pathname = usePathname();
   const router = useRouter();
   const [open, setOpen] = useState(false);
@@ -52,7 +53,7 @@ export function LanguageSwitcher() {
       <button
         onClick={() => setOpen(!open)}
         className="flex items-center gap-1.5 font-mono text-[10px] uppercase tracking-[0.12em] text-white/40 hover:text-[#00D4FF] transition-colors px-2 py-1"
-        aria-label="Switch language"
+        aria-label={t("switchLanguage")}
       >
         <Globe size={14} weight="bold" />
         {LOCALE_LABELS[locale] || locale.toUpperCase()}

@@ -9,7 +9,8 @@
     "about": "About",
     "blog": "Blog",
     "contact": "Contact",
-    "rfq": "RFQ / INQUIRE"
+    "rfq": "RFQ / INQUIRE",
+    "products": "Products"
   },
   "hero": {
     "eyebrow": "China UAV Supply Chain Partner",
@@ -84,7 +85,10 @@
       "Pre-shipment inspection & testing",
       "Quality documentation & traceability",
       "Export logistics & customs clearance"
-    ]
+    ],
+    "needService": "Need this service?",
+    "needServiceBody": "Send us your requirements and we'll match you with qualified suppliers within 48 hours.",
+    "submitRfq": "Submit RFQ"
   },
   "process": {
     "eyebrow": "How It Works",
@@ -93,29 +97,55 @@
       {
         "number": "01",
         "title": "Requirements Definition",
-        "desc": "You send us your component specifications, drawings, and quality requirements."
+        "desc": "You send us your component specifications, drawings, and quality requirements.",
+        "details": [
+          "Technical specifications review",
+          "Target cost analysis",
+          "Timeline planning"
+        ]
       },
       {
         "number": "02",
         "title": "Supplier Matching",
-        "desc": "We match your requirements against 500+ qualified suppliers in our network."
+        "desc": "We match your requirements against 500+ qualified suppliers in our network.",
+        "details": [
+          "Capability matching",
+          "Supplier shortlisting",
+          "RFQ distribution"
+        ]
       },
       {
         "number": "03",
         "title": "Audit & Qualification",
-        "desc": "On-site factory audits, sample validation, and capability verification."
+        "desc": "On-site factory audits, sample validation, and capability verification.",
+        "details": [
+          "ISO / AS9100 audit",
+          "Production line inspection",
+          "Sample validation"
+        ]
       },
       {
         "number": "04",
         "title": "Production & QC",
-        "desc": "Manufacturing with in-line quality control and pre-shipment inspection."
+        "desc": "Manufacturing with in-line quality control and pre-shipment inspection.",
+        "details": [
+          "Milestone tracking",
+          "In-line inspection",
+          "Pre-shipment QC"
+        ]
       },
       {
         "number": "05",
         "title": "Consolidation & Shipping",
-        "desc": "Multi-supplier consolidation, export documentation, and global logistics."
+        "desc": "Multi-supplier consolidation, export documentation, and global logistics.",
+        "details": [
+          "Multi-supplier consolidation",
+          "Export documentation",
+          "Global logistics"
+        ]
       }
-    ]
+    ],
+    "subtext": "Five steps. One point of contact. Zero supply chain headaches."
   },
   "clients": {
     "eyebrow": "Who We Serve",
@@ -124,17 +154,29 @@
     "tier1": {
       "title": "Drone Startups & Brands",
       "desc": "From prototype to production. We help drone startups navigate China's manufacturing ecosystem, reducing time-to-market and development costs.",
-      "examples": ["Commercial drone brands", "Consumer drone startups", "Niche application developers"]
+      "examples": [
+        "Commercial drone brands",
+        "Consumer drone startups",
+        "Niche application developers"
+      ]
     },
     "tier2": {
       "title": "System Integrators",
       "desc": "For companies building complete UAV solutions. We source components, manage sub-assembly supply chains, and ensure system-level compatibility.",
-      "examples": ["Defense system integrators", "Industrial UAV solution providers", "Government project contractors"]
+      "examples": [
+        "Defense system integrators",
+        "Industrial UAV solution providers",
+        "Government project contractors"
+      ]
     },
     "tier3": {
       "title": "Enterprise & Government",
       "desc": "Scaled procurement for large programs. Dedicated supply chain management, quality assurance, and long-term manufacturing partnerships.",
-      "examples": ["Police & border patrol programs", "Energy inspection fleets", "Agricultural UAV operations"]
+      "examples": [
+        "Police & border patrol programs",
+        "Energy inspection fleets",
+        "Agricultural UAV operations"
+      ]
     },
     "typical": "Typical Clients"
   },
@@ -147,7 +189,24 @@
       "Engineering expertise to translate your specs into production",
       "On-site quality control at every manufacturing hub",
       "Multi-supplier consolidation for seamless logistics"
-    ]
+    ],
+    "heroHeadline": "One Contact.\nThousands of Chinese\nUAV Suppliers.",
+    "heroSubtext": "Stop managing dozens of supplier relationships across different factories, cities, and languages. Let 100Drone be your single point of contact for China's entire UAV manufacturing ecosystem.",
+    "props": [
+      {
+        "title": "Your Engineering Office",
+        "desc": "Technical translation, design review, and engineering support on the ground in China."
+      },
+      {
+        "title": "Your Quality Team",
+        "desc": "On-site audits, in-line inspections, and pre-shipment quality verification."
+      },
+      {
+        "title": "Your Supply Chain Team",
+        "desc": "Supplier management, production tracking, consolidation, and logistics."
+      }
+    ],
+    "cta": "Start Your RFQ"
   },
   "contactHome": {
     "eyebrow": "Let's Talk",
@@ -169,11 +228,22 @@
     "operational": "OPERATIONAL",
     "est": "EST.",
     "navigate": "NAVIGATE",
-    "services": "SERVICES",
+    "services": [
+      "UAV Components Sourcing",
+      "Mechanical Parts & Structures",
+      "Payload Integration Systems",
+      "Ground Support Equipment",
+      "Supplier Qualification & Management"
+    ],
     "contact": "CONTACT",
     "copyright": "ALL RIGHTS RESERVED.",
     "privacy": "PRIVACY",
-    "terms": "TERMS"
+    "terms": "TERMS",
+    "brandTag": "Supply Chain",
+    "servicesHeading": "SERVICES",
+    "contactHeading": "CONTACT",
+    "blurb": "Connecting global UAV programs with China's complete manufacturing ecosystem. One contact. Thousands of suppliers.",
+    "rights": "All rights reserved."
   },
   "hubs": {
     "shenzhen": {
@@ -213,7 +283,45 @@
     "advantage3": {
       "title": "Complete Ecosystem",
       "desc": "From raw materials to finished assemblies — every step of the supply chain exists within a 200km radius. No other country offers this level of manufacturing integration for UAV components."
-    }
+    },
+    "hubs": {
+      "shenzhen": {
+        "specialty": "Electronics, PCB, Sensors, Flight Controllers",
+        "description": "The global capital of consumer electronics and drone innovation. Home to thousands of PCB manufacturers, component distributors, and UAV R&D centers."
+      },
+      "dongguan": {
+        "specialty": "CNC Machining, Injection Molding, Connectors",
+        "description": "The world's most concentrated precision manufacturing zone. Specializes in high-tolerance CNC parts, molds, and industrial connectors."
+      },
+      "suzhou": {
+        "specialty": "Carbon Fiber, Composites, Precision Assembly",
+        "description": "A composites and precision-assembly base serving aerospace and UAV programmes, with a deep bench of autoclave and layup capacity."
+      },
+      "changzhou": {
+        "specialty": "Motors, ESCs, Propulsion Systems",
+        "description": "The propulsion cluster: brushless motor winding, ESC assembly and propeller tooling concentrated in one industrial belt."
+      }
+    },
+    "sourcingTitle": "How We Source Across the Belt",
+    "sourcingLead": "A UAV programme usually touches three or four cities rather than one, because the best carbon layup, the best flight controller and the best motor winding rarely sit in the same industrial park. We sequence the work so each part is quoted by the suppliers who actually specialise in it.",
+    "sourcingStep1Title": "Requirements review.",
+    "sourcingStep1Body": "BOM, target unit cost, expected annual volume and certification scope — this decides which hubs are even candidates.",
+    "sourcingStep2Title": "Supplier shortlist.",
+    "sourcingStep2Body": "Three to five factories per component family, screened on process capability rather than on price alone.",
+    "sourcingStep3Title": "Sample and audit.",
+    "sourcingStep3Body": "Physical samples measured against the drawing, plus an on-site check of the line that will run your order.",
+    "sourcingStep4Title": "Pilot run.",
+    "sourcingStep4Body": "A small production batch before full volume, so tooling problems surface while they are still cheap.",
+    "verifyTitle": "What to Verify Before You Commit",
+    "verifyLead": "Most sourcing failures are documentation failures, not manufacturing failures. These are the four checks that catch them early.",
+    "verify1Title": "Process capability data.",
+    "verify1Body": "Cpk on the critical dimensions, not a brochure claim about tolerances.",
+    "verify2Title": "Material traceability.",
+    "verify2Body": "Prepreg batch and fibre are accountable back to the mill, with storage records for the freezer.",
+    "verify3Title": "Inspection reports.",
+    "verify3Body": "First-article and in-process inspection against the drawing, signed and dated.",
+    "verify4Title": "Export and end-use compliance.",
+    "verify4Body": "Whether the component falls under export control, and what end-use declaration the factory will require from you."
   },
   "about": {
     "eyebrow": "About",
@@ -231,12 +339,44 @@
       "Multi-supplier consolidation for seamless logistics"
     ],
     "team": "Our Team",
-    "teamText": "Our team brings together professionals with experience in leading UAV, electronics, and supply chain companies. We combine deep manufacturing knowledge with international business expertise to bridge the gap between global drone programs and China's factory floor."
+    "teamText": "Our team brings together professionals with experience in leading UAV, electronics, and supply chain companies. We combine deep manufacturing knowledge with international business expertise to bridge the gap between global drone programs and China's factory floor.",
+    "clientsTitle": "Who We Work With",
+    "clientsLead": "Our clients are UAV companies that have outgrown single-supplier relationships but are not ready to open their own China office.",
+    "clients": [
+      "Drone OEMs sourcing airframes, propulsion and payload hardware at production volume.",
+      "Defence and public-safety programs that need documented traceability and end-user certification.",
+      "Agricultural and inspection drone makers balancing unit cost against field service life.",
+      "Component distributors adding UAV lines without holding inventory or tooling."
+    ],
+    "processTitle": "How an Engagement Runs",
+    "processLead": "Most programs start with a single component and expand once the first shipment clears inspection.",
+    "process": [
+      {
+        "step": "01",
+        "title": "Scope and feasibility",
+        "body": "We review drawings and volumes, confirm which processes are available in-network, and flag cost drivers before quoting."
+      },
+      {
+        "step": "02",
+        "title": "Supplier qualification",
+        "body": "Candidate factories are audited on equipment, capacity and quality system; only qualified sites receive the RFQ."
+      },
+      {
+        "step": "03",
+        "title": "Sampling and approval",
+        "body": "Samples ship with dimensional reports and material certificates. Production starts only after written approval."
+      },
+      {
+        "step": "04",
+        "title": "Production and inspection",
+        "body": "We supervise the run on site, run AQL inspection before packing, and consolidate multi-supplier orders for shipment."
+      }
+    ]
   },
   "contact": {
-    "eyebrow": "Get in Touch",
+    "eyebrow": "Contact",
     "headline": "Tell Us What\nYou Need",
-    "subtext": "Whether you need a single component or a complete supply chain solution, we're ready to help.",
+    "subtext": "Send us your requirements. We'll respond within 24 hours with a preliminary supplier match and sourcing proposal.",
     "contactInfo": "Contact Information",
     "emailLabel": "Email",
     "whatsappLabel": "WhatsApp",
@@ -246,14 +386,105 @@
     "companyPlaceholder": "Your company name",
     "phone": "Phone",
     "phonePlaceholder": "+1 555 000 0000",
-    "submit": "SUBMIT RFQ"
+    "submit": "SUBMIT RFQ",
+    "formTitle": "RFQ Form",
+    "name": "Name *",
+    "namePlaceholder": "Full name",
+    "email": "Email *",
+    "phoneWhatsapp": "Phone / WhatsApp",
+    "serviceNeeded": "Service Needed",
+    "selectService": "Select a service...",
+    "serviceComponents": "UAV Components Sourcing",
+    "serviceMechanical": "Mechanical Parts & Structures",
+    "servicePayload": "Payload Integration Systems",
+    "serviceGround": "Ground Support Equipment",
+    "serviceSupplierQual": "Supplier Qualification & Management",
+    "serviceMultiple": "Multiple Services / Other",
+    "message": "Requirements *",
+    "messagePlaceholder": "BOM, target volumes, tolerances, certification scope...",
+    "submitRfq": "SUBMIT RFQ",
+    "reachUs": "Reach Us Directly",
+    "chatWithUs": "Chat with us",
+    "responseTime": "Response Time",
+    "within24": "Within 24 Hours",
+    "responseBody": "Every RFQ is reviewed by an engineer, not a sales inbox.",
+    "projectDetails": "Project Details *",
+    "projectPlaceholder": "Describe your component, assembly, or project requirements. Include quantities, specifications, and timeline if available.",
+    "rfqTitle": "What to Include in Your RFQ",
+    "rfqLead": "A complete request shortens supplier matching from weeks to days. The five items below cover what our sourcing engineers ask for on almost every UAV program.",
+    "rfqItems": [
+      "Part numbers, drawings or 3D files for every component in scope — STEP, IGES or a dimensioned PDF all work.",
+      "Target annual volume and first-order quantity, so quoted pricing reflects the tier you will actually buy at.",
+      "Material and process requirements: alloy grade, tolerance class, surface finish, and any coating or anodizing spec.",
+      "Compliance documents the program must carry — CE, FCC, RoHS, REACH, ITAR status, or an end-user certificate.",
+      "Delivery destination and required date, including whether you need FOB, CIF or DDP terms."
+    ],
+    "processTitle": "How the RFQ Process Works",
+    "processLead": "Every inquiry follows the same four stages. You get a named sourcing engineer at stage two and keep them through delivery.",
+    "process": [
+      {
+        "step": "01",
+        "title": "Intake review",
+        "body": "We read the RFQ, flag anything missing, and confirm scope within one business day."
+      },
+      {
+        "step": "02",
+        "title": "Supplier matching",
+        "body": "Your engineer shortlists qualified factories from our audited network and requests quotes in parallel."
+      },
+      {
+        "step": "03",
+        "title": "Sample and validation",
+        "body": "Pre-production samples ship with inspection reports; dimensional and functional checks run before mass production."
+      },
+      {
+        "step": "04",
+        "title": "Production and logistics",
+        "body": "We supervise the run, arrange pre-shipment inspection, and hand off consolidated freight to your forwarder or ours."
+      }
+    ]
   },
   "blog": {
     "eyebrow": "Insights",
     "headline": "UAV Supply Chain\nKnowledge Center",
     "subtext": "Expert insights on China's drone manufacturing ecosystem, procurement strategies, and quality management.",
     "readMore": "Read Article",
-    "published": "Published"
+    "published": "Published",
+    "indexSubtext": "Expert analysis on China's drone manufacturing ecosystem, sourcing strategies, and supply chain management.",
+    "topicsTitle": "What We Write About",
+    "topicsLead": "Every article is written from work we have actually done on a program — the sourcing decisions, the inspection findings, the cost structures. There is no generic marketing content here.",
+    "topics": [
+      "Supply chain structure: which Chinese city makes which UAV component, and why the geography matters to lead time.",
+      "Sourcing strategy: how to qualify a factory, structure an RFQ, and compare quotes that are not quoting the same scope.",
+      "Quality control: inspection points, AQL sampling, and the documentation a program needs for traceability.",
+      "Materials and processes: carbon fiber layup, CNC tolerances, anodizing and surface treatment for airframe parts.",
+      "Logistics and compliance: consolidation, export documentation, and end-user certification for controlled items."
+    ],
+    "startTitle": "Where to Start",
+    "startLead": "If you are new to sourcing from China, read these three in order. Together they cover the ecosystem, the sourcing process and the quality controls that decide whether a program succeeds.",
+    "start": [
+      {
+        "n": "01",
+        "title": "The Complete Guide to China's UAV Supply Chain",
+        "body": "Start here for the map: which regions specialize in what, and how the tiers of suppliers connect."
+      },
+      {
+        "n": "02",
+        "title": "5 Strategies for Sourcing Drone Components",
+        "body": "Then the process: qualifying suppliers, structuring RFQs and comparing like-for-like quotes."
+      },
+      {
+        "n": "03",
+        "title": "Quality Control: A Practical Framework",
+        "body": "Finally the controls: what to inspect, when, and which documents protect you at customs and in the field."
+      }
+    ],
+    "read": "Read",
+    "readArticle": "Read Article",
+    "backToInsights": "Back to Insights",
+    "ctaTitle": "Need UAV Components from China?",
+    "ctaBody": "Submit an RFQ and we'll match you with qualified suppliers within 48 hours.",
+    "ctaButton": "Submit RFQ"
   },
   "common": {
     "backToHome": "Return Home",
@@ -261,7 +492,12 @@
     "notFoundDesc": "The page you're looking for doesn't exist or has been moved.",
     "error404": "[ERROR 404]",
     "ctaRfq": "Submit RFQ",
-    "ctaContact": "Contact Us"
+    "ctaContact": "Contact Us",
+    "notFoundTitle": "Page not found",
+    "notFoundBody": "The page you're looking for doesn't exist or has been moved.",
+    "notFoundCta": "Return Home",
+    "switchLanguage": "Switch language",
+    "toggleMenu": "Toggle menu"
   },
   "seo": {
     "homeTitle": "100Drone — China UAV Supply Chain Partner | Drone Components Sourcing",
@@ -275,6 +511,54 @@
     "contactTitle": "Contact 100Drone — Submit RFQ | UAV Supply Chain Partner",
     "contactDesc": "Contact 100Drone for UAV component sourcing, supply chain management, and engineering support. Send your RFQ and get a response within 24 hours.",
     "blogTitle": "UAV Supply Chain Insights — Blog | 100Drone",
-    "blogDesc": "Expert articles on China's drone manufacturing ecosystem, component sourcing strategies, quality control, and supply chain management."
+    "blogDesc": "Expert articles on China's drone manufacturing ecosystem, component sourcing strategies, quality control, and supply chain management.",
+    "productsTitle": "UAV Platforms — Specifications & Payloads | 100Drone",
+    "productsDesc": "Browse the UAV platforms supplied through 100Drone: heavy-lift multirotor, VTOL fixed-wing, tethered, caged inspection, tandem-wing and interceptor systems with translated technical specifications."
+  },
+  "legal": {
+    "eyebrow": "Legal",
+    "privacyTitle": "Privacy Policy",
+    "privacyMetaDesc": "100Drone privacy policy — how we collect, use, and protect your information.",
+    "privacyIntro": "100Drone (\"we,\" \"our,\" or \"us\") is committed to protecting your privacy. This policy explains how we collect, use, and safeguard information when you use our website or submit inquiries.",
+    "privacyCollectTitle": "Information We Collect",
+    "privacyCollectBody": "We collect information you voluntarily provide through our RFQ forms and contact methods: name, email address, company name, phone number, and project details.",
+    "privacyUseTitle": "How We Use Information",
+    "privacyUseBody": "We use your information solely to respond to your inquiries, provide supply chain services, and communicate about your projects. We do not sell or share your information with third parties for marketing purposes.",
+    "privacyContactTitle": "Contact",
+    "privacyContactBody": "For questions about this policy, contact us at info@100drone.com.",
+    "termsTitle": "Terms of Service",
+    "termsMetaDesc": "100Drone terms of service — conditions for using our website and services.",
+    "termsIntro": "By accessing and using the 100Drone website, you agree to these terms of service.",
+    "termsUseTitle": "Use of Website",
+    "termsUseBody": "This website provides information about our UAV supply chain services. All content is for informational purposes. We reserve the right to modify content at any time.",
+    "termsIpTitle": "Intellectual Property",
+    "termsIpBody": "All content on this website, including text, graphics, and design, is the property of 100Drone and protected by applicable intellectual property laws.",
+    "termsLiabilityTitle": "Limitation of Liability",
+    "termsLiabilityBody": "100Drone shall not be liable for any damages arising from the use or inability to use this website or our services.",
+    "termsContactTitle": "Contact",
+    "termsContactBody": "For questions about these terms, contact us at info@100drone.com."
+  },
+  "products": {
+    "eyebrow": "Products",
+    "headline": "UAV Platforms\n& Payloads",
+    "subtext": "Translated technical specifications for the UAV platforms supplied through 100Drone — heavy-lift multirotors, VTOL fixed-wing, tethered, caged inspection, tandem-wing and interceptor platforms.",
+    "all": "All",
+    "specs": "Technical Specifications",
+    "applications": "Typical Applications",
+    "selection": "Selection Guide",
+    "related": "Related Products",
+    "requestQuote": "Request a Quote",
+    "sourceNote": "Source note",
+    "ctaTitle": "Need a platform quote?",
+    "ctaBody": "Send your requirements and we will respond within 24 hours with platform availability, configuration options and pricing.",
+    "ctaButton": "Submit RFQ",
+    "series": {
+      "xeno": "Heavy-Lift Multirotor",
+      "rylen": "VTOL Fixed-Wing",
+      "teso": "Tethered UAV",
+      "sphere": "Caged Indoor Inspection",
+      "raze": "Tandem-Wing / Fixed-Wing",
+      "dart": "Fixed-Wing / Interceptor"
+    }
   }
 }

@@ -1,0 +1,1490 @@
+{
+  "categories": [
+    {
+      "slug": "xeno",
+      "name": "Xeno Series",
+      "label": "Heavy-Lift Multirotor",
+      "desc": "Heavy-lift, long-endurance multirotor cargo UAVs with one-piece carbon-fibre / epoxy-foam airframes for logistics, emergency supply delivery, firefighting and aerial surveying.",
+      "count": 3
+    },
+    {
+      "slug": "rylen",
+      "name": "Rylen Series",
+      "label": "VTOL Fixed-Wing",
+      "desc": "Long-endurance vertical take-off and landing fixed-wing UAVs for surveying, mapping, security monitoring and emergency reconnaissance.",
+      "count": 3
+    },
+    {
+      "slug": "teso",
+      "name": "Teso Series",
+      "label": "Tethered UAV",
+      "desc": "Tethered UAV platforms fed from a 40 kW DC ground power unit for 12+ hour persistent lighting, communications relay and 24-hour monitoring.",
+      "count": 3
+    },
+    {
+      "slug": "sphere",
+      "name": "Sphere Series",
+      "label": "Caged Indoor Inspection",
+      "desc": "Caged, ducted four-rotor inspection UAV for GPS-denied confined spaces such as bridges, tunnels and underground pipe networks.",
+      "count": 1
+    },
+    {
+      "slug": "raze",
+      "name": "Raze Series",
+      "label": "Tandem-Wing / Fixed-Wing",
+      "desc": "Tandem-wing and delta-wing fixed-wing systems for long-endurance reconnaissance and precision tasking.",
+      "count": 3
+    },
+    {
+      "slug": "dart",
+      "name": "Dart Series",
+      "label": "Fixed-Wing / Interceptor",
+      "desc": "Lightweight fixed-wing reconnaissance UAV and a high-speed counter-UAS interceptor.",
+      "count": 2
+    }
+  ],
+  "products": [
+    {
+      "slug": "xeno-100",
+      "model": "BT-Q100",
+      "series": "xeno",
+      "name": "Xeno-100",
+      "subtitle": "Heavy-Lift Multirotor UAV",
+      "summary": "The Xeno-100 is the highest-capacity heavy-lift multirotor in the Xeno series by Baotong Defense, with a one-piece carbon-fiber molded airframe. It is designed for high-payload logistics and demanding industrial missions.",
+      "blurb": "Xeno-100 (BT-Q100): 210 kg MTOW, 100 kg payload, 41 min empty / 15 min full-payload endurance, 7,000 m ceiling, IP55. Full translated specifications.",
+      "image": "/images/products/xeno-100/main.jpg",
+      "imageAlt": "Xeno-100 BT-Q100 100 kg payload heavy-lift multirotor drone",
+      "imageW": 1066,
+      "imageH": 631,
+      "figcaption": "Xeno-100 (BT-Q100) flagship heavy-lift multirotor, 100 kg payload",
+      "specs": [
+        {
+          "label": "Product name / model",
+          "value": "Xeno-100 (BT-Q100)"
+        },
+        {
+          "label": "Airframe material",
+          "value": "One-piece carbon-fiber molded structure"
+        },
+        {
+          "label": "Wheelbase",
+          "value": "2,710 mm"
+        },
+        {
+          "label": "Unfolded dimensions (L x W x H)",
+          "value": "3,447 mm x 3,569 mm x 850 mm (including propellers)"
+        },
+        {
+          "label": "Folded dimensions (L x W x H)",
+          "value": "1,150 mm x 1,300 mm x 850 mm"
+        },
+        {
+          "label": "Maximum take-off weight (MTOW)",
+          "value": "210 kg"
+        },
+        {
+          "label": "Maximum mission payload",
+          "value": "100 kg"
+        },
+        {
+          "label": "Endurance with payload",
+          "value": "41 min (empty) / 15 min at 100 kg"
+        },
+        {
+          "label": "Cruise speed",
+          "value": "43 km/h"
+        },
+        {
+          "label": "Maximum flight speed",
+          "value": "54 km/h"
+        },
+        {
+          "label": "Practical ceiling",
+          "value": "7,000 m"
+        },
+        {
+          "label": "Wind resistance",
+          "value": "Level 7"
+        },
+        {
+          "label": "Communications range",
+          "value": "≥ 20 km (optional)"
+        },
+        {
+          "label": "Power battery",
+          "value": "Lithium-polymer battery pack, fast-charge capable"
+        },
+        {
+          "label": "Control method",
+          "value": "Handheld integrated ground station; supports dual-operator control and remote-site take-off/landing"
+        },
+        {
+          "label": "Payload mounting",
+          "value": "Supports lighting, loudspeaker, electro-optical (EO/IR) gimbal, cargo pod, drop-release rack, and insulated container"
+        },
+        {
+          "label": "Protection rating",
+          "value": "IP55"
+        },
+        {
+          "label": "Operating temperature",
+          "value": "-40 °C to +60 °C"
+        }
+      ],
+      "applications": [
+        "Logistics transport, emergency supply delivery (including insulated container transport), firefighting and rescue, aerial surveying and mapping, and scientific research platforms for high-altitude and low-temperature environments"
+      ],
+      "selection": "The Xeno-100 tops the Xeno range: 210 kg MTOW, 100 kg payload, 41 min empty / 15 min at 100 kg, 43 km/h cruise, 7,000 m ceiling, Level 7 wind resistance and a one-piece carbon-fibre airframe that can carry an insulated cargo box. Choose it for heavy supply to high-altitude, island or disaster areas.",
+      "dataFlags": [],
+      "note": ""
+    },
+    {
+      "slug": "xeno-30",
+      "model": "BT-Q30",
+      "series": "xeno",
+      "name": "Xeno-30",
+      "subtitle": "Heavy-Lift Multirotor UAV",
+      "summary": "The Xeno / Xeno Series is a heavy-lift, long-endurance, high-performance multirotor UAV developed by Baotong Defense (Baotong Fangyu). Built with an advanced one-piece carbon-fiber molding process, it is designed for demanding missions in complex environments — including emergency supply delivery, firefighting and rescue, regional inspection, and surveying.",
+      "blurb": "Xeno-30 (BT-Q30) heavy-lift multirotor UAV: 72 kg MTOW, 30 kg payload, 70 min empty endurance, IP55, -40 to +60 C. Full translated specification.",
+      "image": "/images/products/xeno-30/main.jpg",
+      "imageAlt": "Xeno-30 BT-Q30 30 kg payload multirotor cargo drone",
+      "imageW": 846,
+      "imageH": 466,
+      "figcaption": "Xeno-30 (BT-Q30) heavy-lift multirotor, 30 kg payload",
+      "specs": [
+        {
+          "label": "Product name / model",
+          "value": "Xeno-30 (BT-Q30)"
+        },
+        {
+          "label": "Airframe material",
+          "value": "One-piece epoxy-foam molded structure"
+        },
+        {
+          "label": "Wheelbase (motor-to-motor diagonal)",
+          "value": "1,870 mm"
+        },
+        {
+          "label": "Unfolded dimensions (L x W x H)",
+          "value": "2,180 mm x 2,100 mm x 830 mm"
+        },
+        {
+          "label": "Folded dimensions (L x W x H)",
+          "value": "1,040 mm x 890 mm x 83 mm"
+        },
+        {
+          "label": "Maximum take-off weight (MTOW)",
+          "value": "72 kg"
+        },
+        {
+          "label": "Maximum mission payload",
+          "value": "30 kg"
+        },
+        {
+          "label": "Endurance with payload",
+          "value": "70 min (empty) / 35 min (full payload)"
+        },
+        {
+          "label": "Cruise speed",
+          "value": "43 km/h"
+        },
+        {
+          "label": "Maximum flight speed",
+          "value": "54 km/h"
+        },
+        {
+          "label": "Practical ceiling",
+          "value": "Level 7 wind rating (source lists \"7\" under ceiling — see data flag)"
+        },
+        {
+          "label": "Wind resistance",
+          "value": "≥ 20 km (optional) — source unit appears mislabeled; see data flag"
+        },
+        {
+          "label": "Communications range",
+          "value": "(Source row mislabeled; see data flag — likely ≥20 km optional)"
+        },
+        {
+          "label": "Power battery",
+          "value": "Lithium-polymer battery pack, fast-charge capable"
+        },
+        {
+          "label": "Control method",
+          "value": "Handheld integrated ground station; supports dual-operator control and remote-site take-off/landing"
+        },
+        {
+          "label": "Safety features",
+          "value": "Return-to-home on signal loss, safe landing on power failure, 360-degree obstacle avoidance"
+        },
+        {
+          "label": "Payload mounting",
+          "value": "Supports lighting, loudspeaker, electro-optical (EO/IR) gimbal, cargo pod, and drop-release rack"
+        },
+        {
+          "label": "Protection rating",
+          "value": "IP55"
+        },
+        {
+          "label": "Operating temperature",
+          "value": "-40 °C to +60 °C"
+        }
+      ],
+      "applications": [
+        "Logistics transport (cross-regional dispatch, warehouse material transfer, general cargo supply)",
+        "emergency supply delivery to disaster zones, high-altitude areas, and islands",
+        "firefighting and rescue (with drop devices, descent ropes, or fire hoses)",
+        "aerial surveying and mapping in high-altitude or complex terrain",
+        "scientific research platforms for high-altitude and low-temperature environments"
+      ],
+      "selection": "The Xeno-30 is the entry heavy-lift platform (72 kg MTOW, 30 kg payload, 43 km/h cruise, IP55).",
+      "dataFlags": [
+        "Data flag A: The source PDF lists \"Practical ceiling: Level 7\" and \"Wind resistance: ≥20 km (optional)\" — these two rows appear swapped/mislabeled in the original. Compare the Xeno-60 row (ceiling 7,000 m; wind resistance Level 7; comms ≥20 km). Values are preserved verbatim here and should be confirmed with the supplier before publication."
+      ],
+      "note": ""
+    },
+    {
+      "slug": "xeno-60",
+      "model": "BT-Q60",
+      "series": "xeno",
+      "name": "Xeno-60",
+      "subtitle": "Heavy-Lift Multirotor UAV",
+      "summary": "The Xeno-60 is a heavy-lift, long-endurance multirotor platform in the Xeno series by Baotong Defense, built with carbon-fiber and aluminum-alloy construction. It is designed for emergency supply delivery, firefighting and rescue, regional inspection, and survey missions in complex environments.",
+      "blurb": "Xeno-60 (BT-Q60): 141 kg MTOW, 60 kg payload, 71 min empty / 31 min full-payload endurance, 7,000 m ceiling, IP55. Full translated specifications.",
+      "image": "/images/products/xeno-60/main.jpg",
+      "imageAlt": "Xeno-60 BT-Q60 heavy-lift multirotor drone with 60 kg payload",
+      "imageW": 1064,
+      "imageH": 623,
+      "figcaption": "Xeno-60 (BT-Q60) heavy-lift multirotor, 60 kg payload, 7,000 m ceiling",
+      "specs": [
+        {
+          "label": "Product name / model",
+          "value": "Xeno-60 (BT-Q60)"
+        },
+        {
+          "label": "Airframe material",
+          "value": "Carbon fiber, aluminum alloy"
+        },
+        {
+          "label": "Wheelbase",
+          "value": "2,710 mm"
+        },
+        {
+          "label": "Unfolded dimensions (L x W x H)",
+          "value": "3,447 mm x 3,569 mm x 850 mm (including propellers)"
+        },
+        {
+          "label": "Folded dimensions (L x W x H)",
+          "value": "1,150 mm x 1,300 mm x 850 mm"
+        },
+        {
+          "label": "Maximum take-off weight (MTOW)",
+          "value": "141 kg"
+        },
+        {
+          "label": "Maximum mission payload",
+          "value": "60 kg"
+        },
+        {
+          "label": "Endurance with payload",
+          "value": "71 min (empty) / 42 min at 30 kg / 31 min at 60 kg"
+        },
+        {
+          "label": "Cruise speed",
+          "value": "43 km/h"
+        },
+        {
+          "label": "Maximum flight speed",
+          "value": "54 km/h"
+        },
+        {
+          "label": "Practical ceiling",
+          "value": "7,000 m"
+        },
+        {
+          "label": "Wind resistance",
+          "value": "Level 7"
+        },
+        {
+          "label": "Communications range",
+          "value": "≥ 20 km (optional)"
+        },
+        {
+          "label": "Power battery",
+          "value": "Lithium-polymer battery pack, fast-charge capable"
+        },
+        {
+          "label": "Control method",
+          "value": "Handheld integrated ground station; supports dual-operator control and remote-site take-off/landing"
+        },
+        {
+          "label": "Safety features",
+          "value": "Return-to-home on signal loss, safe landing on power failure, 360-degree obstacle avoidance"
+        },
+        {
+          "label": "Payload mounting",
+          "value": "Supports lighting, loudspeaker, electro-optical (EO/IR) gimbal, cargo pod, and drop-release rack"
+        },
+        {
+          "label": "Protection rating",
+          "value": "IP55"
+        },
+        {
+          "label": "Operating temperature",
+          "value": "-40 °C to +60 °C"
+        }
+      ],
+      "applications": [
+        "Logistics transport, emergency supply delivery (including insulated container transport), firefighting and rescue, aerial surveying and mapping, and scientific research platforms for high-altitude and low-temperature environments"
+      ],
+      "selection": "The Xeno-60 steps up from the Xeno-30: 141 kg MTOW, 60 kg payload, endurance of 71 min empty / 42 min at 30 kg / 31 min at 60 kg, 43 km/h cruise, 54 km/h maximum, 7,000 m ceiling, Level 7 wind resistance and IP55. Choose it when cargo grows to 30-60 kg or missions need high-altitude operation.",
+      "dataFlags": [],
+      "note": ""
+    },
+    {
+      "slug": "rylen-15",
+      "model": "BT-V15",
+      "series": "rylen",
+      "name": "Rylen-15",
+      "subtitle": "Long-Endurance VTOL Fixed-Wing UAV",
+      "summary": "The Rylen / Rylen Series is a long-endurance vertical take-off and landing (VTOL) fixed-wing UAV system developed by Xi'an Baotong Defense Technology Co., Ltd. Built with ultra-light carbon-fiber material and an optimized aerodynamic design, it offers lightweight construction, high strength, long endurance, and strong portability for surveying, security monitoring, and emergency communications.",
+      "blurb": "Rylen-15 (BT-V15) VTOL fixed-wing UAV: 15 kg MTOW, 2.5 kg payload, 3 h empty / 2 h full endurance, 7,000 m ceiling, IP55. Full translated specifications.",
+      "image": "/images/products/rylen-15/main.jpg",
+      "imageAlt": "Rylen-15 BT-V15 long-endurance VTOL fixed-wing surveying drone",
+      "imageW": 572,
+      "imageH": 369,
+      "figcaption": "Rylen-15 (BT-V15) VTOL fixed-wing, 2,400 mm wingspan, 3 h endurance",
+      "specs": [
+        {
+          "label": "Product name / model",
+          "value": "Rylen-15 (BT-V15)"
+        },
+        {
+          "label": "Airframe material",
+          "value": "Ultra-light carbon-fiber material"
+        },
+        {
+          "label": "Wingspan",
+          "value": "2,400 mm"
+        },
+        {
+          "label": "Overall length",
+          "value": "1,600 mm"
+        },
+        {
+          "label": "Height",
+          "value": "510 mm"
+        },
+        {
+          "label": "Maximum take-off weight (MTOW)",
+          "value": "15 kg"
+        },
+        {
+          "label": "Maximum mission payload",
+          "value": "2.5 kg"
+        },
+        {
+          "label": "Endurance",
+          "value": "3 h (empty) / 2 h (full payload)"
+        },
+        {
+          "label": "Economical cruise speed",
+          "value": "85 km/h"
+        },
+        {
+          "label": "Practical ceiling",
+          "value": "7,000 m"
+        },
+        {
+          "label": "Wind resistance",
+          "value": "Level 6"
+        },
+        {
+          "label": "Communications range",
+          "value": "≥ 20 km (optional)"
+        },
+        {
+          "label": "Power battery",
+          "value": "Lithium-polymer battery"
+        },
+        {
+          "label": "Control method",
+          "value": "Handheld remote controller / PC ground station"
+        },
+        {
+          "label": "Payload mounting",
+          "value": "Supports single-light / dual-light / triple-light gimbals, surveying equipment, and other payloads"
+        },
+        {
+          "label": "Protection rating",
+          "value": "IP55"
+        },
+        {
+          "label": "Operating temperature",
+          "value": "-40 °C to +60 °C"
+        }
+      ],
+      "applications": [
+        "Aerial surveying and mapping in complex terrain",
+        "security monitoring with dual/triple-light gimbals and AI recognition for border patrol and campus security",
+        "emergency reconnaissance in disaster or remote areas",
+        "environmental monitoring and agricultural inspection with light payloads"
+      ],
+      "selection": "The Rylen-15 is the lightest Rylen VTOL fixed-wing: 15 kg MTOW, 2.5 kg payload, 3 h empty / 2 h full-load endurance, 85 km/h cruise, 2,400 mm wingspan, 7,000 m ceiling, Level 6 wind resistance and IP55. Choose it for surveying, mapping and monitoring where portability and long endurance matter.",
+      "dataFlags": [],
+      "note": ""
+    },
+    {
+      "slug": "rylen-20",
+      "model": "BT-V20",
+      "series": "rylen",
+      "name": "Rylen-20",
+      "subtitle": "Long-Endurance VTOL Fixed-Wing UAV",
+      "summary": "The Rylen-20 is a long-endurance VTOL fixed-wing platform in the Rylen series by Xi'an Baotong Defense Technology, using an one-piece epoxy-foam molded airframe. It offers up to 8 hours of endurance and is intended for surveying, mapping, and monitoring missions.",
+      "blurb": "Rylen-20 (BT-V20) VTOL fixed-wing UAV: 22 kg MTOW, 3 kg payload, 8 h empty / 6.5 h at 3 kg endurance, 7000 m ceiling, 120 km/h max. Full translated specifications.",
+      "image": "/images/products/rylen-20/main.jpg",
+      "imageAlt": "Rylen-20 BT-V20 long-endurance VTOL fixed-wing UAV in flight",
+      "imageW": 1141,
+      "imageH": 713,
+      "figcaption": "Rylen-20 (BT-V20) VTOL fixed-wing, 8 h empty endurance, 3,700 mm wingspan",
+      "specs": [
+        {
+          "label": "Product name / model",
+          "value": "Rylen-20 (BT-V20)"
+        },
+        {
+          "label": "Airframe material",
+          "value": "One-piece epoxy-foam molded structure"
+        },
+        {
+          "label": "Wingspan",
+          "value": "3,700 mm"
+        },
+        {
+          "label": "Overall length",
+          "value": "1,800 mm"
+        },
+        {
+          "label": "Empty weight",
+          "value": "9.6 kg"
+        },
+        {
+          "label": "Maximum take-off weight (MTOW)",
+          "value": "22 kg"
+        },
+        {
+          "label": "Maximum mission payload",
+          "value": "3 kg"
+        },
+        {
+          "label": "Endurance",
+          "value": "6.5 h at 3 kg payload / 8 h (empty)"
+        },
+        {
+          "label": "Economical cruise speed",
+          "value": "72 km/h"
+        },
+        {
+          "label": "Maximum flight speed",
+          "value": "120 km/h"
+        },
+        {
+          "label": "Practical ceiling",
+          "value": "7,000 m"
+        },
+        {
+          "label": "Wind resistance",
+          "value": "Level 6"
+        },
+        {
+          "label": "Communications range",
+          "value": "≥ 20 km (optional)"
+        },
+        {
+          "label": "Power battery",
+          "value": "Lithium-polymer battery pack"
+        },
+        {
+          "label": "Control method",
+          "value": "PC ground station / remote controller"
+        },
+        {
+          "label": "Payload mounting",
+          "value": "Supports single-light / dual-light / triple-light gimbals, surveying equipment, and other payloads"
+        },
+        {
+          "label": "Protection rating",
+          "value": "IP55"
+        },
+        {
+          "label": "Operating temperature",
+          "value": "-40 °C to +60 °C"
+        }
+      ],
+      "applications": [
+        "Aerial surveying and mapping in complex terrain",
+        "security monitoring with dual/triple-light gimbals and AI recognition for border patrol and campus security",
+        "emergency reconnaissance in disaster or remote areas",
+        "environmental monitoring and agricultural inspection with light payloads"
+      ],
+      "selection": "The Rylen-20 balances endurance and speed: 22 kg MTOW, 3 kg payload, 6.5 h at 3 kg or 8 h empty, 72 km/h cruise / 120 km/h maximum, 3,700 mm wingspan, 7,000 m ceiling and Level 6 wind resistance. Choose it for patrol and monitoring that need several hours aloft.",
+      "dataFlags": [],
+      "note": ""
+    },
+    {
+      "slug": "rylen-50",
+      "model": "BT-V50",
+      "series": "rylen",
+      "name": "Rylen-50",
+      "subtitle": "VTOL Fixed-Wing UAV",
+      "summary": "The Rylen-50 is a heavier-lift VTOL fixed-wing platform in the Rylen series by Xi'an Baotong Defense Technology, with a one-piece epoxy-foam molded airframe and 15 kg mission payload capacity for mapping, surveillance, and communications relay missions.",
+      "blurb": "Rylen-50 (BT-V50) VTOL fixed-wing UAV: 50 kg MTOW, 15 kg payload, 4 h at 10 kg / 2 h at 15 kg endurance, 130 km/h max, IP55. Full translated specifications.",
+      "image": "/images/products/rylen-50/main.jpg",
+      "imageAlt": "Rylen-50 BT-V50 large VTOL fixed-wing drone with 15 kg payload",
+      "imageW": 1043,
+      "imageH": 378,
+      "figcaption": "Rylen-50 (BT-V50) large VTOL fixed-wing, 15 kg payload, 130 km/h maximum",
+      "specs": [
+        {
+          "label": "Product name / model",
+          "value": "Rylen-50 (BT-V50)"
+        },
+        {
+          "label": "Airframe material",
+          "value": "One-piece epoxy-foam molded structure"
+        },
+        {
+          "label": "Wingspan",
+          "value": "3,800 mm"
+        },
+        {
+          "label": "Overall length",
+          "value": "2,500 mm"
+        },
+        {
+          "label": "Empty weight",
+          "value": "9.6 kg (as listed in source — see data flag)"
+        },
+        {
+          "label": "Maximum take-off weight (MTOW)",
+          "value": "50 kg"
+        },
+        {
+          "label": "Maximum mission payload",
+          "value": "15 kg"
+        },
+        {
+          "label": "Endurance",
+          "value": "2 h at 15 kg payload / 4 h at 10 kg payload"
+        },
+        {
+          "label": "Economical cruise speed",
+          "value": "120 km/h"
+        },
+        {
+          "label": "Maximum flight speed",
+          "value": "130 km/h"
+        },
+        {
+          "label": "Practical ceiling",
+          "value": "5,000 m"
+        },
+        {
+          "label": "Wind resistance",
+          "value": "Level 6"
+        },
+        {
+          "label": "Communications range",
+          "value": "≥ 20 km (optional)"
+        },
+        {
+          "label": "Power battery",
+          "value": "Lithium-polymer battery pack"
+        },
+        {
+          "label": "Control method",
+          "value": "PC ground station / remote controller"
+        },
+        {
+          "label": "Payload mounting",
+          "value": "Supports single-light / dual-light / triple-light gimbals, surveying equipment, and other payloads"
+        },
+        {
+          "label": "Protection rating",
+          "value": "IP55"
+        },
+        {
+          "label": "Operating temperature",
+          "value": "-40 °C to +60 °C"
+        }
+      ],
+      "applications": [
+        "Aerial surveying and mapping",
+        "security monitoring",
+        "emergency reconnaissance in disaster or remote areas",
+        "environmental monitoring and agricultural inspection"
+      ],
+      "selection": "The Rylen-50 is the largest Rylen: 50 kg MTOW, 15 kg payload, 2 h at 15 kg or 4 h at 10 kg, 120 km/h cruise / 130 km/h maximum, 3,800 mm wingspan, 5,000 m ceiling and Level 6 wind resistance. Choose it for heavier sensor packages and large-area surveying.",
+      "dataFlags": [
+        "Data flag: Source lists \"empty weight 9.6 kg\" for the Rylen-50 — identical to the Rylen-20 value, which may be a copy-paste error in the original PDF. Preserved verbatim; confirm with supplier."
+      ],
+      "note": ""
+    },
+    {
+      "slug": "teso-100",
+      "model": "BT-XL100",
+      "series": "teso",
+      "name": "Teso-100",
+      "subtitle": "Tethered UAV System",
+      "summary": "The Teso / 天索 Series is a tethered UAV system platform developed by Baotong Defense. The Teso-100 (BT-XL100) is the high-capacity tethered platform of the series, carrying a 60 kg mission payload with 12+ hour endurance fed through the tether cable from a 40 kW ground power unit for sustained station-keeping and heavy persistent payloads.",
+      "blurb": "Teso-100 (BT-XL100) tethered UAV: 141 kg MTOW, 60 kg payload, 12+ h endurance, 40 kW tether box, IP55. Full translated specifications.",
+      "image": "/images/products/teso-100/main.jpg",
+      "imageAlt": "Teso-100 BT-XL100 tethered drone with 40 kW ground power station",
+      "imageW": 857,
+      "imageH": 631,
+      "figcaption": "Teso-100 (BT-XL100) tethered drone with ground power unit",
+      "specs": [
+        {
+          "label": "Product name / model",
+          "value": "Teso-100 (BT-XL100)"
+        },
+        {
+          "label": "Airframe material",
+          "value": "Carbon fibre and aluminium"
+        },
+        {
+          "label": "Wheelbase",
+          "value": "2,710 mm"
+        },
+        {
+          "label": "Dimensions (L x W x H)",
+          "value": "3,447 mm x 3,569 mm x 850 mm (with rotors)"
+        },
+        {
+          "label": "Maximum take-off weight (MTOW)",
+          "value": "141 kg"
+        },
+        {
+          "label": "Maximum mission payload",
+          "value": "60 kg"
+        },
+        {
+          "label": "Endurance",
+          "value": "≥ 12 h (tethered)"
+        },
+        {
+          "label": "Communications range",
+          "value": "≥ 20 km (optional)"
+        },
+        {
+          "label": "Ground station",
+          "value": "Handheld integrated ground station"
+        },
+        {
+          "label": "Payload mounting",
+          "value": "Supports lighting, loudspeaker, electro-optical (EO/IR) gimbal, cargo pod, and drop-release rack"
+        },
+        {
+          "label": "Protection rating",
+          "value": "IP55"
+        },
+        {
+          "label": "Operating temperature",
+          "value": "-40 °C to +60 °C"
+        },
+        {
+          "label": "Input voltage",
+          "value": "AC 380 V ± 10%, three-phase four-wire"
+        },
+        {
+          "label": "Output voltage",
+          "value": "DC 1,000 V, with automatic voltage compensation algorithm"
+        },
+        {
+          "label": "Output power",
+          "value": "≥ 40 kW"
+        },
+        {
+          "label": "Cable reel speed",
+          "value": "0–2 m/s"
+        },
+        {
+          "label": "Dimensions",
+          "value": "68.6 x 44.8 x 49.2 cm"
+        },
+        {
+          "label": "Weight",
+          "value": "60 kg"
+        },
+        {
+          "label": "Cable operating current",
+          "value": "≥ 30 A"
+        },
+        {
+          "label": "Cable tensile strength",
+          "value": "≥ 300 kg"
+        }
+      ],
+      "applications": [
+        "Emergency supply delivery to high-altitude, mountain, island and disaster areas",
+        "firefighting and rescue (high-altitude rescue, emergency lighting, fire equipment carriage, long-duration station-keeping)",
+        "emergency communications relay for large events and disaster response",
+        "24-hour security monitoring of borders, oil fields, power stations and large sites",
+        "tethered lighting and broadcasting for night rescue, construction and incident scenes"
+      ],
+      "selection": "Teso-100 is the high-capacity tethered platform, carrying 60 kg payload and 141 kg MTOW with 12+ hour endurance. The 40 kW ground unit with DC 1,000 V output and 300 kg-tensile cable supports the heaviest persistent lighting, relay and monitoring tasks.",
+      "dataFlags": [],
+      "note": "Specifications subject to final confirmation by the manufacturer."
+    },
+    {
+      "slug": "teso-30",
+      "model": "BT-XL30",
+      "series": "teso",
+      "name": "Teso-30",
+      "subtitle": "Tethered UAV System",
+      "summary": "The Teso / 天索 Series is a tethered UAV system platform developed by Baotong Defense, using a one-piece epoxy-foam molded airframe and optimized aerodynamic design. It is intended for tethered lighting, emergency communications, glass-facade cleaning, and other persistent aerial work.",
+      "blurb": "Teso-30 (BT-XL30) tethered UAV: 72 kg MTOW, 42 kg payload, 12+ h endurance, 40 kW tether box, IP55. Full translated specifications including ground tether unit.",
+      "image": "/images/products/teso-30/main.jpg",
+      "imageAlt": "Teso-30 BT-XL30 tethered drone with 40 kW ground power station",
+      "imageW": 854,
+      "imageH": 609,
+      "figcaption": "Teso-30 (BT-XL30) tethered platform with 40 kW ground unit, 12+ h endurance",
+      "specs": [
+        {
+          "label": "Product name / model",
+          "value": "Teso-30 (BT-XL30)"
+        },
+        {
+          "label": "Airframe material",
+          "value": "One-piece epoxy-foam molded structure"
+        },
+        {
+          "label": "Wheelbase",
+          "value": "1,870 mm"
+        },
+        {
+          "label": "Dimensions",
+          "value": "2,180 mm x 2,100 mm x 830 mm (source also lists 1,040 x 890 x 830 mm under \"empty weight\" — see data flag)"
+        },
+        {
+          "label": "Maximum take-off weight (MTOW)",
+          "value": "72 kg"
+        },
+        {
+          "label": "Maximum mission payload",
+          "value": "42 kg"
+        },
+        {
+          "label": "Endurance",
+          "value": "≥ 12 h (tethered)"
+        },
+        {
+          "label": "Ground station",
+          "value": "Handheld integrated ground station"
+        },
+        {
+          "label": "Payload mounting",
+          "value": "Supports lighting, loudspeaker, electro-optical (EO/IR) gimbal, cargo pod, and drop-release rack"
+        },
+        {
+          "label": "Protection rating",
+          "value": "IP55"
+        },
+        {
+          "label": "Operating temperature",
+          "value": "-40 °C to +60 °C"
+        },
+        {
+          "label": "Input voltage",
+          "value": "AC 380 V ± 10%, three-phase four-wire"
+        },
+        {
+          "label": "Output voltage",
+          "value": "DC 1,000 V, with automatic voltage compensation algorithm"
+        },
+        {
+          "label": "Output power",
+          "value": "≥ 40 kW"
+        },
+        {
+          "label": "Cable reel speed",
+          "value": "0–2 m/s"
+        },
+        {
+          "label": "Dimensions",
+          "value": "68.6 x 44.8 x 49.2 cm"
+        },
+        {
+          "label": "Weight",
+          "value": "60 kg"
+        },
+        {
+          "label": "Cable operating current",
+          "value": "≥ 30 A"
+        },
+        {
+          "label": "Cable tensile strength",
+          "value": "≥ 300 kg"
+        }
+      ],
+      "applications": [
+        "Emergency supply delivery to high-altitude, mountain, island, and disaster areas",
+        "firefighting and rescue (high-altitude rescue, emergency lighting, fire equipment carriage, long-duration station-keeping)",
+        "emergency communications relay for large events and disaster response",
+        "24-hour security monitoring of borders, oil fields, power stations, and large sites",
+        "tethered lighting and broadcasting for night rescue, construction, and incident scenes"
+      ],
+      "selection": "The Teso-30 is the entry tethered platform: 72 kg MTOW, 42 kg payload, 12+ h endurance fed from a 40 kW ground unit at DC 1,000 V, with IP55 and -40 to +60 C. Choose it for tethered lighting, emergency communications relay and 24-hour monitoring where continuous station-keeping matters.",
+      "dataFlags": [
+        "Data flag: Source lists a second dimension string (1,040 x 890 x 830 mm) under the \"empty weight\" row; this appears to be a copy-paste error. Preserved verbatim; confirm with supplier."
+      ],
+      "note": ""
+    },
+    {
+      "slug": "teso-60",
+      "model": "BT-XL60",
+      "series": "teso",
+      "name": "Teso-60",
+      "subtitle": "Tethered UAV System",
+      "summary": "The Teso / 天索 Series is a tethered UAV system platform developed by Baotong Defense. The Teso-60 (BT-XL60) is the medium tethered platform of the series, built for persistent aerial work with a carbon-fibre and aluminium airframe, a 60 kg mission payload and 12+ hour endurance fed through the tether cable from a 40 kW ground power unit.",
+      "blurb": "Teso-60 (BT-XL60) tethered UAV: 141 kg MTOW, 60 kg payload, 12+ h endurance, 40 kW tether box, IP55. Full translated specifications.",
+      "image": "/images/products/teso-60/main.jpg",
+      "imageAlt": "Teso-60 BT-XL60 tethered drone with 40 kW ground power station",
+      "imageW": 919,
+      "imageH": 660,
+      "figcaption": "Teso-60 (BT-XL60) tethered drone with ground power unit",
+      "specs": [
+        {
+          "label": "Product name / model",
+          "value": "Teso-60 (BT-XL60)"
+        },
+        {
+          "label": "Airframe material",
+          "value": "Carbon fibre and aluminium"
+        },
+        {
+          "label": "Wheelbase",
+          "value": "2,710 mm"
+        },
+        {
+          "label": "Dimensions (L x W x H)",
+          "value": "3,447 mm x 3,569 mm x 850 mm (with rotors)"
+        },
+        {
+          "label": "Maximum take-off weight (MTOW)",
+          "value": "141 kg"
+        },
+        {
+          "label": "Maximum mission payload",
+          "value": "60 kg"
+        },
+        {
+          "label": "Endurance",
+          "value": "≥ 12 h (tethered)"
+        },
+        {
+          "label": "Communications range",
+          "value": "≥ 20 km (optional)"
+        },
+        {
+          "label": "Ground station",
+          "value": "Handheld integrated ground station"
+        },
+        {
+          "label": "Payload mounting",
+          "value": "Supports lighting, loudspeaker, electro-optical (EO/IR) gimbal, cargo pod, and drop-release rack"
+        },
+        {
+          "label": "Protection rating",
+          "value": "IP55"
+        },
+        {
+          "label": "Operating temperature",
+          "value": "-40 °C to +60 °C"
+        },
+        {
+          "label": "Input voltage",
+          "value": "AC 380 V ± 10%, three-phase four-wire"
+        },
+        {
+          "label": "Output voltage",
+          "value": "DC 1,000 V, with automatic voltage compensation algorithm"
+        },
+        {
+          "label": "Output power",
+          "value": "≥ 40 kW"
+        },
+        {
+          "label": "Cable reel speed",
+          "value": "0–2 m/s"
+        },
+        {
+          "label": "Dimensions",
+          "value": "68.6 x 44.8 x 49.2 cm"
+        },
+        {
+          "label": "Weight",
+          "value": "60 kg"
+        },
+        {
+          "label": "Cable operating current",
+          "value": "≥ 30 A"
+        },
+        {
+          "label": "Cable tensile strength",
+          "value": "≥ 300 kg"
+        }
+      ],
+      "applications": [
+        "Emergency supply delivery to high-altitude, mountain, island and disaster areas",
+        "firefighting and rescue (high-altitude rescue, emergency lighting, fire equipment carriage, long-duration station-keeping)",
+        "emergency communications relay for large events and disaster response",
+        "24-hour security monitoring of borders, oil fields, power stations and large sites",
+        "tethered lighting and broadcasting for night rescue, construction and incident scenes"
+      ],
+      "selection": "Teso-60 is the mid-size tethered platform: 60 kg payload and 141 kg MTOW with 12+ hour endurance. The 40 kW ground unit with DC 1,000 V output and 300 kg-tensile cable supports persistent lighting, communications relay and 24-hour monitoring at scale.",
+      "dataFlags": [],
+      "note": "Specifications subject to final confirmation by the manufacturer."
+    },
+    {
+      "slug": "sphere-1",
+      "model": "BT-LX1",
+      "series": "sphere",
+      "name": "Sphere-1",
+      "subtitle": "Caged Confined-Space Inspection UAV",
+      "summary": "The Sphere-1 (BT-LX1) is a four-rotor caged UAV designed for inspection in enclosed spaces. It offers long hover endurance, stable payload capacity, strong physical protection, and open expansion interfaces, with a highly compatible flight controller and propulsion system. It supports gimbal mounting, low-altitude cruising, and data acquisition in GPS-denied environments.",
+      "blurb": "Sphere-1 (BT-LX1) caged inspection UAV: 2.2 kg, 20 min empty / 12+ h tethered, ducted rotor protection, GPS-denied confined-space inspection. Full translated specifications.",
+      "image": "/images/products/sphere-1/main.jpg",
+      "imageAlt": "Sphere-1 BT-LX1 caged indoor inspection drone for GPS-denied spaces",
+      "imageW": 925,
+      "imageH": 601,
+      "figcaption": "Sphere-1 (BT-LX1) caged inspection UAV, 2.2 kg, ducted rotor protection",
+      "specs": [
+        {
+          "label": "Product name / model",
+          "value": "Sphere-1 (BT-LX1)"
+        },
+        {
+          "label": "Wheelbase",
+          "value": "450–500 mm (symmetrical motor-to-motor)"
+        },
+        {
+          "label": "Overall weight",
+          "value": "2.2 kg"
+        },
+        {
+          "label": "Payload",
+          "value": "Standard version: no payload; optional 500 g thickness gauge"
+        },
+        {
+          "label": "Endurance",
+          "value": "20 min (empty) / 15 min with thickness gauge / ≥ 12 h (tethered version)"
+        },
+        {
+          "label": "Hover accuracy",
+          "value": "Horizontal ± 0.5 m, vertical ± 0.2 m"
+        },
+        {
+          "label": "Rotor protection",
+          "value": "Integrated ducted structure (airflow protection + physical impact resistance)"
+        },
+        {
+          "label": "Wind resistance",
+          "value": "Level 5"
+        },
+        {
+          "label": "Operating temperature",
+          "value": "-10 °C to +40 °C"
+        },
+        {
+          "label": "Power system",
+          "value": "Lithium-polymer battery pack"
+        },
+        {
+          "label": "Control method",
+          "value": "PC ground station / remote controller"
+        }
+      ],
+      "applications": [
+        "Confined-space inspection of bridges, tunnels, and underground pipe networks in GPS-denied environments",
+        "structural thickness measurement with optional gauge",
+        "low-altitude data collection in enclosed or obstacle-rich areas"
+      ],
+      "selection": "The Sphere-1 is a 2.2 kg caged four-rotor inspection UAV: 450-500 mm wheelbase, 20 min empty / 15 min with a 500 g thickness gauge, 12+ h on the tethered version, Level 5 wind resistance and ducted rotor protection. Choose it for bridges, tunnels and underground pipe networks where GPS is absent.",
+      "dataFlags": [],
+      "note": ""
+    },
+    {
+      "slug": "raze-10",
+      "model": "BT-X10",
+      "series": "raze",
+      "name": "Raze-10",
+      "subtitle": "Medium-Range Tandem-Wing Loitering Munition",
+      "summary": "The Raze-10 (BT-X10) is a medium-range, high-speed electric tandem-wing loitering munition system built from carbon-fiber composite for high strength and low weight. It supports rapid tube/catapult deployment and features high-speed penetration, long endurance, and heavy payload strike capability. It can be launched from vehicle, ship, and ground platforms.",
+      "blurb": "Raze-10 (BT-X10) medium-range tandem-wing loitering munition: 10 kg MTOW, 2.5 kg payload, 130 km/h cruise, 2,500 m ceiling, -40 to +60 C. Full translated specifications.",
+      "image": "/images/products/raze-10/main.jpg",
+      "imageAlt": "Raze-10 BT-X10 tandem-wing loitering munition with 2.5 kg payload",
+      "imageW": 1021,
+      "imageH": 452,
+      "figcaption": "Raze-10 (BT-X10) medium-range tandem-wing system, 2.5 kg payload",
+      "specs": [
+        {
+          "label": "Product name / model",
+          "value": "Raze-10 (BT-X10)"
+        },
+        {
+          "label": "Platform type",
+          "value": "Tandem-wing loitering munition"
+        },
+        {
+          "label": "Airframe material",
+          "value": "Carbon-fiber composite"
+        },
+        {
+          "label": "Overall dimensions (length x width)",
+          "value": "1,600 mm x 1,100 mm"
+        },
+        {
+          "label": "Maximum take-off weight (MTOW)",
+          "value": "10 kg"
+        },
+        {
+          "label": "Maximum mission payload",
+          "value": "2.5 kg (reconnaissance / combat payload)"
+        },
+        {
+          "label": "Cruise speed",
+          "value": "130 km/h"
+        },
+        {
+          "label": "Maximum attack speed",
+          "value": "≥ 170 km/h"
+        },
+        {
+          "label": "Endurance",
+          "value": "≥ 30 min"
+        },
+        {
+          "label": "Practical ceiling",
+          "value": "2,500 m"
+        },
+        {
+          "label": "Operating temperature",
+          "value": "-40 °C to +60 °C"
+        },
+        {
+          "label": "Launch method",
+          "value": "Tube launch / catapult launch"
+        },
+        {
+          "label": "Recovery method",
+          "value": "One-way (expendable) strike / parachute recovery"
+        },
+        {
+          "label": "Guidance method",
+          "value": "Autonomous navigation + terminal guidance"
+        },
+        {
+          "label": "Power type",
+          "value": "Electric"
+        },
+        {
+          "label": "Control method",
+          "value": "Remote operation via ground station; supports multi-vehicle swarm cooperative control"
+        }
+      ],
+      "applications": [
+        "Forward-area reconnaissance, target identification and coordinate location",
+        "short/medium-range precision tasking for security and patrol units against designated targets",
+        "concealed deployment and point tasking in complex terrain",
+        "tactical training, target simulation, task-effect evaluation, and related scientific research trials"
+      ],
+      "selection": "The Raze-10 is the mid-range tandem-wing system: 10 kg MTOW, 2.5 kg reconnaissance or warhead payload, 130 km/h cruise, at least 170 km/h attack speed, 30-minute loiter, 2,500 m ceiling and -40 to +60 C. Choose it for medium-range fire support and battle-damage assessment.",
+      "dataFlags": [],
+      "note": ""
+    },
+    {
+      "slug": "raze-180",
+      "model": "BT-X180",
+      "series": "raze",
+      "name": "Raze-180",
+      "subtitle": "Fixed-Wing UAV",
+      "summary": "The Raze-180 (BT-X180) is a long-endurance, heavy-payload, multi-mission fixed-wing UAV system developed by Baotong Defense. It uses a delta-wing flying-wing layout and lightweight carbon-fiber structure, powered by a piston aviation engine with rocket-assisted launch. It is designed for long-endurance missions with high-altitude adaptability, sustained operation, and modular payload expansion, and can operate day and night in complex environments.",
+      "blurb": "Raze-180 (BT-X180) long-endurance fixed-wing UAV: 200 kg MTOW, 50 kg payload, 14 h endurance, 5,000 m ceiling, ≥2,400 km range. Full translated specifications.",
+      "image": "/images/products/raze-180/main.jpg",
+      "imageAlt": "Raze-180 BT-X180 long-endurance fixed-wing drone with 200 kg MTOW",
+      "imageW": 850,
+      "imageH": 555,
+      "figcaption": "Raze-180 (BT-X180) long-endurance fixed-wing, 14 h endurance, 2,400 km range",
+      "specs": [
+        {
+          "label": "Product name / model",
+          "value": "Raze-180 (BT-X180)"
+        },
+        {
+          "label": "Platform type",
+          "value": "Delta-wing fixed-wing UAV"
+        },
+        {
+          "label": "Airframe material",
+          "value": "Carbon-fiber composite"
+        },
+        {
+          "label": "Dimensions (length x width x height)",
+          "value": "2,950 x 2,800 x 635 mm"
+        },
+        {
+          "label": "Maximum take-off weight (MTOW)",
+          "value": "200 kg"
+        },
+        {
+          "label": "Effective payload",
+          "value": "50 kg"
+        },
+        {
+          "label": "Fuel tank capacity",
+          "value": "≥ 90 L"
+        },
+        {
+          "label": "Cruise speed",
+          "value": "180 km/h"
+        },
+        {
+          "label": "Endurance",
+          "value": "14 h"
+        },
+        {
+          "label": "Maximum range",
+          "value": "≥ 2,400 km"
+        },
+        {
+          "label": "Practical ceiling",
+          "value": "5,000 m"
+        },
+        {
+          "label": "Cruise altitude",
+          "value": "2,000–3,000 m"
+        },
+        {
+          "label": "Wind resistance",
+          "value": "≥ Level 6"
+        },
+        {
+          "label": "Data transmission range",
+          "value": "≥ 60 km (optional)"
+        },
+        {
+          "label": "Power system",
+          "value": "BE-52EFI two-stroke fuel-injected piston aviation engine"
+        },
+        {
+          "label": "Launch method",
+          "value": "Rocket-assisted launch"
+        },
+        {
+          "label": "Navigation mode",
+          "value": "Multi-mode satellite navigation + anti-jamming inertial navigation"
+        },
+        {
+          "label": "Ground control",
+          "value": "Integrated ground station; supports route planning and real-time payload control"
+        },
+        {
+          "label": "Recovery method",
+          "value": "Suicide strike"
+        },
+        {
+          "label": "Operating temperature",
+          "value": "-20 °C to +50 °C"
+        },
+        {
+          "label": "Optional mission payloads",
+          "value": "Electro-optical gimbal, reconnaissance equipment, communications relay, precision strike module"
+        }
+      ],
+      "applications": [
+        "Border patrol and reconnaissance: long-endurance large-area monitoring with real-time intelligence downlink",
+        "security and emergency response: long-range precision reconnaissance with concealed deployment and rapid response",
+        "maritime monitoring: offshore patrol, sea-area surveillance, target search"
+      ],
+      "selection": "The Raze-180 is the long-endurance fixed-wing platform: 200 kg MTOW, 50 kg payload, 180 km/h cruise, 14 h endurance, at least 2,400 km range, 5,000 m ceiling, a BE-52EFI fuel-injected piston engine and rocket-assisted launch. Choose it for border patrol, long-range surveillance and precision strike.",
+      "dataFlags": [],
+      "note": ""
+    },
+    {
+      "slug": "raze-2",
+      "model": "BT-X2",
+      "series": "raze",
+      "name": "Raze-2",
+      "subtitle": "Tandem-Wing Loitering Munition",
+      "summary": "The Raze-2 (BT-X2) is a lightweight, highly maneuverable electric tandem-wing loitering munition system built from carbon-fiber composite. It features rapid tube/catapult deployment, high-speed penetration, long endurance, low cost, and swarm-mission capability. It supports launch from individual, vehicle-mounted, and airdrop platforms.",
+      "blurb": "Raze-2 (BT-X2) tandem-wing loitering munition: 2 kg MTOW, 0.5 kg payload, 150 km/h cruise, 2,000 m ceiling, carbon-fiber composite. Full translated specifications.",
+      "image": "/images/products/raze-2/main.jpg",
+      "imageAlt": "Raze-2 BT-X2 tandem-wing loitering munition with 150 km/h cruise",
+      "imageW": 1200,
+      "imageH": 687,
+      "figcaption": "Raze-2 (BT-X2) tandem-wing loitering munition, 2 kg MTOW",
+      "specs": [
+        {
+          "label": "Product model",
+          "value": "Raze-2 (BT-X2)"
+        },
+        {
+          "label": "Platform type",
+          "value": "Tandem-wing loitering munition"
+        },
+        {
+          "label": "Airframe material",
+          "value": "Carbon-fiber composite"
+        },
+        {
+          "label": "Dimensions",
+          "value": "1,000 mm x 500 mm"
+        },
+        {
+          "label": "Maximum take-off weight (MTOW)",
+          "value": "2 kg"
+        },
+        {
+          "label": "Effective payload",
+          "value": "0.5 kg"
+        },
+        {
+          "label": "Cruise speed",
+          "value": "150 km/h"
+        },
+        {
+          "label": "Maximum attack speed",
+          "value": "≥ 180 km/h"
+        },
+        {
+          "label": "Endurance",
+          "value": "≥ 10 min"
+        },
+        {
+          "label": "Maximum flight altitude",
+          "value": "2,000 m"
+        },
+        {
+          "label": "Launch method",
+          "value": "Tube launch / catapult launch"
+        },
+        {
+          "label": "Recovery method",
+          "value": "One-way (expendable) strike / parachute recovery"
+        },
+        {
+          "label": "Guidance method",
+          "value": "Autonomous navigation + terminal guidance"
+        },
+        {
+          "label": "Power type",
+          "value": "Electric"
+        },
+        {
+          "label": "Control method",
+          "value": "Remote operation via ground station; supports multi-vehicle swarm cooperative control"
+        }
+      ],
+      "applications": [
+        "Forward-area reconnaissance, target identification and location",
+        "precision tasking in support of security operations",
+        "concealed deployment and precision tasking in complex terrain",
+        "tactical training, target simulation, and task-effect evaluation"
+      ],
+      "selection": "The Raze-2 is the lightest Raze platform: 2 kg MTOW, 0.5 kg payload, 150 km/h cruise, at least 180 km/h attack speed, 10-minute loiter and 2,000 m ceiling, tube-launched or ejected with autonomous navigation and terminal guidance. Choose it for platoon-level close support and target designation.",
+      "dataFlags": [],
+      "note": ""
+    },
+    {
+      "slug": "dart-5-bt-d5",
+      "model": "BT-D5",
+      "series": "dart",
+      "name": "Dart-5",
+      "subtitle": "High-Speed Interceptor",
+      "summary": "The Dart-5 (BT-D5) is a lightweight, highly maneuverable intelligent interceptor platform designed for low-altitude security, intended for the intelligent interception of low-altitude UAV targets. It features vertical take-off and landing, high-speed approach, monocular visual navigation, and dual-mode (net-capture / impact) terminal disposal. It can rapidly identify, track, and intercept small rotary-wing and fixed-wing UAVs. The airframe is modular with standardized interfaces to support rapid deployment and mission expansion.",
+      "blurb": "Dart-5 (BT-D5) high-speed interceptor: <=5 kg, 360 km/h max speed, >=3 km combat radius, IP55, VTOL. Full translated specifications.",
+      "image": "/images/products/dart-5-bt-d5/main.jpg",
+      "imageAlt": "Dart-5 BT-D5 high-speed interceptor drone with net-capture payload",
+      "imageW": 1200,
+      "imageH": 759,
+      "figcaption": "Dart-5 (BT-D5) counter-UAS interceptor, 360 km/h, 3 km combat radius",
+      "specs": [
+        {
+          "label": "Product model",
+          "value": "Dart-5 (BT-D5) high-speed interceptor"
+        },
+        {
+          "label": "Frame type",
+          "value": "Composite layout / tailsitter structure"
+        },
+        {
+          "label": "Single-unit weight",
+          "value": "≤ 5 kg"
+        },
+        {
+          "label": "Maximum flight speed",
+          "value": "360 km/h"
+        },
+        {
+          "label": "Maximum combat radius",
+          "value": "≥ 3 km"
+        },
+        {
+          "label": "Interceptable target speed",
+          "value": "25 m/s"
+        },
+        {
+          "label": "Protection rating",
+          "value": "IP55"
+        },
+        {
+          "label": "Operating temperature",
+          "value": "-10 °C to +40 °C"
+        },
+        {
+          "label": "Flight modes",
+          "value": "Vertical take-off and landing, high-speed level flight, terminal maneuver, safe recovery"
+        },
+        {
+          "label": "Navigation method",
+          "value": "GNSS + inertial combined navigation"
+        },
+        {
+          "label": "Disposal modes",
+          "value": "Net-capture mode, impact mode"
+        },
+        {
+          "label": "Typical interception targets",
+          "value": "Various small rotary-wing UAVs, small fixed-wing UAVs"
+        },
+        {
+          "label": "Guidance method",
+          "value": "Visual LOS reconstruction + dual-mode closed-loop terminal guidance (FOLLOW / INTERCEPT)"
+        },
+        {
+          "label": "Typical single-shot success rate",
+          "value": "≥ 80%"
+        }
+      ],
+      "applications": [
+        "Low-altitude security for key sites and parks: rapid interception of intruding UAVs",
+        "airport airspace protection: closed-loop disposal of small targets",
+        "major-event security: temporary airspace UAV control",
+        "urban low-altitude security: emergency disposal of abnormal UAVs",
+        "testing grounds and key facilities: counter-UAS verification and drills"
+      ],
+      "selection": "The Dart-5 is the counter-UAS interceptor: up to 5 kg, 360 km/h maximum speed, at least 3 km combat radius, targeting 25 m/s targets, vertical take-off, GNSS plus inertial navigation and net-capture or impact modes with at least 80% single-shot success. Choose it where small intruding drones must be stopped, not just detected.",
+      "dataFlags": [],
+      "note": ""
+    },
+    {
+      "slug": "dart1-bt-d1",
+      "model": "BT-D1",
+      "series": "dart",
+      "name": "Dart1",
+      "subtitle": "Lightweight Fixed-Wing UAV",
+      "summary": "The Dart1 (BT-D1) is a lightweight, highly maneuverable electric fixed-wing UAV system, integrally molded from high-strength composite foam/composite material. It features individual-portability, rapid hand-launch/catapult deployment, strong environmental adaptability, and reliable autonomous flight.",
+      "blurb": "Dart1 (BT-D1) lightweight fixed-wing UAV: 3 kg MTOW, 1,500 mm wingspan, 45–65 km/h cruise, 5,000 m ceiling, IP55. Full translated specifications.",
+      "image": "/images/products/dart1-bt-d1/main.jpg",
+      "imageAlt": "Dart1 BT-D1 lightweight hand-launched fixed-wing reconnaissance drone",
+      "imageW": 1061,
+      "imageH": 570,
+      "figcaption": "Dart1 (BT-D1) lightweight fixed-wing recon UAV, 3 kg MTOW",
+      "specs": [
+        {
+          "label": "Product model",
+          "value": "Dart1 (BT-D1)"
+        },
+        {
+          "label": "Platform type",
+          "value": "Lightweight fixed-wing UAV"
+        },
+        {
+          "label": "Airframe material",
+          "value": "High-performance composite foam / composite material"
+        },
+        {
+          "label": "Wingspan",
+          "value": "1,500 mm"
+        },
+        {
+          "label": "Maximum take-off weight (MTOW)",
+          "value": "3 kg"
+        },
+        {
+          "label": "Effective payload",
+          "value": "Reconnaissance / small strike mission module"
+        },
+        {
+          "label": "Cruise speed",
+          "value": "45–65 km/h"
+        },
+        {
+          "label": "Maximum flight speed",
+          "value": "80 km/h"
+        },
+        {
+          "label": "Endurance",
+          "value": "> 1 h"
+        },
+        {
+          "label": "Maximum range",
+          "value": "> 5 km"
+        },
+        {
+          "label": "Practical ceiling",
+          "value": "5,000 m"
+        },
+        {
+          "label": "Maximum take-off altitude",
+          "value": "5,000 m"
+        },
+        {
+          "label": "Wind resistance",
+          "value": "Level 6"
+        },
+        {
+          "label": "Take-off method",
+          "value": "Hand launch / catapult launch"
+        },
+        {
+          "label": "Recovery method",
+          "value": "Single-use or parachute recovery"
+        },
+        {
+          "label": "Communications range",
+          "value": "100 km"
+        },
+        {
+          "label": "Power type",
+          "value": "Electric"
+        },
+        {
+          "label": "Power battery",
+          "value": "High-performance lithium-polymer battery, fast-charge capable"
+        },
+        {
+          "label": "Operating temperature",
+          "value": "-20 °C to +55 °C"
+        },
+        {
+          "label": "Protection rating",
+          "value": "IP55"
+        },
+        {
+          "label": "Mission payload",
+          "value": "Electro-optical reconnaissance equipment, target-location module"
+        }
+      ],
+      "applications": [
+        "Reconnaissance, border patrol, long-range target surveillance",
+        "disaster-site survey and emergency-rescue reconnaissance for earthquakes and floods",
+        "field-environment inspection and terrain data collection",
+        "tactical scientific research trials and target-simulation training"
+      ],
+      "selection": "The Dart1 is a 3 kg hand-launched or catapult-launched reconnaissance UAV: 1,500 mm wingspan, 45-65 km/h cruise / 80 km/h maximum, over 1 hour endurance, over 5 km range, 5,000 m ceiling, 100 km communications and IP55. Choose it for forward reconnaissance and disaster assessment where one soldier carries and launches it.",
+      "dataFlags": [],
+      "note": ""
+    }
+  ]
+}

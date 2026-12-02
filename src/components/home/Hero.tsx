@@ -5,8 +5,11 @@ import { motion } from "motion/react";
 import { Link } from "@/i18n/routing";
 import { ArrowRight } from "@phosphor-icons/react";
 import { SITE } from "@/lib/constants";
+import { useTranslations } from "next-intl";
+import { Headline } from "@/components/ui/Headline";
 
 export function Hero() {
+  const t = useTranslations("hero");
   const canvasRef = useRef<HTMLCanvasElement>(null);
 
   // Radar grid animation
@@ -136,7 +139,7 @@ export function Hero() {
         >
           <span className="inline-flex items-center gap-2 font-mono text-[10px] uppercase tracking-[0.22em] text-[#00D4FF]/60">
             <span className="w-1 h-1 rounded-full bg-[#00D4FF]" />
-            China UAV Supply Chain Partner
+            {t("eyebrow")}
           </span>
         </motion.div>
 
@@ -147,22 +150,18 @@ export function Hero() {
           transition={{ duration: 0.8, delay: 0.4 }}
           className="font-black text-[clamp(2.5rem,6vw,5.5rem)] leading-[0.9] tracking-[-0.03em] uppercase max-w-5xl mx-auto"
         >
-          Access China&apos;s
-          <br />
-          <span className="text-[#00D4FF]">UAV Manufacturing</span>
-          <br />
-          Ecosystem
+          <Headline text={t("headline")} />
         </motion.h1>
 
-        {/* Subtext */}
+        {/* Subtext — answer-first: a self-contained sentence an answer engine
+            can quote without the surrounding page. */}
         <motion.p
           initial={{ opacity: 0, y: 15 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, delay: 0.6 }}
-          className="mt-6 max-w-2xl mx-auto text-white/40 text-base md:text-lg leading-relaxed"
+          className="mt-6 max-w-3xl mx-auto text-white/40 text-base md:text-lg leading-relaxed"
         >
-          Components, Connectors, Wiring Harnesses, Payload Integration,
-          Ground Support Equipment and Engineering Support — all through a single partner.
+          {t("subtext")}
         </motion.p>
 
         {/* CTAs */}
@@ -176,7 +175,7 @@ export function Hero() {
             href="/contact"
             className="group inline-flex items-center gap-2 px-8 py-3.5 bg-[#00D4FF] text-[#0A0A0A] font-bold text-sm uppercase tracking-[0.1em] hover:bg-[#00D4FF]/90 transition-all"
           >
-            Submit RFQ
+            {t("cta_primary")}
             <ArrowRight
               size={16}
               weight="bold"
@@ -187,7 +186,7 @@ export function Hero() {
             href="/services"
             className="inline-flex items-center gap-2 px-8 py-3.5 border border-white/15 text-white/60 hover:text-white hover:border-white/30 font-mono text-[11px] uppercase tracking-[0.15em] transition-all"
           >
-            Explore Services
+            {t("cta_secondary")}
           </Link>
         </motion.div>
 
@@ -199,7 +198,7 @@ export function Hero() {
           className="mt-16 md:mt-20"
         >
           <p className="font-mono text-[11px] uppercase tracking-[0.25em] text-white/15">
-            One Contact. Thousands of Chinese UAV Suppliers.
+            {t("key_message")}
           </p>
           <div className="mt-4 accent-line max-w-xs mx-auto" />
         </motion.div>

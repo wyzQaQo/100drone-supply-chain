@@ -3,8 +3,15 @@ import { getMessages, setRequestLocale } from "next-intl/server";
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 import { routing } from "@/i18n/routing";
+import { SITE } from "@/lib/constants";
 import { Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/layout/Footer";
+import { StructuredData } from "@/components/seo/StructuredData";
+import {
+  organizationSchema,
+  webSiteSchema,
+  serviceCatalogSchema,
+} from "@/lib/structured-data";
 
 export function generateStaticParams() {
   return routing.locales.map((locale) => ({ locale }));
@@ -27,17 +34,12 @@ export async function generateMetadata({
   const { locale } = await params;
   const localeName = LOCALE_NAMES[locale] || "en_US";
 
+  // No canonical here on purpose: a layout-level canonical is inherited by
+  // every descendant route, which would make the whole site declare itself a
+  // duplicate of one URL. Each page states its own canonical; this only sets
+  // the base used to resolve relative URLs and the og:locale.
   return {
-    alternates: {
-      languages: {
-        en: "/en",
-        ru: "/ru",
-        ar: "/ar",
-        es: "/es",
-        fr: "/fr",
-        pt: "/pt",
-      },
-    },
+    metadataBase: new URL(SITE.url),
     openGraph: {
       locale: localeName,
     },
@@ -60,11 +62,32 @@ export default async function LocaleLayout({
   setRequestLocale(locale);
   const messages = await getMessages();
 
+  // The document element belongs here, not in the root layout: only this
+  // layout knows the locale, and <html lang> / dir have to change per locale.
+  // Arabic previously rendered as lang="en" dir="ltr".
   return (
-    <NextIntlClientProvider messages={messages} locale={locale}>
-      <Navbar />
-      <main className="flex-1">{children}</main>
-      <Footer />
-    </NextIntlClientProvider>
+    <html
+      lang={locale}
+      dir={locale === "ar" ? "rtl" : "ltr"}
+      className="h-full antialiased"
+      suppressHydrationWarning
+    >
+      <body className="min-h-full flex flex-col bg-[#0A0A0A] text-[#EAEAEA]">
+        <div className="noise-overlay" />
+        <NextIntlClientProvider messages={messages} locale={locale}>
+          {/* Site-wide entity graph: Organization + WebSite + Service catalogue. */}
+          <StructuredData
+            data={[
+              organizationSchema(),
+              webSiteSchema(locale),
+              serviceCatalogSchema(locale),
+            ]}
+          />
+          <Navbar />
+          <main className="flex-1">{children}</main>
+          <Footer />
+        </NextIntlClientProvider>
+      </body>
+    </html>
   );
 }

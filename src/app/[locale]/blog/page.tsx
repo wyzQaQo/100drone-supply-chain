@@ -1,7 +1,11 @@
 import type { Metadata } from "next";
 import { Link } from "@/i18n/routing";
 import { constructMetadata } from "@/lib/metadata";
+import { getMessages } from "next-intl/server";
 import { formatDate } from "@/lib/utils";
+import { getTranslations } from "next-intl/server";
+import { Headline } from "@/components/ui/Headline";
+import { BLOG_POSTS, localizedPost, localizedTag } from "@/lib/blog-posts";
 
 function ArrowRight({ size = 12 }: { size?: number }) {
   return (
@@ -11,73 +15,45 @@ function ArrowRight({ size = 12 }: { size?: number }) {
   );
 }
 
-export const metadata: Metadata = constructMetadata({
-  title: "Blog — UAV Supply Chain Insights",
-  description:
-    "Expert insights on China's UAV manufacturing ecosystem, drone component sourcing strategies, quality control, and supply chain management.",
-  path: "/blog",
-});
+export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
+  const { locale } = await params;
+  // The `seo` namespace in src/i18n/messages/*.json already held translated
+  // titles and descriptions, but this page passed English literals, so all six
+  // locales rendered the same English metadata.
+  const t = (await getMessages({ locale })) as { seo: Record<string, string> };
+  return constructMetadata({
+    locale,
+    title: t.seo.blogTitle,
+    description: t.seo.blogDesc,
+    path: "/blog",
+  });
+}
 
-const POSTS = [
-  {
-    slug: "china-uav-supply-chain-guide",
-    title: "The Complete Guide to China's UAV Supply Chain",
-    excerpt:
-      "Understanding the manufacturing ecosystem that produces the majority of the world's commercial drone components — from Shenzhen's electronics to Dongguan's precision machining.",
-    date: "2025-11-15",
-    tags: ["Supply Chain", "Manufacturing"],
-  },
-  {
-    slug: "drone-component-sourcing-strategy",
-    title: "5 Strategies for Sourcing Drone Components from China",
-    excerpt:
-      "How to navigate China's component market, qualify suppliers, and build a reliable supply chain for your UAV program.",
-    date: "2025-10-28",
-    tags: ["Sourcing", "Strategy"],
-  },
-  {
-    slug: "quality-control-uav-manufacturing",
-    title: "Quality Control in Chinese UAV Manufacturing: A Practical Framework",
-    excerpt:
-      "What to inspect, when to inspect, and how to ensure your Chinese-manufactured drone components meet international standards.",
-    date: "2025-10-10",
-    tags: ["Quality Control", "Manufacturing"],
-  },
-  {
-    slug: "shenzhen-drone-ecosystem",
-    title: "Why Shenzhen Dominates the Global Drone Industry",
-    excerpt:
-      "The unique combination of electronics expertise, manufacturing density, and supply chain speed that makes Shenzhen the world's drone capital.",
-    date: "2025-09-22",
-    tags: ["Shenzhen", "Industry"],
-  },
-  {
-    slug: "carbon-fiber-drone-parts-china",
-    title: "Carbon Fiber UAV Components: Sourcing from China",
-    excerpt:
-      "A procurement guide for carbon fiber airframe parts, including supplier qualification, quality standards, and cost considerations.",
-    date: "2025-09-05",
-    tags: ["Materials", "Components"],
-  },
-];
+// Card titles and excerpts come from the same table the article route
+// uses, so the index and the article can never disagree about a headline.
+const POSTS = Object.values(BLOG_POSTS);
 
-export default function BlogPage() {
+export default async function BlogPage({
+  params,
+}: {
+  params: Promise<{ locale: string }>;
+}) {
+  const { locale } = await params;
+  const t = await getTranslations({ locale, namespace: "blog" });
+
   return (
     <div className="pt-24 pb-16">
       <div className="max-w-[1400px] mx-auto px-6">
         {/* Header */}
         <div className="mb-16">
           <span className="font-mono text-[10px] uppercase tracking-[0.22em] text-[#00D4FF]/60">
-            Insights
+            {t("eyebrow")}
           </span>
           <h1 className="mt-4 font-black text-3xl md:text-5xl lg:text-6xl leading-[1.05] tracking-[-0.02em] uppercase max-w-4xl">
-            UAV Supply Chain
-            <br />
-            <span className="text-[#00D4FF]">Intelligence</span>
+            <Headline text={t("headline")} />
           </h1>
           <p className="mt-6 text-white/40 max-w-xl text-lg leading-relaxed">
-            Expert analysis on China&apos;s drone manufacturing ecosystem, sourcing
-            strategies, and supply chain management.
+            {t("indexSubtext")}
           </p>
         </div>
 
@@ -90,21 +66,21 @@ export default function BlogPage() {
           >
             <div className="flex items-center gap-2 mb-4">
               <span className="font-mono text-[9px] uppercase tracking-[0.15em] text-[#00D4FF]/40">
-                {POSTS[0].tags[0]}
+                {localizedTag(POSTS[0].tags[0], locale)}
               </span>
               <span className="text-white/15">/</span>
               <span className="font-mono text-[10px] text-white/25">
-                {formatDate(POSTS[0].date)}
+                {formatDate(POSTS[0].date, locale)}
               </span>
             </div>
             <h2 className="font-bold text-2xl md:text-3xl text-white/70 group-hover:text-white transition-colors leading-tight">
-              {POSTS[0].title}
+              {localizedPost(POSTS[0], locale).title}
             </h2>
             <p className="mt-4 text-white/30 text-base leading-relaxed max-w-2xl">
-              {POSTS[0].excerpt}
+              {localizedPost(POSTS[0], locale).excerpt}
             </p>
             <div className="mt-6 flex items-center gap-2 font-mono text-[10px] uppercase tracking-[0.15em] text-[#00D4FF]/40 group-hover:text-[#00D4FF]/70 transition-colors">
-              Read Article <ArrowRight size={12} />
+              {t("readArticle")} <ArrowRight size={12} />
             </div>
           </Link>
 
@@ -117,25 +93,68 @@ export default function BlogPage() {
             >
               <div className="flex items-center gap-2 mb-3">
                 <span className="font-mono text-[9px] uppercase tracking-[0.15em] text-[#00D4FF]/40">
-                  {post.tags[0]}
+                  {localizedTag(post.tags[0], locale)}
                 </span>
                 <span className="text-white/15">/</span>
                 <span className="font-mono text-[10px] text-white/25">
-                  {formatDate(post.date)}
+                  {formatDate(post.date, locale)}
                 </span>
               </div>
               <h2 className="font-bold text-lg text-white/60 group-hover:text-white transition-colors leading-tight">
-                {post.title}
+                {localizedPost(post, locale).title}
               </h2>
               <p className="mt-2 text-white/25 text-sm leading-relaxed line-clamp-3">
-                {post.excerpt}
+                {localizedPost(post, locale).excerpt}
               </p>
               <div className="mt-auto pt-4 flex items-center gap-1.5 font-mono text-[10px] uppercase tracking-[0.15em] text-[#00D4FF]/30 group-hover:text-[#00D4FF]/60 transition-colors">
-                Read <ArrowRight size={10} />
+                {t("read")} <ArrowRight size={10} />
               </div>
             </Link>
           ))}
         </div>
+
+        {/* The index carried 265 words — card titles and dates only, which gives
+            a crawler nothing to rank. This section states what the blog covers
+            and who it is written for, and gives the five articles a topical
+            frame rather than leaving them as bare links. */}
+        <section className="mt-20 grid grid-cols-1 lg:grid-cols-2 gap-12">
+          <div>
+            <h2 className="font-black text-xl md:text-2xl uppercase tracking-[-0.01em] text-white/80 mb-5">
+              {t("topicsTitle")}
+            </h2>
+            <p className="text-white/40 leading-relaxed mb-5">
+              {t("topicsLead")}
+            </p>
+            <ul className="space-y-3">
+              {(t.raw("topics") as string[]).map((item) => (
+                <li key={item} className="flex items-start gap-3 text-sm text-white/40 leading-relaxed">
+                  <span className="text-[#00D4FF]/50 mt-0.5">+</span>
+                  <span>{item}</span>
+                </li>
+              ))}
+            </ul>
+          </div>
+
+          <div>
+            <h2 className="font-black text-xl md:text-2xl uppercase tracking-[-0.01em] text-white/80 mb-5">
+              {t("startTitle")}
+            </h2>
+            <p className="text-white/40 leading-relaxed mb-5">
+              {t("startLead")}
+            </p>
+            <ol className="space-y-4">
+              {(t.raw("start") as { n: string; title: string; body: string }[]).map((s) => (
+                <li key={s.n} className="flex gap-4">
+                  <span className="font-mono text-[10px] text-[#00D4FF]/50 pt-1 shrink-0">{s.n}</span>
+                  <div>
+                    <h3 className="text-sm font-semibold text-white/70 mb-1">{s.title}</h3>
+                    <p className="text-sm text-white/35 leading-relaxed">{s.body}</p>
+                  </div>
+                </li>
+              ))}
+            </ol>
+          </div>
+        </section>
       </div>
     </div>
   );

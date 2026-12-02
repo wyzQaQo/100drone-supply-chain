@@ -1,8 +1,9 @@
 "use client";
 
 import { motion } from "motion/react";
-import Link from "next/link";
+import { Link } from "@/i18n/routing";
 import { ArrowRight } from "@phosphor-icons/react";
+import { useTranslations } from "next-intl";
 
 interface Service {
   id: string;
@@ -24,7 +25,57 @@ const ICONS = {
     "M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 01-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 011-1c2 0 4.5-1.2 6.24-2.72a1.06 1.06 0 011.52 0C14.51 3.81 17 5 19 5a1 1 0 011 1z",
 };
 
+/**
+ * Service id -> keys in the `services` message namespace.
+ *
+ * The title key is spelled out rather than derived from the prefix: only
+ * `supplierQual` doubles as its own title key, so a prefix + "" lookup printed
+ * the raw key path ("services.components") as the H2 on four of the five
+ * sections.
+ */
+const KEYS: Record<string, { title: string; subtitle: string; desc: string; features: string }> = {
+  "components-sourcing": {
+    title: "componentsSourcing",
+    subtitle: "componentsSubtitle",
+    desc: "componentsDesc",
+    features: "componentsFeatures",
+  },
+  "mechanical-parts": {
+    title: "mechanicalParts",
+    subtitle: "mechanicalSubtitle",
+    desc: "mechanicalDesc",
+    features: "mechanicalFeatures",
+  },
+  "payload-integration": {
+    title: "payloadIntegration",
+    subtitle: "payloadSubtitle",
+    desc: "payloadDesc",
+    features: "payloadFeatures",
+  },
+  "ground-support": {
+    title: "groundSupport",
+    subtitle: "groundSubtitle",
+    desc: "groundDesc",
+    features: "groundFeatures",
+  },
+  "supplier-qualification": {
+    title: "supplierQual",
+    subtitle: "supplierQualSubtitle",
+    desc: "supplierQualDesc",
+    features: "supplierQualFeatures",
+  },
+};
+
 export function ServiceDetailClient({ service }: { service: Service }) {
+  // The section body used to print the English constants in every locale. The
+  // bundle already holds a full translation, so read it and fall back to the
+  // constant only for a service that has no keys yet.
+  const t = useTranslations("services");
+  const k = KEYS[service.id];
+  const title = k ? t(k.title) : service.title;
+  const subtitle = k ? t(k.subtitle) : service.subtitle;
+  const description = k ? t(k.desc) : service.description;
+  const features = k ? (t.raw(k.features) as string[]) : service.features;
   return (
     <motion.section
       id={service.id}
@@ -51,19 +102,19 @@ export function ServiceDetailClient({ service }: { service: Service }) {
               </svg>
             </div>
             <div>
-              <h2 className="font-bold text-2xl text-white/80">{service.title}</h2>
+              <h2 className="font-bold text-2xl text-white/80">{title}</h2>
               <p className="font-mono text-[9px] uppercase tracking-[0.15em] text-[#00D4FF]/40 mt-1">
-                {service.subtitle}
+                {subtitle}
               </p>
             </div>
           </div>
 
           <p className="text-white/40 text-base leading-relaxed mb-8">
-            {service.description}
+            {description}
           </p>
 
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
-            {service.features.map((f) => (
+            {features.map((f) => (
               <div
                 key={f}
                 className="flex items-center gap-3 p-3 border border-white/[0.04] text-white/50 text-sm"
@@ -77,16 +128,15 @@ export function ServiceDetailClient({ service }: { service: Service }) {
 
         {/* Right: CTA */}
         <div className="flex flex-col justify-center p-6 border border-[#00D4FF]/10 bg-[#00D4FF]/[0.02]">
-          <h3 className="font-bold text-lg text-white/70 mb-2">Need this service?</h3>
+          <h3 className="font-bold text-lg text-white/70 mb-2">{t("needService")}</h3>
           <p className="text-white/30 text-sm leading-relaxed mb-6">
-            Send us your requirements and we&apos;ll match you with qualified suppliers
-            within 48 hours.
+            {t("needServiceBody")}
           </p>
           <Link
             href="/contact"
             className="inline-flex items-center gap-2 px-6 py-3 bg-[#00D4FF] text-[#0A0A0A] font-bold text-sm uppercase tracking-[0.1em] hover:bg-[#00D4FF]/90 transition-all group self-start"
           >
-            Submit RFQ
+            {t("submitRfq")}
             <ArrowRight
               size={14}
               weight="bold"

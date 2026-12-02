@@ -1,38 +1,57 @@
 import type { MetadataRoute } from "next";
-import { routing } from "@/i18n/routing";
 import { SITE } from "@/lib/constants";
 import { BLOG_POSTS } from "@/data/blog";
+import productsData from "@/data/products.json";
 
 /**
- * Root sitemap: robots.ts advertises `${SITE.url}/sitemap.xml`, and the
- * per-locale pages live under /[locale]/*. This file satisfies that root URL and
- * lists every locale variant, so crawlers following robots.txt get a valid map
- * instead of a 404. Slugs come from the same BLOG_POSTS module used by the blog
- * route's generateStaticParams, so nothing can drift.
+ * Root sitemap for https://100uav.com (served at /sitemap.xml, the path
+ * advertised by robots.txt).
+ *
+ * `localePrefix: "as-needed"` puts English at the bare path (`/services`) and
+ * every other locale behind a prefix (`/ru/services`), so English entries are
+ * unprefixed. Every entry carries the full hreflang set so crawlers merge the
+ * six language variants of each URL.
  */
+const LOCALES = ["en", "ru", "ar", "es", "fr", "pt"] as const;
+
+const STATIC_PATHS: Array<{
+  path: string;
+  changeFrequency: "weekly" | "monthly";
+  priority: number;
+}> = [
+  { path: "", changeFrequency: "weekly", priority: 1 },
+  { path: "/products", changeFrequency: "weekly", priority: 0.9 },
+  { path: "/services", changeFrequency: "monthly", priority: 0.9 },
+  { path: "/contact", changeFrequency: "monthly", priority: 0.9 },
+  { path: "/supply-chain", changeFrequency: "monthly", priority: 0.8 },
+  { path: "/blog", changeFrequency: "weekly", priority: 0.8 },
+  { path: "/about", changeFrequency: "monthly", priority: 0.7 },
+];
+
+const BLOG_SLUGS = Object.keys(BLOG_POSTS);
+const PRODUCT_SLUGS = (productsData.products as Array<{ slug: string }>).map((p) => p.slug);
+
 export default function sitemap(): MetadataRoute.Sitemap {
-  const now = new Date();
+  const lastModified = new Date();
   const baseUrl = SITE.url;
   const entries: MetadataRoute.Sitemap = [];
 
-  const paths = [
-    "",
-    "/services",
-    "/supply-chain",
-    "/about",
-    "/blog",
-    "/contact",
-    ...Object.keys(BLOG_POSTS).map((slug) => `/blog/${slug}`),
-  ];
+  const href = (locale: string, path: string) =>
+    `${baseUrl}${locale === "en" ? "" : `/${locale}`}${path}`;
+  const alts = (path: string) =>
+    Object.fromEntries(LOCALES.map((l) => [l, href(l, path)]));
 
-  for (const locale of routing.locales) {
-    for (const path of paths) {
-      entries.push({
-        url: `${baseUrl}/${locale}${path}`,
-        lastModified: now,
-        changeFrequency: "monthly",
-        priority: path === "" ? 1 : path.startsWith("/blog") ? 0.7 : 0.9,
-      });
+  for (const locale of LOCALES) {
+    for (const { path, changeFrequency, priority } of STATIC_PATHS) {
+      entries.push({ url: href(locale, path), lastModified, changeFrequency, priority, alternates: { languages: alts(path) } });
+    }
+    for (const slug of BLOG_SLUGS) {
+      const path = `/blog/${slug}`;
+      entries.push({ url: href(locale, path), lastModified, changeFrequency: "monthly", priority: 0.7, alternates: { languages: alts(path) } });
+    }
+    for (const slug of PRODUCT_SLUGS) {
+      const path = `/products/${slug}`;
+      entries.push({ url: href(locale, path), lastModified, changeFrequency: "monthly", priority: 0.8, alternates: { languages: alts(path) } });
     }
   }
 

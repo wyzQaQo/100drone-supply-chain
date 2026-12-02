@@ -1,9 +1,12 @@
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 import { Link } from "@/i18n/routing";
-import { constructMetadata } from "@/lib/metadata";
+import { constructSlugMetadata } from "@/lib/metadata";
+import { StructuredData } from "@/components/seo/StructuredData";
+import { blogPostingSchema, breadcrumbSchema } from "@/lib/structured-data";
 import { formatDate } from "@/lib/utils";
-import { BLOG_POSTS } from "@/data/blog";
+import { getTranslations } from "next-intl/server";
+import { BLOG_POSTS, localizedPost, localizedTag } from "@/lib/blog-posts";
 
 function ArrowLeft({ size = 12 }: { size?: number }) {
   return (
@@ -13,40 +16,66 @@ function ArrowLeft({ size = 12 }: { size?: number }) {
   );
 }
 
-// Static blog posts data (SSG)
-
 export function generateStaticParams() {
   return Object.keys(BLOG_POSTS).map((slug) => ({ slug }));
 }
 
-export function generateMetadata({
+export async function generateMetadata({
   params,
 }: {
-  params: Promise<{ slug: string }>;
-}): Metadata {
-  // Note: generateMetadata doesn't support async in this version
-  // We'll handle this with default metadata
-  return constructMetadata({
-    title: "Blog Article",
-    description: "UAV supply chain insights from 100Drone.",
-    path: "/blog",
+  params: Promise<{ locale: string; slug: string }>;
+}): Promise<Metadata> {
+  const { locale, slug } = await params;
+  const raw = BLOG_POSTS[slug];
+  if (!raw) return {};
+  const post = localizedPost(raw, locale);
+
+  // Each article canonicalises to itself, in its own locale. Pointing every
+  // post at /blog collapsed all five articles into the index.
+  return constructSlugMetadata({
+    locale,
+    prefix: "/blog",
+    slug: post.slug,
+    title: post.title,
+    description: post.excerpt,
+    type: "article",
+    publishedTime: post.date,
   });
 }
 
 export default async function BlogPostPage({
   params,
 }: {
-  params: Promise<{ slug: string }>;
+  params: Promise<{ locale: string; slug: string }>;
 }) {
-  const { slug } = await params;
-  const post = BLOG_POSTS[slug];
+  const { locale, slug } = await params;
+  const raw = BLOG_POSTS[slug];
 
-  if (!post) {
+  if (!raw) {
     notFound();
   }
 
+  const post = localizedPost(raw, locale);
+  const t = await getTranslations({ locale, namespace: "blog" });
+
   return (
     <article className="pt-24 pb-16">
+      <StructuredData
+        data={[
+          blogPostingSchema({
+            locale,
+            slug: post.slug,
+            headline: post.title,
+            description: post.excerpt,
+            datePublished: post.date,
+          }),
+          breadcrumbSchema(locale, [
+            { name: "Home", path: "" },
+            { name: "Blog", path: "/blog" },
+            { name: post.title, path: `/blog/${post.slug}` },
+          ]),
+        ]}
+      />
       <div className="max-w-3xl mx-auto px-6">
         {/* Back link */}
         <Link
@@ -54,17 +83,17 @@ export default async function BlogPostPage({
           className="inline-flex items-center gap-2 font-mono text-[10px] uppercase tracking-[0.15em] text-white/30 hover:text-[#00D4FF] transition-colors mb-8"
         >
           <ArrowLeft size={12} />
-          Back to Insights
+          {t("backToInsights")}
         </Link>
 
         {/* Header */}
         <div className="mb-10">
           <div className="flex items-center gap-3 mb-4">
             <span className="font-mono text-[9px] uppercase tracking-[0.15em] px-2 py-1 border border-white/[0.08] text-[#00D4FF]/50">
-              {post.tags[0]}
+              {localizedTag(post.tags[0], locale)}
             </span>
             <span className="font-mono text-[10px] text-white/25">
-              {formatDate(post.date)}
+              {formatDate(post.date, locale)}
             </span>
           </div>
           <h1 className="font-black text-3xl md:text-4xl lg:text-5xl leading-[1.05] tracking-[-0.02em] text-white/80">
@@ -124,16 +153,16 @@ export default async function BlogPostPage({
         {/* CTA */}
         <div className="mt-16 p-8 border border-[#00D4FF]/10 bg-[#00D4FF]/[0.02]">
           <h3 className="font-bold text-lg text-white/70 mb-2">
-            Need UAV Components from China?
+            {t("ctaTitle")}
           </h3>
           <p className="text-white/30 text-sm leading-relaxed mb-4">
-            Submit an RFQ and we&apos;ll match you with qualified suppliers within 48 hours.
+            {t("ctaBody")}
           </p>
           <Link
             href="/contact"
             className="inline-flex items-center gap-2 px-6 py-3 bg-[#00D4FF] text-[#0A0A0A] font-bold text-sm uppercase tracking-[0.1em] hover:bg-[#00D4FF]/90 transition-all"
           >
-            Submit RFQ
+            {t("ctaButton")}
           </Link>
         </div>
       </div>

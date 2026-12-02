@@ -3,8 +3,20 @@
 import { Link } from "@/i18n/routing";
 import { Envelope, Phone, MapPin } from "@phosphor-icons/react";
 import { SITE, NAV_ITEMS, SERVICES } from "@/lib/constants";
+import { useTranslations } from "next-intl";
+
+const NAV_KEY: Record<string, string> = {
+  "/products": "products",
+  "/services": "services",
+  "/supply-chain": "supplyChain",
+  "/about": "about",
+  "/blog": "blog",
+  "/contact": "contact",
+};
 
 export function Footer() {
+  const tf = useTranslations("footer");
+  const tn = useTranslations("nav");
   return (
     <footer className="border-t border-white/[0.06] bg-[#0A0A0A]">
       {/* Hazard stripe */}
@@ -21,26 +33,25 @@ export function Footer() {
               </span>
             </Link>
             <p className="text-white/40 text-sm leading-relaxed max-w-xs mb-6">
-              Connecting global UAV programs with China&apos;s complete manufacturing ecosystem.
-              One contact. Thousands of suppliers.
+              {tf("blurb")}
             </p>
             <div className="flex items-center gap-3">
               <span className="font-mono text-[10px] uppercase tracking-[0.15em] text-[#4AF626]">
                 <span className="inline-block w-1.5 h-1.5 rounded-full bg-[#4AF626] mr-1.5 animate-terminal-blink" />
-                OPERATIONAL
+                {tf("operational")}
               </span>
               <span className="text-white/20 text-xs">|</span>
               <span className="font-mono text-[10px] text-white/30">
-                EST. {SITE.foundingYear}
+                {tf("est")} {SITE.foundingYear}
               </span>
             </div>
           </div>
 
           {/* Quick Links */}
           <div className="lg:col-span-2">
-            <h4 className="font-mono text-[10px] uppercase tracking-[0.2em] text-white/30 mb-4">
-              NAVIGATE
-            </h4>
+            <p className="font-mono text-[10px] uppercase tracking-[0.2em] text-white/30 mb-4">
+              {tf("navigate")}
+            </p>
             <ul className="space-y-3">
               {NAV_ITEMS.map((item) => (
                 <li key={item.href}>
@@ -48,7 +59,7 @@ export function Footer() {
                     href={item.href}
                     className="text-white/50 text-sm hover:text-[#00D4FF] transition-colors"
                   >
-                    {item.label}
+                    {tn(NAV_KEY[item.href])}
                   </Link>
                 </li>
               ))}
@@ -57,17 +68,17 @@ export function Footer() {
 
           {/* Services */}
           <div className="lg:col-span-3">
-            <h4 className="font-mono text-[10px] uppercase tracking-[0.2em] text-white/30 mb-4">
-              SERVICES
-            </h4>
+            <p className="font-mono text-[10px] uppercase tracking-[0.2em] text-white/30 mb-4">
+              {tf("servicesHeading")}
+            </p>
             <ul className="space-y-3">
-              {SERVICES.map((s) => (
+              {SERVICES.map((s, i) => (
                 <li key={s.id}>
                   <Link
                     href={`/services#${s.id}`}
                     className="text-white/50 text-sm hover:text-[#00D4FF] transition-colors"
                   >
-                    {s.title}
+                    {(tf.raw("services") as string[])[i]}
                   </Link>
                 </li>
               ))}
@@ -76,9 +87,9 @@ export function Footer() {
 
           {/* Contact */}
           <div className="lg:col-span-3">
-            <h4 className="font-mono text-[10px] uppercase tracking-[0.2em] text-white/30 mb-4">
-              CONTACT
-            </h4>
+            <p className="font-mono text-[10px] uppercase tracking-[0.2em] text-white/30 mb-4">
+              {tf("contactHeading")}
+            </p>
             <ul className="space-y-3">
               <li>
                 <a
@@ -111,20 +122,20 @@ export function Footer() {
         {/* Bottom bar */}
         <div className="mt-16 pt-8 border-t border-white/[0.04] flex flex-col sm:flex-row items-center justify-between gap-4">
           <p className="font-mono text-[10px] text-white/20 uppercase tracking-[0.1em]">
-            &copy; {new Date().getFullYear()} {SITE.name}. ALL RIGHTS RESERVED.
+            &copy; {new Date().getFullYear()} {SITE.name}. {tf("rights")}
           </p>
           <div className="flex items-center gap-6">
             <Link
               href="/privacy-policy"
               className="font-mono text-[10px] text-white/20 hover:text-white/40 transition-colors uppercase"
             >
-              PRIVACY
+              {tf("privacy")}
             </Link>
             <Link
               href="/terms"
               className="font-mono text-[10px] text-white/20 hover:text-white/40 transition-colors uppercase"
             >
-              TERMS
+              {tf("terms")}
             </Link>
           </div>
         </div>

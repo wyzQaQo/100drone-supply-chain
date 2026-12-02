@@ -2,21 +2,20 @@
 
 import { motion } from "motion/react";
 import { STATS } from "@/lib/constants";
+import { useTranslations } from "next-intl";
+import { Headline } from "@/components/ui/Headline";
 
 export function AboutClient() {
+  const t = useTranslations("about");
   return (
     <div className="max-w-[1400px] mx-auto px-6">
       {/* Header */}
       <div className="mb-20">
         <span className="font-mono text-[10px] uppercase tracking-[0.22em] text-[#00D4FF]/60">
-          About
+          {t("eyebrow")}
         </span>
         <h1 className="mt-4 font-black text-3xl md:text-5xl lg:text-6xl leading-[1.05] tracking-[-0.02em] uppercase max-w-4xl">
-          Connecting Global
-          <br />
-          <span className="text-[#00D4FF]">UAV Programs</span> With
-          <br />
-          China&apos;s Manufacturing
+          <Headline text={t("headline")} />
         </h1>
       </div>
 
@@ -27,17 +26,12 @@ export function AboutClient() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
         >
-          <h2 className="font-bold text-xl text-white/70 mb-4">Our Mission</h2>
+          <h2 className="font-bold text-xl text-white/70 mb-4">{t("mission")}</h2>
           <p className="text-white/40 text-base leading-relaxed">
-            100Drone was founded to solve a critical problem: global UAV companies need
-            access to China&apos;s unmatched drone component manufacturing ecosystem, but
-            managing dozens of supplier relationships across different cities, languages,
-            and quality standards is impossible without local expertise.
+            {t("missionText1")}
           </p>
           <p className="text-white/40 text-base leading-relaxed mt-4">
-            We are your engineering office, quality team, and supply chain management on
-            the ground in China — giving you one point of contact for thousands of qualified
-            suppliers across Shenzhen, Dongguan, Suzhou, and Changzhou.
+            {t("missionText2")}
           </p>
         </motion.div>
         <motion.div
@@ -46,16 +40,9 @@ export function AboutClient() {
           viewport={{ once: true }}
           transition={{ delay: 0.1 }}
         >
-          <h2 className="font-bold text-xl text-white/70 mb-4">What Sets Us Apart</h2>
+          <h2 className="font-bold text-xl text-white/70 mb-4">{t("difference")}</h2>
           <ul className="space-y-4">
-            {[
-              "500+ qualified factories in our supply network",
-              "On-the-ground team in all major manufacturing hubs",
-              "Engineering expertise to translate your specs into production",
-              "Rigorous quality control with on-site inspection",
-              "Single point of contact — no language barrier, no timezone friction",
-              "Multi-supplier consolidation for seamless logistics",
-            ].map((item) => (
+            {(t.raw("differenceItems") as string[]).map((item) => (
               <li key={item} className="flex items-start gap-3 text-white/40">
                 <span className="text-[#00D4FF]/50 mt-1">+</span>
                 <span>{item}</span>
@@ -89,14 +76,49 @@ export function AboutClient() {
 
       {/* Team note */}
       <div className="border border-white/[0.06] bg-white/[0.01] p-8 md:p-12">
-        <h2 className="font-bold text-xl text-white/70 mb-4">Our Team</h2>
+        <h2 className="font-bold text-xl text-white/70 mb-4">{t("team")}</h2>
         <p className="text-white/40 text-base leading-relaxed max-w-3xl">
-          Our team brings together professionals with experience in leading UAV,
-          electronics, and supply chain companies. We combine deep manufacturing knowledge
-          with international business expertise to bridge the gap between global drone
-          programs and China&apos;s factory floor.
+          {t("teamText")}
         </p>
       </div>
+
+      {/* The page carried 205 words — under the threshold where a page reads as a
+          real company profile rather than a placeholder. These two sections say
+          who we work with and how an engagement actually runs. */}
+      <section className="mt-24 grid grid-cols-1 lg:grid-cols-2 gap-16">
+        <div>
+          <h2 className="font-bold text-xl text-white/70 mb-4">{t("clientsTitle")}</h2>
+          <p className="text-white/40 text-base leading-relaxed mb-5">
+            {t("clientsLead")}
+          </p>
+          <ul className="space-y-3">
+            {(t.raw("clients") as string[]).map((item) => (
+              <li key={item} className="flex items-start gap-3 text-sm text-white/40 leading-relaxed">
+                <span className="text-[#00D4FF]/50 mt-0.5">+</span>
+                <span>{item}</span>
+              </li>
+            ))}
+          </ul>
+        </div>
+
+        <div>
+          <h2 className="font-bold text-xl text-white/70 mb-4">{t("processTitle")}</h2>
+          <p className="text-white/40 text-base leading-relaxed mb-5">
+            {t("processLead")}
+          </p>
+          <ol className="space-y-5">
+            {(t.raw("process") as { step: string; title: string; body: string }[]).map((s) => (
+              <li key={s.step} className="flex gap-4">
+                <span className="font-mono text-[10px] text-[#00D4FF]/50 pt-1 shrink-0">{s.step}</span>
+                <div>
+                  <h3 className="text-sm font-semibold text-white/70 mb-1">{s.title}</h3>
+                  <p className="text-sm text-white/35 leading-relaxed">{s.body}</p>
+                </div>
+              </li>
+            ))}
+          </ol>
+        </div>
+      </section>
     </div>
   );
 }

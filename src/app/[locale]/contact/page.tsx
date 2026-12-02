@@ -1,13 +1,21 @@
 import type { Metadata } from "next";
 import { constructMetadata } from "@/lib/metadata";
+import { getMessages } from "next-intl/server";
 import { ContactClient } from "./ContactClient";
 
-export const metadata: Metadata = constructMetadata({
-  title: "Contact Us — Submit RFQ",
-  description:
-    "Contact 100Drone for UAV component sourcing, supply chain management, and engineering support. Send your RFQ and get a response within 24 hours.",
-  path: "/contact",
-});
+export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
+  const { locale } = await params;
+  // The `seo` namespace in src/i18n/messages/*.json already held translated
+  // titles and descriptions, but this page passed English literals, so all six
+  // locales rendered the same English metadata.
+  const t = (await getMessages({ locale })) as { seo: Record<string, string> };
+  return constructMetadata({
+    locale,
+    title: t.seo.contactTitle,
+    description: t.seo.contactDesc,
+    path: "/contact",
+  });
+}
 
 export default function ContactPage() {
   return (

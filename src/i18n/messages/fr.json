@@ -1,37 +1,564 @@
 {
-  "site": { "name": "100Drone", "tagline": "Partenaire Chaîne d'Approvisionnement UAV en Chine" },
-  "nav": { "services": "Services", "supplyChain": "Chaîne d'Approvisionnement", "about": "À Propos", "blog": "Blog", "contact": "Contact", "rfq": "DEMANDER UN DEVIS" },
-  "hero": { "eyebrow": "Partenaire Chaîne d'Approvisionnement UAV en Chine", "headline": "Accédez à l'Écosystème\nde Fabrication UAV\nen Chine", "subtext": "Composants, connecteurs, faisceaux de câbles, intégration de charge utile, équipement de soutien au sol et support technique — le tout via un seul partenaire.", "cta_primary": "Demander un Devis", "cta_secondary": "Explorer les Services", "key_message": "Un Contact. Des Milliers de Fournisseurs Chinois d'UAV." },
-  "whyChina": { "eyebrow": "Pourquoi la Chine", "headline": "L'Écosystème de Fabrication\nde Drones le Plus Complet au Monde", "subtext": "La Chine produit la majorité des composants de drones commerciaux mondiaux et possède l'un des écosystèmes de fabrication UAV les plus complets — de l'électronique et des connecteurs aux cellules et à l'intégration de charge utile." },
-  "stats": { "suppliers": "Fournisseurs Qualifiés", "components": "Composants Sourcés", "countries": "Pays Desservis", "delivery": "Livraison à Temps" },
-  "services": {
-    "eyebrow": "Ce Que Nous Faisons", "headline": "Votre Bureau\nd'Ingénierie en Chine", "subtext": "Nous ne nous contentons pas de sourcer des pièces — nous sommes votre équipe chaîne d'approvisionnement, équipe qualité et équipe d'ingénierie sur le terrain en Chine.", "inquire": "Demander",
-    "componentsSourcing": "Sourcing de Composants UAV", "componentsSubtitle": "CONNECTEURS · CÂBLAGE · RF · ANTENNES · BATTERIES", "componentsDesc": "Accédez à des milliers de fabricants chinois qualifiés de composants via un point de contact unique. Nous sourçons, qualifions et consolidons les connecteurs, faisceaux de câbles, composants RF, antennes et systèmes d'alimentation.",
-    "componentsFeatures": ["Connecteurs haute fiabilité grade militaire et industriel","Conception et production de faisceaux de câbles sur mesure","Composants RF : antennes, amplificateurs, filtres","Sourcing de packs batteries Li-Po / Li-Ion","Consolidation de composants et logistique"],
-    "mechanicalParts": "Pièces Mécaniques et Structures", "mechanicalSubtitle": "CNC · FIBRE DE CARBONE · CELLULE · MOULES", "mechanicalDesc": "Composants mécaniques de précision fabriqués selon vos spécifications. Des pièces en aluminium usinées CNC aux structures de cellule en fibre de carbone.",
-    "mechanicalFeatures": ["Usinage CNC 5 axes (aluminium, titane, acier)","Stratification et fabrication de fibre de carbone","Moulage par injection pour volumes de production","Composants structurels de cellule","Prototypage rapide et production en petites séries"],
-    "payloadIntegration": "Systèmes d'Intégration de Charge Utile", "payloadSubtitle": "EO/IR · NACELLE · CAMÉRA · CAPTEUR", "payloadDesc": "Intégrez des charges utiles sophistiquées dans vos plateformes UAV. Nous sourçons nacelles, caméras, capteurs EO/IR et assurons une intégration mécanique et électrique transparente.",
-    "payloadFeatures": ["Systèmes de nacelle EO/IR (2 et 3 axes)","Intégration de caméras haute résolution","Charges utiles d'imagerie thermique","Solutions de montage de charge utile sur mesure","Vérification de compatibilité contrôleur de vol"],
-    "groundSupport": "Équipement de Soutien au Sol", "groundSubtitle": "LANCEUR · STATION SOL · TEST · MAINTENANCE", "groundDesc": "Solutions complètes de soutien au sol incluant systèmes de lancement, stations de contrôle au sol, équipements de test et outils de maintenance pour opérations UAV professionnelles.",
-    "groundFeatures": ["Systèmes de lancement pneumatiques et sur rail","Stations de contrôle au sol portables","Équipement de test et diagnostic de terrain","Valises de transport et kits de terrain","Outillage de maintenance et réparation"],
-    "supplierQual": "Qualification et Gestion des Fournisseurs", "supplierQualSubtitle": "AUDIT · INSPECTION · QUALIFICATION · EXPÉDITION", "supplierQualDesc": "Votre équipe d'ingénierie et qualité en Chine. Nous trouvons, auditons et qualifions les usines, réalisons des inspections et gérons l'ensemble du processus approvisionnement-expédition.",
-    "supplierQualFeatures": ["Identification d'usines et correspondance de capacités","Audits d'usine sur site (ISO, AS9100, IATF)","Inspection et test avant expédition","Documentation qualité et traçabilité","Logistique d'exportation et dédouanement"]
+  "site": {
+    "name": "100Drone",
+    "tagline": "Partenaire Chaîne d'Approvisionnement UAV en Chine"
   },
-  "process": { "eyebrow": "Comment Ça Marche", "headline": "De la Demande à la\nLivraison en 5 Étapes", "steps": [{"number":"01","title":"Définition des Exigences","desc":"Vous nous envoyez vos spécifications de composants, plans et exigences de qualité."},{"number":"02","title":"Mise en Relation Fournisseurs","desc":"Nous comparons vos exigences avec plus de 500 fournisseurs qualifiés dans notre réseau."},{"number":"03","title":"Audit et Qualification","desc":"Audits d'usine sur site, validation d'échantillons et vérification des capacités."},{"number":"04","title":"Production et Contrôle Qualité","desc":"Fabrication avec contrôle qualité en ligne et inspection avant expédition."},{"number":"05","title":"Consolidation et Expédition","desc":"Consolidation multi-fournisseurs, documentation d'exportation et logistique mondiale."}] },
-  "clients": { "eyebrow": "Qui Nous Servons", "headline": "Conçu pour les\nProgrammes de Drones\nà Toute Échelle", "subtext": "Des startups en phase de prototype aux programmes gouvernementaux — nos services de chaîne d'approvisionnement évoluent avec vous.",
-    "tier1": {"title":"Startups et Marques de Drones","desc":"Du prototype à la production. Nous aidons les startups de drones à naviguer dans l'écosystème de fabrication chinois, réduisant le délai de mise sur le marché et les coûts de développement.","examples":["Marques de drones commerciaux","Startups de drones grand public","Développeurs d'applications de niche"]},
-    "tier2": {"title":"Intégrateurs de Systèmes","desc":"Pour les entreprises construisant des solutions UAV complètes. Nous sourçons les composants, gérons les chaînes d'approvisionnement de sous-ensembles et assurons la compatibilité au niveau système.","examples":["Intégrateurs de systèmes de défense","Fournisseurs de solutions UAV industrielles","Contractants de projets gouvernementaux"]},
-    "tier3": {"title":"Entreprises et Gouvernement","desc":"Approvisionnement à l'échelle pour grands programmes. Gestion dédiée de la chaîne d'approvisionnement, assurance qualité et partenariats de fabrication à long terme.","examples":["Programmes de police et patrouille frontalière","Flottes d'inspection énergétique","Opérations UAV agricoles"]},
+  "nav": {
+    "services": "Services",
+    "supplyChain": "Chaîne d'Approvisionnement",
+    "about": "À Propos",
+    "blog": "Blog",
+    "contact": "Contact",
+    "rfq": "DEMANDER UN DEVIS",
+    "products": "Produits"
+  },
+  "hero": {
+    "eyebrow": "Partenaire Chaîne d'Approvisionnement UAV en Chine",
+    "headline": "Accédez à l'Écosystème\nde Fabrication UAV\nen Chine",
+    "subtext": "Composants, connecteurs, faisceaux de câbles, intégration de charge utile, équipement de soutien au sol et support technique — le tout via un seul partenaire.",
+    "cta_primary": "Demander un Devis",
+    "cta_secondary": "Explorer les Services",
+    "key_message": "Un Contact. Des Milliers de Fournisseurs Chinois d'UAV."
+  },
+  "whyChina": {
+    "eyebrow": "Pourquoi la Chine",
+    "headline": "L'Écosystème de Fabrication\nde Drones le Plus Complet au Monde",
+    "subtext": "La Chine produit la majorité des composants de drones commerciaux mondiaux et possède l'un des écosystèmes de fabrication UAV les plus complets — de l'électronique et des connecteurs aux cellules et à l'intégration de charge utile."
+  },
+  "stats": {
+    "suppliers": "Fournisseurs Qualifiés",
+    "components": "Composants Sourcés",
+    "countries": "Pays Desservis",
+    "delivery": "Livraison à Temps"
+  },
+  "services": {
+    "eyebrow": "Ce Que Nous Faisons",
+    "headline": "Votre Bureau\nd'Ingénierie en Chine",
+    "subtext": "Nous ne nous contentons pas de sourcer des pièces — nous sommes votre équipe chaîne d'approvisionnement, équipe qualité et équipe d'ingénierie sur le terrain en Chine.",
+    "inquire": "Demander",
+    "componentsSourcing": "Sourcing de Composants UAV",
+    "componentsSubtitle": "CONNECTEURS · CÂBLAGE · RF · ANTENNES · BATTERIES",
+    "componentsDesc": "Accédez à des milliers de fabricants chinois qualifiés de composants via un point de contact unique. Nous sourçons, qualifions et consolidons les connecteurs, faisceaux de câbles, composants RF, antennes et systèmes d'alimentation.",
+    "componentsFeatures": [
+      "Connecteurs haute fiabilité grade militaire et industriel",
+      "Conception et production de faisceaux de câbles sur mesure",
+      "Composants RF : antennes, amplificateurs, filtres",
+      "Sourcing de packs batteries Li-Po / Li-Ion",
+      "Consolidation de composants et logistique"
+    ],
+    "mechanicalParts": "Pièces Mécaniques et Structures",
+    "mechanicalSubtitle": "CNC · FIBRE DE CARBONE · CELLULE · MOULES",
+    "mechanicalDesc": "Composants mécaniques de précision fabriqués selon vos spécifications. Des pièces en aluminium usinées CNC aux structures de cellule en fibre de carbone.",
+    "mechanicalFeatures": [
+      "Usinage CNC 5 axes (aluminium, titane, acier)",
+      "Stratification et fabrication de fibre de carbone",
+      "Moulage par injection pour volumes de production",
+      "Composants structurels de cellule",
+      "Prototypage rapide et production en petites séries"
+    ],
+    "payloadIntegration": "Systèmes d'Intégration de Charge Utile",
+    "payloadSubtitle": "EO/IR · NACELLE · CAMÉRA · CAPTEUR",
+    "payloadDesc": "Intégrez des charges utiles sophistiquées dans vos plateformes UAV. Nous sourçons nacelles, caméras, capteurs EO/IR et assurons une intégration mécanique et électrique transparente.",
+    "payloadFeatures": [
+      "Systèmes de nacelle EO/IR (2 et 3 axes)",
+      "Intégration de caméras haute résolution",
+      "Charges utiles d'imagerie thermique",
+      "Solutions de montage de charge utile sur mesure",
+      "Vérification de compatibilité contrôleur de vol"
+    ],
+    "groundSupport": "Équipement de Soutien au Sol",
+    "groundSubtitle": "LANCEUR · STATION SOL · TEST · MAINTENANCE",
+    "groundDesc": "Solutions complètes de soutien au sol incluant systèmes de lancement, stations de contrôle au sol, équipements de test et outils de maintenance pour opérations UAV professionnelles.",
+    "groundFeatures": [
+      "Systèmes de lancement pneumatiques et sur rail",
+      "Stations de contrôle au sol portables",
+      "Équipement de test et diagnostic de terrain",
+      "Valises de transport et kits de terrain",
+      "Outillage de maintenance et réparation"
+    ],
+    "supplierQual": "Qualification et Gestion des Fournisseurs",
+    "supplierQualSubtitle": "AUDIT · INSPECTION · QUALIFICATION · EXPÉDITION",
+    "supplierQualDesc": "Votre équipe d'ingénierie et qualité en Chine. Nous trouvons, auditons et qualifions les usines, réalisons des inspections et gérons l'ensemble du processus approvisionnement-expédition.",
+    "supplierQualFeatures": [
+      "Identification d'usines et correspondance de capacités",
+      "Audits d'usine sur site (ISO, AS9100, IATF)",
+      "Inspection et test avant expédition",
+      "Documentation qualité et traçabilité",
+      "Logistique d'exportation et dédouanement"
+    ],
+    "needService": "Besoin de ce service ?",
+    "needServiceBody": "Envoyez-nous vos exigences et nous vous mettrons en relation avec des fournisseurs qualifiés sous 48 heures.",
+    "submitRfq": "Envoyer la demande"
+  },
+  "process": {
+    "eyebrow": "Comment Ça Marche",
+    "headline": "De la Demande à la\nLivraison en 5 Étapes",
+    "steps": [
+      {
+        "number": "01",
+        "title": "Définition des Exigences",
+        "desc": "Vous nous envoyez vos spécifications de composants, plans et exigences de qualité.",
+        "details": [
+          "Revue des spécifications techniques",
+          "Analyse du coût cible",
+          "Planification des délais"
+        ]
+      },
+      {
+        "number": "02",
+        "title": "Mise en Relation Fournisseurs",
+        "desc": "Nous comparons vos exigences avec plus de 500 fournisseurs qualifiés dans notre réseau.",
+        "details": [
+          "Mise en correspondance des capacités",
+          "Présélection des fournisseurs",
+          "Diffusion des demandes"
+        ]
+      },
+      {
+        "number": "03",
+        "title": "Audit et Qualification",
+        "desc": "Audits d'usine sur site, validation d'échantillons et vérification des capacités.",
+        "details": [
+          "Audit ISO / AS9100",
+          "Inspection de la ligne de production",
+          "Validation des échantillons"
+        ]
+      },
+      {
+        "number": "04",
+        "title": "Production et Contrôle Qualité",
+        "desc": "Fabrication avec contrôle qualité en ligne et inspection avant expédition.",
+        "details": [
+          "Suivi des jalons",
+          "Inspection en ligne",
+          "Contrôle avant expédition"
+        ]
+      },
+      {
+        "number": "05",
+        "title": "Consolidation et Expédition",
+        "desc": "Consolidation multi-fournisseurs, documentation d'exportation et logistique mondiale.",
+        "details": [
+          "Groupage multi-fournisseurs",
+          "Documents d'exportation",
+          "Logistique mondiale"
+        ]
+      }
+    ],
+    "subtext": "Cinq étapes. Un seul contact. Zéro casse-tête de chaîne d'approvisionnement."
+  },
+  "clients": {
+    "eyebrow": "Qui Nous Servons",
+    "headline": "Conçu pour les\nProgrammes de Drones\nà Toute Échelle",
+    "subtext": "Des startups en phase de prototype aux programmes gouvernementaux — nos services de chaîne d'approvisionnement évoluent avec vous.",
+    "tier1": {
+      "title": "Startups et Marques de Drones",
+      "desc": "Du prototype à la production. Nous aidons les startups de drones à naviguer dans l'écosystème de fabrication chinois, réduisant le délai de mise sur le marché et les coûts de développement.",
+      "examples": [
+        "Marques de drones commerciaux",
+        "Startups de drones grand public",
+        "Développeurs d'applications de niche"
+      ]
+    },
+    "tier2": {
+      "title": "Intégrateurs de Systèmes",
+      "desc": "Pour les entreprises construisant des solutions UAV complètes. Nous sourçons les composants, gérons les chaînes d'approvisionnement de sous-ensembles et assurons la compatibilité au niveau système.",
+      "examples": [
+        "Intégrateurs de systèmes de défense",
+        "Fournisseurs de solutions UAV industrielles",
+        "Contractants de projets gouvernementaux"
+      ]
+    },
+    "tier3": {
+      "title": "Entreprises et Gouvernement",
+      "desc": "Approvisionnement à l'échelle pour grands programmes. Gestion dédiée de la chaîne d'approvisionnement, assurance qualité et partenariats de fabrication à long terme.",
+      "examples": [
+        "Programmes de police et patrouille frontalière",
+        "Flottes d'inspection énergétique",
+        "Opérations UAV agricoles"
+      ]
+    },
     "typical": "Clients Typiques"
   },
-  "oneContact": { "eyebrow": "Votre Équipe Opérationnelle en Chine", "headline": "Un Contact.\nChaîne d'Approvisionnement Complète.", "subtext": "Nous ne sommes pas un agent d'achat. Nous sommes votre bureau d'ingénierie dédié, équipe qualité et gestion de chaîne d'approvisionnement sur le terrain en Chine. Une relation remplace des dizaines de relations fournisseurs.", "bullets": ["Un point de contact pour plus de 500 fournisseurs qualifiés","Expertise en ingénierie pour traduire vos spécifications en production","Contrôle qualité sur site dans chaque centre de fabrication","Consolidation multi-fournisseurs pour une logistique sans faille"] },
-  "contactHome": { "eyebrow": "Parlons", "headline": "Prêt à Accéder\nà la Chaîne d'Approvisionnement\nde Drones Chinoise?", "subtext": "Envoyez-nous vos exigences. Nous répondrons sous 24 heures avec une proposition préliminaire de fournisseurs et de sourcing.", "form_title": "Demande de Devis Rapide", "name": "Nom", "namePlaceholder": "Votre nom", "email": "Email", "emailPlaceholder": "vous@entreprise.com", "message": "De quoi avez-vous besoin?", "messagePlaceholder": "Décrivez vos exigences en composants, assemblages ou projet...", "submit": "Envoyer la Demande", "emailContact": "info@100drone.com", "whatsapp": "WhatsApp" },
-  "footer": { "tagline": "Connecter les programmes UAV mondiaux à l'écosystème de fabrication complet de la Chine. Un contact. Des milliers de fournisseurs.", "operational": "OPÉRATIONNEL", "est": "ÉTABLI", "navigate": "NAVIGUER", "services": "SERVICES", "contact": "CONTACT", "copyright": "TOUS DROITS RÉSERVÉS.", "privacy": "CONFIDENTIALITÉ", "terms": "CONDITIONS" },
-  "hubs": { "shenzhen":{"name":"Shenzhen","specialty":"Électronique, PCB, Capteurs, Contrôleurs de Vol","desc":"La capitale mondiale de l'électronique grand public et de l'innovation drones. Abrite des milliers de fabricants de PCB, distributeurs de composants et centres R&D UAV."}, "dongguan":{"name":"Dongguan","specialty":"Usinage CNC, Moulage par Injection, Connecteurs","desc":"La zone de fabrication de précision la plus concentrée au monde. Spécialisée dans les pièces CNC haute tolérance, moules et connecteurs industriels."}, "suzhou":{"name":"Suzhou","specialty":"Fibre de Carbone, Composites, Pièces de Précision","desc":"Le centre des matériaux avancés de la Chine. Leader en fabrication de fibre de carbone, composants de cellule composites et ingénierie mécanique de précision."}, "changzhou":{"name":"Changzhou","specialty":"Faisceaux de Câbles, Ensembles de Câbles, Batteries","desc":"Centre de fabrication clé pour faisceaux de câbles, ensembles de câbles et packs batteries de grade EV applicables aux systèmes d'alimentation UAV."} },
-  "supplyChain": { "eyebrow": "Chaîne d'Approvisionnement", "headline": "Centres de Fabrication\nUAV en Chine", "subtext": "Chaque ville de la ceinture de fabrication de drones en Chine se spécialise dans différentes capacités. Nous savons où trouver la bonne usine pour vos exigences.", "advantage": "L'Avantage Chine", "advantage1":{"title":"Effet Cluster","desc":"Les fabricants se regroupent géographiquement, créant des réseaux denses de fournisseurs spécialisés. Une startup de drones à Shenzhen peut prototyper un UAV complet en quelques semaines en utilisant uniquement des fournisseurs locaux."}, "advantage2":{"title":"Échelle et Rapidité","desc":"Les usines chinoises peuvent passer du prototype à la production de masse plus rapidement que partout ailleurs dans le monde. Les délais d'outillage, la montée en production et l'efficacité des coûts sont inégalés."}, "advantage3":{"title":"Écosystème Complet","desc":"Des matières premières aux assemblages finis — chaque étape de la chaîne d'approvisionnement existe dans un rayon de 200 km. Aucun autre pays n'offre ce niveau d'intégration de fabrication pour les composants UAV."} },
-  "about": { "eyebrow": "À Propos", "headline": "Connecter les Programmes\nUAV Mondiaux\nà la Fabrication Chinoise", "mission": "Notre Mission", "missionText1": "100Drone a été fondée pour résoudre un problème critique : les entreprises UAV mondiales ont besoin d'accéder à l'écosystème inégalé de fabrication de composants de drones en Chine, mais gérer des dizaines de relations fournisseurs dans différentes villes, langues et normes de qualité est impossible sans expertise locale.", "missionText2": "Nous sommes votre bureau d'ingénierie, équipe qualité et gestion de chaîne d'approvisionnement sur le terrain en Chine — vous offrant un point de contact unique pour des milliers de fournisseurs qualifiés à Shenzhen, Dongguan, Suzhou et Changzhou.", "difference": "Ce Qui Nous Distingue", "differenceItems": ["Plus de 500 usines qualifiées dans notre réseau d'approvisionnement","Équipe sur le terrain dans tous les principaux centres de fabrication","Expertise en ingénierie pour traduire vos spécifications en production","Contrôle qualité rigoureux avec inspection sur site","Point de contact unique — sans barrière linguistique, sans friction de fuseau horaire","Consolidation multi-fournisseurs pour une logistique sans faille"], "team": "Notre Équipe", "teamText": "Notre équipe rassemble des professionnels ayant de l'expérience dans des entreprises leaders en UAV, électronique et chaîne d'approvisionnement. Nous combinons une connaissance approfondie de la fabrication avec une expertise commerciale internationale pour combler le fossé entre les programmes mondiaux de drones et les usines chinoises." },
-  "contact": { "eyebrow": "Contact", "headline": "Dites-Nous\nCe Dont Vous Avez Besoin", "subtext": "Que vous ayez besoin d'un seul composant ou d'une solution complète de chaîne d'approvisionnement, nous sommes prêts à vous aider.", "contactInfo": "Coordonnées", "emailLabel": "Email", "whatsappLabel": "WhatsApp", "locationLabel": "Emplacement", "form_title": "Demande de Devis", "company": "Entreprise", "companyPlaceholder": "Nom de votre entreprise", "phone": "Téléphone", "phonePlaceholder": "+33 6 00 00 00 00", "submit": "ENVOYER LE DEVIS" },
-  "blog": { "eyebrow": "Perspectives", "headline": "Centre de Connaissances\nChaîne d'Approvisionnement UAV", "subtext": "Avis d'experts sur l'écosystème de fabrication de drones en Chine, stratégies d'approvisionnement et gestion de la qualité.", "readMore": "Lire l'Article", "published": "Publié" },
-  "common": { "backToHome": "Retour à l'Accueil", "notFound": "Page non trouvée", "notFoundDesc": "La page que vous recherchez n'existe pas ou a été déplacée.", "error404": "[ERREUR 404]", "ctaRfq": "Demander un Devis", "ctaContact": "Contactez-Nous" },
-  "seo": { "homeTitle": "100Drone — Partenaire Chaîne d'Approvisionnement UAV en Chine | Sourcing Composants Drones", "homeDesc": "Accédez à l'écosystème complet de fabrication UAV de la Chine via un partenaire unique. Composants, ingénierie, sourcing et contrôle qualité pour programmes drones mondiaux.", "servicesTitle": "Services Chaîne d'Approvisionnement UAV — Sourcing Composants, Ingénierie et Logistique", "servicesDesc": "Services complets de sourcing composants UAV, pièces mécaniques, intégration charge utile, équipement soutien sol et qualification fournisseurs depuis la Chine.", "supplyChainTitle": "Réseau Chaîne d'Approvisionnement UAV Chine — Centres de Fabrication et Capacités", "supplyChainDesc": "Explorez les centres de fabrication UAV en Chine : Shenzhen (électronique), Dongguan (CNC), Suzhou (fibre de carbone) et Changzhou (câblage et batteries).", "aboutTitle": "À Propos de 100Drone — Votre Partenaire Chaîne d'Approvisionnement UAV en Chine", "aboutDesc": "Découvrez comment 100Drone connecte les programmes UAV mondiaux à l'écosystème de fabrication chinois. Plus de 500 fournisseurs qualifiés, support ingénierie sur site.", "contactTitle": "Contacter 100Drone — Demande de Devis | Partenaire Chaîne d'Approvisionnement UAV", "contactDesc": "Contactez 100Drone pour sourcing composants UAV, gestion chaîne d'approvisionnement et support ingénierie. Envoyez votre demande et recevez une réponse sous 24h.", "blogTitle": "Perspectives Chaîne d'Approvisionnement UAV — Blog | 100Drone", "blogDesc": "Articles d'experts sur l'écosystème de fabrication de drones en Chine, stratégies de sourcing composants, contrôle qualité et gestion chaîne d'approvisionnement." }
+  "oneContact": {
+    "eyebrow": "Votre Équipe Opérationnelle en Chine",
+    "headline": "Un Contact.\nChaîne d'Approvisionnement Complète.",
+    "subtext": "Nous ne sommes pas un agent d'achat. Nous sommes votre bureau d'ingénierie dédié, équipe qualité et gestion de chaîne d'approvisionnement sur le terrain en Chine. Une relation remplace des dizaines de relations fournisseurs.",
+    "bullets": [
+      "Un point de contact pour plus de 500 fournisseurs qualifiés",
+      "Expertise en ingénierie pour traduire vos spécifications en production",
+      "Contrôle qualité sur site dans chaque centre de fabrication",
+      "Consolidation multi-fournisseurs pour une logistique sans faille"
+    ],
+    "heroHeadline": "Un Contact.\nDes Milliers de\nFournisseurs UAV en Chine.",
+    "heroSubtext": "Cessez de gérer des dizaines de relations fournisseurs dans des usines, des villes et des langues différentes. Laissez 100Drone être votre point de contact unique pour tout l'écosystème de fabrication UAV chinois.",
+    "props": [
+      {
+        "title": "Votre Bureau d'Ingénierie",
+        "desc": "Traduction technique, revue de conception et support d'ingénierie sur le terrain en Chine."
+      },
+      {
+        "title": "Votre Équipe Qualité",
+        "desc": "Audits en usine, inspections en ligne et vérification qualité avant expédition."
+      },
+      {
+        "title": "Votre Équipe Chaîne d'Approvisionnement",
+        "desc": "Gestion des fournisseurs, suivi de production, groupage et logistique."
+      }
+    ],
+    "cta": "Lancer votre demande"
+  },
+  "contactHome": {
+    "eyebrow": "Parlons",
+    "headline": "Prêt à Accéder\nà la Chaîne d'Approvisionnement\nde Drones Chinoise?",
+    "subtext": "Envoyez-nous vos exigences. Nous répondrons sous 24 heures avec une proposition préliminaire de fournisseurs et de sourcing.",
+    "form_title": "Demande de Devis Rapide",
+    "name": "Nom",
+    "namePlaceholder": "Votre nom",
+    "email": "Email",
+    "emailPlaceholder": "vous@entreprise.com",
+    "message": "De quoi avez-vous besoin?",
+    "messagePlaceholder": "Décrivez vos exigences en composants, assemblages ou projet...",
+    "submit": "Envoyer la Demande",
+    "emailContact": "info@100drone.com",
+    "whatsapp": "WhatsApp"
+  },
+  "footer": {
+    "tagline": "Connecter les programmes UAV mondiaux à l'écosystème de fabrication complet de la Chine. Un contact. Des milliers de fournisseurs.",
+    "operational": "OPÉRATIONNEL",
+    "est": "DEPUIS",
+    "navigate": "NAVIGATION",
+    "services": [
+      "Sourcing de composants UAV",
+      "Pièces mécaniques et structures",
+      "Systèmes d'intégration de charge utile",
+      "Équipements de soutien au sol",
+      "Qualification et gestion des fournisseurs"
+    ],
+    "contact": "CONTACT",
+    "copyright": "TOUS DROITS RÉSERVÉS.",
+    "privacy": "CONFIDENTIALITÉ",
+    "terms": "CONDITIONS",
+    "brandTag": "Chaîne d'Approvisionnement",
+    "servicesHeading": "SERVICES",
+    "contactHeading": "CONTACT",
+    "blurb": "Nous relions les programmes UAV mondiaux à l'écosystème industriel complet de la Chine. Un contact. Des milliers de fournisseurs.",
+    "rights": "Tous droits réservés."
+  },
+  "hubs": {
+    "shenzhen": {
+      "name": "Shenzhen",
+      "specialty": "Électronique, PCB, Capteurs, Contrôleurs de Vol",
+      "desc": "La capitale mondiale de l'électronique grand public et de l'innovation drones. Abrite des milliers de fabricants de PCB, distributeurs de composants et centres R&D UAV."
+    },
+    "dongguan": {
+      "name": "Dongguan",
+      "specialty": "Usinage CNC, Moulage par Injection, Connecteurs",
+      "desc": "La zone de fabrication de précision la plus concentrée au monde. Spécialisée dans les pièces CNC haute tolérance, moules et connecteurs industriels."
+    },
+    "suzhou": {
+      "name": "Suzhou",
+      "specialty": "Fibre de Carbone, Composites, Pièces de Précision",
+      "desc": "Le centre des matériaux avancés de la Chine. Leader en fabrication de fibre de carbone, composants de cellule composites et ingénierie mécanique de précision."
+    },
+    "changzhou": {
+      "name": "Changzhou",
+      "specialty": "Faisceaux de Câbles, Ensembles de Câbles, Batteries",
+      "desc": "Centre de fabrication clé pour faisceaux de câbles, ensembles de câbles et packs batteries de grade EV applicables aux systèmes d'alimentation UAV."
+    }
+  },
+  "supplyChain": {
+    "eyebrow": "Chaîne d'Approvisionnement",
+    "headline": "Centres de Fabrication\nUAV en Chine",
+    "subtext": "Chaque ville de la ceinture de fabrication de drones en Chine se spécialise dans différentes capacités. Nous savons où trouver la bonne usine pour vos exigences.",
+    "advantage": "L'Avantage Chine",
+    "advantage1": {
+      "title": "Effet Cluster",
+      "desc": "Les fabricants se regroupent géographiquement, créant des réseaux denses de fournisseurs spécialisés. Une startup de drones à Shenzhen peut prototyper un UAV complet en quelques semaines en utilisant uniquement des fournisseurs locaux."
+    },
+    "advantage2": {
+      "title": "Échelle et Rapidité",
+      "desc": "Les usines chinoises peuvent passer du prototype à la production de masse plus rapidement que partout ailleurs dans le monde. Les délais d'outillage, la montée en production et l'efficacité des coûts sont inégalés."
+    },
+    "advantage3": {
+      "title": "Écosystème Complet",
+      "desc": "Des matières premières aux assemblages finis — chaque étape de la chaîne d'approvisionnement existe dans un rayon de 200 km. Aucun autre pays n'offre ce niveau d'intégration de fabrication pour les composants UAV."
+    },
+    "hubs": {
+      "shenzhen": {
+        "specialty": "Électronique, PCB, capteurs, contrôleurs de vol",
+        "description": "La capitale mondiale de l'électronique grand public et de l'innovation drone. Des milliers de fabricants de PCB, distributeurs de composants et centres de R&D UAV."
+      },
+      "dongguan": {
+        "specialty": "Usinage CNC, injection plastique, connecteurs",
+        "description": "La zone de fabrication de précision la plus concentrée au monde. Spécialisée dans les pièces CNC haute tolérance, les moules et les connecteurs industriels."
+      },
+      "suzhou": {
+        "specialty": "Fibre de carbone, composites, assemblage de précision",
+        "description": "Base de composites et d'assemblage de précision pour les programmes aérospatiaux et UAV, avec une forte capacité de drapage en autoclave."
+      },
+      "changzhou": {
+        "specialty": "Moteurs, ESC, systèmes de propulsion",
+        "description": "Le cluster propulsion : bobinage de moteurs brushless, assemblage d'ESC et outillage d'hélices concentrés dans une même ceinture industrielle."
+      }
+    },
+    "sourcingTitle": "Comment nous sourçons sur toute la ceinture",
+    "sourcingLead": "Un programme UAV touche généralement trois ou quatre villes plutôt qu'une seule, car le meilleur drapage carbone, le meilleur contrôleur de vol et le meilleur bobinage moteur sont rarement dans le même parc industriel. Nous séquençons le travail pour que chaque pièce soit chiffrée par le fournisseur qui la maîtrise réellement.",
+    "sourcingStep1Title": "Revue des exigences.",
+    "sourcingStep1Body": "Nomenclature, coût unitaire cible, volume annuel prévu et périmètre de certification — cela décide quels pôles sont seulement candidats.",
+    "sourcingStep2Title": "Liste restreinte de fournisseurs.",
+    "sourcingStep2Body": "Trois à cinq usines par famille de composants, évaluées sur la capacité de procédé et non sur le seul prix.",
+    "sourcingStep3Title": "Échantillon et audit.",
+    "sourcingStep3Body": "Des échantillons physiques mesurés au plan, plus un contrôle sur site de la ligne qui exécutera votre commande.",
+    "sourcingStep4Title": "Lot pilote.",
+    "sourcingStep4Body": "Un petit lot de production avant le volume complet, pour que les problèmes d'outillage apparaissent tant qu'ils coûtent peu.",
+    "verifyTitle": "Ce qu'il faut vérifier avant de s'engager",
+    "verifyLead": "La plupart des échecs d'approvisionnement sont des échecs documentaires, pas industriels. Voici les quatre contrôles qui les détectent tôt.",
+    "verify1Title": "Données de capabilité procédé.",
+    "verify1Body": "Le Cpk sur les dimensions critiques, pas une affirmation de brochure sur les tolérances.",
+    "verify2Title": "Traçabilité matière.",
+    "verify2Body": "Le lot de préimprégné et la fibre sont traçables jusqu'au producteur, avec les relevés de stockage au congélateur.",
+    "verify3Title": "Rapports d'inspection.",
+    "verify3Body": "Inspection de première pièce et en cours de fabrication au plan, signée et datée.",
+    "verify4Title": "Conformité export et usage final.",
+    "verify4Body": "Si le composant relève du contrôle des exportations, et quelle déclaration d'usage final l'usine exigera de vous."
+  },
+  "about": {
+    "eyebrow": "À propos",
+    "headline": "Connecter les Programmes\nUAV Mondiaux\nà la Fabrication Chinoise",
+    "mission": "Notre Mission",
+    "missionText1": "100Drone a été fondée pour résoudre un problème critique : les entreprises UAV mondiales ont besoin d'accéder à l'écosystème inégalé de fabrication de composants de drones en Chine, mais gérer des dizaines de relations fournisseurs dans différentes villes, langues et normes de qualité est impossible sans expertise locale.",
+    "missionText2": "Nous sommes votre bureau d'ingénierie, équipe qualité et gestion de chaîne d'approvisionnement sur le terrain en Chine — vous offrant un point de contact unique pour des milliers de fournisseurs qualifiés à Shenzhen, Dongguan, Suzhou et Changzhou.",
+    "difference": "Ce Qui Nous Distingue",
+    "differenceItems": [
+      "Plus de 500 usines qualifiées dans notre réseau d'approvisionnement",
+      "Équipe sur le terrain dans tous les principaux centres de fabrication",
+      "Expertise en ingénierie pour traduire vos spécifications en production",
+      "Contrôle qualité rigoureux avec inspection sur site",
+      "Point de contact unique — sans barrière linguistique, sans friction de fuseau horaire",
+      "Consolidation multi-fournisseurs pour une logistique sans faille"
+    ],
+    "team": "Notre Équipe",
+    "teamText": "Notre équipe rassemble des professionnels ayant de l'expérience dans des entreprises leaders en UAV, électronique et chaîne d'approvisionnement. Nous combinons une connaissance approfondie de la fabrication avec une expertise commerciale internationale pour combler le fossé entre les programmes mondiaux de drones et les usines chinoises.",
+    "clientsTitle": "Avec qui nous travaillons",
+    "clientsLead": "Nos clients sont des entreprises UAV qui ont dépassé la relation avec un fournisseur unique sans être prêtes à ouvrir leur propre bureau en Chine.",
+    "clients": [
+      "Fabricants de drones sourçant cellules, propulsion et charges utiles en volume de production.",
+      "Programmes de défense et de sécurité publique exigeant une traçabilité documentée et une certification d'utilisateur final.",
+      "Fabricants de drones agricoles et d'inspection arbitrant entre coût unitaire et durée de vie sur le terrain.",
+      "Distributeurs de composants ajoutant des gammes UAV sans stock ni outillage."
+    ],
+    "processTitle": "Comment se déroule une mission",
+    "processLead": "La plupart des programmes démarrent sur un seul composant et s'étendent dès que le premier envoi passe l'inspection.",
+    "process": [
+      {
+        "step": "01",
+        "title": "Périmètre et faisabilité",
+        "body": "Nous examinons plans et volumes, confirmons les procédés disponibles dans le réseau et identifions les facteurs de coût avant de chiffrer."
+      },
+      {
+        "step": "02",
+        "title": "Qualification fournisseur",
+        "body": "Les usines candidates sont auditées sur les équipements, la capacité et le système qualité ; seuls les sites qualifiés reçoivent la demande."
+      },
+      {
+        "step": "03",
+        "title": "Échantillons et approbation",
+        "body": "Les échantillons partent avec rapports dimensionnels et certificats matière. La production ne démarre qu'après approbation écrite."
+      },
+      {
+        "step": "04",
+        "title": "Production et inspection",
+        "body": "Nous supervisons la série sur site, réalisons l'inspection AQL avant emballage et groupons les commandes multi-fournisseurs."
+      }
+    ]
+  },
+  "contact": {
+    "eyebrow": "Contact",
+    "headline": "Dites-Nous\nCe Dont Vous Avez Besoin",
+    "subtext": "Envoyez-nous vos exigences. Nous répondons sous 24 heures avec une présélection de fournisseurs et une proposition de sourcing.",
+    "contactInfo": "Coordonnées",
+    "emailLabel": "E-mail",
+    "whatsappLabel": "WhatsApp",
+    "locationLabel": "Localisation",
+    "form_title": "Demande de Devis",
+    "company": "Entreprise",
+    "companyPlaceholder": "Nom de votre entreprise",
+    "phone": "Téléphone",
+    "phonePlaceholder": "+33 6 00 00 00 00",
+    "submit": "ENVOYER LE DEVIS",
+    "formTitle": "Formulaire de demande",
+    "name": "Nom *",
+    "namePlaceholder": "Nom complet",
+    "email": "E-mail *",
+    "phoneWhatsapp": "Téléphone / WhatsApp",
+    "serviceNeeded": "Service souhaité",
+    "selectService": "Choisissez un service...",
+    "serviceComponents": "Sourcing de composants UAV",
+    "serviceMechanical": "Pièces mécaniques et structures",
+    "servicePayload": "Systèmes d'intégration de charge utile",
+    "serviceGround": "Équipements de soutien au sol",
+    "serviceSupplierQual": "Qualification et gestion des fournisseurs",
+    "serviceMultiple": "Plusieurs services / autre",
+    "message": "Exigences *",
+    "messagePlaceholder": "Nomenclature, volumes cibles, tolérances, périmètre de certification...",
+    "submitRfq": "ENVOYER LA DEMANDE",
+    "reachUs": "Nous joindre directement",
+    "chatWithUs": "Discutez avec nous",
+    "responseTime": "Délai de réponse",
+    "within24": "Sous 24 heures",
+    "responseBody": "Chaque demande est examinée par un ingénieur, pas par une boîte commerciale.",
+    "projectDetails": "Détails du projet *",
+    "projectPlaceholder": "Décrivez votre composant, assemblage ou exigences de projet. Indiquez les quantités, spécifications et délais si disponibles.",
+    "rfqTitle": "Que joindre à votre demande",
+    "rfqLead": "Une demande complète ramène la recherche de fournisseurs de plusieurs semaines à quelques jours. Les cinq points ci-dessous couvrent ce que nos ingénieurs sourcing demandent sur presque tous les programmes UAV.",
+    "rfqItems": [
+      "Références, plans ou fichiers 3D de chaque composant — STEP, IGES ou un PDF coté conviennent.",
+      "Volume annuel cible et quantité de première commande, pour que le prix reflète le palier auquel vous achèterez réellement.",
+      "Exigences de matériau et de procédé : nuance d'alliage, classe de tolérance, état de surface, revêtement ou anodisation.",
+      "Documents de conformité que le programme doit porter — CE, FCC, RoHS, REACH, statut ITAR ou certificat d'utilisateur final.",
+      "Destination de livraison et date requise, y compris si vous avez besoin de conditions FOB, CIF ou DDP."
+    ],
+    "processTitle": "Comment se déroule le traitement d'une demande",
+    "processLead": "Chaque demande suit les mêmes quatre étapes. Un ingénieur sourcing nommé vous est attribué à la deuxième et vous accompagne jusqu'à la livraison.",
+    "process": [
+      {
+        "step": "01",
+        "title": "Revue de la demande",
+        "body": "Nous lisons la demande, signalons les éléments manquants et confirmons le périmètre sous un jour ouvré."
+      },
+      {
+        "step": "02",
+        "title": "Recherche de fournisseurs",
+        "body": "Votre ingénieur présélectionne des usines qualifiées de notre réseau audité et demande les devis en parallèle."
+      },
+      {
+        "step": "03",
+        "title": "Échantillons et validation",
+        "body": "Les échantillons de préproduction partent avec des rapports d'inspection ; les contrôles dimensionnels et fonctionnels précèdent la série."
+      },
+      {
+        "step": "04",
+        "title": "Production et logistique",
+        "body": "Nous supervisons la série, organisons l'inspection avant expédition et remettons le fret groupé à votre transitaire ou au nôtre."
+      }
+    ]
+  },
+  "blog": {
+    "eyebrow": "Perspectives",
+    "headline": "Centre de Connaissances\nChaîne d'Approvisionnement UAV",
+    "subtext": "Avis d'experts sur l'écosystème de fabrication de drones en Chine, stratégies d'approvisionnement et gestion de la qualité.",
+    "readMore": "Lire l'Article",
+    "published": "Publié",
+    "indexSubtext": "Analyses d'experts sur l'écosystème de fabrication de drones en Chine, les stratégies de sourcing et la gestion de la qualité.",
+    "topicsTitle": "Ce dont nous parlons",
+    "topicsLead": "Chaque article part d'un travail réellement mené sur un programme : les décisions de sourcing, les constats d'inspection, les structures de coûts. Il n'y a ici aucun contenu marketing générique.",
+    "topics": [
+      "Structure de la chaîne d'approvisionnement : quelle ville chinoise fabrique quel composant UAV et pourquoi la géographie pèse sur les délais.",
+      "Stratégie de sourcing : comment qualifier une usine, structurer une demande de prix et comparer des offres qui ne portent pas sur le même périmètre.",
+      "Contrôle qualité : points d'inspection, échantillonnage AQL et documentation nécessaire à la traçabilité.",
+      "Matériaux et procédés : drapage carbone, tolérances CNC, anodisation et traitement de surface des pièces de structure.",
+      "Logistique et conformité : groupage, documents d'exportation et certification d'utilisateur final pour les articles contrôlés."
+    ],
+    "startTitle": "Par où commencer",
+    "startLead": "Si vous débutez en sourcing depuis la Chine, lisez ces trois articles dans l'ordre. Ensemble, ils couvrent l'écosystème, le processus de sourcing et les contrôles qualité qui décident de la réussite d'un programme.",
+    "start": [
+      {
+        "n": "01",
+        "title": "Guide Complet de la Chaîne d'Approvisionnement UAV en Chine",
+        "body": "Commencez par la carte : quelles régions se spécialisent dans quoi et comment les niveaux de fournisseurs s'articulent."
+      },
+      {
+        "n": "02",
+        "title": "5 Stratégies pour S'Approvisionner en Composants de Drones en Chine",
+        "body": "Puis le processus : qualifier les fournisseurs, structurer les demandes et comparer des offres équivalentes."
+      },
+      {
+        "n": "03",
+        "title": "Contrôle Qualité : Un Cadre Pratique",
+        "body": "Enfin les contrôles : quoi inspecter, quand, et quels documents vous protègent en douane et sur le terrain."
+      }
+    ],
+    "read": "Lire",
+    "readArticle": "Lire l'article",
+    "backToInsights": "Retour aux articles",
+    "ctaTitle": "Besoin de composants UAV fabriqués en Chine ?",
+    "ctaBody": "Envoyez une demande : nous vous mettons en relation avec des fournisseurs qualifiés sous 48 heures.",
+    "ctaButton": "Envoyer la demande"
+  },
+  "common": {
+    "backToHome": "Retour à l'Accueil",
+    "notFound": "Page non trouvée",
+    "notFoundDesc": "La page que vous recherchez n'existe pas ou a été déplacée.",
+    "error404": "[ERREUR 404]",
+    "ctaRfq": "Demander un Devis",
+    "ctaContact": "Contactez-Nous",
+    "notFoundTitle": "Page introuvable",
+    "notFoundBody": "La page que vous cherchez n'existe pas ou a été déplacée.",
+    "notFoundCta": "Retour à l'accueil",
+    "switchLanguage": "Changer de langue",
+    "toggleMenu": "Ouvrir le menu"
+  },
+  "seo": {
+    "homeTitle": "100Drone — Partenaire Chaîne d'Approvisionnement UAV en Chine | Sourcing Composants Drones",
+    "homeDesc": "Accédez à l'écosystème complet de fabrication UAV de la Chine via un partenaire unique. Composants, ingénierie, sourcing et contrôle qualité pour programmes drones mondiaux.",
+    "servicesTitle": "Services Chaîne d'Approvisionnement UAV — Sourcing Composants, Ingénierie et Logistique",
+    "servicesDesc": "Services complets de sourcing composants UAV, pièces mécaniques, intégration charge utile, équipement soutien sol et qualification fournisseurs depuis la Chine.",
+    "supplyChainTitle": "Réseau Chaîne d'Approvisionnement UAV Chine — Centres de Fabrication et Capacités",
+    "supplyChainDesc": "Explorez les centres de fabrication UAV en Chine : Shenzhen (électronique), Dongguan (CNC), Suzhou (fibre de carbone) et Changzhou (câblage et batteries).",
+    "aboutTitle": "À Propos de 100Drone — Votre Partenaire Chaîne d'Approvisionnement UAV en Chine",
+    "aboutDesc": "Découvrez comment 100Drone connecte les programmes UAV mondiaux à l'écosystème de fabrication chinois. Plus de 500 fournisseurs qualifiés, support ingénierie sur site.",
+    "contactTitle": "Contacter 100Drone — Demande de Devis | Partenaire Chaîne d'Approvisionnement UAV",
+    "contactDesc": "Contactez 100Drone pour sourcing composants UAV, gestion chaîne d'approvisionnement et support ingénierie. Envoyez votre demande et recevez une réponse sous 24h.",
+    "blogTitle": "Perspectives Chaîne d'Approvisionnement UAV — Blog | 100Drone",
+    "blogDesc": "Articles d'experts sur l'écosystème de fabrication de drones en Chine, stratégies de sourcing composants, contrôle qualité et gestion chaîne d'approvisionnement.",
+    "productsTitle": "Plateformes UAV — Spécifications et charges | 100Drone",
+    "productsDesc": "Découvrez les plateformes UAV fournies par 100Drone : multirotor lourd, aile fixe VTOL, captives, inspection en cage, aile tandem et intercepteurs avec spécifications techniques."
+  },
+  "legal": {
+    "eyebrow": "Mentions légales",
+    "privacyTitle": "Politique de Confidentialité",
+    "privacyMetaDesc": "Politique de confidentialité de 100Drone — comment nous collectons, utilisons et protégeons vos informations.",
+    "privacyIntro": "100Drone (« nous » ou « notre ») s'engage à protéger votre vie privée. Cette politique explique comment nous collectons, utilisons et protégeons les informations lorsque vous utilisez notre site ou envoyez une demande.",
+    "privacyCollectTitle": "Informations collectées",
+    "privacyCollectBody": "Nous collectons les informations que vous fournissez volontairement via nos formulaires de demande et nos canaux de contact : nom, adresse e-mail, raison sociale, numéro de téléphone et détails du projet.",
+    "privacyUseTitle": "Utilisation des informations",
+    "privacyUseBody": "Nous utilisons vos informations uniquement pour répondre à vos demandes, fournir nos services de chaîne d'approvisionnement et communiquer sur vos projets. Nous ne vendons ni ne partageons vos informations avec des tiers à des fins marketing.",
+    "privacyContactTitle": "Contact",
+    "privacyContactBody": "Pour toute question sur cette politique, écrivez-nous à info@100drone.com.",
+    "termsTitle": "Conditions d'Utilisation",
+    "termsMetaDesc": "Conditions d'utilisation de 100Drone — règles d'usage de notre site et de nos services.",
+    "termsIntro": "En accédant au site de 100Drone et en l'utilisant, vous acceptez les présentes conditions d'utilisation.",
+    "termsUseTitle": "Utilisation du site",
+    "termsUseBody": "Ce site présente nos services de chaîne d'approvisionnement UAV. Tout le contenu est informatif. Nous nous réservons le droit de le modifier à tout moment.",
+    "termsIpTitle": "Propriété intellectuelle",
+    "termsIpBody": "L'ensemble du contenu de ce site, y compris les textes, graphiques et éléments de design, est la propriété de 100Drone et protégé par les lois applicables en matière de propriété intellectuelle.",
+    "termsLiabilityTitle": "Limitation de responsabilité",
+    "termsLiabilityBody": "100Drone ne saurait être tenue responsable des dommages résultant de l'utilisation ou de l'impossibilité d'utiliser ce site ou nos services.",
+    "termsContactTitle": "Contact",
+    "termsContactBody": "Pour toute question sur ces conditions, écrivez-nous à info@100drone.com."
+  },
+  "products": {
+    "eyebrow": "Produits",
+    "headline": "Plateformes UAV\net charges utiles",
+    "subtext": "Spécifications techniques des plateformes UAV fournies par 100Drone : multiréacteurs de forte charge, aile fixe VTOL, captives, d'inspection en cage, aile tandem et intercepteurs.",
+    "all": "Tous",
+    "specs": "Spécifications techniques",
+    "applications": "Applications typiques",
+    "selection": "Guide de sélection",
+    "related": "Produits associés",
+    "requestQuote": "Demander un devis",
+    "sourceNote": "Note de source",
+    "ctaTitle": "Besoin d'un devis plateforme ?",
+    "ctaBody": "Envoyez vos exigences et nous répondrons sous 24 heures avec la disponibilité, les options de configuration et les prix.",
+    "ctaButton": "Envoyer RFQ",
+    "series": {
+      "xeno": "Multirotor lourd",
+      "rylen": "Aile fixe VTOL",
+      "teso": "UAV captif",
+      "sphere": "Inspection en cage",
+      "raze": "Aile tandem / aile fixe",
+      "dart": "Aile fixe / intercepteur"
+    }
+  }
 }

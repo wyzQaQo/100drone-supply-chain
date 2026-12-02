@@ -1,6 +1,12 @@
 import type { Metadata } from "next";
 import "./globals.css";
 
+/**
+ * The document shell lives in app/[locale]/layout.tsx, which is the only
+ * layout that knows the active locale. Rendering <html lang="en"> here made
+ * every localized route (/ru, /ar, /es, /fr, /pt) declare itself English to
+ * crawlers, and Arabic never received dir="rtl".
+ */
 export const metadata: Metadata = {
   title: "100Drone — China UAV Supply Chain Partner",
   description:
@@ -23,12 +29,5 @@ export const metadata: Metadata = {
 export default function RootLayout({
   children,
 }: Readonly<{ children: React.ReactNode }>) {
-  return (
-    <html lang="en" className="h-full antialiased" suppressHydrationWarning>
-      <body className="min-h-full flex flex-col bg-[#0A0A0A] text-[#EAEAEA]">
-        <div className="noise-overlay" />
-        {children}
-      </body>
-    </html>
-  );
+  return children;
 }

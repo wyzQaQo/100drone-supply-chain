@@ -24,5 +24,13 @@
     "sphere",
     "raze",
     "dart"
+  ],
+  "locales": [
+    "en",
+    "ru",
+    "ar",
+    "es",
+    "fr",
+    "pt"
   ]
 }

@@ -1,0 +1,28 @@
+{
+  "generated": "2026-12-07",
+  "products": [
+    "xeno-100",
+    "xeno-30",
+    "xeno-60",
+    "rylen-15",
+    "rylen-20",
+    "rylen-50",
+    "teso-100",
+    "teso-30",
+    "teso-60",
+    "sphere-1",
+    "raze-10",
+    "raze-180",
+    "raze-2",
+    "dart-5-bt-d5",
+    "dart1-bt-d1"
+  ],
+  "categories": [
+    "xeno",
+    "rylen",
+    "teso",
+    "sphere",
+    "raze",
+    "dart"
+  ]
+}

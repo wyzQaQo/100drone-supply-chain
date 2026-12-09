@@ -1,6 +1,6 @@
 {
   "site": {
-    "name": "100Drone",
+    "name": "100UAV",
     "tagline": "Partenaire Chaîne d'Approvisionnement UAV en Chine"
   },
   "nav": {
@@ -191,7 +191,7 @@
       "Consolidation multi-fournisseurs pour une logistique sans faille"
     ],
     "heroHeadline": "Un Contact.\nDes Milliers de\nFournisseurs UAV en Chine.",
-    "heroSubtext": "Cessez de gérer des dizaines de relations fournisseurs dans des usines, des villes et des langues différentes. Laissez 100Drone être votre point de contact unique pour tout l'écosystème de fabrication UAV chinois.",
+    "heroSubtext": "Cessez de gérer des dizaines de relations fournisseurs dans des usines, des villes et des langues différentes. Laissez 100UAV être votre point de contact unique pour tout l'écosystème de fabrication UAV chinois.",
     "props": [
       {
         "title": "Votre Bureau d'Ingénierie",
@@ -220,7 +220,7 @@
     "message": "De quoi avez-vous besoin?",
     "messagePlaceholder": "Décrivez vos exigences en composants, assemblages ou projet...",
     "submit": "Envoyer la Demande",
-    "emailContact": "info@100drone.com",
+    "emailContact": "info@100uav.com",
     "whatsapp": "WhatsApp"
   },
   "footer": {
@@ -327,7 +327,7 @@
     "eyebrow": "À propos",
     "headline": "Connecter les Programmes\nUAV Mondiaux\nà la Fabrication Chinoise",
     "mission": "Notre Mission",
-    "missionText1": "100Drone a été fondée pour résoudre un problème critique : les entreprises UAV mondiales ont besoin d'accéder à l'écosystème inégalé de fabrication de composants de drones en Chine, mais gérer des dizaines de relations fournisseurs dans différentes villes, langues et normes de qualité est impossible sans expertise locale.",
+    "missionText1": "100UAV a été fondée pour résoudre un problème critique : les entreprises UAV mondiales ont besoin d'accéder à l'écosystème inégalé de fabrication de composants de drones en Chine, mais gérer des dizaines de relations fournisseurs dans différentes villes, langues et normes de qualité est impossible sans expertise locale.",
     "missionText2": "Nous sommes votre bureau d'ingénierie, équipe qualité et gestion de chaîne d'approvisionnement sur le terrain en Chine — vous offrant un point de contact unique pour des milliers de fournisseurs qualifiés à Shenzhen, Dongguan, Suzhou et Changzhou.",
     "difference": "Ce Qui Nous Distingue",
     "differenceItems": [
@@ -500,48 +500,48 @@
     "toggleMenu": "Ouvrir le menu"
   },
   "seo": {
-    "homeTitle": "100Drone — Partenaire Chaîne d'Approvisionnement UAV en Chine | Sourcing Composants Drones",
+    "homeTitle": "100UAV — Partenaire Chaîne d'Approvisionnement UAV en Chine | Sourcing Composants Drones",
     "homeDesc": "Accédez à l'écosystème complet de fabrication UAV de la Chine via un partenaire unique. Composants, ingénierie, sourcing et contrôle qualité pour programmes drones mondiaux.",
     "servicesTitle": "Services Chaîne d'Approvisionnement UAV — Sourcing Composants, Ingénierie et Logistique",
     "servicesDesc": "Services complets de sourcing composants UAV, pièces mécaniques, intégration charge utile, équipement soutien sol et qualification fournisseurs depuis la Chine.",
     "supplyChainTitle": "Réseau Chaîne d'Approvisionnement UAV Chine — Centres de Fabrication et Capacités",
     "supplyChainDesc": "Explorez les centres de fabrication UAV en Chine : Shenzhen (électronique), Dongguan (CNC), Suzhou (fibre de carbone) et Changzhou (câblage et batteries).",
-    "aboutTitle": "À Propos de 100Drone — Votre Partenaire Chaîne d'Approvisionnement UAV en Chine",
-    "aboutDesc": "Découvrez comment 100Drone connecte les programmes UAV mondiaux à l'écosystème de fabrication chinois. Plus de 500 fournisseurs qualifiés, support ingénierie sur site.",
-    "contactTitle": "Contacter 100Drone — Demande de Devis | Partenaire Chaîne d'Approvisionnement UAV",
-    "contactDesc": "Contactez 100Drone pour sourcing composants UAV, gestion chaîne d'approvisionnement et support ingénierie. Envoyez votre demande et recevez une réponse sous 24h.",
-    "blogTitle": "Perspectives Chaîne d'Approvisionnement UAV — Blog | 100Drone",
+    "aboutTitle": "À Propos de 100UAV — Votre Partenaire Chaîne d'Approvisionnement UAV en Chine",
+    "aboutDesc": "Découvrez comment 100UAV connecte les programmes UAV mondiaux à l'écosystème de fabrication chinois. Plus de 500 fournisseurs qualifiés, support ingénierie sur site.",
+    "contactTitle": "Contacter 100UAV — Demande de Devis | Partenaire Chaîne d'Approvisionnement UAV",
+    "contactDesc": "Contactez 100UAV pour sourcing composants UAV, gestion chaîne d'approvisionnement et support ingénierie. Envoyez votre demande et recevez une réponse sous 24h.",
+    "blogTitle": "Perspectives Chaîne d'Approvisionnement UAV — Blog | 100UAV",
     "blogDesc": "Articles d'experts sur l'écosystème de fabrication de drones en Chine, stratégies de sourcing composants, contrôle qualité et gestion chaîne d'approvisionnement.",
-    "productsTitle": "Plateformes UAV — Spécifications et charges | 100Drone",
-    "productsDesc": "Découvrez les plateformes UAV fournies par 100Drone : multirotor lourd, aile fixe VTOL, captives, inspection en cage, aile tandem et intercepteurs avec spécifications techniques."
+    "productsTitle": "Plateformes UAV — Spécifications et charges | 100UAV",
+    "productsDesc": "Découvrez les plateformes UAV fournies par 100UAV : multirotor lourd, aile fixe VTOL, captives, inspection en cage, aile tandem et intercepteurs avec spécifications techniques."
   },
   "legal": {
     "eyebrow": "Mentions légales",
     "privacyTitle": "Politique de Confidentialité",
-    "privacyMetaDesc": "Politique de confidentialité de 100Drone — comment nous collectons, utilisons et protégeons vos informations.",
-    "privacyIntro": "100Drone (« nous » ou « notre ») s'engage à protéger votre vie privée. Cette politique explique comment nous collectons, utilisons et protégeons les informations lorsque vous utilisez notre site ou envoyez une demande.",
+    "privacyMetaDesc": "Politique de confidentialité de 100UAV — comment nous collectons, utilisons et protégeons vos informations.",
+    "privacyIntro": "100UAV (« nous » ou « notre ») s'engage à protéger votre vie privée. Cette politique explique comment nous collectons, utilisons et protégeons les informations lorsque vous utilisez notre site ou envoyez une demande.",
     "privacyCollectTitle": "Informations collectées",
     "privacyCollectBody": "Nous collectons les informations que vous fournissez volontairement via nos formulaires de demande et nos canaux de contact : nom, adresse e-mail, raison sociale, numéro de téléphone et détails du projet.",
     "privacyUseTitle": "Utilisation des informations",
     "privacyUseBody": "Nous utilisons vos informations uniquement pour répondre à vos demandes, fournir nos services de chaîne d'approvisionnement et communiquer sur vos projets. Nous ne vendons ni ne partageons vos informations avec des tiers à des fins marketing.",
     "privacyContactTitle": "Contact",
-    "privacyContactBody": "Pour toute question sur cette politique, écrivez-nous à info@100drone.com.",
+    "privacyContactBody": "Pour toute question sur cette politique, écrivez-nous à info@100uav.com.",
     "termsTitle": "Conditions d'Utilisation",
-    "termsMetaDesc": "Conditions d'utilisation de 100Drone — règles d'usage de notre site et de nos services.",
-    "termsIntro": "En accédant au site de 100Drone et en l'utilisant, vous acceptez les présentes conditions d'utilisation.",
+    "termsMetaDesc": "Conditions d'utilisation de 100UAV — règles d'usage de notre site et de nos services.",
+    "termsIntro": "En accédant au site de 100UAV et en l'utilisant, vous acceptez les présentes conditions d'utilisation.",
     "termsUseTitle": "Utilisation du site",
     "termsUseBody": "Ce site présente nos services de chaîne d'approvisionnement UAV. Tout le contenu est informatif. Nous nous réservons le droit de le modifier à tout moment.",
     "termsIpTitle": "Propriété intellectuelle",
-    "termsIpBody": "L'ensemble du contenu de ce site, y compris les textes, graphiques et éléments de design, est la propriété de 100Drone et protégé par les lois applicables en matière de propriété intellectuelle.",
+    "termsIpBody": "L'ensemble du contenu de ce site, y compris les textes, graphiques et éléments de design, est la propriété de 100UAV et protégé par les lois applicables en matière de propriété intellectuelle.",
     "termsLiabilityTitle": "Limitation de responsabilité",
-    "termsLiabilityBody": "100Drone ne saurait être tenue responsable des dommages résultant de l'utilisation ou de l'impossibilité d'utiliser ce site ou nos services.",
+    "termsLiabilityBody": "100UAV ne saurait être tenue responsable des dommages résultant de l'utilisation ou de l'impossibilité d'utiliser ce site ou nos services.",
     "termsContactTitle": "Contact",
-    "termsContactBody": "Pour toute question sur ces conditions, écrivez-nous à info@100drone.com."
+    "termsContactBody": "Pour toute question sur ces conditions, écrivez-nous à info@100uav.com."
   },
   "products": {
     "eyebrow": "Produits",
     "headline": "Plateformes UAV\net charges utiles",
-    "subtext": "Spécifications techniques des plateformes UAV fournies par 100Drone : multiréacteurs de forte charge, aile fixe VTOL, captives, d'inspection en cage, aile tandem et intercepteurs.",
+    "subtext": "Spécifications techniques des plateformes UAV fournies par 100UAV : multiréacteurs de forte charge, aile fixe VTOL, captives, d'inspection en cage, aile tandem et intercepteurs.",
     "all": "Tous",
     "specs": "Spécifications techniques",
     "applications": "Applications typiques",

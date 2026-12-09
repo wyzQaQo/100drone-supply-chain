@@ -1,6 +1,6 @@
 {
   "site": {
-    "name": "100Drone",
+    "name": "100UAV",
     "tagline": "China UAV Supply Chain Partner"
   },
   "nav": {
@@ -191,7 +191,7 @@
       "Multi-supplier consolidation for seamless logistics"
     ],
     "heroHeadline": "One Contact.\nThousands of Chinese\nUAV Suppliers.",
-    "heroSubtext": "Stop managing dozens of supplier relationships across different factories, cities, and languages. Let 100Drone be your single point of contact for China's entire UAV manufacturing ecosystem.",
+    "heroSubtext": "Stop managing dozens of supplier relationships across different factories, cities, and languages. Let 100UAV be your single point of contact for China's entire UAV manufacturing ecosystem.",
     "props": [
       {
         "title": "Your Engineering Office",
@@ -220,7 +220,7 @@
     "message": "What do you need?",
     "messagePlaceholder": "Describe your component, assembly, or project requirements...",
     "submit": "Send Inquiry",
-    "emailContact": "info@100drone.com",
+    "emailContact": "info@100uav.com",
     "whatsapp": "WhatsApp"
   },
   "footer": {
@@ -327,7 +327,7 @@
     "eyebrow": "About",
     "headline": "Connecting Global\nUAV Programs With\nChina's Manufacturing",
     "mission": "Our Mission",
-    "missionText1": "100Drone was founded to solve a critical problem: global UAV companies need access to China's unmatched drone component manufacturing ecosystem, but managing dozens of supplier relationships across different cities, languages, and quality standards is impossible without local expertise.",
+    "missionText1": "100UAV was founded to solve a critical problem: global UAV companies need access to China's unmatched drone component manufacturing ecosystem, but managing dozens of supplier relationships across different cities, languages, and quality standards is impossible without local expertise.",
     "missionText2": "We are your engineering office, quality team, and supply chain management on the ground in China — giving you one point of contact for thousands of qualified suppliers across Shenzhen, Dongguan, Suzhou, and Changzhou.",
     "difference": "What Sets Us Apart",
     "differenceItems": [
@@ -500,48 +500,48 @@
     "toggleMenu": "Toggle menu"
   },
   "seo": {
-    "homeTitle": "100Drone — China UAV Supply Chain Partner | Drone Components Sourcing",
+    "homeTitle": "100UAV — China UAV Supply Chain Partner | Drone Components Sourcing",
     "homeDesc": "Access China's complete UAV manufacturing ecosystem through a single partner. Components, engineering, sourcing, and quality control for global drone programs.",
     "servicesTitle": "UAV Supply Chain Services — Components Sourcing, Engineering & Logistics",
     "servicesDesc": "Comprehensive UAV components sourcing, mechanical parts, payload integration, ground support equipment, and supplier qualification services from China.",
     "supplyChainTitle": "China UAV Supply Chain Network — Manufacturing Hubs & Capabilities",
     "supplyChainDesc": "Explore China's UAV manufacturing hubs: Shenzhen (electronics), Dongguan (CNC), Suzhou (carbon fiber), and Changzhou (wiring & batteries).",
-    "aboutTitle": "About 100Drone — Your China UAV Supply Chain Partner",
-    "aboutDesc": "Learn how 100Drone connects global UAV programs with China's manufacturing ecosystem. 500+ qualified suppliers, on-the-ground engineering support.",
-    "contactTitle": "Contact 100Drone — Submit RFQ | UAV Supply Chain Partner",
-    "contactDesc": "Contact 100Drone for UAV component sourcing, supply chain management, and engineering support. Send your RFQ and get a response within 24 hours.",
-    "blogTitle": "UAV Supply Chain Insights — Blog | 100Drone",
+    "aboutTitle": "About 100UAV — Your China UAV Supply Chain Partner",
+    "aboutDesc": "Learn how 100UAV connects global UAV programs with China's manufacturing ecosystem. 500+ qualified suppliers, on-the-ground engineering support.",
+    "contactTitle": "Contact 100UAV — Submit RFQ | UAV Supply Chain Partner",
+    "contactDesc": "Contact 100UAV for UAV component sourcing, supply chain management, and engineering support. Send your RFQ and get a response within 24 hours.",
+    "blogTitle": "UAV Supply Chain Insights — Blog | 100UAV",
     "blogDesc": "Expert articles on China's drone manufacturing ecosystem, component sourcing strategies, quality control, and supply chain management.",
-    "productsTitle": "UAV Platforms — Specifications & Payloads | 100Drone",
-    "productsDesc": "Browse the UAV platforms supplied through 100Drone: heavy-lift multirotor, VTOL fixed-wing, tethered, caged inspection, tandem-wing and interceptor systems with translated technical specifications."
+    "productsTitle": "UAV Platforms — Specifications & Payloads | 100UAV",
+    "productsDesc": "Browse the UAV platforms supplied through 100UAV: heavy-lift multirotor, VTOL fixed-wing, tethered, caged inspection, tandem-wing and interceptor systems with translated technical specifications."
   },
   "legal": {
     "eyebrow": "Legal",
     "privacyTitle": "Privacy Policy",
-    "privacyMetaDesc": "100Drone privacy policy — how we collect, use, and protect your information.",
-    "privacyIntro": "100Drone (\"we,\" \"our,\" or \"us\") is committed to protecting your privacy. This policy explains how we collect, use, and safeguard information when you use our website or submit inquiries.",
+    "privacyMetaDesc": "100UAV privacy policy — how we collect, use, and protect your information.",
+    "privacyIntro": "100UAV (\"we,\" \"our,\" or \"us\") is committed to protecting your privacy. This policy explains how we collect, use, and safeguard information when you use our website or submit inquiries.",
     "privacyCollectTitle": "Information We Collect",
     "privacyCollectBody": "We collect information you voluntarily provide through our RFQ forms and contact methods: name, email address, company name, phone number, and project details.",
     "privacyUseTitle": "How We Use Information",
     "privacyUseBody": "We use your information solely to respond to your inquiries, provide supply chain services, and communicate about your projects. We do not sell or share your information with third parties for marketing purposes.",
     "privacyContactTitle": "Contact",
-    "privacyContactBody": "For questions about this policy, contact us at info@100drone.com.",
+    "privacyContactBody": "For questions about this policy, contact us at info@100uav.com.",
     "termsTitle": "Terms of Service",
-    "termsMetaDesc": "100Drone terms of service — conditions for using our website and services.",
-    "termsIntro": "By accessing and using the 100Drone website, you agree to these terms of service.",
+    "termsMetaDesc": "100UAV terms of service — conditions for using our website and services.",
+    "termsIntro": "By accessing and using the 100UAV website, you agree to these terms of service.",
     "termsUseTitle": "Use of Website",
     "termsUseBody": "This website provides information about our UAV supply chain services. All content is for informational purposes. We reserve the right to modify content at any time.",
     "termsIpTitle": "Intellectual Property",
-    "termsIpBody": "All content on this website, including text, graphics, and design, is the property of 100Drone and protected by applicable intellectual property laws.",
+    "termsIpBody": "All content on this website, including text, graphics, and design, is the property of 100UAV and protected by applicable intellectual property laws.",
     "termsLiabilityTitle": "Limitation of Liability",
-    "termsLiabilityBody": "100Drone shall not be liable for any damages arising from the use or inability to use this website or our services.",
+    "termsLiabilityBody": "100UAV shall not be liable for any damages arising from the use or inability to use this website or our services.",
     "termsContactTitle": "Contact",
-    "termsContactBody": "For questions about these terms, contact us at info@100drone.com."
+    "termsContactBody": "For questions about these terms, contact us at info@100uav.com."
   },
   "products": {
     "eyebrow": "Products",
     "headline": "UAV Platforms\n& Payloads",
-    "subtext": "Translated technical specifications for the UAV platforms supplied through 100Drone — heavy-lift multirotors, VTOL fixed-wing, tethered, caged inspection, tandem-wing and interceptor platforms.",
+    "subtext": "Translated technical specifications for the UAV platforms supplied through 100UAV — heavy-lift multirotors, VTOL fixed-wing, tethered, caged inspection, tandem-wing and interceptor platforms.",
     "all": "All",
     "specs": "Technical Specifications",
     "applications": "Typical Applications",

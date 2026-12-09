@@ -245,7 +245,7 @@ export function productSchema(input: {
       priceSpecification: {
         "@type": "PriceSpecification",
         priceCurrency: "USD",
-        description: "Enquiry only — contact 100Drone for pricing and lead time.",
+        description: "Enquiry only — contact 100UAV for pricing and lead time.",
       },
     },
   };

@@ -65,7 +65,7 @@ export function constructMetadata({
   noIndex = false,
   locale,
 }: SEOProps = {}): Metadata {
-  // The `seo` strings in every catalog already end with "| 100Drone", and the
+  // The `seo` strings in every catalog already end with "| 100UAV", and the
   // brand was appended again here, so 48 of 66 URLs ran to 67-100 characters
   // with the name twice. Append only when the title does not already carry it,
   // then clamp — the brand suffix is the first thing Google drops anyway.
@@ -120,6 +120,7 @@ export function constructSlugMetadata({
   description,
   type = "website",
   publishedTime,
+  ogImage,
 }: {
   locale: string;
   prefix: string;
@@ -128,9 +129,10 @@ export function constructSlugMetadata({
   description: string;
   type?: "website" | "article";
   publishedTime?: string;
+  ogImage?: string;
 }): Metadata {
   const path = `${prefix}/${slug}`;
-  const base = constructMetadata({ title, description, path, locale });
+  const base = constructMetadata({ title, description, path, locale, ogImage });
   return {
     ...base,
     alternates: {

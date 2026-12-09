@@ -1,5 +1,5 @@
 export const SITE = {
-  name: "100Drone",
+  name: "100UAV",
   tagline: "China UAV Supply Chain Partner",
   description:
     "Access China's complete UAV manufacturing ecosystem through a single partner. Components, engineering, sourcing, and quality control for global drone programs.",

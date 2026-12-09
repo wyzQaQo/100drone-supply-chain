@@ -8,7 +8,7 @@ import "./globals.css";
  * crawlers, and Arabic never received dir="rtl".
  */
 export const metadata: Metadata = {
-  title: "100Drone — China UAV Supply Chain Partner",
+  title: "100UAV — China UAV Supply Chain Partner",
   description:
     "Access China's complete UAV manufacturing ecosystem through a single partner. Components, engineering, sourcing, and quality control for global drone programs.",
   keywords: [
@@ -18,7 +18,7 @@ export const metadata: Metadata = {
     "drone parts supplier",
   ].join(", "),
   openGraph: {
-    title: "100Drone — China UAV Supply Chain Partner",
+    title: "100UAV — China UAV Supply Chain Partner",
     description:
       "One Contact. Thousands of Chinese UAV Suppliers. Connecting global drone programs with China's manufacturing ecosystem.",
     type: "website",

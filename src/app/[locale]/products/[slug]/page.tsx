@@ -37,6 +37,7 @@ export async function generateMetadata({
     slug: p.slug,
     title: `${p.name} (${p.model}) — ${p.subtitle}`,
     description: p.blurb,
+    ogImage: `${SITE.url}${p.image}`,
   });
 }
 

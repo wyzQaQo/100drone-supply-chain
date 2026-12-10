@@ -5,7 +5,7 @@ export const SITE = {
     "Access China's complete UAV manufacturing ecosystem through a single partner. Components, engineering, sourcing, and quality control for global drone programs.",
   url: "https://100uav.com",
   email: "sales@100uav.com",
-  whatsapp: "+8613800000000",
+  whatsapp: "+8619112442929",
   location: "Shenzhen, Guangdong, China",
   foundingYear: 2018,
 };

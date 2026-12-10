@@ -18,7 +18,7 @@ import { SITE } from "@/lib/constants";
 export function WhatsAppFloat() {
   const t = useTranslations("contact");
   const href = `https://wa.me/${SITE.whatsapp.replace(/\+/g, "")}`;
-  const label = t("whatsappLabel");
+  const label = `${SITE.name} — ${t("whatsappLabel")}`;
 
   return (
     <a

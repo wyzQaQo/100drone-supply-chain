@@ -558,7 +558,11 @@
       "teso": "Tethered UAV",
       "sphere": "Caged Indoor Inspection",
       "raze": "Tandem-Wing / Fixed-Wing",
-      "dart": "Fixed-Wing / Interceptor"
+      "dart": "Fixed-Wing / Interceptor",
+      "hawk": "EO/IR Targeting",
+      "falcon": "Visual Navigation",
+      "eagle": "Autonomous Systems",
+      "iair": "Low-Altitude AI"
     }
   }
 }

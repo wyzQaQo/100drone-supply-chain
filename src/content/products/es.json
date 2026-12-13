@@ -1,0 +1,1314 @@
+{
+ "dart-5-bt-d5": {
+  "subtitle": "Interceptor de alta velocidad",
+  "summary": "El Dart-5 (BT-D5) es una plataforma interceptora inteligente, ligera y de gran maniobrabilidad, diseñada para la seguridad a baja altitud y destinada a la interceptación inteligente de UAV a baja altitud. Incorpora despegue y aterrizaje verticales, aproximación a alta velocidad, navegación visual monocular y neutralización terminal en dos modos (captura con red / impacto). Puede identificar, seguir e interceptar rápidamente pequeños UAV de ala rotatoria y de ala fija. El fuselaje es modular y cuenta con interfaces estandarizadas para facilitar el despliegue rápido y la ampliación de las capacidades de misión.",
+  "blurb": "Interceptor de alta velocidad Dart-5 (BT-D5): <=5 kg, velocidad máxima de 360 km/h, radio de combate de >=3 km, IP55, VTOL. Especificaciones completas traducidas.",
+  "imageAlt": "Dron interceptor de alta velocidad Dart-5 BT-D5 con carga util de captura con red",
+  "figcaption": "Interceptor antidron Dart-5 (BT-D5), 360 km/h, radio de combate de 3 km",
+  "selection": "El Dart-5 es el interceptor antidron: hasta 5 kg, velocidad máxima de 360 km/h, radio de combate de al menos 3 km, capacidad para interceptar objetivos que se desplazan a 25 m/s, despegue vertical, navegación GNSS e inercial y modos de captura con red o impacto con una tasa de éxito por intento de al menos el 80%. Elíjalo cuando sea necesario detener pequeños drones intrusos, además de detectarlos.",
+  "specs": [
+   {
+    "label": "Modelo del producto",
+    "value": "Interceptor de alta velocidad Dart-5 (BT-D5)"
+   },
+   {
+    "label": "Tipo de estructura",
+    "value": "Configuración compuesta / estructura de despegue y aterrizaje sobre la cola"
+   },
+   {
+    "label": "Peso por unidad",
+    "value": "≤ 5 kg"
+   },
+   {
+    "label": "Velocidad máxima de vuelo",
+    "value": "360 km/h"
+   },
+   {
+    "label": "Radio máximo de combate",
+    "value": "≥ 3 km"
+   },
+   {
+    "label": "Velocidad del objetivo interceptable",
+    "value": "25 m/s"
+   },
+   {
+    "label": "Grado de protección",
+    "value": "IP55"
+   },
+   {
+    "label": "Temperatura de funcionamiento",
+    "value": "de -10 °C a +40 °C"
+   },
+   {
+    "label": "Modos de vuelo",
+    "value": "Despegue y aterrizaje verticales, vuelo horizontal a alta velocidad, maniobra terminal, recuperación segura"
+   },
+   {
+    "label": "Método de navegación",
+    "value": "Navegación combinada GNSS + inercial"
+   },
+   {
+    "label": "Modos de neutralización",
+    "value": "Modo de captura con red, modo de impacto"
+   },
+   {
+    "label": "Objetivos de interceptación habituales",
+    "value": "Diversos UAV pequeños de ala rotatoria, UAV pequeños de ala fija"
+   },
+   {
+    "label": "Método de guiado",
+    "value": "Reconstrucción visual de la línea de visión + guiado terminal de doble modo en bucle cerrado (FOLLOW / INTERCEPT)"
+   },
+   {
+    "label": "Tasa de éxito habitual por intento",
+    "value": "≥ 80%"
+   }
+  ],
+  "applications": [
+   "Seguridad a baja altitud para emplazamientos clave y parques: interceptación rápida de UAV intrusos",
+   "Protección del espacio aéreo aeroportuario: neutralización de objetivos pequeños en bucle cerrado",
+   "Seguridad en grandes eventos: control temporal de UAV en el espacio aéreo",
+   "Seguridad urbana a baja altitud: neutralización de emergencia de UAV con comportamiento anómalo",
+   "Campos de pruebas e instalaciones clave: verificación y simulacros antidron"
+  ]
+ },
+ "dart1-bt-d1": {
+  "subtitle": "UAV ligero de ala fija",
+  "summary": "El Dart1 (BT-D1) es un sistema UAV eléctrico ligero de ala fija, de gran maniobrabilidad, moldeado en una sola pieza con espuma compuesta de alta resistencia/material compuesto. Permite el transporte por una sola persona y el despliegue rápido mediante lanzamiento manual o catapulta, y ofrece una gran adaptabilidad ambiental y un vuelo autónomo fiable.",
+  "blurb": "UAV ligero de ala fija Dart1 (BT-D1): MTOW de 3 kg, envergadura de 1,500 mm, velocidad de crucero de 45–65 km/h, techo de vuelo de 5,000 m, IP55. Especificaciones completas traducidas.",
+  "imageAlt": "Dron ligero de reconocimiento de ala fija Dart1 BT-D1 con lanzamiento manual",
+  "figcaption": "UAV ligero de reconocimiento de ala fija Dart1 (BT-D1), MTOW de 3 kg",
+  "selection": "El Dart1 es un UAV de reconocimiento de 3 kg con lanzamiento manual o mediante catapulta: envergadura de 1,500 mm, velocidad de crucero de 45-65 km/h / velocidad máxima de 80 km/h, autonomía superior a 1 hora, alcance superior a 5 km, techo de vuelo de 5,000 m, alcance de comunicaciones de 100 km e IP55. Elíjalo para reconocimiento avanzado y evaluación de desastres cuando un solo soldado deba transportarlo y lanzarlo.",
+  "specs": [
+   {
+    "label": "Modelo del producto",
+    "value": "Dart1 (BT-D1)"
+   },
+   {
+    "label": "Tipo de plataforma",
+    "value": "UAV ligero de ala fija"
+   },
+   {
+    "label": "Material del fuselaje",
+    "value": "Espuma compuesta de alto rendimiento / material compuesto"
+   },
+   {
+    "label": "Envergadura",
+    "value": "1,500 mm"
+   },
+   {
+    "label": "Peso máximo al despegue (MTOW)",
+    "value": "3 kg"
+   },
+   {
+    "label": "Carga util efectiva",
+    "value": "Módulo de misión de reconocimiento / ataque ligero"
+   },
+   {
+    "label": "Velocidad de crucero",
+    "value": "45–65 km/h"
+   },
+   {
+    "label": "Velocidad máxima de vuelo",
+    "value": "80 km/h"
+   },
+   {
+    "label": "Autonomia",
+    "value": "> 1 h"
+   },
+   {
+    "label": "Alcance máximo",
+    "value": "> 5 km"
+   },
+   {
+    "label": "Techo práctico",
+    "value": "5,000 m"
+   },
+   {
+    "label": "Altitud máxima de despegue",
+    "value": "5,000 m"
+   },
+   {
+    "label": "Resistencia al viento",
+    "value": "Nivel 6"
+   },
+   {
+    "label": "Método de despegue",
+    "value": "Lanzamiento manual / lanzamiento mediante catapulta"
+   },
+   {
+    "label": "Método de recuperación",
+    "value": "De un solo uso o recuperación mediante paracaídas"
+   },
+   {
+    "label": "Alcance de comunicaciones",
+    "value": "100 km"
+   },
+   {
+    "label": "Tipo de propulsión",
+    "value": "Eléctrica"
+   },
+   {
+    "label": "Batería de propulsión",
+    "value": "Batería de polímero de litio de alto rendimiento con capacidad de carga rápida"
+   },
+   {
+    "label": "Temperatura de funcionamiento",
+    "value": "de -20 °C a +55 °C"
+   },
+   {
+    "label": "Grado de protección",
+    "value": "IP55"
+   },
+   {
+    "label": "Carga util de misión",
+    "value": "Equipo de reconocimiento electroóptico, módulo de localización de objetivos"
+   }
+  ],
+  "applications": [
+   "Reconocimiento, patrulla fronteriza y vigilancia de objetivos a larga distancia",
+   "Evaluación de zonas afectadas por desastres y reconocimiento para rescates de emergencia en terremotos e inundaciones",
+   "Inspección del entorno sobre el terreno y recopilación de datos del terreno",
+   "Ensayos de investigación científica táctica y entrenamiento con simulación de objetivos"
+  ]
+ },
+ "raze-10": {
+  "subtitle": "Municion merodeadora de alcance medio con alas en tándem",
+  "summary": "El Raze-10 (BT-X10) es un sistema eléctrico de municion merodeadora de alcance medio y alta velocidad con alas en tándem, fabricado con material compuesto de fibra de carbono para ofrecer alta resistencia y bajo peso. Permite un despliegue rápido mediante tubo o catapulta y ofrece capacidad de penetración a alta velocidad, larga autonomia y capacidad de ataque con una carga util elevada. Puede lanzarse desde vehículos, buques y plataformas terrestres.",
+  "blurb": "Raze-10 (BT-X10), municion merodeadora de alcance medio con alas en tándem: MTOW de 10 kg, carga util de 2.5 kg, velocidad de crucero de 130 km/h, techo de 2,500 m, de -40 a +60 C. Especificaciones completas traducidas.",
+  "imageAlt": "Municion merodeadora Raze-10 BT-X10 con alas en tándem y carga util de 2.5 kg",
+  "figcaption": "Sistema Raze-10 (BT-X10) de alcance medio con alas en tándem y carga util de 2.5 kg",
+  "selection": "El Raze-10 es el sistema de alcance medio con alas en tándem: MTOW de 10 kg, carga util de reconocimiento o cabeza de guerra de 2.5 kg, velocidad de crucero de 130 km/h, velocidad de ataque de al menos 170 km/h, tiempo de merodeo de 30 minutos, techo de 2,500 m y temperatura de funcionamiento de -40 a +60 C. Elíjalo para apoyo de fuego de alcance medio y evaluación de daños en combate.",
+  "specs": [
+   {
+    "label": "Nombre del producto / modelo",
+    "value": "Raze-10 (BT-X10)"
+   },
+   {
+    "label": "Tipo de plataforma",
+    "value": "Municion merodeadora con alas en tándem"
+   },
+   {
+    "label": "Material del fuselaje",
+    "value": "Material compuesto de fibra de carbono"
+   },
+   {
+    "label": "Dimensiones generales (longitud x anchura)",
+    "value": "1,600 mm x 1,100 mm"
+   },
+   {
+    "label": "Peso máximo de despegue (MTOW)",
+    "value": "10 kg"
+   },
+   {
+    "label": "Carga util máxima de misión",
+    "value": "2.5 kg (carga util de reconocimiento / combate)"
+   },
+   {
+    "label": "Velocidad de crucero",
+    "value": "130 km/h"
+   },
+   {
+    "label": "Velocidad máxima de ataque",
+    "value": "≥ 170 km/h"
+   },
+   {
+    "label": "Autonomia",
+    "value": "≥ 30 min"
+   },
+   {
+    "label": "Techo práctico",
+    "value": "2,500 m"
+   },
+   {
+    "label": "Temperatura de funcionamiento",
+    "value": "de -40 °C a +60 °C"
+   },
+   {
+    "label": "Método de lanzamiento",
+    "value": "Lanzamiento desde tubo / lanzamiento mediante catapulta"
+   },
+   {
+    "label": "Método de recuperación",
+    "value": "Ataque de un solo uso (desechable) / recuperación mediante paracaídas"
+   },
+   {
+    "label": "Método de guiado",
+    "value": "Navegación autónoma + guiado terminal"
+   },
+   {
+    "label": "Tipo de propulsión",
+    "value": "Eléctrica"
+   },
+   {
+    "label": "Método de control",
+    "value": "Operación remota mediante estacion de control en tierra; admite el control cooperativo de múltiples vehículos en enjambre"
+   }
+  ],
+  "applications": [
+   "Reconocimiento en zonas avanzadas, identificación de objetivos y determinación de coordenadas",
+   "Misiones de precisión de corto/medio alcance para unidades de seguridad y patrulla contra objetivos designados",
+   "Despliegue encubierto y ejecución de misiones puntuales en terrenos complejos",
+   "Entrenamiento táctico, simulación de objetivos, evaluación de los efectos de las misiones y ensayos de investigación científica relacionados"
+  ]
+ },
+ "raze-180": {
+  "subtitle": "UAV de ala fija",
+  "summary": "El Raze-180 (BT-X180) es un sistema UAV de ala fija de gran autonomia, elevada capacidad de carga util y múltiples misiones, desarrollado por Baotong Defense. Utiliza una configuración de ala volante con ala delta y una estructura ligera de fibra de carbono, propulsada por un motor aeronáutico de pistón, con lanzamiento asistido por cohete. Está diseñado para misiones de gran autonomia, con capacidad de adaptación a grandes altitudes, funcionamiento sostenido y ampliación modular de la carga util, y puede operar de día y de noche en entornos complejos.",
+  "blurb": "UAV de ala fija de gran autonomia Raze-180 (BT-X180): MTOW de 200 kg, carga util de 50 kg, autonomia de 14 h, techo de 5,000 m, alcance de ≥2,400 km. Especificaciones completas traducidas.",
+  "imageAlt": "Dron de ala fija de gran autonomia Raze-180 BT-X180 con MTOW de 200 kg",
+  "figcaption": "Raze-180 (BT-X180) de ala fija y gran autonomia, autonomia de 14 h, alcance de 2,400 km",
+  "selection": "El Raze-180 es la plataforma de ala fija de gran autonomia: MTOW de 200 kg, carga util de 50 kg, velocidad de crucero de 180 km/h, autonomia de 14 h, alcance de al menos 2,400 km, techo de 5,000 m, motor de pistón BE-52EFI con inyección de combustible y lanzamiento asistido por cohete. Elíjalo para patrullaje fronterizo, vigilancia de largo alcance y ataques de precisión.",
+  "specs": [
+   {
+    "label": "Nombre del producto / modelo",
+    "value": "Raze-180 (BT-X180)"
+   },
+   {
+    "label": "Tipo de plataforma",
+    "value": "UAV de ala fija con ala delta"
+   },
+   {
+    "label": "Material del fuselaje",
+    "value": "Material compuesto de fibra de carbono"
+   },
+   {
+    "label": "Dimensiones (longitud x anchura x altura)",
+    "value": "2,950 x 2,800 x 635 mm"
+   },
+   {
+    "label": "Peso máximo al despegue (MTOW)",
+    "value": "200 kg"
+   },
+   {
+    "label": "Carga util efectiva",
+    "value": "50 kg"
+   },
+   {
+    "label": "Capacidad del depósito de combustible",
+    "value": "≥ 90 L"
+   },
+   {
+    "label": "Velocidad de crucero",
+    "value": "180 km/h"
+   },
+   {
+    "label": "Autonomia",
+    "value": "14 h"
+   },
+   {
+    "label": "Alcance máximo",
+    "value": "≥ 2,400 km"
+   },
+   {
+    "label": "Techo de servicio",
+    "value": "5,000 m"
+   },
+   {
+    "label": "Altitud de crucero",
+    "value": "2,000–3,000 m"
+   },
+   {
+    "label": "Resistencia al viento",
+    "value": "≥ Nivel 6"
+   },
+   {
+    "label": "Alcance de transmisión de datos",
+    "value": "≥ 60 km (opcional)"
+   },
+   {
+    "label": "Sistema de propulsión",
+    "value": "Motor aeronáutico de pistón BE-52EFI de dos tiempos con inyección de combustible"
+   },
+   {
+    "label": "Método de lanzamiento",
+    "value": "Lanzamiento asistido por cohete"
+   },
+   {
+    "label": "Modo de navegación",
+    "value": "Navegación por satélite multimodo + navegación inercial resistente a interferencias"
+   },
+   {
+    "label": "Control en tierra",
+    "value": "Estacion de control en tierra integrada; admite planificación de rutas y control de la carga util en tiempo real"
+   },
+   {
+    "label": "Método de recuperación",
+    "value": "Ataque suicida"
+   },
+   {
+    "label": "Temperatura de funcionamiento",
+    "value": "de -20 °C a +50 °C"
+   },
+   {
+    "label": "Cargas utiles de misión opcionales",
+    "value": "Plataforma giroestabilizada electroóptica, equipo de reconocimiento, repetidor de comunicaciones, módulo de ataque de precisión"
+   }
+  ],
+  "applications": [
+   "Patrullaje fronterizo y reconocimiento: vigilancia de grandes áreas con gran autonomia y enlace descendente de información de inteligencia en tiempo real",
+   "Seguridad y respuesta a emergencias: reconocimiento de precisión de largo alcance con despliegue encubierto y respuesta rápida",
+   "Vigilancia marítima: patrullaje en alta mar, vigilancia de zonas marítimas, búsqueda de objetivos"
+  ]
+ },
+ "raze-2": {
+  "subtitle": "Municion merodeadora de alas en tándem",
+  "summary": "El Raze-2 (BT-X2) es un sistema ligero de municion merodeadora eléctrica de alas en tándem, de gran maniobrabilidad y fabricado con material compuesto de fibra de carbono. Ofrece despliegue rápido mediante tubo o catapulta, penetración a alta velocidad, gran autonomia, bajo coste y capacidad para misiones en enjambre. Admite el lanzamiento desde plataformas individuales, montadas en vehículos y de lanzamiento aéreo.",
+  "blurb": "Municion merodeadora de alas en tándem Raze-2 (BT-X2): MTOW de 2 kg, carga util de 0.5 kg, velocidad de crucero de 150 km/h, techo de vuelo de 2,000 m, material compuesto de fibra de carbono. Especificaciones completas traducidas.",
+  "imageAlt": "Municion merodeadora de alas en tándem Raze-2 BT-X2 con velocidad de crucero de 150 km/h",
+  "figcaption": "Municion merodeadora de alas en tándem Raze-2 (BT-X2), MTOW de 2 kg",
+  "selection": "El Raze-2 es la plataforma Raze más ligera: MTOW de 2 kg, carga util de 0.5 kg, velocidad de crucero de 150 km/h, velocidad de ataque de al menos 180 km/h, merodeo de 10 minutos y techo de vuelo de 2,000 m, con lanzamiento desde tubo o por eyección, navegación autónoma y guiado terminal. Elíjalo para apoyo cercano a nivel de pelotón y designación de objetivos.",
+  "specs": [
+   {
+    "label": "Modelo del producto",
+    "value": "Raze-2 (BT-X2)"
+   },
+   {
+    "label": "Tipo de plataforma",
+    "value": "Municion merodeadora de alas en tándem"
+   },
+   {
+    "label": "Material del fuselaje",
+    "value": "Material compuesto de fibra de carbono"
+   },
+   {
+    "label": "Dimensiones",
+    "value": "1,000 mm x 500 mm"
+   },
+   {
+    "label": "Peso máximo al despegue (MTOW)",
+    "value": "2 kg"
+   },
+   {
+    "label": "Carga util efectiva",
+    "value": "0.5 kg"
+   },
+   {
+    "label": "Velocidad de crucero",
+    "value": "150 km/h"
+   },
+   {
+    "label": "Velocidad máxima de ataque",
+    "value": "≥ 180 km/h"
+   },
+   {
+    "label": "Autonomia",
+    "value": "≥ 10 min"
+   },
+   {
+    "label": "Altitud máxima de vuelo",
+    "value": "2,000 m"
+   },
+   {
+    "label": "Método de lanzamiento",
+    "value": "Lanzamiento desde tubo / lanzamiento mediante catapulta"
+   },
+   {
+    "label": "Método de recuperación",
+    "value": "Ataque de un solo uso (desechable) / recuperación mediante paracaídas"
+   },
+   {
+    "label": "Método de guiado",
+    "value": "Navegación autónoma + guiado terminal"
+   },
+   {
+    "label": "Tipo de propulsión",
+    "value": "Eléctrica"
+   },
+   {
+    "label": "Método de control",
+    "value": "Operación remota mediante estación en tierra; admite el control cooperativo de múltiples vehículos en enjambre"
+   }
+  ],
+  "applications": [
+   "Reconocimiento en zonas avanzadas, identificación y localización de objetivos",
+   "Misiones de precisión en apoyo de operaciones de seguridad",
+   "Despliegue encubierto y misiones de precisión en terrenos complejos",
+   "Entrenamiento táctico, simulación de objetivos y evaluación de los efectos de las misiones"
+  ]
+ },
+ "rylen-15": {
+  "subtitle": "UAV de ala fija VTOL de larga autonomia",
+  "summary": "El Rylen / Serie Rylen es un sistema UAV de ala fija de despegue y aterrizaje vertical (VTOL) de larga autonomia desarrollado por Xi'an Baotong Defense Technology Co., Ltd. Fabricado con fibra de carbono ultraligera y un diseño aerodinámico optimizado, ofrece una construcción ligera, alta resistencia, larga autonomia y gran portabilidad para levantamientos topográficos, vigilancia de seguridad y comunicaciones de emergencia.",
+  "blurb": "UAV de ala fija VTOL Rylen-15 (BT-V15): 15 kg de MTOW, 2.5 kg de carga util, 3 h de autonomia sin carga / 2 h con carga completa, techo de 7,000 m, IP55. Especificaciones completas traducidas.",
+  "imageAlt": "Dron topográfico de ala fija VTOL de larga autonomia Rylen-15 BT-V15",
+  "figcaption": "Rylen-15 (BT-V15) de ala fija VTOL, 2,400 mm de envergadura, 3 h de autonomia",
+  "selection": "El Rylen-15 es el UAV de ala fija VTOL más ligero de la serie Rylen: 15 kg de MTOW, 2.5 kg de carga util, 3 h de autonomia sin carga / 2 h con carga completa, 85 km/h de velocidad de crucero, 2,400 mm de envergadura, techo de 7,000 m, resistencia al viento de nivel 6 e IP55. Elíjalo para levantamientos topográficos, cartografía y vigilancia cuando la portabilidad y la larga autonomia sean prioritarias.",
+  "specs": [
+   {
+    "label": "Nombre del producto / modelo",
+    "value": "Rylen-15 (BT-V15)"
+   },
+   {
+    "label": "Material del fuselaje",
+    "value": "Fibra de carbono ultraligera"
+   },
+   {
+    "label": "Envergadura",
+    "value": "2,400 mm"
+   },
+   {
+    "label": "Longitud total",
+    "value": "1,600 mm"
+   },
+   {
+    "label": "Altura",
+    "value": "510 mm"
+   },
+   {
+    "label": "Peso máximo de despegue (MTOW)",
+    "value": "15 kg"
+   },
+   {
+    "label": "Carga util máxima de misión",
+    "value": "2.5 kg"
+   },
+   {
+    "label": "Autonomia",
+    "value": "3 h (sin carga) / 2 h (con carga util completa)"
+   },
+   {
+    "label": "Velocidad de crucero económica",
+    "value": "85 km/h"
+   },
+   {
+    "label": "Techo de servicio",
+    "value": "7,000 m"
+   },
+   {
+    "label": "Resistencia al viento",
+    "value": "Nivel 6"
+   },
+   {
+    "label": "Alcance de comunicaciones",
+    "value": "≥ 20 km (opcional)"
+   },
+   {
+    "label": "Batería de alimentación",
+    "value": "Batería de polímero de litio"
+   },
+   {
+    "label": "Método de control",
+    "value": "Mando a distancia portátil / estacion de control en tierra en PC"
+   },
+   {
+    "label": "Montaje de carga util",
+    "value": "Compatible con plataformas estabilizadas de uno / dos / tres sensores ópticos, equipos topográficos y otras cargas utiles"
+   },
+   {
+    "label": "Grado de protección",
+    "value": "IP55"
+   },
+   {
+    "label": "Temperatura de funcionamiento",
+    "value": "de -40 °C a +60 °C"
+   }
+  ],
+  "applications": [
+   "Levantamientos topográficos aéreos y cartografía en terrenos complejos",
+   "Vigilancia de seguridad con plataformas estabilizadas de dos/tres sensores ópticos y reconocimiento mediante IA para patrullaje fronterizo y seguridad de campus",
+   "Reconocimiento de emergencia en zonas de desastre o áreas remotas",
+   "Vigilancia ambiental e inspección agrícola con cargas utiles ligeras"
+  ]
+ },
+ "rylen-20": {
+  "subtitle": "UAV de ala fija VTOL de larga autonomia",
+  "summary": "El Rylen-20 es una plataforma de ala fija VTOL de larga autonomia de la serie Rylen de Xi'an Baotong Defense Technology, con un fuselaje moldeado de una sola pieza en espuma epoxi. Ofrece hasta 8 horas de autonomia y está destinado a misiones de levantamiento topográfico, cartografía y monitorización.",
+  "blurb": "UAV de ala fija VTOL Rylen-20 (BT-V20): MTOW de 22 kg, carga util de 3 kg, autonomia de 8 h sin carga / 6.5 h con 3 kg, techo de vuelo de 7000 m, velocidad máxima de 120 km/h. Especificaciones completas traducidas.",
+  "imageAlt": "UAV de ala fija VTOL de larga autonomia Rylen-20 BT-V20 en vuelo",
+  "figcaption": "Rylen-20 (BT-V20) de ala fija VTOL, autonomia de 8 h sin carga, envergadura de 3,700 mm",
+  "selection": "El Rylen-20 combina autonomia y velocidad: MTOW de 22 kg, carga util de 3 kg, 6.5 h con 3 kg u 8 h sin carga, velocidad de crucero de 72 km/h / máxima de 120 km/h, envergadura de 3,700 mm, techo de vuelo de 7,000 m y resistencia al viento de nivel 6. Elíjalo para misiones de patrulla y monitorización que requieran varias horas de vuelo.",
+  "specs": [
+   {
+    "label": "Nombre del producto / modelo",
+    "value": "Rylen-20 (BT-V20)"
+   },
+   {
+    "label": "Material del fuselaje",
+    "value": "Estructura moldeada de una sola pieza en espuma epoxi"
+   },
+   {
+    "label": "Envergadura",
+    "value": "3,700 mm"
+   },
+   {
+    "label": "Longitud total",
+    "value": "1,800 mm"
+   },
+   {
+    "label": "Peso en vacío",
+    "value": "9.6 kg"
+   },
+   {
+    "label": "Peso máximo de despegue (MTOW)",
+    "value": "22 kg"
+   },
+   {
+    "label": "Carga util máxima de misión",
+    "value": "3 kg"
+   },
+   {
+    "label": "Autonomia",
+    "value": "6.5 h con 3 kg de carga util / 8 h (sin carga)"
+   },
+   {
+    "label": "Velocidad de crucero económica",
+    "value": "72 km/h"
+   },
+   {
+    "label": "Velocidad máxima de vuelo",
+    "value": "120 km/h"
+   },
+   {
+    "label": "Techo práctico",
+    "value": "7,000 m"
+   },
+   {
+    "label": "Resistencia al viento",
+    "value": "Nivel 6"
+   },
+   {
+    "label": "Alcance de comunicaciones",
+    "value": "≥ 20 km (opcional)"
+   },
+   {
+    "label": "Batería de alimentación",
+    "value": "Paquete de baterías de polímero de litio"
+   },
+   {
+    "label": "Método de control",
+    "value": "Estacion de control en tierra con PC / mando a distancia"
+   },
+   {
+    "label": "Montaje de la carga util",
+    "value": "Admite plataformas estabilizadas de uno / dos / tres sensores ópticos, equipos de levantamiento topográfico y otras cargas utiles"
+   },
+   {
+    "label": "Grado de protección",
+    "value": "IP55"
+   },
+   {
+    "label": "Temperatura de funcionamiento",
+    "value": "de -40 °C a +60 °C"
+   }
+  ],
+  "applications": [
+   "Levantamiento topográfico aéreo y cartografía en terrenos complejos",
+   "Vigilancia de seguridad con plataformas estabilizadas de dos/tres sensores ópticos y reconocimiento mediante IA para patrulla fronteriza y seguridad de campus",
+   "Reconocimiento de emergencia en zonas de desastre o áreas remotas",
+   "Monitorización ambiental e inspección agrícola con cargas utiles ligeras"
+  ]
+ },
+ "rylen-50": {
+  "subtitle": "UAV de ala fija VTOL",
+  "summary": "El Rylen-50 es una plataforma de ala fija VTOL de mayor capacidad de carga de la serie Rylen de Xi'an Baotong Defense Technology, con un fuselaje de una sola pieza moldeado en espuma epoxi y una capacidad de carga util de misión de 15 kg para misiones de cartografía, vigilancia y retransmisión de comunicaciones.",
+  "blurb": "UAV de ala fija VTOL Rylen-50 (BT-V50): 50 kg de MTOW, 15 kg de carga util, autonomia de 4 h con 10 kg / 2 h con 15 kg, velocidad máxima de 130 km/h, IP55. Especificaciones completas traducidas.",
+  "imageAlt": "Dron grande de ala fija VTOL Rylen-50 BT-V50 con 15 kg de carga util",
+  "figcaption": "Rylen-50 (BT-V50) grande de ala fija VTOL, 15 kg de carga util, velocidad máxima de 130 km/h",
+  "selection": "El Rylen-50 es el modelo más grande de la serie Rylen: 50 kg de MTOW, 15 kg de carga util, 2 h con 15 kg o 4 h con 10 kg, velocidad de crucero de 120 km/h / velocidad máxima de 130 km/h, envergadura de 3,800 mm, techo de vuelo de 5,000 m y resistencia al viento de nivel 6. Elíjalo para conjuntos de sensores más pesados y levantamientos de grandes superficies.",
+  "specs": [
+   {
+    "label": "Nombre del producto / modelo",
+    "value": "Rylen-50 (BT-V50)"
+   },
+   {
+    "label": "Material del fuselaje",
+    "value": "Estructura de una sola pieza moldeada en espuma epoxi"
+   },
+   {
+    "label": "Envergadura",
+    "value": "3,800 mm"
+   },
+   {
+    "label": "Longitud total",
+    "value": "2,500 mm"
+   },
+   {
+    "label": "Peso en vacío",
+    "value": "9.6 kg (según la fuente — véase la advertencia sobre los datos)"
+   },
+   {
+    "label": "Peso máximo al despegue (MTOW)",
+    "value": "50 kg"
+   },
+   {
+    "label": "Carga util máxima de misión",
+    "value": "15 kg"
+   },
+   {
+    "label": "Autonomia",
+    "value": "2 h con 15 kg de carga util / 4 h con 10 kg de carga util"
+   },
+   {
+    "label": "Velocidad de crucero económica",
+    "value": "120 km/h"
+   },
+   {
+    "label": "Velocidad máxima de vuelo",
+    "value": "130 km/h"
+   },
+   {
+    "label": "Techo práctico",
+    "value": "5,000 m"
+   },
+   {
+    "label": "Resistencia al viento",
+    "value": "Nivel 6"
+   },
+   {
+    "label": "Alcance de comunicaciones",
+    "value": "≥ 20 km (opcional)"
+   },
+   {
+    "label": "Batería de alimentación",
+    "value": "Paquete de baterías de polímero de litio"
+   },
+   {
+    "label": "Método de control",
+    "value": "Estacion de control en tierra mediante PC / mando a distancia"
+   },
+   {
+    "label": "Montaje de la carga util",
+    "value": "Compatible con plataformas estabilizadas de uno / dos / tres canales ópticos, equipos de levantamiento y otras cargas utiles"
+   },
+   {
+    "label": "Grado de protección",
+    "value": "IP55"
+   },
+   {
+    "label": "Temperatura de funcionamiento",
+    "value": "de -40 °C a +60 °C"
+   }
+  ],
+  "applications": [
+   "Levantamiento aéreo y cartografía",
+   "Vigilancia de seguridad",
+   "Reconocimiento de emergencia en zonas de desastre o remotas",
+   "Monitoreo ambiental e inspección agrícola"
+  ],
+  "dataFlags": [
+   "Advertencia sobre los datos: La fuente indica \"peso en vacío de 9.6 kg\" para el Rylen-50 — idéntico al valor del Rylen-20, lo que podría deberse a un error de copiar y pegar en el PDF original. Se conserva tal como figura en la fuente; confirme con el proveedor."
+  ]
+ },
+ "sphere-1": {
+  "subtitle": "UAV con jaula protectora para inspección en espacios confinados",
+  "summary": "El Sphere-1 (BT-LX1) es un UAV de cuatro rotores con jaula protectora diseñado para inspecciones en espacios cerrados. Ofrece una larga autonomia en vuelo estacionario, una capacidad de carga util estable, una sólida protección física e interfaces de expansión abiertas, con un controlador de vuelo y un sistema de propulsión de alta compatibilidad. Admite el montaje de un estabilizador de cámara, el vuelo de crucero a baja altitud y la adquisición de datos en entornos sin señal GPS.",
+  "blurb": "UAV de inspección Sphere-1 (BT-LX1) con jaula protectora: 2.2 kg, 20 min sin carga / 12+ h en versión cautiva, protección de rotores mediante conductos e inspección de espacios confinados sin señal GPS. Especificaciones completas traducidas.",
+  "imageAlt": "Dron de inspección de interiores Sphere-1 BT-LX1 con jaula protectora para espacios sin señal GPS",
+  "figcaption": "UAV de inspección Sphere-1 (BT-LX1) con jaula protectora, 2.2 kg, protección de rotores mediante conductos",
+  "selection": "El Sphere-1 es un UAV de inspección de cuatro rotores con jaula protectora de 2.2 kg: distancia entre motores de 450-500 mm, 20 min sin carga / 15 min con un medidor de espesores de 500 g, 12+ h en la versión cautiva, resistencia al viento de nivel 5 y protección de rotores mediante conductos. Elíjalo para puentes, túneles y redes de tuberías subterráneas donde no hay señal GPS.",
+  "specs": [
+   {
+    "label": "Nombre del producto / modelo",
+    "value": "Sphere-1 (BT-LX1)"
+   },
+   {
+    "label": "Distancia entre motores",
+    "value": "450–500 mm (entre motores dispuestos simétricamente)"
+   },
+   {
+    "label": "Peso total",
+    "value": "2.2 kg"
+   },
+   {
+    "label": "Carga util",
+    "value": "Versión estándar: sin carga util; medidor de espesores opcional de 500 g"
+   },
+   {
+    "label": "Autonomia",
+    "value": "20 min (sin carga) / 15 min con medidor de espesores / ≥ 12 h (versión cautiva)"
+   },
+   {
+    "label": "Precisión en vuelo estacionario",
+    "value": "Horizontal ± 0.5 m, vertical ± 0.2 m"
+   },
+   {
+    "label": "Protección de los rotores",
+    "value": "Estructura integrada con conductos (protección del flujo de aire + resistencia a impactos físicos)"
+   },
+   {
+    "label": "Resistencia al viento",
+    "value": "Nivel 5"
+   },
+   {
+    "label": "Temperatura de funcionamiento",
+    "value": "de -10 °C a +40 °C"
+   },
+   {
+    "label": "Sistema de alimentación",
+    "value": "Paquete de baterías de polímero de litio"
+   },
+   {
+    "label": "Método de control",
+    "value": "Estacion de control en tierra mediante PC / mando a distancia"
+   }
+  ],
+  "applications": [
+   "Inspección de espacios confinados en puentes, túneles y redes de tuberías subterráneas en entornos sin señal GPS",
+   "Medición del espesor estructural con un medidor opcional",
+   "Recopilación de datos a baja altitud en zonas cerradas o con numerosos obstáculos"
+  ]
+ },
+ "teso-100": {
+  "subtitle": "Sistema de UAV cautivo",
+  "summary": "La serie Teso / 天索 es una plataforma de sistema de UAV cautivo desarrollada por Baotong Defense. El Teso-100 (BT-XL100) es la plataforma cautiva de gran capacidad de la serie y transporta una carga util de misión de 60 kg con una autonomia de 12+ horas, alimentada a través del cable de sujeción desde una unidad de alimentación en tierra de 40 kW para mantener una posición fija de forma prolongada y operar cargas útiles pesadas de manera continua.",
+  "blurb": "UAV cautivo Teso-100 (BT-XL100): MTOW de 141 kg, carga util de 60 kg, autonomia de 12+ h, unidad de alimentación por cable de 40 kW, IP55. Especificaciones completas traducidas.",
+  "imageAlt": "Dron cautivo Teso-100 BT-XL100 con estación de alimentación en tierra de 40 kW",
+  "figcaption": "Dron cautivo Teso-100 (BT-XL100) con unidad de alimentación en tierra",
+  "selection": "El Teso-100 es la plataforma cautiva de gran capacidad, con una carga util de 60 kg, un MTOW de 141 kg y una autonomia de 12+ horas. La unidad en tierra de 40 kW, con salida de DC 1,000 V y cable con resistencia a la tracción de 300 kg, permite realizar las tareas continuas más exigentes de iluminación, retransmisión y vigilancia.",
+  "note": "Especificaciones sujetas a confirmación final por parte del fabricante.",
+  "specs": [
+   {
+    "label": "Nombre del producto / modelo",
+    "value": "Teso-100 (BT-XL100)"
+   },
+   {
+    "label": "Material del fuselaje",
+    "value": "Fibra de carbono y aluminio"
+   },
+   {
+    "label": "Distancia entre ejes",
+    "value": "2,710 mm"
+   },
+   {
+    "label": "Dimensiones (largo x ancho x alto)",
+    "value": "3,447 mm x 3,569 mm x 850 mm (con rotores)"
+   },
+   {
+    "label": "Peso máximo al despegue (MTOW)",
+    "value": "141 kg"
+   },
+   {
+    "label": "Carga util máxima de misión",
+    "value": "60 kg"
+   },
+   {
+    "label": "Autonomia",
+    "value": "≥ 12 h (cautivo)"
+   },
+   {
+    "label": "Alcance de comunicaciones",
+    "value": "≥ 20 km (opcional)"
+   },
+   {
+    "label": "Estacion de control en tierra",
+    "value": "Estacion de control en tierra integrada de mano"
+   },
+   {
+    "label": "Montaje de la carga util",
+    "value": "Admite iluminación, altavoz, plataforma giroestabilizada electroóptica (EO/IR), módulo de carga y soporte de liberación de cargas"
+   },
+   {
+    "label": "Grado de protección",
+    "value": "IP55"
+   },
+   {
+    "label": "Temperatura de funcionamiento",
+    "value": "de -40 °C a +60 °C"
+   },
+   {
+    "label": "Tensión de entrada",
+    "value": "AC 380 V ± 10%, trifásica de cuatro hilos"
+   },
+   {
+    "label": "Tensión de salida",
+    "value": "DC 1,000 V, con algoritmo de compensación automática de tensión"
+   },
+   {
+    "label": "Potencia de salida",
+    "value": "≥ 40 kW"
+   },
+   {
+    "label": "Velocidad del carrete de cable",
+    "value": "0–2 m/s"
+   },
+   {
+    "label": "Dimensiones",
+    "value": "68.6 x 44.8 x 49.2 cm"
+   },
+   {
+    "label": "Peso",
+    "value": "60 kg"
+   },
+   {
+    "label": "Corriente de funcionamiento del cable",
+    "value": "≥ 30 A"
+   },
+   {
+    "label": "Resistencia a la tracción del cable",
+    "value": "≥ 300 kg"
+   }
+  ],
+  "applications": [
+   "Entrega de suministros de emergencia en zonas de gran altitud, montañosas, insulares y afectadas por desastres",
+   "Extinción de incendios y rescate (rescate a gran altura, iluminación de emergencia, transporte de equipos contra incendios y mantenimiento prolongado de una posición fija)",
+   "Retransmisión de comunicaciones de emergencia para grandes eventos y respuesta a desastres",
+   "Vigilancia de seguridad durante 24 horas de fronteras, campos petrolíferos, centrales eléctricas y grandes instalaciones",
+   "Iluminación y difusión de mensajes mediante UAV cautivo para rescates nocturnos, obras y lugares de incidentes"
+  ]
+ },
+ "teso-30": {
+  "subtitle": "Sistema de UAV cautivo",
+  "summary": "La serie Teso / 天索 es una plataforma de sistema de UAV cautivo desarrollada por Baotong Defense, con un fuselaje moldeado de una sola pieza en espuma epoxi y un diseño aerodinámico optimizado. Está destinada a la iluminación mediante UAV cautivo, las comunicaciones de emergencia, la limpieza de fachadas de vidrio y otros trabajos aéreos continuos.",
+  "blurb": "UAV cautivo Teso-30 (BT-XL30): MTOW de 72 kg, carga util de 42 kg, autonomia de 12+ h, unidad de alimentación por cable de 40 kW, IP55. Especificaciones completas traducidas, incluida la unidad terrestre de alimentación por cable.",
+  "imageAlt": "Dron cautivo Teso-30 BT-XL30 con estación terrestre de alimentación de 40 kW",
+  "figcaption": "Plataforma cautiva Teso-30 (BT-XL30) con unidad terrestre de 40 kW y autonomia de 12+ h",
+  "selection": "El Teso-30 es la plataforma cautiva de entrada: MTOW de 72 kg, carga util de 42 kg y autonomia de 12+ h, alimentada por una unidad terrestre de 40 kW a DC 1,000 V, con IP55 y un intervalo de temperatura de -40 a +60 C. Elíjalo para iluminación mediante UAV cautivo, retransmisión de comunicaciones de emergencia y vigilancia durante 24 horas cuando sea esencial mantener la posición de forma continua.",
+  "specs": [
+   {
+    "label": "Nombre del producto / modelo",
+    "value": "Teso-30 (BT-XL30)"
+   },
+   {
+    "label": "Material del fuselaje",
+    "value": "Estructura moldeada de una sola pieza en espuma epoxi"
+   },
+   {
+    "label": "Distancia entre ejes",
+    "value": "1,870 mm"
+   },
+   {
+    "label": "Dimensiones",
+    "value": "2,180 mm x 2,100 mm x 830 mm (la fuente también indica 1,040 x 890 x 830 mm en «peso en vacío»; véase la advertencia sobre los datos)"
+   },
+   {
+    "label": "Peso máximo de despegue (MTOW)",
+    "value": "72 kg"
+   },
+   {
+    "label": "Carga util máxima de misión",
+    "value": "42 kg"
+   },
+   {
+    "label": "Autonomia",
+    "value": "≥ 12 h (cautivo)"
+   },
+   {
+    "label": "Estacion de control en tierra",
+    "value": "Estacion de control en tierra integrada de mano"
+   },
+   {
+    "label": "Montaje de la carga util",
+    "value": "Admite iluminación, altavoz, plataforma estabilizada electroóptica (EO/IR), contenedor de carga y soporte de liberación de cargas"
+   },
+   {
+    "label": "Grado de protección",
+    "value": "IP55"
+   },
+   {
+    "label": "Temperatura de funcionamiento",
+    "value": "de -40 °C a +60 °C"
+   },
+   {
+    "label": "Tensión de entrada",
+    "value": "AC 380 V ± 10%, trifásica de cuatro hilos"
+   },
+   {
+    "label": "Tensión de salida",
+    "value": "DC 1,000 V, con algoritmo de compensación automática de tensión"
+   },
+   {
+    "label": "Potencia de salida",
+    "value": "≥ 40 kW"
+   },
+   {
+    "label": "Velocidad del carrete de cable",
+    "value": "0–2 m/s"
+   },
+   {
+    "label": "Dimensiones",
+    "value": "68.6 x 44.8 x 49.2 cm"
+   },
+   {
+    "label": "Peso",
+    "value": "60 kg"
+   },
+   {
+    "label": "Corriente de funcionamiento del cable",
+    "value": "≥ 30 A"
+   },
+   {
+    "label": "Resistencia a la tracción del cable",
+    "value": "≥ 300 kg"
+   }
+  ],
+  "applications": [
+   "Entrega de suministros de emergencia en zonas de gran altitud, montañas, islas y áreas afectadas por desastres",
+   "Extinción de incendios y rescate (rescate a gran altitud, iluminación de emergencia, transporte de equipos contra incendios y mantenimiento prolongado de la posición)",
+   "Retransmisión de comunicaciones de emergencia para grandes eventos y respuesta ante desastres",
+   "Vigilancia de seguridad durante 24 horas de fronteras, campos petrolíferos, centrales eléctricas y grandes recintos",
+   "Iluminación y difusión de mensajes mediante UAV cautivo para rescates nocturnos, obras y lugares de incidentes"
+  ],
+  "dataFlags": [
+   "Advertencia sobre los datos: La fuente incluye una segunda cadena de dimensiones (1,040 x 890 x 830 mm) en la fila «peso en vacío»; parece tratarse de un error de copiar y pegar. Se conserva literalmente; confirme con el proveedor."
+  ]
+ },
+ "teso-60": {
+  "subtitle": "Sistema de UAV cautivo",
+  "summary": "La serie Teso / 天索 es una plataforma de sistema de UAV cautivo desarrollada por Baotong Defense. El Teso-60 (BT-XL60) es la plataforma cautiva mediana de la serie, diseñada para operaciones aéreas continuas con un fuselaje de fibra de carbono y aluminio, una carga util de misión de 60 kg y una autonomia de 12+ horas, alimentada a través del cable de sujeción desde una unidad de alimentación en tierra de 40 kW.",
+  "blurb": "UAV cautivo Teso-60 (BT-XL60): MTOW de 141 kg, carga util de 60 kg, autonomia de 12+ h, unidad de alimentación por cable de 40 kW, IP55. Especificaciones completas traducidas.",
+  "imageAlt": "Dron cautivo Teso-60 BT-XL60 con estación de alimentación en tierra de 40 kW",
+  "figcaption": "Dron cautivo Teso-60 (BT-XL60) con unidad de alimentación en tierra",
+  "selection": "El Teso-60 es la plataforma cautiva de tamaño mediano: carga util de 60 kg y MTOW de 141 kg con una autonomia de 12+ horas. La unidad en tierra de 40 kW, con salida de DC 1,000 V y cable con resistencia a la tracción de 300 kg, permite iluminación continua, retransmisión de comunicaciones y vigilancia durante 24 horas a gran escala.",
+  "note": "Especificaciones sujetas a confirmación final por parte del fabricante.",
+  "specs": [
+   {
+    "label": "Nombre del producto / modelo",
+    "value": "Teso-60 (BT-XL60)"
+   },
+   {
+    "label": "Material del fuselaje",
+    "value": "Fibra de carbono y aluminio"
+   },
+   {
+    "label": "Distancia entre ejes",
+    "value": "2,710 mm"
+   },
+   {
+    "label": "Dimensiones (largo x ancho x alto)",
+    "value": "3,447 mm x 3,569 mm x 850 mm (con rotores)"
+   },
+   {
+    "label": "Peso máximo de despegue (MTOW)",
+    "value": "141 kg"
+   },
+   {
+    "label": "Carga util máxima de misión",
+    "value": "60 kg"
+   },
+   {
+    "label": "Autonomia",
+    "value": "≥ 12 h (cautivo)"
+   },
+   {
+    "label": "Alcance de las comunicaciones",
+    "value": "≥ 20 km (opcional)"
+   },
+   {
+    "label": "Estacion de control en tierra",
+    "value": "Estacion de control en tierra integrada de mano"
+   },
+   {
+    "label": "Montaje de la carga util",
+    "value": "Admite iluminación, altavoz, plataforma giroestabilizada electroóptica (EO/IR), contenedor de carga y soporte de liberación de cargas"
+   },
+   {
+    "label": "Grado de protección",
+    "value": "IP55"
+   },
+   {
+    "label": "Temperatura de funcionamiento",
+    "value": "de -40 °C a +60 °C"
+   },
+   {
+    "label": "Tensión de entrada",
+    "value": "AC 380 V ± 10%, trifásica de cuatro hilos"
+   },
+   {
+    "label": "Tensión de salida",
+    "value": "DC 1,000 V, con algoritmo de compensación automática de tensión"
+   },
+   {
+    "label": "Potencia de salida",
+    "value": "≥ 40 kW"
+   },
+   {
+    "label": "Velocidad del carrete de cable",
+    "value": "0–2 m/s"
+   },
+   {
+    "label": "Dimensiones",
+    "value": "68.6 x 44.8 x 49.2 cm"
+   },
+   {
+    "label": "Peso",
+    "value": "60 kg"
+   },
+   {
+    "label": "Corriente de funcionamiento del cable",
+    "value": "≥ 30 A"
+   },
+   {
+    "label": "Resistencia a la tracción del cable",
+    "value": "≥ 300 kg"
+   }
+  ],
+  "applications": [
+   "Entrega de suministros de emergencia en zonas de gran altitud, montañosas, insulares y afectadas por desastres",
+   "Extinción de incendios y rescate (rescate a gran altitud, iluminación de emergencia, transporte de equipos contra incendios y mantenimiento prolongado de la posición)",
+   "Retransmisión de comunicaciones de emergencia para grandes eventos y respuesta ante desastres",
+   "Vigilancia de seguridad durante 24 horas de fronteras, campos petrolíferos, centrales eléctricas y grandes instalaciones",
+   "Iluminación y difusión de mensajes por altavoz mediante UAV cautivo para rescates nocturnos, obras y lugares de incidentes"
+  ]
+ },
+ "xeno-100": {
+  "subtitle": "UAV multirrotor de gran capacidad",
+  "summary": "El Xeno-100 es el multirrotor de gran capacidad con mayor capacidad de carga de la serie Xeno de Baotong Defense, con un fuselaje de fibra de carbono moldeado en una sola pieza. Está diseñado para operaciones logísticas con cargas elevadas y misiones industriales exigentes.",
+  "blurb": "Xeno-100 (BT-Q100): MTOW de 210 kg, carga util de 100 kg, autonomia de 41 min sin carga / 15 min con carga util completa, techo de vuelo de 7,000 m, IP55. Especificaciones completas traducidas.",
+  "imageAlt": "Dron multirrotor de gran capacidad Xeno-100 BT-Q100 con carga util de 100 kg",
+  "figcaption": "Xeno-100 (BT-Q100), modelo insignia de multirrotor de gran capacidad, con carga util de 100 kg",
+  "selection": "El Xeno-100 encabeza la gama Xeno: MTOW de 210 kg, carga util de 100 kg, autonomia de 41 min sin carga / 15 min con 100 kg, velocidad de crucero de 43 km/h, techo de vuelo de 7,000 m, resistencia al viento de nivel 7 y un fuselaje de fibra de carbono de una sola pieza que puede transportar una caja de carga con aislamiento térmico. Elíjalo para el transporte de suministros pesados a zonas de gran altitud, islas o zonas afectadas por desastres.",
+  "specs": [
+   {
+    "label": "Nombre del producto / modelo",
+    "value": "Xeno-100 (BT-Q100)"
+   },
+   {
+    "label": "Material del fuselaje",
+    "value": "Estructura de fibra de carbono moldeada en una sola pieza"
+   },
+   {
+    "label": "Distancia entre ejes",
+    "value": "2,710 mm"
+   },
+   {
+    "label": "Dimensiones desplegado (largo x ancho x alto)",
+    "value": "3,447 mm x 3,569 mm x 850 mm (incluidas las hélices)"
+   },
+   {
+    "label": "Dimensiones plegado (largo x ancho x alto)",
+    "value": "1,150 mm x 1,300 mm x 850 mm"
+   },
+   {
+    "label": "Peso máximo al despegue (MTOW)",
+    "value": "210 kg"
+   },
+   {
+    "label": "Carga util máxima de misión",
+    "value": "100 kg"
+   },
+   {
+    "label": "Autonomia con carga util",
+    "value": "41 min (sin carga) / 15 min con 100 kg"
+   },
+   {
+    "label": "Velocidad de crucero",
+    "value": "43 km/h"
+   },
+   {
+    "label": "Velocidad máxima de vuelo",
+    "value": "54 km/h"
+   },
+   {
+    "label": "Techo práctico",
+    "value": "7,000 m"
+   },
+   {
+    "label": "Resistencia al viento",
+    "value": "Nivel 7"
+   },
+   {
+    "label": "Alcance de comunicaciones",
+    "value": "≥ 20 km (opcional)"
+   },
+   {
+    "label": "Batería de alimentación",
+    "value": "Paquete de baterías de polímero de litio con capacidad de carga rápida"
+   },
+   {
+    "label": "Método de control",
+    "value": "Estacion de control en tierra integrada de mano; admite control por dos operadores y despegue/aterrizaje en ubicaciones remotas"
+   },
+   {
+    "label": "Montaje de carga util",
+    "value": "Admite iluminación, altavoz, plataforma giroestabilizada electroóptica (EO/IR), módulo de carga, bastidor de liberación de cargas y contenedor con aislamiento térmico"
+   },
+   {
+    "label": "Grado de protección",
+    "value": "IP55"
+   },
+   {
+    "label": "Temperatura de funcionamiento",
+    "value": "de -40 °C a +60 °C"
+   }
+  ],
+  "applications": [
+   "Transporte logístico, entrega de suministros de emergencia (incluido el transporte de contenedores con aislamiento térmico), extinción de incendios y rescate, levantamientos aéreos y cartografía, y plataformas de investigación científica para entornos de gran altitud y bajas temperaturas"
+  ]
+ },
+ "xeno-30": {
+  "subtitle": "UAV multirrotor de gran capacidad",
+  "summary": "El Xeno / Serie Xeno es un UAV multirrotor de gran capacidad, gran autonomia y alto rendimiento desarrollado por Baotong Defense (Baotong Fangyu). Fabricado mediante un avanzado proceso de moldeo de fibra de carbono en una sola pieza, está diseñado para misiones exigentes en entornos complejos, como la entrega de suministros de emergencia, la extinción de incendios y el rescate, la inspección regional y los levantamientos topográficos.",
+  "blurb": "UAV multirrotor de gran capacidad Xeno-30 (BT-Q30): 72 kg de MTOW, 30 kg de carga util, 70 min de autonomia en vacío, IP55, de -40 a +60 C. Especificaciones completas traducidas.",
+  "imageAlt": "Dron multirrotor de carga Xeno-30 BT-Q30 con 30 kg de carga util",
+  "figcaption": "Multirrotor de gran capacidad Xeno-30 (BT-Q30), 30 kg de carga util",
+  "selection": "El Xeno-30 es la plataforma de entrada de gran capacidad (72 kg de MTOW, 30 kg de carga util, 43 km/h de velocidad de crucero, IP55).",
+  "specs": [
+   {
+    "label": "Nombre del producto / modelo",
+    "value": "Xeno-30 (BT-Q30)"
+   },
+   {
+    "label": "Material del fuselaje",
+    "value": "Estructura de espuma epoxi moldeada en una sola pieza"
+   },
+   {
+    "label": "Distancia entre ejes (diagonal entre motores)",
+    "value": "1,870 mm"
+   },
+   {
+    "label": "Dimensiones desplegado (largo x ancho x alto)",
+    "value": "2,180 mm x 2,100 mm x 830 mm"
+   },
+   {
+    "label": "Dimensiones plegado (largo x ancho x alto)",
+    "value": "1,040 mm x 890 mm x 83 mm"
+   },
+   {
+    "label": "Peso máximo al despegue (MTOW)",
+    "value": "72 kg"
+   },
+   {
+    "label": "Carga util máxima de misión",
+    "value": "30 kg"
+   },
+   {
+    "label": "Autonomia con carga util",
+    "value": "70 min (en vacío) / 35 min (con carga util completa)"
+   },
+   {
+    "label": "Velocidad de crucero",
+    "value": "43 km/h"
+   },
+   {
+    "label": "Velocidad máxima de vuelo",
+    "value": "54 km/h"
+   },
+   {
+    "label": "Techo práctico",
+    "value": "Resistencia al viento de nivel 7 (la fuente indica \"7\" en el apartado del techo de vuelo — véase la advertencia sobre los datos)"
+   },
+   {
+    "label": "Resistencia al viento",
+    "value": "≥ 20 km (opcional) — la unidad de la fuente parece estar mal etiquetada; véase la advertencia sobre los datos"
+   },
+   {
+    "label": "Alcance de comunicaciones",
+    "value": "(Fila de la fuente mal etiquetada; véase la advertencia sobre los datos — probablemente ≥20 km opcional)"
+   },
+   {
+    "label": "Batería de alimentación",
+    "value": "Paquete de baterías de polímero de litio compatible con carga rápida"
+   },
+   {
+    "label": "Método de control",
+    "value": "Estacion de control en tierra integrada de mano; admite el control por dos operadores y el despegue/aterrizaje en un emplazamiento remoto"
+   },
+   {
+    "label": "Funciones de seguridad",
+    "value": "Retorno al punto de origen ante pérdida de señal, aterrizaje seguro ante fallo de alimentación, evitación de obstáculos de 360 grados"
+   },
+   {
+    "label": "Montaje de carga util",
+    "value": "Admite iluminación, altavoz, plataforma estabilizada electroóptica (EO/IR), módulo de carga y soporte de liberación de cargas"
+   },
+   {
+    "label": "Grado de protección",
+    "value": "IP55"
+   },
+   {
+    "label": "Temperatura de funcionamiento",
+    "value": "de -40 °C a +60 °C"
+   }
+  ],
+  "applications": [
+   "Transporte logístico (envíos entre regiones, traslado de materiales de almacén, suministro de carga general)",
+   "entrega de suministros de emergencia en zonas de desastre, zonas de gran altitud e islas",
+   "extinción de incendios y rescate (con dispositivos de lanzamiento de cargas, cuerdas de descenso o mangueras contra incendios)",
+   "levantamientos topográficos y cartografía aérea en zonas de gran altitud o terrenos complejos",
+   "plataformas de investigación científica para entornos de gran altitud y bajas temperaturas"
+  ],
+  "dataFlags": [
+   "Advertencia sobre los datos A: El PDF de origen indica \"Techo práctico: Nivel 7\" y \"Resistencia al viento: ≥20 km (opcional)\" — estas dos filas parecen estar intercambiadas o mal etiquetadas en el original. Compárese con la fila del Xeno-60 (techo de vuelo de 7,000 m; resistencia al viento de nivel 7; comunicaciones ≥20 km). Los valores se conservan aquí tal como aparecen y deben confirmarse con el proveedor antes de su publicación."
+  ]
+ },
+ "xeno-60": {
+  "subtitle": "UAV multirrotor de gran capacidad",
+  "summary": "El Xeno-60 es una plataforma multirrotor de gran capacidad y larga autonomia de la serie Xeno de Baotong Defense, construida con fibra de carbono y aleación de aluminio. Está diseñado para la entrega de suministros de emergencia, la extinción de incendios y el rescate, la inspección regional y las misiones de levantamiento en entornos complejos.",
+  "blurb": "Xeno-60 (BT-Q60): MTOW de 141 kg, carga util de 60 kg, autonomia de 71 min en vacío / 31 min con carga util completa, techo de vuelo de 7,000 m, IP55. Especificaciones completas traducidas.",
+  "imageAlt": "Dron multirrotor de gran capacidad Xeno-60 BT-Q60 con carga util de 60 kg",
+  "figcaption": "Multirrotor de gran capacidad Xeno-60 (BT-Q60), carga util de 60 kg, techo de vuelo de 7,000 m",
+  "selection": "El Xeno-60 ofrece mayores prestaciones que el Xeno-30: MTOW de 141 kg, carga util de 60 kg, autonomia de 71 min en vacío / 42 min con 30 kg / 31 min con 60 kg, velocidad de crucero de 43 km/h, velocidad máxima de 54 km/h, techo de vuelo de 7,000 m, resistencia al viento de nivel 7 e IP55. Elíjalo cuando la carga alcance los 30-60 kg o las misiones requieran operar a gran altitud.",
+  "specs": [
+   {
+    "label": "Nombre del producto / modelo",
+    "value": "Xeno-60 (BT-Q60)"
+   },
+   {
+    "label": "Material del fuselaje",
+    "value": "Fibra de carbono, aleación de aluminio"
+   },
+   {
+    "label": "Distancia entre ejes",
+    "value": "2,710 mm"
+   },
+   {
+    "label": "Dimensiones desplegado (largo x ancho x alto)",
+    "value": "3,447 mm x 3,569 mm x 850 mm (incluidas las hélices)"
+   },
+   {
+    "label": "Dimensiones plegado (largo x ancho x alto)",
+    "value": "1,150 mm x 1,300 mm x 850 mm"
+   },
+   {
+    "label": "Peso máximo al despegue (MTOW)",
+    "value": "141 kg"
+   },
+   {
+    "label": "Carga util máxima de misión",
+    "value": "60 kg"
+   },
+   {
+    "label": "Autonomia con carga util",
+    "value": "71 min (en vacío) / 42 min con 30 kg / 31 min con 60 kg"
+   },
+   {
+    "label": "Velocidad de crucero",
+    "value": "43 km/h"
+   },
+   {
+    "label": "Velocidad máxima de vuelo",
+    "value": "54 km/h"
+   },
+   {
+    "label": "Techo práctico de vuelo",
+    "value": "7,000 m"
+   },
+   {
+    "label": "Resistencia al viento",
+    "value": "Nivel 7"
+   },
+   {
+    "label": "Alcance de comunicaciones",
+    "value": "≥ 20 km (opcional)"
+   },
+   {
+    "label": "Batería de alimentación",
+    "value": "Paquete de baterías de polímero de litio, compatible con carga rápida"
+   },
+   {
+    "label": "Método de control",
+    "value": "Estacion de control en tierra integrada de mano; admite control con dos operadores y despegue/aterrizaje desde una ubicación remota"
+   },
+   {
+    "label": "Funciones de seguridad",
+    "value": "Retorno al punto de origen en caso de pérdida de señal, aterrizaje seguro en caso de fallo de alimentación, evitación de obstáculos de 360 grados"
+   },
+   {
+    "label": "Montaje de carga util",
+    "value": "Admite iluminación, altavoz, plataforma estabilizada electroóptica (EO/IR), módulo de carga y soporte de liberación de cargas"
+   },
+   {
+    "label": "Grado de protección",
+    "value": "IP55"
+   },
+   {
+    "label": "Temperatura de funcionamiento",
+    "value": "de -40 °C a +60 °C"
+   }
+  ],
+  "applications": [
+   "Transporte logístico, entrega de suministros de emergencia (incluido el transporte de contenedores con aislamiento térmico), extinción de incendios y rescate, levantamiento y cartografía aéreos, y plataformas de investigación científica para entornos de gran altitud y bajas temperaturas"
+  ]
+ }
+}

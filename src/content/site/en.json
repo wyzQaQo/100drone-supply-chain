@@ -1,0 +1,96 @@
+{
+ "crumbs": {
+  "home": "Home",
+  "products": "Products",
+  "services": "Services",
+  "supplyChain": "Supply Chain",
+  "blog": "Blog",
+  "about": "About",
+  "contact": "Contact"
+ },
+ "categories": {
+  "xeno": {
+   "name": "Xeno Series",
+   "label": "Heavy-Lift Multirotor",
+   "desc": "Heavy-lift, long-endurance multirotor cargo UAVs with one-piece carbon-fibre / epoxy-foam airframes for logistics, emergency supply delivery, firefighting and aerial surveying."
+  },
+  "rylen": {
+   "name": "Rylen Series",
+   "label": "VTOL Fixed-Wing",
+   "desc": "Long-endurance vertical take-off and landing fixed-wing UAVs for surveying, mapping, security monitoring and emergency reconnaissance."
+  },
+  "teso": {
+   "name": "Teso Series",
+   "label": "Tethered UAV",
+   "desc": "Tethered UAV platforms fed from a 40 kW DC ground power unit for 12+ hour persistent lighting, communications relay and 24-hour monitoring."
+  },
+  "sphere": {
+   "name": "Sphere Series",
+   "label": "Caged Indoor Inspection",
+   "desc": "Caged, ducted four-rotor inspection UAV for GPS-denied confined spaces such as bridges, tunnels and underground pipe networks."
+  },
+  "raze": {
+   "name": "Raze Series",
+   "label": "Tandem-Wing / Fixed-Wing",
+   "desc": "Tandem-wing and delta-wing fixed-wing systems for long-endurance reconnaissance and precision tasking."
+  },
+  "dart": {
+   "name": "Dart Series",
+   "label": "Fixed-Wing / Interceptor",
+   "desc": "Lightweight fixed-wing reconnaissance UAV and a high-speed counter-UAS interceptor."
+  }
+ },
+ "serviceOfferings": [
+  {
+   "name": "Drone Component Sourcing",
+   "description": "Sourcing of UAV components — flight controllers, ESCs, motors, propellers, batteries, and connectors — from vetted Shenzhen and Guangdong factories, with consolidated shipping and pre-shipment inspection.",
+   "serviceType": "UAV component sourcing"
+  },
+  {
+   "name": "UAV Engineering Support",
+   "description": "Engineering support for drone programs including airframe design review, bill-of-materials rationalisation, component substitution, and prototype iteration with Chinese manufacturing partners.",
+   "serviceType": "UAV engineering support"
+  },
+  {
+   "name": "Supply Chain Management",
+   "description": "End-to-end UAV supply chain management covering supplier qualification, purchase order consolidation, production scheduling, and export documentation for drone manufacturers outside China.",
+   "serviceType": "UAV supply chain management"
+  },
+  {
+   "name": "Quality Control and Inspection",
+   "description": "Pre-shipment quality control for drone components, including incoming inspection, functional testing, and defect reporting before goods leave China.",
+   "serviceType": "UAV quality control"
+  },
+  {
+   "name": "China Sourcing Representation",
+   "description": "Acting as a single on-the-ground contact in China for international drone companies that need factory visits, price negotiation, and supplier relationship management without opening a local office.",
+   "serviceType": "China sourcing representation"
+  }
+ ],
+ "org": {
+  "description": "Access China's complete UAV manufacturing ecosystem through a single partner. Components, engineering, sourcing, and quality control for global drone programs.",
+  "knowsAbout": [
+   "UAV supply chain management",
+   "Drone component sourcing",
+   "Carbon fiber airframe manufacturing",
+   "FPV drone assembly",
+   "UAV quality control and inspection",
+   "China export logistics for drone parts"
+  ],
+  "slogan": "China UAV Supply Chain Partner"
+ },
+ "serviceCatalog": {
+  "name": "China UAV Supply Chain Services",
+  "description": "A single partner for the complete Chinese UAV manufacturing ecosystem: component sourcing, engineering support, supply chain management, quality control, and China-based representation for international drone programs.",
+  "catalogName": "UAV Supply Chain Services",
+  "priceNote": "Enquiry only — contact 100UAV for pricing and lead time."
+ },
+ "itemLists": {
+  "uavPlatforms": "UAV Platforms",
+  "supplyChainServices": "UAV Supply Chain Services",
+  "manufacturingHubs": "China UAV Manufacturing Hubs",
+  "manufacturingSpecialty": "Manufacturing specialty",
+  "china": "China"
+ },
+ "location": "Shenzhen, Guangdong, China"
+}

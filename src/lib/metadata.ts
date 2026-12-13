@@ -25,11 +25,13 @@ function localePath(locale: string | undefined, path: string): string {
   return `${prefix}${path}` || "/";
 }
 
-/** hreflang set for a path that is identical across locales. */
+/** hreflang set for a path that is identical across locales, plus x-default -> English. */
 function languageAlternates(path: string): Record<string, string> {
-  return Object.fromEntries(
+  const alts: Record<string, string> = Object.fromEntries(
     routing.locales.map((l) => [l, `${SITE.url}${localePath(l, path)}`])
   );
+  alts["x-default"] = `${SITE.url}${localePath(routing.defaultLocale, path)}`;
+  return alts;
 }
 
 /**

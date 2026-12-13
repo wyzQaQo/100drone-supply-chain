@@ -1,0 +1,96 @@
+{
+ "crumbs": {
+  "home": "Accueil",
+  "products": "Produits",
+  "services": "Services",
+  "supplyChain": "Chaîne d’approvisionnement",
+  "blog": "Blog",
+  "about": "À propos",
+  "contact": "Contact"
+ },
+ "categories": {
+  "xeno": {
+   "name": "Série Xeno",
+   "label": "Multirotor de grande capacite",
+   "desc": "UAV multirotors de grande capacite et à longue autonomie pour le transport de marchandises, dotés de cellules monoblocs en fibre de carbone et mousse époxy, destinés à la logistique, à la livraison de fournitures d’urgence, à la lutte contre les incendies et aux relevés aériens."
+  },
+  "rylen": {
+   "name": "Série Rylen",
+   "label": "Aile fixe VTOL",
+   "desc": "UAV à aile fixe VTOL et à longue autonomie, à décollage et atterrissage verticaux, destinés aux relevés, à la cartographie, à la surveillance de sécurité et à la reconnaissance d’urgence."
+  },
+  "teso": {
+   "name": "Série Teso",
+   "label": "UAV captif",
+   "desc": "Plateformes d’UAV captifs alimentées par une unité au sol de 40 kW en courant continu, assurant un éclairage continu pendant plus de 12 heures, le relais de communications et une surveillance sur 24 heures."
+  },
+  "sphere": {
+   "name": "Série Sphere",
+   "label": "Inspection en intérieur avec cage de protection",
+   "desc": "UAV d’inspection à quatre rotors carénés et cage de protection, conçu pour les espaces confinés sans signal GPS, tels que les ponts, les tunnels et les réseaux de canalisations souterraines."
+  },
+  "raze": {
+   "name": "Série Raze",
+   "label": "Ailes en tandem / Aile fixe",
+   "desc": "Systèmes à aile fixe, à ailes en tandem ou à aile delta, destinés à la reconnaissance de longue autonomie et aux missions de précision."
+  },
+  "dart": {
+   "name": "Série Dart",
+   "label": "Aile fixe / Intercepteur",
+   "desc": "UAV léger de reconnaissance à aile fixe et intercepteur anti-drone à grande vitesse."
+  }
+ },
+ "serviceOfferings": [
+  {
+   "name": "Approvisionnement en composants de drones",
+   "description": "Approvisionnement en composants d’UAV — contrôleurs de vol, contrôleurs électroniques de vitesse (ESC), moteurs, hélices, batteries et connecteurs — auprès d’usines qualifiées de Shenzhen et du Guangdong, avec regroupement des expéditions et inspection avant expédition.",
+   "serviceType": "Approvisionnement en composants d’UAV"
+  },
+  {
+   "name": "Assistance en ingénierie pour UAV",
+   "description": "Assistance en ingénierie pour les programmes de drones, comprenant la revue de conception des cellules, la rationalisation des nomenclatures, la substitution de composants et les itérations de prototypes avec des partenaires industriels chinois.",
+   "serviceType": "Assistance en ingénierie pour UAV"
+  },
+  {
+   "name": "Gestion de la chaîne d’approvisionnement",
+   "description": "Gestion de bout en bout de la chaîne d’approvisionnement en UAV, couvrant la qualification des fournisseurs, le regroupement des commandes d’achat, la planification de la production et la documentation d’exportation pour les fabricants de drones établis hors de Chine.",
+   "serviceType": "Gestion de la chaîne d’approvisionnement en UAV"
+  },
+  {
+   "name": "Contrôle qualité et inspection",
+   "description": "Contrôle qualité avant expédition des composants de drones, comprenant l’inspection à réception, les essais fonctionnels et le signalement des défauts avant que les marchandises ne quittent la Chine.",
+   "serviceType": "Contrôle qualité des UAV"
+  },
+  {
+   "name": "Représentation pour l’approvisionnement en Chine",
+   "description": "Un interlocuteur unique sur place en Chine pour les entreprises internationales du secteur des drones ayant besoin de visites d’usines, de négociations tarifaires et de gestion des relations fournisseurs, sans ouvrir de bureau local.",
+   "serviceType": "Représentation pour l’approvisionnement en Chine"
+  }
+ ],
+ "org": {
+  "description": "Accédez à l’ensemble de l’écosystème chinois de fabrication d’UAV grâce à un partenaire unique. Composants, ingénierie, approvisionnement et contrôle qualité pour les programmes de drones du monde entier.",
+  "knowsAbout": [
+   "Gestion de la chaîne d’approvisionnement en UAV",
+   "Approvisionnement en composants de drones",
+   "Fabrication de cellules en fibre de carbone",
+   "Assemblage de drones FPV",
+   "Contrôle qualité et inspection des UAV",
+   "Logistique d’exportation depuis la Chine pour les pièces de drones"
+  ],
+  "slogan": "Votre partenaire pour la chaîne d’approvisionnement en UAV en Chine"
+ },
+ "serviceCatalog": {
+  "name": "Services de chaîne d’approvisionnement en UAV en Chine",
+  "description": "Un partenaire unique pour l’ensemble de l’écosystème chinois de fabrication d’UAV : approvisionnement en composants, assistance en ingénierie, gestion de la chaîne d’approvisionnement, contrôle qualité et représentation en Chine pour les programmes internationaux de drones.",
+  "catalogName": "Services de chaîne d’approvisionnement en UAV",
+  "priceNote": "Sur demande uniquement — contactez 100UAV pour connaître les tarifs et les délais."
+ },
+ "itemLists": {
+  "uavPlatforms": "Plateformes d’UAV",
+  "supplyChainServices": "Services de chaîne d’approvisionnement en UAV",
+  "manufacturingHubs": "Pôles de fabrication d’UAV en Chine",
+  "manufacturingSpecialty": "Spécialité de fabrication",
+  "china": "Chine"
+ },
+ "location": "Shenzhen, Guangdong, China"
+}

@@ -5,8 +5,11 @@ import { STATS } from "@/lib/constants";
 import { useTranslations } from "next-intl";
 import { Headline } from "@/components/ui/Headline";
 
+const STAT_KEYS = ["suppliers", "components", "countries", "delivery"];
+
 export function AboutClient() {
   const t = useTranslations("about");
+  const ts = useTranslations("stats");
   return (
     <div className="max-w-[1400px] mx-auto px-6">
       {/* Header */}
@@ -68,7 +71,7 @@ export function AboutClient() {
               <span className="text-white/30">{stat.suffix}</span>
             </div>
             <div className="mt-2 font-mono text-[10px] uppercase tracking-[0.15em] text-white/30">
-              {stat.label}
+              {ts(STAT_KEYS[i])}
             </div>
           </motion.div>
         ))}

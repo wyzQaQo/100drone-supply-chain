@@ -6,6 +6,8 @@ import { constructSlugMetadata } from "@/lib/metadata";
 import { StructuredData } from "@/components/seo/StructuredData";
 import { productSchema, breadcrumbSchema } from "@/lib/structured-data";
 import { SITE } from "@/lib/constants";
+import { localizedProduct } from "@/lib/products-l10n";
+import { siteCopy } from "@/lib/site-l10n";
 import productsData from "@/data/products.json";
 
 type Prod = {
@@ -29,8 +31,9 @@ export async function generateMetadata({
   params: Promise<{ locale: string; slug: string }>;
 }): Promise<Metadata> {
   const { locale, slug } = await params;
-  const p = PRODUCTS.find((x) => x.slug === slug);
-  if (!p) return {};
+  const raw = PRODUCTS.find((x) => x.slug === slug);
+  if (!raw) return {};
+  const p = localizedProduct(raw, locale);
   return constructSlugMetadata({
     locale,
     prefix: "/products",
@@ -47,13 +50,17 @@ export default async function ProductDetailPage({
   params: Promise<{ locale: string; slug: string }>;
 }) {
   const { locale, slug } = await params;
-  const p = PRODUCTS.find((x) => x.slug === slug);
-  if (!p) notFound();
+  const raw = PRODUCTS.find((x) => x.slug === slug);
+  if (!raw) notFound();
+  const p = localizedProduct(raw, locale);
 
   const t = await getTranslations({ locale, namespace: "products" });
+  const sc = siteCopy(locale);
   const cat = CATEGORIES.find((c) => c.slug === p.series);
-  const related = PRODUCTS.filter((x) => x.series === p.series && x.slug !== p.slug).slice(0, 3);
-  const seriesLabel = cat ? cat.label : p.subtitle;
+  const related = PRODUCTS.filter((x) => x.series === p.series && x.slug !== p.slug)
+    .slice(0, 3)
+    .map((r) => localizedProduct(r, locale));
+  const seriesLabel = sc.categories[p.series]?.label ?? (cat ? cat.label : p.subtitle);
 
   return (
     <div className="pt-24 pb-16">
@@ -69,8 +76,8 @@ export default async function ProductDetailPage({
             image: p.image,
           }),
           breadcrumbSchema(locale, [
-            { name: "Home", path: "" },
-            { name: "Products", path: "/products" },
+            { name: sc.crumbs.home, path: "" },
+            { name: sc.crumbs.products, path: "/products" },
             { name: seriesLabel, path: `/products?cat=${p.series}` },
             { name: `${p.name} (${p.model})`, path: `/products/${p.slug}` },
           ]),
@@ -79,7 +86,7 @@ export default async function ProductDetailPage({
       <div className="max-w-[1400px] mx-auto px-6">
         {/* Breadcrumb */}
         <nav className="font-mono text-[10px] uppercase tracking-[0.12em] text-white/30 mb-8 flex flex-wrap items-center gap-2">
-          <Link href="/" className="hover:text-[#00D4FF] transition-colors">Home</Link>
+          <Link href="/" className="hover:text-[#00D4FF] transition-colors">{sc.crumbs.home}</Link>
           <span className="text-white/15">/</span>
           <Link href="/products" className="hover:text-[#00D4FF] transition-colors">{t("eyebrow")}</Link>
           <span className="text-white/15">/</span>

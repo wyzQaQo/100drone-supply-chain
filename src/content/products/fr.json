@@ -173,10 +173,10 @@
   ]
  },
  "raze-10": {
-  "subtitle": "Municion rodeuse à ailes en tandem de moyenne portée",
-  "summary": "Le Raze-10 (BT-X10) est un système de municion rodeuse électrique à ailes en tandem, de moyenne portée et à grande vitesse, fabriqué en composite à base de fibre de carbone pour offrir une résistance élevée et un faible poids. Il permet un déploiement rapide par tube ou catapulte et offre une capacité de pénétration à grande vitesse, une longue autonomie et une capacité de frappe avec une charge utile lourde. Il peut être lancé depuis des véhicules, des navires et des plateformes au sol.",
-  "blurb": "Municion rodeuse à ailes en tandem de moyenne portée Raze-10 (BT-X10) : MTOW de 10 kg, charge utile de 2.5 kg, vitesse de croisière de 130 km/h, plafond de 2,500 m, de -40 à +60 C. Caractéristiques techniques intégralement traduites.",
-  "imageAlt": "Municion rodeuse à ailes en tandem Raze-10 BT-X10 avec une charge utile de 2.5 kg",
+  "subtitle": "Munition rodeuse à ailes en tandem de moyenne portée",
+  "summary": "Le Raze-10 (BT-X10) est un système de munition rodeuse électrique à ailes en tandem, de moyenne portée et à grande vitesse, fabriqué en composite à base de fibre de carbone pour offrir une résistance élevée et un faible poids. Il permet un déploiement rapide par tube ou catapulte et offre une capacité de pénétration à grande vitesse, une longue autonomie et une capacité de frappe avec une charge utile lourde. Il peut être lancé depuis des véhicules, des navires et des plateformes au sol.",
+  "blurb": "Munition rodeuse à ailes en tandem de moyenne portée Raze-10 (BT-X10) : MTOW de 10 kg, charge utile de 2.5 kg, vitesse de croisière de 130 km/h, plafond de 2,500 m, de -40 à +60 C. Caractéristiques techniques intégralement traduites.",
+  "imageAlt": "Munition rodeuse à ailes en tandem Raze-10 BT-X10 avec une charge utile de 2.5 kg",
   "figcaption": "Système à ailes en tandem de moyenne portée Raze-10 (BT-X10), charge utile de 2.5 kg",
   "selection": "Le Raze-10 est le système à ailes en tandem de moyenne portée : MTOW de 10 kg, charge utile de reconnaissance ou charge militaire de 2.5 kg, vitesse de croisière de 130 km/h, vitesse d'attaque d'au moins 170 km/h, attente en vol de 30 minutes, plafond de 2,500 m et température de fonctionnement de -40 à +60 C. Choisissez-le pour l'appui-feu à moyenne portée et l'évaluation des dommages au combat.",
   "specs": [
@@ -186,7 +186,7 @@
    },
    {
     "label": "Type de plateforme",
-    "value": "Municion rodeuse à ailes en tandem"
+    "value": "Munition rodeuse à ailes en tandem"
    },
    {
     "label": "Matériau de la cellule",
@@ -352,11 +352,11 @@
   ]
  },
  "raze-2": {
-  "subtitle": "Municion rodeuse à ailes en tandem",
-  "summary": "Le Raze-2 (BT-X2) est un système de municion rodeuse électrique à ailes en tandem, léger et très maniable, construit en composite à base de fibre de carbone. Il offre un déploiement rapide par tube ou catapulte, une pénétration à grande vitesse, une longue autonomie, un faible coût et une capacité de mission en essaim. Il peut être lancé par un opérateur individuel, depuis une plateforme montée sur véhicule ou par largage aérien.",
-  "blurb": "Municion rodeuse Raze-2 (BT-X2) à ailes en tandem : MTOW de 2 kg, charge utile de 0.5 kg, vitesse de croisière de 150 km/h, plafond de 2,000 m, composite à base de fibre de carbone. Caractéristiques techniques intégralement traduites.",
-  "imageAlt": "Municion rodeuse Raze-2 BT-X2 à ailes en tandem avec une vitesse de croisière de 150 km/h",
-  "figcaption": "Municion rodeuse Raze-2 (BT-X2) à ailes en tandem, MTOW de 2 kg",
+  "subtitle": "Munition rodeuse à ailes en tandem",
+  "summary": "Le Raze-2 (BT-X2) est un système de munition rodeuse électrique à ailes en tandem, léger et très maniable, construit en composite à base de fibre de carbone. Il offre un déploiement rapide par tube ou catapulte, une pénétration à grande vitesse, une longue autonomie, un faible coût et une capacité de mission en essaim. Il peut être lancé par un opérateur individuel, depuis une plateforme montée sur véhicule ou par largage aérien.",
+  "blurb": "Munition rodeuse Raze-2 (BT-X2) à ailes en tandem : MTOW de 2 kg, charge utile de 0.5 kg, vitesse de croisière de 150 km/h, plafond de 2,000 m, composite à base de fibre de carbone. Caractéristiques techniques intégralement traduites.",
+  "imageAlt": "Munition rodeuse Raze-2 BT-X2 à ailes en tandem avec une vitesse de croisière de 150 km/h",
+  "figcaption": "Munition rodeuse Raze-2 (BT-X2) à ailes en tandem, MTOW de 2 kg",
   "selection": "Le Raze-2 est la plateforme Raze la plus légère : MTOW de 2 kg, charge utile de 0.5 kg, vitesse de croisière de 150 km/h, vitesse d’attaque d’au moins 180 km/h, autonomie en attente de 10 minutes et plafond de 2,000 m, avec lancement par tube ou éjection, navigation autonome et guidage terminal. Choisissez-le pour l’appui rapproché à l’échelon du peloton et la désignation de cibles.",
   "specs": [
    {
@@ -365,7 +365,7 @@
    },
    {
     "label": "Type de plateforme",
-    "value": "Municion rodeuse à ailes en tandem"
+    "value": "Munition rodeuse à ailes en tandem"
    },
    {
     "label": "Matériau de la cellule",

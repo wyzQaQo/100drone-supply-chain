@@ -5,6 +5,8 @@ import { constructMetadata } from "@/lib/metadata";
 import { StructuredData } from "@/components/seo/StructuredData";
 import { breadcrumbSchema, itemListSchema } from "@/lib/structured-data";
 import { Headline } from "@/components/ui/Headline";
+import { localizedProduct } from "@/lib/products-l10n";
+import { siteCopy } from "@/lib/site-l10n";
 import productsData from "@/data/products.json";
 
 type Cat = { slug: string; name: string; label: string; desc: string; count: number };
@@ -38,11 +40,17 @@ export default async function ProductsPage({
   const { locale } = await params;
   const { cat } = await searchParams;
   const t = await getTranslations({ locale, namespace: "products" });
+  const sc = siteCopy(locale);
 
-  const categories = productsData.categories as Cat[];
+  const baseCategories = productsData.categories as Cat[];
+  const categories = baseCategories.map((c) => ({
+    ...c,
+    ...(sc.categories[c.slug] ?? {}),
+  })) as Cat[];
   const products = productsData.products as Prod[];
   const active = cat && categories.some((c) => c.slug === cat) ? cat : null;
   const shown = active ? products.filter((p) => p.series === active) : products;
+  const cards = shown.map((p) => localizedProduct(p, locale));
 
   return (
     <div className="pt-24 pb-16">
@@ -51,18 +59,21 @@ export default async function ProductsPage({
           itemListSchema({
             locale,
             path: "/products",
-            name: "UAV Platforms",
-            items: shown.map((p) => ({
-              "@type": "Product",
-              name: `${p.name} (${p.model})`,
-              sku: p.model,
-              description: p.blurb,
-              category: p.subtitle,
-            })),
+            name: sc.itemLists.uavPlatforms,
+            items: shown.map((p) => {
+              const lp = localizedProduct(p, locale);
+              return {
+                "@type": "Product",
+                name: `${p.name} (${p.model})`,
+                sku: p.model,
+                description: lp.blurb,
+                category: lp.subtitle,
+              };
+            }),
           }),
           breadcrumbSchema(locale, [
-            { name: "Home", path: "" },
-            { name: "Products", path: "/products" },
+            { name: sc.crumbs.home, path: "" },
+            { name: sc.crumbs.products, path: "/products" },
           ]),
         ]}
       />
@@ -114,7 +125,7 @@ export default async function ProductsPage({
 
         {/* Grid */}
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
-          {shown.map((p) => (
+          {cards.map((p) => (
             <Link
               key={p.slug}
               href={`/products/${p.slug}`}

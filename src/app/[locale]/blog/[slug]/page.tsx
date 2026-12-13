@@ -7,6 +7,7 @@ import { blogPostingSchema, breadcrumbSchema } from "@/lib/structured-data";
 import { formatDate } from "@/lib/utils";
 import { getTranslations } from "next-intl/server";
 import { BLOG_POSTS, localizedPost, localizedTag } from "@/lib/blog-posts";
+import { siteCopy } from "@/lib/site-l10n";
 
 function ArrowLeft({ size = 12 }: { size?: number }) {
   return (
@@ -57,6 +58,7 @@ export default async function BlogPostPage({
 
   const post = localizedPost(raw, locale);
   const t = await getTranslations({ locale, namespace: "blog" });
+  const sc = siteCopy(locale);
 
   return (
     <article className="pt-24 pb-16">
@@ -70,8 +72,8 @@ export default async function BlogPostPage({
             datePublished: post.date,
           }),
           breadcrumbSchema(locale, [
-            { name: "Home", path: "" },
-            { name: "Blog", path: "/blog" },
+            { name: sc.crumbs.home, path: "" },
+            { name: sc.crumbs.blog, path: "/blog" },
             { name: post.title, path: `/blog/${post.slug}` },
           ]),
         ]}

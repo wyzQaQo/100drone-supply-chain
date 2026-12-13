@@ -6,6 +6,7 @@ import { getTranslations } from "next-intl/server";
 import { Headline } from "@/components/ui/Headline";
 import { StructuredData } from "@/components/seo/StructuredData";
 import { breadcrumbSchema, itemListSchema } from "@/lib/structured-data";
+import { siteCopy } from "@/lib/site-l10n";
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
   const { locale } = await params;
@@ -28,6 +29,7 @@ export default async function SupplyChainPage({
 }) {
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: "supplyChain" });
+  const sc = siteCopy(locale);
 
   return (
     <div className="pt-24 pb-16">
@@ -40,27 +42,30 @@ export default async function SupplyChainPage({
           itemListSchema({
             locale,
             path: "/supply-chain",
-            name: "China UAV Manufacturing Hubs",
-            items: MANUFACTURING_HUBS.map((hub) => ({
-              "@type": "Place",
-              "@id": `${SITE.url}/${locale === "en" ? "" : locale + "/"}supply-chain#${hub.city.toLowerCase()}`,
-              name: `${hub.city}, China`,
-              description: hub.description,
-              address: {
-                "@type": "PostalAddress",
-                addressLocality: hub.city,
-                addressCountry: "CN",
-              },
-              additionalProperty: {
-                "@type": "PropertyValue",
-                name: "Manufacturing specialty",
-                value: hub.specialty,
-              },
-            })),
+            name: sc.itemLists.manufacturingHubs,
+            items: MANUFACTURING_HUBS.map((hub) => {
+              const ck = hub.city.toLowerCase();
+              return {
+                "@type": "Place",
+                "@id": `${SITE.url}/${locale === "en" ? "" : locale + "/"}supply-chain#${ck}`,
+                name: `${hub.city}, ${sc.itemLists.china}`,
+                description: t(`hubs.${ck}.description`),
+                address: {
+                  "@type": "PostalAddress",
+                  addressLocality: hub.city,
+                  addressCountry: "CN",
+                },
+                additionalProperty: {
+                  "@type": "PropertyValue",
+                  name: sc.itemLists.manufacturingSpecialty,
+                  value: t(`hubs.${ck}.specialty`),
+                },
+              };
+            }),
           }),
           breadcrumbSchema(locale, [
-            { name: "Home", path: "" },
-            { name: "Supply Chain", path: "/supply-chain" },
+            { name: sc.crumbs.home, path: "" },
+            { name: sc.crumbs.supplyChain, path: "/supply-chain" },
           ]),
         ]}
       />

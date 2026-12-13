@@ -11,6 +11,7 @@ import {
   itemListSchema,
   serviceNodes,
 } from "@/lib/structured-data";
+import { siteCopy } from "@/lib/site-l10n";
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
   const { locale } = await params;
@@ -33,6 +34,7 @@ export default async function ServicesPage({
 }) {
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: "services" });
+  const sc = siteCopy(locale);
 
   return (
     <div className="pt-24 pb-16">
@@ -41,12 +43,12 @@ export default async function ServicesPage({
           itemListSchema({
             locale,
             path: "/services",
-            name: "UAV Supply Chain Services",
+            name: sc.itemLists.supplyChainServices,
             items: serviceNodes(locale),
           }),
           breadcrumbSchema(locale, [
-            { name: "Home", path: "" },
-            { name: "Services", path: "/services" },
+            { name: sc.crumbs.home, path: "" },
+            { name: sc.crumbs.services, path: "/services" },
           ]),
         ]}
       />

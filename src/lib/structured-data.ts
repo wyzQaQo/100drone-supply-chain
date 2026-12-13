@@ -1,4 +1,5 @@
 import { SITE, NAV_ITEMS } from "@/lib/constants";
+import { siteCopy } from "@/lib/site-l10n";
 
 /**
  * JSON-LD builders for 100UAV.
@@ -31,7 +32,8 @@ export interface Crumb {
   path: string;
 }
 
-export function organizationSchema(): object {
+export function organizationSchema(locale = "en"): object {
+  const o = siteCopy(locale).org;
   return {
     "@context": "https://schema.org",
     "@type": "Organization",
@@ -39,7 +41,7 @@ export function organizationSchema(): object {
     name: SITE.name,
     alternateName: "100 UAV",
     url: BASE_URL,
-    description: SITE.description,
+    description: o.description,
     foundingDate: String(SITE.foundingYear),
     email: SITE.email,
     address: {
@@ -52,15 +54,8 @@ export function organizationSchema(): object {
       "@type": "Place",
       name: "Worldwide",
     },
-    knowsAbout: [
-      "UAV supply chain management",
-      "Drone component sourcing",
-      "Carbon fiber airframe manufacturing",
-      "FPV drone assembly",
-      "UAV quality control and inspection",
-      "China export logistics for drone parts",
-    ],
-    slogan: SITE.tagline,
+    knowsAbout: o.knowsAbout,
+    slogan: o.slogan,
   };
 }
 
@@ -73,7 +68,7 @@ export function webSiteSchema(locale: string): object {
     "@id": `${localeUrl(locale)}#website`,
     url: localeUrl(locale),
     name: SITE.name,
-    description: SITE.description,
+    description: siteCopy(locale).org.description,
     inLanguage: locale,
     publisher: { "@id": `${BASE_URL}/#organization` },
     potentialAction: {
@@ -138,31 +133,34 @@ export const SERVICE_OFFERINGS: ServiceOffering[] = [
 ];
 
 export function serviceCatalogSchema(locale: string): object {
+  const sc = siteCopy(locale);
   return {
     "@context": "https://schema.org",
     "@type": "Service",
     "@id": `${localeUrl(locale, "/services")}#service`,
-    name: "China UAV Supply Chain Services",
-    description:
-      "A single partner for the complete Chinese UAV manufacturing ecosystem: component sourcing, engineering support, supply chain management, quality control, and China-based representation for international drone programs.",
+    name: sc.serviceCatalog.name,
+    description: sc.serviceCatalog.description,
     provider: { "@id": `${BASE_URL}/#organization` },
     areaServed: { "@type": "Place", name: "Worldwide" },
-    serviceType: "UAV supply chain services",
+    serviceType: sc.serviceOfferings[0]?.serviceType ?? "UAV supply chain services",
     url: localeUrl(locale, "/services"),
     hasOfferCatalog: {
       "@type": "OfferCatalog",
-      name: "UAV Supply Chain Services",
-      itemListElement: SERVICE_OFFERINGS.map((service) => ({
-        "@type": "Offer",
-        itemOffered: {
-          "@type": "Service",
-          name: service.name,
-          description: service.description,
-          serviceType: service.serviceType,
-          url: localeUrl(locale, service.path),
-          provider: { "@id": `${BASE_URL}/#organization` },
-        },
-      })),
+      name: sc.serviceCatalog.catalogName,
+      itemListElement: SERVICE_OFFERINGS.map((service, i) => {
+        const so = sc.serviceOfferings[i];
+        return {
+          "@type": "Offer",
+          itemOffered: {
+            "@type": "Service",
+            name: so?.name ?? service.name,
+            description: so?.description ?? service.description,
+            serviceType: so?.serviceType ?? service.serviceType,
+            url: localeUrl(locale, service.path),
+            provider: { "@id": `${BASE_URL}/#organization` },
+          },
+        };
+      }),
     },
   };
 }
@@ -245,7 +243,7 @@ export function productSchema(input: {
       priceSpecification: {
         "@type": "PriceSpecification",
         priceCurrency: "USD",
-        description: "Enquiry only — contact 100UAV for pricing and lead time.",
+        description: siteCopy(input.locale).serviceCatalog.priceNote,
       },
     },
   };
@@ -288,16 +286,20 @@ export function itemListSchema(input: {
 
 /** The five offerings as standalone Service nodes, for use inside an ItemList. */
 export function serviceNodes(locale: string): object[] {
-  return SERVICE_OFFERINGS.map((service) => ({
-    "@type": "Service",
-    "@id": `${localeUrl(locale, service.path)}#${service.serviceType.replace(/\s+/g, "-")}`,
-    name: service.name,
-    description: service.description,
-    serviceType: service.serviceType,
-    url: localeUrl(locale, service.path),
-    provider: { "@id": `${BASE_URL}/#organization` },
-    areaServed: { "@type": "Place", name: "Worldwide" },
-  }));
+  const sc = siteCopy(locale);
+  return SERVICE_OFFERINGS.map((service, i) => {
+    const so = sc.serviceOfferings[i];
+    return {
+      "@type": "Service",
+      "@id": `${localeUrl(locale, service.path)}#${service.serviceType.replace(/\s+/g, "-")}`,
+      name: so?.name ?? service.name,
+      description: so?.description ?? service.description,
+      serviceType: so?.serviceType ?? service.serviceType,
+      url: localeUrl(locale, service.path),
+      provider: { "@id": `${BASE_URL}/#organization` },
+      areaServed: { "@type": "Place", name: "Worldwide" },
+    };
+  });
 }
 
 export function faqSchema(

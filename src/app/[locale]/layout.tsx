@@ -78,7 +78,7 @@ export default async function LocaleLayout({
           {/* Site-wide entity graph: Organization + WebSite + Service catalogue. */}
           <StructuredData
             data={[
-              organizationSchema(),
+              organizationSchema(locale),
               webSiteSchema(locale),
               serviceCatalogSchema(locale),
             ]}

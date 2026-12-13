@@ -12,12 +12,12 @@
   "xeno": {
    "name": "Serie Xeno",
    "label": "Multirrotor de gran capacidad",
-   "desc": "UAV multirrotor de gran capacidad y larga autonomia para transporte de carga, con fuselajes de una sola pieza de fibra de carbono y espuma epoxi, destinados a logística, entrega de suministros de emergencia, extinción de incendios y levantamientos aéreos."
+   "desc": "UAV multirrotor de gran capacidad y larga autonomía para transporte de carga, con fuselajes de una sola pieza de fibra de carbono y espuma epoxi, destinados a logística, entrega de suministros de emergencia, extinción de incendios y levantamientos aéreos."
   },
   "rylen": {
    "name": "Serie Rylen",
    "label": "Ala fija VTOL",
-   "desc": "UAV de ala fija de despegue y aterrizaje verticales con larga autonomia para levantamientos, cartografía, vigilancia de seguridad y reconocimiento en emergencias."
+   "desc": "UAV de ala fija de despegue y aterrizaje verticales con larga autonomía para levantamientos, cartografía, vigilancia de seguridad y reconocimiento en emergencias."
   },
   "teso": {
    "name": "Serie Teso",
@@ -32,7 +32,7 @@
   "raze": {
    "name": "Serie Raze",
    "label": "Alas en tándem / Ala fija",
-   "desc": "Sistemas de ala fija con alas en tándem y ala delta para reconocimiento de larga autonomia y misiones de precisión."
+   "desc": "Sistemas de ala fija con alas en tándem y ala delta para reconocimiento de larga autonomía y misiones de precisión."
   },
   "dart": {
    "name": "Serie Dart",

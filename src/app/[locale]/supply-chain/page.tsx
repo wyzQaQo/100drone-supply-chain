@@ -3,10 +3,18 @@ import { constructMetadata } from "@/lib/metadata";
 import { getMessages } from "next-intl/server";
 import { MANUFACTURING_HUBS, SITE } from "@/lib/constants";
 import { getTranslations } from "next-intl/server";
+import { Link } from "@/i18n/routing";
 import { Headline } from "@/components/ui/Headline";
+import { localizedProduct } from "@/lib/products-l10n";
+import productsData from "@/data/products.json";
 import { StructuredData } from "@/components/seo/StructuredData";
 import { breadcrumbSchema, itemListSchema } from "@/lib/structured-data";
 import { siteCopy } from "@/lib/site-l10n";
+
+type Prod = {
+  slug: string; model: string; series: string; name: string; subtitle: string;
+  image: string; imageAlt: string; imageW: number; imageH: number;
+};
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
   const { locale } = await params;
@@ -29,7 +37,10 @@ export default async function SupplyChainPage({
 }) {
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: "supplyChain" });
+  const pt = await getTranslations({ locale, namespace: "products" });
   const sc = siteCopy(locale);
+  const products = productsData.products as Prod[];
+  const cards = products.map((p) => localizedProduct(p, locale));
 
   return (
     <div className="pt-24 pb-16">
@@ -120,6 +131,66 @@ export default async function SupplyChainPage({
                 </p>
               </div>
             ))}
+          </div>
+        </div>
+
+        {/* Platforms grid. The supply-chain network sources these UAV platforms;
+            linking them here restores the product listing on this page and gives
+            each product route a second on-page entry point. */}
+        <div className="mt-24">
+          <div className="mb-12">
+            <span className="font-mono text-[10px] uppercase tracking-[0.22em] text-[#00D4FF]/60">
+              {pt("eyebrow")}
+            </span>
+            <h2 className="mt-3 font-black text-2xl md:text-3xl lg:text-4xl leading-[1.05] tracking-[-0.02em] uppercase max-w-4xl">
+              <Headline text={pt("headline")} />
+            </h2>
+            <p className="mt-5 text-white/40 max-w-2xl text-lg leading-relaxed">
+              {pt("subtext")}
+            </p>
+          </div>
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+            {cards.map((p) => (
+              <Link
+                key={p.slug}
+                href={`/products/${p.slug}`}
+                className="group border border-white/[0.06] bg-white/[0.01] hover:border-[#00D4FF]/25 hover:bg-white/[0.03] transition-all duration-300 flex flex-col"
+              >
+                <div className="relative bg-white/[0.02] overflow-hidden">
+                  {/* eslint-disable-next-line @next/next/no-img-element */}
+                  <img
+                    src={p.image}
+                    alt={p.imageAlt}
+                    width={p.imageW}
+                    height={p.imageH}
+                    loading="lazy"
+                    decoding="async"
+                    className="w-full h-52 object-contain p-3 transition duration-500 group-hover:scale-[1.03]"
+                  />
+                </div>
+                <div className="p-5 flex flex-col gap-1">
+                  <p className="font-mono text-[10px] uppercase tracking-[0.15em] text-[#00D4FF]/50">
+                    {pt(`series.${p.series}`)} · {p.model}
+                  </p>
+                  <h3 className="font-bold text-lg text-white/80 group-hover:text-white transition-colors">
+                    {p.name}
+                  </h3>
+                  <p className="text-white/35 text-sm leading-snug">{p.subtitle}</p>
+                </div>
+              </Link>
+            ))}
+          </div>
+          <div className="mt-16 border border-white/[0.06] bg-white/[0.01] p-8 md:p-12 flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
+            <div>
+              <h2 className="font-bold text-xl text-white/70 mb-2">{pt("ctaTitle")}</h2>
+              <p className="text-white/35 text-sm leading-relaxed max-w-xl">{pt("ctaBody")}</p>
+            </div>
+            <Link
+              href="/contact"
+              className="font-mono text-[11px] uppercase tracking-[0.15em] px-6 py-3 border border-[#00D4FF]/40 text-[#00D4FF] hover:bg-[#00D4FF]/10 transition-all whitespace-nowrap"
+            >
+              {pt("ctaButton")}
+            </Link>
           </div>
         </div>
 

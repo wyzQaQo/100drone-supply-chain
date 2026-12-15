@@ -1,7 +1,7 @@
 "use client";
 
 import { Link } from "@/i18n/routing";
-import { Envelope, Phone, MapPin } from "@phosphor-icons/react";
+import { Envelope, WhatsappLogo, MapPin } from "@phosphor-icons/react";
 import { SITE, NAV_ITEMS, SERVICES } from "@/lib/constants";
 import { useTranslations } from "next-intl";
 
@@ -107,7 +107,7 @@ export function Footer() {
                   rel="noopener noreferrer"
                   className="text-white/50 text-sm hover:text-[#00D4FF] transition-colors flex items-center gap-2"
                 >
-                  <Phone size={14} className="text-white/30" />
+                  <WhatsappLogo size={14} weight="fill" className="text-[#25D366]" />
                   WhatsApp
                 </a>
               </li>

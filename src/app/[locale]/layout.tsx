@@ -7,6 +7,7 @@ import { SITE } from "@/lib/constants";
 import { Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/layout/Footer";
 import { StructuredData } from "@/components/seo/StructuredData";
+import { WhatsAppFloat } from "@/components/ui/WhatsAppFloat";
 import {
   organizationSchema,
   webSiteSchema,
@@ -86,6 +87,7 @@ export default async function LocaleLayout({
           <Navbar />
           <main className="flex-1">{children}</main>
           <Footer />
+          <WhatsAppFloat />
         </NextIntlClientProvider>
       </body>
     </html>

@@ -41,6 +41,34 @@
       "label": "Fixed-Wing / Interceptor",
       "desc": "Lightweight fixed-wing reconnaissance UAV and a high-speed counter-UAS interceptor.",
       "count": 2
+    },
+    {
+      "slug": "hawk",
+      "name": "HAWK Series",
+      "label": "EO/IR Targeting & Tracking",
+      "desc": "Electro-optical modules and embedded AI tracking boards: dual-spectral stabilised gimbals, imaging seekers and recognition/tracking processors for FPV, guided payloads and counter-UAS visual guidance.",
+      "count": 6
+    },
+    {
+      "slug": "falcon",
+      "name": "FALCON Series",
+      "label": "Visual Navigation",
+      "desc": "GNSS-independent visual navigation and positioning systems for multirotor, fixed-wing, VTOL and eVTOL platforms, with satellite-map and elevation-map scene matching and UBLOX-protocol output to the flight controller.",
+      "count": 4
+    },
+    {
+      "slug": "eagle",
+      "name": "EAGLE Series",
+      "label": "Autonomous Systems & Counter-UAS",
+      "desc": "Platform-level autonomy: fused perception, onboard 3D obstacle avoidance, and an integrated low-altitude counter-UAS chain combining visual navigation, an EO gimbal and navigation spoofing.",
+      "count": 3
+    },
+    {
+      "slug": "iair",
+      "name": "IAIR Series",
+      "label": "Low-Altitude Perception AI",
+      "desc": "Low-altitude perception stack: an open-vocabulary vision-language model, a data annotation platform, an offline inference workstation and custom model development.",
+      "count": 4
     }
   ],
   "products": [
@@ -1485,6 +1513,1586 @@
       "selection": "The Dart1 is a 3 kg hand-launched or catapult-launched reconnaissance UAV: 1,500 mm wingspan, 45-65 km/h cruise / 80 km/h maximum, over 1 hour endurance, over 5 km range, 5,000 m ceiling, 100 km communications and IP55. Choose it for forward reconnaissance and disaster assessment where one soldier carries and launches it.",
       "dataFlags": [],
       "note": ""
+    },
+    {
+      "slug": "hawk-075cc",
+      "model": "HAWK-075CC",
+      "series": "hawk",
+      "name": "HAWK-075CC",
+      "subtitle": "Dual-Spectral AI Tracking Module",
+      "summary": "The HAWK-075CC is a dual-spectral AI tracking module that pairs a 16.26 mm long-focus visible CMOS with a 1.75 mm wide-angle short-focus visible CMOS. The short-focus channel streams low-latency analogue video for piloting, while the long-focus channel autonomously recognises, locks, tracks and guides onto people, vehicles and window-type targets. It is built for FPV airframes, counter-UAS visual guidance and stand-alone AI tracking tasks.",
+      "blurb": "HAWK-075CC dual-spectral AI tracking module: 1920x1080 @ 50 fps long-focus plus 1280x720 @ 100 fps wide-angle channel, >600 m adult recognition at 8 km visibility, CEP 10 m geolocation, 20 g camera module, <=5 W.",
+      "figcaption": "HAWK-075CC dual-spectral AI tracking module",
+      "specs": [
+        {
+          "label": "Product / model",
+          "value": "HAWK-075CC dual-spectral AI tracking module"
+        },
+        {
+          "label": "Long-focus sensor",
+          "value": "1/3.52\" CMOS, 2.2 um x 2.2 um pixel"
+        },
+        {
+          "label": "Long-focus lens",
+          "value": "16.26 mm, FOV 14.8 deg (H) x 8.4 deg (V), +/-5%"
+        },
+        {
+          "label": "Long-focus photo / video",
+          "value": "1920x1080 / 1920x1080 @ 50 fps"
+        },
+        {
+          "label": "Short-focus sensor",
+          "value": "1/4\" CMOS, 2.7 um x 2.7 um pixel"
+        },
+        {
+          "label": "Short-focus lens",
+          "value": "1.75 mm, FOV 113.1 deg (H) x 63.6 deg (V), +/-5%"
+        },
+        {
+          "label": "Short-focus photo / video",
+          "value": "1280x720 / 1280x720 @ 100 fps"
+        },
+        {
+          "label": "Tracker functions",
+          "value": "Autonomous target recognition; detection and tracking prediction; target geolocation"
+        },
+        {
+          "label": "Weight",
+          "value": "Camera module 20 +/-2 g; servo controller + tracker (required) 42 +/-2 g"
+        },
+        {
+          "label": "Recognition range",
+          "value": "At >=8 km daytime visibility: adult >600 m (long-focus), >80 m (short-focus)"
+        },
+        {
+          "label": "Target geolocation",
+          "value": "CEP 10 m"
+        },
+        {
+          "label": "Input power",
+          "value": "DC 10.8-26.4 V @ 3 A, steady consumption <=5 W"
+        },
+        {
+          "label": "Operating temperature",
+          "value": "-20 degC to +55 degC"
+        },
+        {
+          "label": "Storage temperature",
+          "value": "-45 degC to +60 degC"
+        },
+        {
+          "label": "Weather",
+          "value": "Operates in light rain"
+        },
+        {
+          "label": "Electrical interfaces",
+          "value": "Video: network, analogue video. Control: TTL UART, network."
+        }
+      ],
+      "applications": [
+        "FPV drone vision module",
+        "Counter-UAS visual guidance module",
+        "Stand-alone AI tracking module"
+      ],
+      "selection": "Choose the 075CC when the airframe or payload bay has no stabilised gimbal and you want the bare dual-camera plus tracker set. Where line-of-sight stabilisation is required, use the HAWK-075G two-axis gimbal version, which carries the same camera and tracker core.",
+      "dataFlags": [],
+      "note": "",
+      "image": "/images/products/hawk-075cc/main.jpg",
+      "imageAlt": "HAWK-075CC - Dual-Spectral AI Tracking Module",
+      "imageW": 706,
+      "imageH": 481
+    },
+    {
+      "slug": "hawk-075g",
+      "model": "HAWK-075G",
+      "series": "hawk",
+      "name": "HAWK-075G",
+      "subtitle": "Micro Two-Axis Dual-Spectral Stabilised Gimbal",
+      "summary": "The HAWK-075G is a micro two-axis dual-spectral AI tracking gimbal using two-frame gyro-stabilised control and internal wiring routed through the gimbal. It carries the same long-focus plus short-focus visible camera pair as the 075CC: the short-focus channel provides low-latency analogue video for piloting, while the long-focus channel autonomously recognises, locks, tracks and guides onto people, vehicles and window-type targets.",
+      "blurb": "HAWK-075G micro two-axis dual-spectral gimbal: gyro stabilisation <=0.02 deg, roll -70 to +70 deg / pitch -140 to +95 deg, 80 g gimbal, 1920x1080 @ 50 fps long-focus, >600 m recognition, <=9 W.",
+      "figcaption": "HAWK-075G micro two-axis dual-spectral stabilised gimbal",
+      "specs": [
+        {
+          "label": "Product / model",
+          "value": "HAWK-075G micro two-axis dual-spectral AI tracking gimbal"
+        },
+        {
+          "label": "Stabilisation accuracy",
+          "value": "Gyro stabilisation <=0.02 deg (disturbance 0.5 deg @ 1 Hz)"
+        },
+        {
+          "label": "Frame type",
+          "value": "Two-axis"
+        },
+        {
+          "label": "Frame design range",
+          "value": "Roll -70 deg to +70 deg; pitch -140 deg to +95 deg"
+        },
+        {
+          "label": "Controllable rotation range",
+          "value": "Pitch -90 deg to +60 deg"
+        },
+        {
+          "label": "Angular measurement accuracy",
+          "value": "0.1 deg"
+        },
+        {
+          "label": "Long-focus sensor",
+          "value": "1/3.52\" CMOS, 2.2 um x 2.2 um pixel"
+        },
+        {
+          "label": "Long-focus lens",
+          "value": "16.26 mm, FOV 14.8 deg (H) x 8.4 deg (V), +/-5%"
+        },
+        {
+          "label": "Long-focus resolution",
+          "value": "1920x1080 @ 50 fps"
+        },
+        {
+          "label": "Short-focus sensor",
+          "value": "1/4\" CMOS, 2.7 um x 2.7 um pixel"
+        },
+        {
+          "label": "Short-focus lens",
+          "value": "1.75 mm, FOV 113.1 deg (H) x 63.6 deg (V), +/-5%"
+        },
+        {
+          "label": "Short-focus resolution",
+          "value": "1280x720 @ 100 fps"
+        },
+        {
+          "label": "Tracker functions",
+          "value": "Autonomous target recognition; detection and tracking prediction; target geolocation"
+        },
+        {
+          "label": "Gimbal dimensions",
+          "value": "58.0 mm x 63.0 mm x 40.0 mm"
+        },
+        {
+          "label": "Weight",
+          "value": "Two-axis gimbal 80 g +/-5 g; servo controller + tracker (required) 42 +/-2 g"
+        },
+        {
+          "label": "Recognition range",
+          "value": "At >=8 km daytime visibility: adult >600 m (long-focus), >80 m (short-focus)"
+        },
+        {
+          "label": "Target geolocation",
+          "value": "CEP 10 m"
+        },
+        {
+          "label": "Input power",
+          "value": "DC 10.8-26.4 V @ 3 A, steady consumption <=9 W"
+        },
+        {
+          "label": "Operating temperature",
+          "value": "-20 degC to +55 degC"
+        },
+        {
+          "label": "Storage temperature",
+          "value": "-45 degC to +60 degC"
+        },
+        {
+          "label": "Weather",
+          "value": "Operates in light rain"
+        },
+        {
+          "label": "Electrical interfaces",
+          "value": "Video: network, analogue video. Control: TTL UART, network."
+        }
+      ],
+      "applications": [
+        "FPV drone vision module",
+        "Counter-UAS visual guidance module",
+        "Stabilised AI tracking on small multirotors"
+      ],
+      "selection": "Pick the 075G over the 075CC whenever the platform needs a stabilised line of sight: it adds a two-axis gyro-stabilised frame at roughly 80 g for the gimbal itself, with the same optics, tracker and interfaces.",
+      "dataFlags": [],
+      "note": "",
+      "image": "/images/products/hawk-075g/main.jpg",
+      "imageAlt": "HAWK-075G - Micro Two-Axis Dual-Spectral Stabilised Gimbal",
+      "imageW": 903,
+      "imageH": 550
+    },
+    {
+      "slug": "hawk-d70",
+      "model": "HAWK-D70",
+      "series": "hawk",
+      "name": "HAWK-D70",
+      "subtitle": "Precision-Guided EO Seeker Assembly",
+      "summary": "The HAWK-D70 is an electro-optical seeker assembly that uses visible-band imagery reflected from the target to acquire and track it automatically and to measure the target's angular offset relative to the munition, supplying guidance commands to the flight control system. The source page presents it as the seeker for precision-guided munitions; the figures below are reproduced from that page, and 100UAV lists the unit as an EO seeker assembly for integration partners.",
+      "blurb": "HAWK-D70 EO seeker: 0.45-0.65 um, 16 mm focal, >=2 km detection of a 3x2.5x7 m target, <=2 px tracking error, RTSP latency <=300 ms, 70-79.9 mm body, <=300 g, -40 to +60 degC.",
+      "figcaption": "HAWK-D70 electro-optical seeker assembly",
+      "specs": [
+        {
+          "label": "Product / model",
+          "value": "HAWK-D70 electro-optical seeker assembly"
+        },
+        {
+          "label": "Operating wavelength",
+          "value": "0.45 um to 0.65 um"
+        },
+        {
+          "label": "Focal length",
+          "value": "16 mm"
+        },
+        {
+          "label": "Detection range",
+          "value": ">=2 km against a 3 m x 2.5 m x 7 m target at >=10 km visibility"
+        },
+        {
+          "label": "Field of view",
+          "value": "Pitch +/-13 deg, yaw +/-7 deg (1080P standard); pitch +/-20 deg, yaw +/-20 deg (4K option)"
+        },
+        {
+          "label": "Body disturbance isolation",
+          "value": "<=2% (10 deg/s @ 2 Hz)"
+        },
+        {
+          "label": "Tracking error",
+          "value": "<=2 pixels"
+        },
+        {
+          "label": "Pixel count",
+          "value": ">=1920x1080 (1080P standard) / >=4096x4096 (4K option)"
+        },
+        {
+          "label": "Video output",
+          "value": "1x Ethernet RTSP, latency <=300 ms"
+        },
+        {
+          "label": "Start-up time",
+          "value": "<=10 s"
+        },
+        {
+          "label": "Initial target acquisition",
+          "value": "<=1 s"
+        },
+        {
+          "label": "Acquisition / tracking success",
+          "value": ">=90% in a typical scenario (release at 800 m altitude, 5-10 s after image-template load)"
+        },
+        {
+          "label": "Re-acquisition after loss",
+          "value": "Within 1 s of loss"
+        },
+        {
+          "label": "Tracking blind zone",
+          "value": "<=30 m"
+        },
+        {
+          "label": "Memory time",
+          "value": ">=1 s"
+        },
+        {
+          "label": "Operating temperature",
+          "value": "-40 degC to +60 degC"
+        },
+        {
+          "label": "Storage temperature",
+          "value": "-40 degC to +70 degC"
+        },
+        {
+          "label": "Communication interface",
+          "value": "RS422"
+        },
+        {
+          "label": "Network video output",
+          "value": "Ethernet"
+        },
+        {
+          "label": "Supply",
+          "value": "DC 12 V"
+        },
+        {
+          "label": "Dimensions",
+          "value": "Phi 70-79.9 mm"
+        },
+        {
+          "label": "Mass",
+          "value": "<=300 g"
+        },
+        {
+          "label": "Power consumption",
+          "value": "Peak <=20 W, steady <=15 W"
+        }
+      ],
+      "applications": [
+        "Precision-guided munition seeker (as presented by the source manufacturer)",
+        "Automatic target acquisition and tracking",
+        "Line-of-sight angle measurement for guidance loops"
+      ],
+      "selection": "The D70 is a component rather than a payload: it outputs line-of-sight angular offset and video, and expects the integrator's guidance and control chain. Choose the 1080P standard configuration for size, weight and power sensitive airframes and the 4K option where pixel count on target drives the miss distance.",
+      "dataFlags": [
+        "The source page presents HAWK-D70 as the EO seeker of a precision-guided munition. Technical figures are reproduced as published; no pricing, export status or customer information is stated on the page and none is asserted here."
+      ],
+      "note": "Export-controlled end use may apply. Supply is subject to applicable export licensing.",
+      "image": "/images/products/hawk-d70/main.jpg",
+      "imageAlt": "HAWK-D70 - Precision-Guided EO Seeker Assembly",
+      "imageW": 571,
+      "imageH": 475
+    },
+    {
+      "slug": "ha-ai-3588s",
+      "model": "HA-AI-3588S",
+      "series": "hawk",
+      "name": "HA-AI-3588S",
+      "subtitle": "AI Target Recognition & Tracking Board (RK3588S)",
+      "summary": "The HA-AI-3588S is an AI vision analysis board built on the Rockchip RK3588S SoC. It detects and tracks selected targets in a live video stream in real time and adds on-screen overlay, picture-in-picture, recording, still capture, streaming and remote access on the same board. The 12 nm RK3588S combines four 2.4 GHz Cortex-A76 cores and four 1.8 GHz Cortex-A55 cores with a Mali-G610 MP4 GPU and a 6 TOPS NPU for INT8/INT16/FP16 inference.",
+      "blurb": "HA-AI-3588S AI tracking board on RK3588S: 6 TOPS NPU, 60 Hz tracking, <=1 frame latency, 2x2 px minimum target, CAMERALINK/LVDS/USB 1080p@60 input, 12 V <10 W, 60x46x20 mm, -40 to +70 degC.",
+      "figcaption": "HA-AI-3588S AI target recognition and tracking board",
+      "specs": [
+        {
+          "label": "Product / model",
+          "value": "HA-AI-3588S AI target recognition and tracking board"
+        },
+        {
+          "label": "SoC",
+          "value": "Rockchip RK3588S, 12 nm; 4x Cortex-A76 @ 2.4 GHz + 4x Cortex-A55 @ 1.8 GHz"
+        },
+        {
+          "label": "GPU",
+          "value": "ARM Mali-G610 MP4, OpenGL ES 3.2 / OpenCL 2.2 / Vulkan 1.2"
+        },
+        {
+          "label": "NPU",
+          "value": "6 TOPS, INT8/INT16/FP16 mixed precision"
+        },
+        {
+          "label": "Tracking frame rate",
+          "value": "60 Hz (follows camera input frame rate)"
+        },
+        {
+          "label": "Detection frame rate",
+          "value": "60 Hz (configurable)"
+        },
+        {
+          "label": "Tracking output latency",
+          "value": "<=1 frame"
+        },
+        {
+          "label": "Minimum tracked target",
+          "value": "2x2 pixels"
+        },
+        {
+          "label": "Minimum recognised target",
+          "value": "10x10 pixels"
+        },
+        {
+          "label": "Target acquisition time",
+          "value": "100 ms"
+        },
+        {
+          "label": "Channel switching time",
+          "value": "100 ms"
+        },
+        {
+          "label": "Video compression storage",
+          "value": ">=2 h"
+        },
+        {
+          "label": "Video input",
+          "value": "CAMERALINK / LVDS / USB, 1080P @ 25/30/50/60 fps"
+        },
+        {
+          "label": "Video output",
+          "value": "HDMI / network, 1080P @ 25/30/50/60 fps"
+        },
+        {
+          "label": "CAN",
+          "value": "1x"
+        },
+        {
+          "label": "USB",
+          "value": "2x USB 2.0, 1x USB 3.0"
+        },
+        {
+          "label": "Serial",
+          "value": "1x RS422, 2x LVTTL UART, 2x TTL UART"
+        },
+        {
+          "label": "Ethernet",
+          "value": "1x 100M"
+        },
+        {
+          "label": "High-speed interfaces",
+          "value": "PCIe, SATA"
+        },
+        {
+          "label": "Debug interface",
+          "value": "Reserved HDMI video output and debug port"
+        },
+        {
+          "label": "Internal storage",
+          "value": "eMMC 32 GB"
+        },
+        {
+          "label": "SD card",
+          "value": "Up to 512 GB"
+        },
+        {
+          "label": "Input power",
+          "value": "+12 V DC, 2 A"
+        },
+        {
+          "label": "Power consumption",
+          "value": "<10 W"
+        },
+        {
+          "label": "Dimensions",
+          "value": "60x46x20 mm including heatsink and fan"
+        },
+        {
+          "label": "Operating temperature",
+          "value": "-40 degC to +70 degC"
+        },
+        {
+          "label": "Storage temperature",
+          "value": "-55 degC to +85 degC"
+        }
+      ],
+      "applications": [
+        "EO/IR multi-target detection of vehicles and people",
+        "Multi-target tracking with occlusion recovery and manual target pick",
+        "Video overlay, picture-in-picture, recording and RTSP/UDP/RTMP streaming",
+        "Security monitoring, intelligent transport, industrial inspection, UAV navigation"
+      ],
+      "selection": "The 3588S is the compact RK3588S option for a single visible or IR channel with HD overlay and recording. Step up to HA-AI-3588J when CAMERALINK and HDMI inputs, three RS422 ports or a fully domestic bill of materials are required.",
+      "dataFlags": [
+        "The source page quotes two outlines: 60x46x20 mm including heatsink and fan, and 60x46x10.6 mm / 25 g for the bare double-board stack without enclosure. Both are reproduced; specify which one you are ordering."
+      ],
+      "note": "",
+      "image": "/images/products/ha-ai-3588s/main.jpg",
+      "imageAlt": "HA-AI-3588S - AI Target Recognition & Tracking Board (RK3588S)",
+      "imageW": 300,
+      "imageH": 300
+    },
+    {
+      "slug": "ha-ai-nxb",
+      "model": "HA-AI-NXB",
+      "series": "hawk",
+      "name": "HA-AI-NXB",
+      "subtitle": "AI Target Recognition & Tracking Module (Jetson Xavier NX)",
+      "summary": "The HA-AI-NXB is an image tracking module built around the NVIDIA Jetson Xavier NX, which delivers up to 21 TOPS for embedded and edge AI. The module targets UAV payloads, portable medical devices, small commercial robots, smart cameras, high-resolution sensor systems, automated optical inspection and smart-factory or other IoT edge deployments. The kit ships with the image tracking module and an SDI output cable.",
+      "blurb": "HA-AI-NXB AI tracking module on Jetson Xavier NX: up to 21 TOPS, SDI output cable included, for UAV, robotics, smart-camera and industrial edge AI.",
+      "figcaption": "HA-AI-NXB AI target recognition and tracking module",
+      "specs": [
+        {
+          "label": "Product / model",
+          "value": "HA-AI-NXB AI target recognition and tracking module"
+        },
+        {
+          "label": "Compute module",
+          "value": "NVIDIA Jetson Xavier NX"
+        },
+        {
+          "label": "AI performance",
+          "value": "Up to 21 TOPS"
+        },
+        {
+          "label": "Video output",
+          "value": "SDI (cable supplied in kit)"
+        },
+        {
+          "label": "Kit contents",
+          "value": "Image tracking module x1, SDI output cable x1"
+        }
+      ],
+      "applications": [
+        "UAV imaging payloads",
+        "Portable medical devices",
+        "Small commercial robots",
+        "Smart cameras and high-resolution sensor systems",
+        "Automated optical inspection and smart-factory IoT systems"
+      ],
+      "selection": "Choose the NXB when the integration is built on the NVIDIA stack (CUDA, TensorRT) and you want the widest third-party model support. For a domestic bill of materials or a lower power envelope, use HA-AI-3588J or HA-AI-3588S instead.",
+      "dataFlags": [
+        "The source page publishes the compute module, AI performance and kit contents only. Electrical, mechanical, thermal and interface figures are not stated there, so they are not filled in here."
+      ],
+      "note": "",
+      "image": "/images/products/ha-ai-nxb/main.jpg",
+      "imageAlt": "HA-AI-NXB - AI Target Recognition & Tracking Module (Jetson Xavier NX)",
+      "imageW": 300,
+      "imageH": 300
+    },
+    {
+      "slug": "ha-ai-3588j",
+      "model": "HA-AI-3588J",
+      "series": "hawk",
+      "name": "HA-AI-3588J",
+      "subtitle": "AI Target Recognition & Tracking Board (RK3588, Domestic BOM)",
+      "summary": "The HA-AI-3588J is the fully domestic variant of the AI tracking board, built on the Rockchip RK3588 flagship SoC in 8 nm with four Cortex-A76 and four Cortex-A55 cores up to 2.4 GHz, a Mali-G610 MP4 GPU and a 6 TOPS NPU supporting INT4/INT8/INT16/FP16 inference. It runs the same detection, occlusion-tolerant tracking, overlay, recording, capture, streaming and remote-access feature set, with CAMERALINK, HDMI, LVDS and dual USB camera inputs and a CAMERALINK video output.",
+      "blurb": "HA-AI-3588J domestic AI tracking board on RK3588: 6 TOPS NPU, CAMERALINK/HDMI/LVDS/USB 1080p@60 in, CAMERALINK 1080p@60 out, 3x RS422, 12 V <10 W, 76x50 mm, -40 to +70 degC.",
+      "figcaption": "HA-AI-3588J AI target recognition and tracking board, domestic bill of materials",
+      "specs": [
+        {
+          "label": "Product / model",
+          "value": "HA-AI-3588J AI target recognition and tracking board"
+        },
+        {
+          "label": "SoC",
+          "value": "Rockchip RK3588, 8 nm; 4x Cortex-A76 + 4x Cortex-A55 up to 2.4 GHz"
+        },
+        {
+          "label": "GPU",
+          "value": "ARM Mali-G610 MP4, OpenGL ES 3.2 / OpenCL 2.2 / Vulkan 1.2"
+        },
+        {
+          "label": "NPU",
+          "value": "6 TOPS, INT4/INT8/INT16/FP16 mixed precision"
+        },
+        {
+          "label": "Tracking frame rate",
+          "value": "60 Hz (follows camera input frame rate)"
+        },
+        {
+          "label": "Detection frame rate",
+          "value": "60 Hz (configurable)"
+        },
+        {
+          "label": "Tracking output latency",
+          "value": "<=1 frame"
+        },
+        {
+          "label": "Minimum tracked target",
+          "value": "2x2 pixels"
+        },
+        {
+          "label": "Minimum recognised target",
+          "value": "10x10 pixels"
+        },
+        {
+          "label": "Target acquisition time",
+          "value": "100 ms"
+        },
+        {
+          "label": "Channel switching time",
+          "value": "100 ms"
+        },
+        {
+          "label": "Video compression storage",
+          "value": ">=2 h"
+        },
+        {
+          "label": "CAMERALINK input",
+          "value": "1920x1080 @ 60 fps"
+        },
+        {
+          "label": "HDMI input",
+          "value": "1920x1080 @ 60 fps"
+        },
+        {
+          "label": "LVDS input",
+          "value": "1920x1080 @ 60 fps"
+        },
+        {
+          "label": "USB visible camera input",
+          "value": "1920x1080 @ 60 fps"
+        },
+        {
+          "label": "USB IR camera input",
+          "value": "640x512 @ 60 fps"
+        },
+        {
+          "label": "CAMERALINK output",
+          "value": "1920x1080 @ 60 fps"
+        },
+        {
+          "label": "Network stream output",
+          "value": "100M Ethernet, 1920x1080 @ 30 fps, H.264 / H.265, RTSP / UDP unicast / UDP multicast"
+        },
+        {
+          "label": "Serial",
+          "value": "3x RS422, 1x LVTTL UART"
+        },
+        {
+          "label": "Input power",
+          "value": "+12 V DC, 2 A, ripple <100 mV"
+        },
+        {
+          "label": "Power consumption",
+          "value": "<10 W"
+        },
+        {
+          "label": "Board dimensions",
+          "value": "76 mm x 50 mm (double-board stack, no enclosure)"
+        },
+        {
+          "label": "Operating temperature",
+          "value": "-40 degC to +70 degC"
+        },
+        {
+          "label": "Storage temperature",
+          "value": "-55 degC to +85 degC"
+        }
+      ],
+      "applications": [
+        "EO/IR multi-target detection of vehicles and people",
+        "Multi-target tracking with occlusion recovery and manual target pick",
+        "Video overlay, picture-in-picture, recording and RTSP/UDP streaming",
+        "Security monitoring, smart transport, industrial inspection, UAV navigation"
+      ],
+      "selection": "Choose the 3588J when the programme requires a domestic bill of materials, CAMERALINK and HDMI camera inputs, or three RS422 control ports. The 3588S is the smaller single-channel alternative; the NXB is the NVIDIA-ecosystem alternative.",
+      "dataFlags": [],
+      "note": "Requires a heatsink or cold plate sized for the enclosure; the source page notes that 70 degC operation depends on adequate system cooling.",
+      "image": "/images/products/ha-ai-3588j/main.jpg",
+      "imageAlt": "HA-AI-3588J - AI Target Recognition & Tracking Board (RK3588, Domestic BOM)",
+      "imageW": 300,
+      "imageH": 300
+    },
+    {
+      "slug": "falcon-x2",
+      "model": "FALCON X2",
+      "series": "falcon",
+      "name": "FALCON X2",
+      "subtitle": "Split-Type Visual Navigation System",
+      "summary": "The FALCON X2 is an AI-based visual navigation and positioning device. It gives aircraft high-precision, high-reliability visual navigation on an AI compute chip and is widely used on multirotor and fixed-wing platforms, manned or unmanned, providing autonomous navigation and positioning that does not depend on satellite navigation.",
+      "blurb": "FALCON X2 split visual navigation: GNSS-free positioning over 100-3000 m, 20 m (1 sigma) at 100-300 m altitude and <=5% x H + 10 m at >=300 m, UBLOX output at 230400 bps and >=10 Hz, 78x52x28 mm processor plus 40.2x40.2x45.6 mm camera, DC 12 V, <=15 W.",
+      "image": "/images/products/falcon-x2/main.jpg",
+      "imageAlt": "FALCON X2 split-type visual navigation system, camera and processing module",
+      "figcaption": "FALCON X2 split-type visual navigation system",
+      "specs": [
+        {
+          "label": "Product / model",
+          "value": "FALCON X2 visual navigation and positioning system"
+        },
+        {
+          "label": "Form factor",
+          "value": "Split type: visible camera and visual-navigation processing electronics are separate units"
+        },
+        {
+          "label": "Maximum flight distance",
+          "value": ">=1500 km"
+        },
+        {
+          "label": "Maximum flight speed",
+          "value": ">=150 km/h at 200 m; >=300 km/h at 1000 m; >=400 km/h at 2000 m"
+        },
+        {
+          "label": "Flight altitude range",
+          "value": "100 m to 3000 m (camera field of view 90 deg)"
+        },
+        {
+          "label": "Sensors",
+          "value": "Visible-light camera, IMU, magnetic compass, barometer"
+        },
+        {
+          "label": "Navigation modes",
+          "value": "Pure visual (no satellite dependence); visual-primary with an external satellite receiver; satellite-primary with visual assist"
+        },
+        {
+          "label": "Positioning accuracy",
+          "value": "100-300 m altitude <=20 m (1 sigma); >=300 m altitude <=5% x H + 10 m (1 sigma)"
+        },
+        {
+          "label": "Position output",
+          "value": "UBLOX protocol, serial 230400 bps, output rate >=10 Hz"
+        },
+        {
+          "label": "Communication interface",
+          "value": "LVTTL UART, connector GHR-10V-S"
+        },
+        {
+          "label": "Operating voltage / power",
+          "value": "DC 12 V (+/-10%), <=15 W"
+        },
+        {
+          "label": "Processor module size / weight",
+          "value": "78 mm x 52 mm x 28 mm, <150 g"
+        },
+        {
+          "label": "Camera size / weight",
+          "value": "40.2 mm x 40.2 mm x 45.6 mm, <50 g"
+        },
+        {
+          "label": "Operating temperature",
+          "value": "-20 degC to +55 degC"
+        },
+        {
+          "label": "Power connector",
+          "value": "SM04B-GHS-TB(LF)(SN), mating GHR-4V-S"
+        },
+        {
+          "label": "GNSS / TO-FK connector",
+          "value": "SM10B-GHS-TB(LF)(SN), mating GHR-10V-S"
+        },
+        {
+          "label": "Configuration interface",
+          "value": "Ethernet"
+        }
+      ],
+      "applications": [
+        "Satellite-denied or satellite-degraded navigation on multirotor and fixed-wing UAVs",
+        "Visual positioning assistance in forest, village, coastline, gobi, hills and high-altitude cloud cover",
+        "Map and elevation-map matching for complex-terrain visual positioning"
+      ],
+      "selection": "Choose FALCON X2 when the camera needs to sit away from the avionics bay: the split layout keeps the processor compact and lets the camera be mounted on a stabilised or downward-angled bracket. For a single-box installation use X2 Lite, and for all-day visible plus infrared operation use X2 Pro.",
+      "dataFlags": [
+        "Source page lists flight validation in forest at 120 m, village at 200 m, coastal flats at 500 m, water and wetland at 1000 m, mountain at 2000 m and farmland at 3000 m.",
+        "The source page notes that changing scene only requires rebuilding the reference map; the board algorithm is unchanged."
+      ],
+      "note": "Accuracy figures hold under the stated test conditions and are not guarantees for every mission environment; verify with your own data.",
+      "imageW": 900,
+      "imageH": 900
+    },
+    {
+      "slug": "falcon-x2-lite",
+      "model": "FALCON X2 Lite",
+      "series": "falcon",
+      "name": "FALCON X2 Lite",
+      "subtitle": "Lightweight Integrated Visual Navigation System",
+      "summary": "The FALCON X2 Lite is a lightweight integrated visual navigation and positioning system. It provides manned and unmanned multirotor and fixed-wing aircraft with high-reliability autonomous navigation and positioning under satellite-constrained or satellite-denied conditions.",
+      "blurb": "FALCON X2 Lite integrated visual navigation: 88x60x59 mm, <200 g, 100-3000 m, 20 m (1 sigma) at 100-300 m and <=3% x H + 10 m at >=300 m, 2x RS422 plus 2x LVTTL UART, 1x gigabit Ethernet config port, DC 12 V, <=15 W.",
+      "image": "/images/products/falcon-x2-lite/main.jpg",
+      "imageAlt": "FALCON X2 Lite integrated visual navigation system",
+      "figcaption": "FALCON X2 Lite lightweight integrated visual navigation system",
+      "specs": [
+        {
+          "label": "Product / model",
+          "value": "FALCON X2 Lite visual navigation and positioning system"
+        },
+        {
+          "label": "Form factor",
+          "value": "Integrated: visible camera and processing electronics in one housing"
+        },
+        {
+          "label": "Maximum flight distance",
+          "value": ">=1500 km"
+        },
+        {
+          "label": "Maximum flight speed",
+          "value": ">=150 km/h at 200 m; >=300 km/h at 1000 m; >=400 km/h at 2000 m"
+        },
+        {
+          "label": "Flight altitude range",
+          "value": "100 m to 3000 m (camera field of view approx. 90 deg)"
+        },
+        {
+          "label": "Sensors",
+          "value": "Visible-light camera, rangefinder, attitude sensor"
+        },
+        {
+          "label": "Navigation modes",
+          "value": "Pure visual; satellite-assisted; visual-assisted; combined navigation with an external INS"
+        },
+        {
+          "label": "Positioning accuracy",
+          "value": "100-300 m altitude <=20 m (1 sigma); >=300 m altitude <=3% x H + 10 m (1 sigma)"
+        },
+        {
+          "label": "Position output",
+          "value": "UBLOX protocol, serial 230400 bps, output rate >=10 Hz"
+        },
+        {
+          "label": "Communication interface",
+          "value": "2 x RS422, 2 x LVTTL UART"
+        },
+        {
+          "label": "Configuration interface",
+          "value": "1 x gigabit Ethernet"
+        },
+        {
+          "label": "Operating voltage / power",
+          "value": "DC 12 V (+/-10%), <=15 W"
+        },
+        {
+          "label": "Dimensions",
+          "value": "88 mm x 60 mm x 59 mm (tolerance +/-0.5 mm)"
+        },
+        {
+          "label": "Weight",
+          "value": "<200 g"
+        },
+        {
+          "label": "Operating temperature",
+          "value": "-20 degC to +55 degC, or -40 degC to +55 degC"
+        },
+        {
+          "label": "System connector",
+          "value": "J30JZPN31ZKNA000"
+        },
+        {
+          "label": "Mating connectors",
+          "value": "J30JZ/XN31TJCAL01 (crimp); J30JZ/XN31TJSAL01 (solder)"
+        }
+      ],
+      "applications": [
+        "Weight- and volume-constrained UAV platforms needing a single-box visual navigation unit",
+        "GNSS-denied navigation with external INS combination",
+        "Satellite-denied patrol, survey and inspection missions"
+      ],
+      "selection": "X2 Lite is the single-box, sub-200 g member of the family. Select it where a split camera and processor is impractical, and where visible-light-only navigation is acceptable. Move to X2 Pro when night or low-visibility operation requires the infrared channel.",
+      "dataFlags": [
+        "The source page gives two operating temperature ranges (-20 to +55 degC and -40 to +55 degC); confirm which variant applies to your order.",
+        "Source-page connector pin map: pin 31 +12 V, pin 16 GND; pins 1-4 / 17-20 are the four gigabit Ethernet differential pairs; pins 5, 21, 13 signal ground; pins 8/24/25/9 RS422_0 RX+/RX-/TX+/TX-; pins 10/26/27/11 RS422_1 RX+/RX-/TX+/TX-; pins 14/15 UART1 TX/RX (LVTTL); pins 29/30 UART2 TX/RX (LVTTL)."
+      ],
+      "note": "Accuracy figures hold under the stated test conditions and are not guarantees for every mission environment; verify with your own data.",
+      "imageW": 900,
+      "imageH": 900
+    },
+    {
+      "slug": "falcon-x2-pro",
+      "model": "FALCON X2 Pro",
+      "series": "falcon",
+      "name": "FALCON X2 Pro",
+      "subtitle": "All-Day Integrated Visual Navigation System",
+      "summary": "The FALCON X2 Pro is an integrated all-day visual navigation and positioning system supporting both visible-light and infrared dual-spectrum operation. It provides manned and unmanned multirotor and fixed-wing aircraft with high-reliability autonomous navigation and positioning under satellite-constrained or satellite-denied conditions, day and night.",
+      "blurb": "FALCON X2 Pro all-day visual navigation: visible 100-3000 m plus infrared 150-3000 m, 88x60x59 mm, <250 g, <=3% x H + 10 m (1 sigma) at >=300 m, 2x RS422 plus 2x LVTTL UART, 1x gigabit Ethernet config port, DC 12 V, <=15 W.",
+      "image": "/images/products/falcon-x2-pro/main.jpg",
+      "imageAlt": "FALCON X2 Pro dual-spectrum all-day visual navigation system",
+      "figcaption": "FALCON X2 Pro all-day dual-spectrum visual navigation system",
+      "specs": [
+        {
+          "label": "Product / model",
+          "value": "FALCON X2 Pro visual navigation and positioning system"
+        },
+        {
+          "label": "Form factor",
+          "value": "Integrated: visible camera, infrared camera and processing electronics in one housing"
+        },
+        {
+          "label": "Maximum flight distance",
+          "value": ">=1500 km"
+        },
+        {
+          "label": "Maximum flight speed",
+          "value": ">=150 km/h at 200 m; >=300 km/h at 1000 m; >=400 km/h at 2000 m"
+        },
+        {
+          "label": "Flight altitude range",
+          "value": "Visible 100-3000 m (field of view 90 deg); infrared 150-3000 m (field of view 80 deg)"
+        },
+        {
+          "label": "Sensors",
+          "value": "Visible-light camera, infrared camera, rangefinder, attitude sensor"
+        },
+        {
+          "label": "Navigation modes",
+          "value": "Pure visual; satellite-assisted; visual-assisted; combined navigation with an external INS"
+        },
+        {
+          "label": "Positioning accuracy",
+          "value": "Visible 100-300 m <=20 m (1 sigma); infrared 150-300 m <=20 m (1 sigma); >=300 m <=3% x H + 10 m (1 sigma)"
+        },
+        {
+          "label": "Position output",
+          "value": "UBLOX protocol, serial 230400 bps, output rate >=10 Hz"
+        },
+        {
+          "label": "Communication interface",
+          "value": "2 x RS422, 2 x LVTTL UART"
+        },
+        {
+          "label": "Configuration interface",
+          "value": "1 x gigabit Ethernet"
+        },
+        {
+          "label": "Operating voltage / power",
+          "value": "DC 12 V (+/-10%), <=15 W"
+        },
+        {
+          "label": "Dimensions",
+          "value": "88 mm x 60 mm x 59 mm (tolerance +/-0.5 mm)"
+        },
+        {
+          "label": "Weight",
+          "value": "<250 g"
+        },
+        {
+          "label": "Operating temperature",
+          "value": "-20 degC to +55 degC, or -40 degC to +55 degC"
+        },
+        {
+          "label": "System connector",
+          "value": "J30JZPN31ZKNA000"
+        },
+        {
+          "label": "Mating connectors",
+          "value": "J30JZ/XN31TJCAL01 (crimp); J30JZ/XN31TJSAL01 (solder)"
+        }
+      ],
+      "applications": [
+        "Day and night GNSS-denied navigation on multirotor, fixed-wing and VTOL platforms",
+        "Counter-UAS platforms, where the host aircraft must keep navigating while its own satellite signal is jammed or spoofed",
+        "All-day patrol, border defence and secure-area missions"
+      ],
+      "selection": "X2 Pro is the only X2 variant that carries an infrared channel, which is what makes it useful when the mission runs at night or through haze. It is the visual navigation module installed in the EAGLE-TS8 counter-UAS system. Choose X2 Lite for a lighter, visible-only build.",
+      "dataFlags": [
+        "Source page for the X2 Pro gives dimensions of 88 x 60 x 59 mm and <250 g; the EAGLE-TS8 system page lists 86 x 67 x 59 mm and <=250 g for the same module. Confirm the mechanical figure before machining a mount.",
+        "Source-page connector pin map is identical to the X2 Lite (see the X2 Lite listing above)."
+      ],
+      "note": "Accuracy figures hold under the stated test conditions and are not guarantees for every mission environment; verify with your own data.",
+      "imageW": 900,
+      "imageH": 900
+    },
+    {
+      "slug": "falcon-x3",
+      "model": "FALCON X3",
+      "series": "falcon",
+      "name": "FALCON X3",
+      "subtitle": "Tactical Five-Aperture Inertially Stabilised Gimbal",
+      "summary": "The FALCON X3 is a tactical-class micro three-axis five-aperture inertially stabilised gimbal with all-weather visual navigation, target reconnaissance and guidance capability. It integrates a navigation visible camera, a navigation uncooled infrared camera, a reconnaissance telephoto visible camera, a reconnaissance uncooled infrared camera, a laser rangefinder and a gyro-stabilised platform. It runs visual navigation under satellite-navigation denial and performs long-range observation and live video return of personnel, vehicles, fortifications and high-value targets, and supports laser ranging, target detection and recognition, target lock-and-track and target positioning guidance.",
+      "blurb": "FALCON X3 five-aperture gimbal: 3-axis gyro stabilisation <=0.02 deg, nav visible 89.2x76.6 deg plus nav LWIR, recon tele >2000 m on fortification, laser 905 nm 10-2200 m +/-1 m, 470 g gimbal, CEP 10 m, <=15 W, >=IP65.",
+      "figcaption": "FALCON X3 tactical five-aperture inertially stabilised gimbal",
+      "specs": [
+        {
+          "label": "Product / model",
+          "value": "FALCON X3 tactical micro three-axis five-aperture inertially stabilised gimbal"
+        },
+        {
+          "label": "Payload integration",
+          "value": "Five apertures: navigation visible, navigation infrared, reconnaissance telephoto visible, reconnaissance infrared, laser rangefinder"
+        },
+        {
+          "label": "Stabilisation accuracy",
+          "value": "Gyro stabilisation <=0.02 deg (disturbance 0.5 deg @ 1 Hz)"
+        },
+        {
+          "label": "Frame type",
+          "value": "Three-axis"
+        },
+        {
+          "label": "Frame design range",
+          "value": "Azimuth 360 deg continuous; roll -60 deg to +60 deg; pitch -140 deg to +95 deg"
+        },
+        {
+          "label": "Frame angle measurement threshold",
+          "value": "2 mrad"
+        },
+        {
+          "label": "Controllable rotation range",
+          "value": "Azimuth continuous; pitch -90 deg to +30 deg"
+        },
+        {
+          "label": "Navigation visible camera",
+          "value": "1/4\" CMOS 1.3 MP, 1.75 mm, global shutter, FOV 89.2 deg (H) x 76.6 deg (V) (+/-5%), 1280x1024 @ 60 fps"
+        },
+        {
+          "label": "Navigation infrared camera",
+          "value": "8-14 um long-wave, 12 um pixel, 640x512, 4.8 mm, FOV 77.3 deg (H) x 65.2 deg (V) (+/-5%), 640x512 @ 50 fps"
+        },
+        {
+          "label": "Visual navigation positioning",
+          "value": "Max speed >=150 km/h @ 200 m, >=300 km/h @ 1000 m, >=400 km/h @ 2000 m; altitude 100-3000 m; output 10 Hz"
+        },
+        {
+          "label": "Visual navigation accuracy",
+          "value": "100-300 m <=15 m (1 sigma); >=300 m <=3% x H + 5 m (1 sigma)"
+        },
+        {
+          "label": "Navigation terrain",
+          "value": "Forest, village, coastline, gobi and hills"
+        },
+        {
+          "label": "Extended functions",
+          "value": "Visual target positioning, image-matching guidance"
+        },
+        {
+          "label": "Reconnaissance visible camera",
+          "value": "1/3.52\" CMOS, 16 mm, FOV 14.8 deg (H) x 8.4 deg (V) (+/-5%), 1920x1080 @ 50 fps, 4x digital zoom"
+        },
+        {
+          "label": "Reconnaissance visible range",
+          "value": "Daytime visibility >=8 km: adult (0.6x1.8 m) >330 m, medium truck (2.3x4.6 m) >1400 m, fortification (4x6 m) >2000 m"
+        },
+        {
+          "label": "Reconnaissance infrared camera",
+          "value": "8-14 um long-wave, 12 um pixel, 640x512, 35 mm, FOV 12.5 deg (H) x 10.0 deg (V) (+/-5%), 640x512 @ 50 fps, 4x digital zoom"
+        },
+        {
+          "label": "Reconnaissance infrared range",
+          "value": "Night visibility >=8 km, humidity <=60%, background delta-T >=5 K: adult >330 m, medium truck >800 m, fortification >1500 m"
+        },
+        {
+          "label": "Laser rangefinder",
+          "value": "Class 1 laser, 905 nm, range 10-2200 m, accuracy +/-1 m, rate <=4 Hz"
+        },
+        {
+          "label": "Vision processor",
+          "value": "Multi-target detection/recognition of person, vehicle, bridge and fortification; detect-track cycle >=50 Hz; target size >=16x16 and <=512x512 pixels; detection >=95%; recognition >=85%; false alarm <=5%; tracking speed >=128 px/frame; anti-occlusion, anti-shake, scale-adaptive"
+        },
+        {
+          "label": "Gimbal dimensions",
+          "value": "110.0 mm x 105.0 mm x 145.0 mm"
+        },
+        {
+          "label": "Weight",
+          "value": "Three-axis gimbal 470 g +/-5 g"
+        },
+        {
+          "label": "Target positioning",
+          "value": "CEP 10 m"
+        },
+        {
+          "label": "Input power",
+          "value": "DC 10.8-26.4 V @ 3 A, steady consumption <=15 W"
+        },
+        {
+          "label": "Operating temperature",
+          "value": "-20 degC to +55 degC"
+        },
+        {
+          "label": "Storage temperature",
+          "value": "-45 degC to +60 degC"
+        },
+        {
+          "label": "Protection",
+          "value": ">=IP65"
+        },
+        {
+          "label": "Electrical interfaces",
+          "value": "Video: network, HDMI. Control: TTL UART, network, SBUS. Power: XT30. Storage: <=512 G Micro SD."
+        }
+      ],
+      "applications": [
+        "Visual navigation under satellite-navigation denial on multirotor, fixed-wing and VTOL platforms",
+        "Long-range reconnaissance and live video return of personnel, vehicles, fortifications and high-value targets",
+        "Laser ranging with target detection, recognition, lock-and-track and positioning guidance"
+      ],
+      "selection": "The X3 is the heaviest and most capable FALCON member, combining visual navigation and a stabilised reconnaissance channel in one payload. Choose it when the mission needs both navigation and observation from a single gimbal station.",
+      "dataFlags": [
+        "The source page states that FALCON X3 visual navigation uses satellite and elevation maps as reference for ground-scene matching, applies to outdoor complex terrain (city, forest, coast, gobi, hills) with ground-observation conditions, and is not suitable for underground, tunnel, utility-corridor or indoor scenes lacking satellite-imagery reference and a visible ground view.",
+        "Accuracy and altitude figures must be read under the specification's stated test conditions and are not a guarantee for every mission.",
+        "Flight-safety functions should be used with the other navigation, control and safety systems; the product output is not the sole safety criterion."
+      ],
+      "note": "",
+      "image": "/images/products/falcon-x3/main.jpg",
+      "imageAlt": "FALCON X3 - Tactical Five-Aperture Inertially Stabilised Gimbal",
+      "imageW": 1200,
+      "imageH": 748
+    },
+    {
+      "slug": "eagle-autonomous-system",
+      "model": "EAGLE",
+      "series": "eagle",
+      "name": "EAGLE Series",
+      "subtitle": "UAV Autonomous Flight System",
+      "summary": "The EAGLE series targets the higher level of autonomous flight requirement: it fuses environmental perception, positioning and navigation, path planning, obstacle avoidance and intelligent decision making into an autonomous flight system for UAVs and eVTOL, moving platforms from 'automatic flight' to 'autonomous task execution'. Environmental perception combines multi-spectral electro-optical and vision sensors into one view of obstacles, terrain and targets; path planning and avoidance run online mapping and dynamic re-planning; intelligent decision handling covers task-level decisions and autonomous anomaly response, reducing dependence on the pilot and the ground station.",
+      "blurb": "EAGLE autonomous flight system: fused multi-spectral EO + vision perception, online mapping and dynamic re-planning, task-level autonomous decision making; built on the HAWK EO perception and FALCON visual navigation modules plus an embedded compute platform.",
+      "figcaption": "EAGLE series UAV autonomous flight system",
+      "specs": [
+        {
+          "label": "Product / model",
+          "value": "EAGLE series UAV autonomous flight system"
+        },
+        {
+          "label": "Environmental perception",
+          "value": "Multi-spectral electro-optical and vision sensor fusion; obstacles, terrain and targets perceived as one integrated view"
+        },
+        {
+          "label": "Path planning and avoidance",
+          "value": "Online mapping and dynamic re-planning; autonomous avoidance and adaptive route adjustment in complex environments"
+        },
+        {
+          "label": "Intelligent decision making",
+          "value": "Task-level autonomous decisions and autonomous anomaly handling; reduces dependence on the pilot and ground station"
+        },
+        {
+          "label": "Technical composition",
+          "value": "HAWK intelligent EO perception; FALCON visual navigation and positioning; embedded intelligent compute platform; autonomous planning and decision algorithms"
+        }
+      ],
+      "applications": [
+        "Low-altitude logistics and inspection",
+        "Border and maritime patrol",
+        "Emergency rescue reconnaissance",
+        "eVTOL intelligent driving assistance",
+        "Autonomous flight capability customisation and joint development for industrial customers"
+      ],
+      "selection": "The EAGLE page is a system-level offering rather than a single part: it describes how HAWK perception and FALCON navigation are combined on an embedded compute platform with autonomous planning and decision software. Specify the platform, payload and autonomy scope before quoting.",
+      "dataFlags": [
+        "The source page for the EAGLE series gives no dimensional, mass, power or interface figures; those are therefore not filled in here."
+      ],
+      "note": "",
+      "image": "/images/products/eagle-autonomous-system/main.jpg",
+      "imageAlt": "EAGLE Series - UAV Autonomous Flight System",
+      "imageW": 720,
+      "imageH": 490
+    },
+    {
+      "slug": "eagle-a1",
+      "model": "EAGLE-A1",
+      "series": "eagle",
+      "name": "EAGLE-A1",
+      "subtitle": "Airborne Perception and Autonomous Obstacle Avoidance System",
+      "summary": "The EAGLE-A1 is an airborne perception and autonomous obstacle avoidance system for multirotor, VTOL fixed-wing and unmanned helicopter platforms. It fuses a 3D LiDAR with a forward-facing vision camera to build a local 3D occupancy map centred on the aircraft in real time, detects obstacles ahead of the route, measures range and judges collision risk, and then plans a local detour that respects the platform's motion constraints and safety margin. Its decisions come out as fly, slow down, hover or avoidance-failed commands. The system is delivered as one integrated payload: the compute platform, LiDAR, vision camera and interface electronics are combined into a single unit with unified power, comms and flight-controller interfaces, and perception distance, safety distance and planning range are configurable per platform.",
+      "blurb": "EAGLE-A1 LiDAR + vision airborne avoidance: 0-190 m LiDAR @10% reflectivity, 70.4 x 77.2 deg, 1920x1080 camera 64 x 39 deg, occupancy map <=0.2 m, safety distance >=3 m, >=6 m/s, >=10 Hz, DC 12-26 V <=30 W, <=250x180x120 mm <=900 g, IP54.",
+      "figcaption": "EAGLE-A1 airborne perception and autonomous obstacle avoidance system",
+      "specs": [
+        {
+          "label": "Product / model",
+          "value": "EAGLE-A1 airborne perception and autonomous obstacle avoidance system"
+        },
+        {
+          "label": "Perception fusion",
+          "value": "3D LiDAR plus forward-facing vision camera; LiDAR supplies range and 3D structure, vision supplies texture and outline"
+        },
+        {
+          "label": "LiDAR effective range",
+          "value": "0 to 190 m at 10% reflectivity"
+        },
+        {
+          "label": "LiDAR field of view",
+          "value": "70.4 deg (horizontal) x 77.2 deg (vertical)"
+        },
+        {
+          "label": "Camera resolution",
+          "value": "1920 x 1080"
+        },
+        {
+          "label": "Camera field of view",
+          "value": "64 deg (horizontal) x 39 deg (vertical)"
+        },
+        {
+          "label": "3D obstacle map resolution",
+          "value": "<=0.2 m"
+        },
+        {
+          "label": "Avoidance safety distance",
+          "value": ">=3 m, configurable"
+        },
+        {
+          "label": "Autonomous flight speed",
+          "value": ">=6 m/s"
+        },
+        {
+          "label": "Output frequency",
+          "value": ">=10 Hz"
+        },
+        {
+          "label": "Communication interface",
+          "value": "Gigabit Ethernet, RS422, LVTTL UART"
+        },
+        {
+          "label": "Input power",
+          "value": "DC 12 to 26 V"
+        },
+        {
+          "label": "Power consumption",
+          "value": "<=30 W"
+        },
+        {
+          "label": "Dimensions",
+          "value": "<=250 mm x 180 mm x 120 mm"
+        },
+        {
+          "label": "Weight",
+          "value": "<=900 g"
+        },
+        {
+          "label": "Operating temperature",
+          "value": "-20 degC to +55 degC"
+        },
+        {
+          "label": "Ingress protection",
+          "value": "IP54"
+        },
+        {
+          "label": "Electrical interfaces",
+          "value": "Video: Gigabit Ethernet. Control: RS422, CAN, LVTTL UART. Power: DC 12-26 V."
+        },
+        {
+          "label": "Workflow",
+          "value": "Fused perception (LiDAR point cloud + forward vision) -> 3D mapping (rolling local occupancy map) -> risk detection (real-time route collision judgement) -> detour planning (local trajectory satisfying motion constraints) -> decision execution (fly / slow down / hover)"
+        }
+      ],
+      "applications": [
+        "Airborne perception and autonomous avoidance on multirotor UAVs and VTOL fixed-wing UAVs",
+        "Safe low-altitude flight in complex terrain and urban environments",
+        "Coordination with flight-controller safety mechanisms to raise autonomous mission reliability"
+      ],
+      "selection": "EAGLE-A1 is the platform-side autonomy layer: add it where the aircraft must fly safely through cluttered or urban low altitude. It complements FALCON visual navigation (which covers GNSS-denied positioning) and can sit beside HAWK electro-optical payloads on the same airframe.",
+      "dataFlags": [
+        "Perception distance, safety distance and planning range are configurable per platform capability; the figures above are the published baseline, so confirm the configuration you need."
+      ],
+      "note": "",
+      "image": "/images/products/eagle-a1/main.jpg",
+      "imageAlt": "EAGLE-A1 - Airborne Perception and Autonomous Obstacle Avoidance System",
+      "imageW": 1200,
+      "imageH": 799
+    },
+    {
+      "slug": "eagle-ts8",
+      "model": "EAGLE-TS8",
+      "series": "eagle",
+      "name": "EAGLE-TS8",
+      "subtitle": "Low-Altitude Counter-UAS System",
+      "summary": "The EAGLE-TS8 low-altitude counter-UAS system uses the HA-TS8 electromagnetic-interference-hardened UAV as its air platform and integrates the FALCON X2 Pro visual navigation and positioning module, the HAWK-075GT electro-optical gimbal and the S1 (LX-Navi-S1) navigation spoofing device, closing the loop of autonomous positioning, target detection and navigation spoofing against small low-altitude UAVs. Under satellite denial or spoofing the air platform still flies routes and returns home by visual navigation alone; the HAWK-075GT gimbal (long-focus, short-focus and infrared channels) searches, identifies and tracks the aerial target, and the tracker's angle output combined with the aircraft's pose yields the target's latitude and longitude. The S1 then transmits a simulated signal on the target's navigation band, steering it to yaw, hover, return or land. It is aimed at critical-site protection, major-event security and border low-altitude defence, and comes in an EAGLE-TS8-Lite (daytime) and EAGLE-TS8-Pro (day/night) configuration.",
+      "blurb": "EAGLE-TS8 counter-UAS system on the HA-TS8 platform: 1000 mm wheelbase, 8 kg (single battery) / 10 kg (dual battery) payload, >=45 min empty / >=19 min full-load, 54 km/h cruise, FALCON X2 Pro + HAWK-075GT + S1 spoofing, CEP 10 m target geolocation, 200-800 m spoofing radius.",
+      "figcaption": "EAGLE-TS8 low-altitude counter-UAS system with integrated air platform",
+      "specs": [
+        {
+          "label": "Product / model",
+          "value": "EAGLE-TS8 low-altitude counter-UAS system (HA-TS8 platform)"
+        },
+        {
+          "label": "Air platform",
+          "value": "HA-TS8 four-rotor quad-propeller multirotor"
+        },
+        {
+          "label": "Wheelbase",
+          "value": "1000 mm"
+        },
+        {
+          "label": "Unfolded dimensions (L x W x H)",
+          "value": "930 mm x 1060 mm x 460 mm"
+        },
+        {
+          "label": "Folded dimensions (L x W x H)",
+          "value": "560 mm x 450 mm x 460 mm"
+        },
+        {
+          "label": "Maximum payload",
+          "value": "8 kg (single battery); 10 kg (dual battery)"
+        },
+        {
+          "label": "Mission payload mass",
+          "value": "<=1.5 kg"
+        },
+        {
+          "label": "Endurance",
+          "value": ">=45 min (empty); >=19 min (full payload)"
+        },
+        {
+          "label": "Cruise speed",
+          "value": "54 km/h"
+        },
+        {
+          "label": "Battery",
+          "value": "12S 22000 mAh modular battery, rapid swap, nominal 44.4 V"
+        },
+        {
+          "label": "Deploy / stow time",
+          "value": "<=3 min"
+        },
+        {
+          "label": "Visual navigation module",
+          "value": "FALCON X2 Pro: visible, infrared, rangefinder and attitude sensors; pure visual, visual+satellite, satellite+visual or external-INS combined; visible 100-3000 m (FOV 90 deg), infrared 150-3000 m (FOV 80 deg); <=20 m (1 sigma) at 100-300 m, <=3% x H + 10 m (1 sigma) at >=300 m; UBLOX 230400 bps >=10 Hz; 2x RS422 + 2x LVTTL UART; DC 12 V <=15 W; 86 x 67 x 59 mm <=250 g"
+        },
+        {
+          "label": "EO gimbal payload",
+          "value": "HAWK-075GT: two-axis (roll, pitch) gyro-stabilised with internal wiring; roll -70 to +70 deg, pitch -140 to +95 deg, controllable pitch -90 to +60 deg; gyro stabilisation <=0.02 deg; angle accuracy 0.1 deg; long-focus 1/3.52\" CMOS 16.26 mm FOV 14.8 x 8.4 deg 1920x1080@50 fps; short-focus 1/4\" CMOS 1.75 mm FOV 113.1 x 63.6 deg 1280x720@100 fps; LWIR 8-14 um 640x512@12 um 10 mm FOV 16.9 x 12.8 deg; identification distance >=600 m long-focus / >=80 m short-focus / >=400 m infrared for a Phantom 4-class UAV (visibility >=8 km); CEP 10 m; DC 10.8-26.4 V@3 A <=9 W; gimbal 80 g +/-5 g, servo controller and tracker 42 g +/-2 g"
+        },
+        {
+          "label": "Navigation spoofing payload",
+          "value": "S1 (LX-Navi-S1): GPS L1 (1575.42 MHz), BDS B1I (1561.098 MHz), GLONASS G1 (1602 MHz); 20 dBm, EIRP <=1 W; radius 200-800 m; response <=5 s; 360 deg omnidirectional and directional; area denial (defence circle) and navigation signal simulation; <=0.85 kg; 88 x 42 x 189 mm (+/-2 mm)"
+        },
+        {
+          "label": "Payload power",
+          "value": "DC 24 V / DC 12 V via belly-mass distributor; combined payload consumption <=50 W including margin"
+        },
+        {
+          "label": "Operating temperature",
+          "value": "-20 degC to +55 degC"
+        },
+        {
+          "label": "Storage temperature",
+          "value": "-40 degC to +60 degC"
+        },
+        {
+          "label": "Protection",
+          "value": "Airframe waterproof and dustproof; spoofing device IP66"
+        },
+        {
+          "label": "Wind resistance",
+          "value": "Level 6"
+        },
+        {
+          "label": "Arm structure",
+          "value": "CNC precision self-locking quick-release arms; folded size reduced by approx. 70%"
+        },
+        {
+          "label": "Airframe material",
+          "value": "Aerospace-grade ultralight carbon fibre, integral welding process"
+        },
+        {
+          "label": "Belly mass",
+          "value": "Open rack with 4x M5 threaded holes + 2x phi 6 H7 locating pins; mounting face flatness better than 0.1 mm; payload changeover <=5 min"
+        },
+        {
+          "label": "Model variants",
+          "value": "EAGLE-TS8-Lite (daytime): FALCON X2 Lite + HAWK-075G + S1, payload approx. 1.2 kg. EAGLE-TS8-Pro (day/night): FALCON X2 Pro + HAWK-075GT + S1, payload approx. 1.25 kg. Both share the HA-TS8 platform and spoofing device."
+        }
+      ],
+      "applications": [
+        "Critical-site protection",
+        "Major-event security",
+        "Border low-altitude defence",
+        "Discover - locate - spoof chain for small low-altitude UAVs"
+      ],
+      "selection": "Choose EAGLE-TS8-Lite for daytime and good-visibility duty, and EAGLE-TS8-Pro when the shift covers night or low visibility: the difference is the visual navigation module (X2 Lite vs X2 Pro) and the EO gimbal (HAWK-075G vs HAWK-075GT), everything else is identical.",
+      "dataFlags": [
+        "The source page states that spoofing is effective against targets that rely primarily on satellite navigation for positioning and route flight, and is limited or ineffective against targets using pure vision, pure inertial or terrain-matching navigation that does not depend on satellite navigation.",
+        "The 200-800 m spoofing radius is a reference value under typical conditions and is affected by terrain occlusion, target altitude and receiver performance; the final landing point of a spoofed target cannot be fully controlled.",
+        "Use of the spoofing device operates on satellite navigation bands and must comply with national radio-management, flight-management and security regulations, be approved by the competent authority, and not be operated without approval at airports, ports, airways or in densely built-up urban areas.",
+        "Task profiles, handling strategies and spoofing parameters are set by mission planning and by approval of the competent authority."
+      ],
+      "note": "Regulated end use: radio-frequency emission on satellite navigation bands. Compliance with local spectrum and airspace rules is the customer's responsibility.",
+      "image": "/images/products/eagle-ts8/main.jpg",
+      "imageAlt": "EAGLE-TS8 - Low-Altitude Counter-UAS System",
+      "imageW": 1000,
+      "imageH": 1000
+    },
+    {
+      "slug": "iair-yunkan-2b",
+      "model": "YunKuan-2B (云瞰-2B)",
+      "series": "iair",
+      "name": "YunKuan-2B",
+      "subtitle": "Low-Altitude Perception Vision-Language Model",
+      "summary": "YunKuan-2B is an open-vocabulary vision-language model for low-altitude imagery. Instead of a fixed class list, you hand it a text query - 'car', 'truck', 'bus', or 'the person wearing a yellow safety helmet' - and it returns bounding boxes, confidence scores and counts, so adding a class does not require new capture, new annotation, retraining or redeployment. The 2B-parameter model runs on a single 8 GB GPU, which suits workstation, ground-station or edge deployment with offline inference; one base model natively supports 11 task types, so detection, counting and visual question answering share the same model instead of separate engineering per task.",
+      "blurb": "YunKuan-2B open-vocabulary low-altitude vision-language model: 2B parameters, single 8 GB GPU, 0.3-1.0 s per image (bench measured, transfer included), 11 native tasks, JSON/CSV output of boxes + confidence + counts.",
+      "figcaption": "YunKuan-2B low-altitude perception model, open-vocabulary detection workbench",
+      "specs": [
+        {
+          "label": "Product / model",
+          "value": "YunKuan-2B (云瞰-2B) low-altitude perception model"
+        },
+        {
+          "label": "Parameter scale",
+          "value": "2B (low-altitude domain fine-tuned vision-language base plus task heads)"
+        },
+        {
+          "label": "Per-image latency",
+          "value": "0.3 to 1.0 s (workbench measured, transfer included; varies with resolution and number of queried classes)"
+        },
+        {
+          "label": "Hardware",
+          "value": "Single card from 8 GB VRAM; can run offline, imagery stays inside the internal network"
+        },
+        {
+          "label": "Input / output",
+          "value": "Low-altitude imagery (8-bit visible is best); output boxes + confidence + counts, JSON / CSV"
+        },
+        {
+          "label": "Open-vocabulary detection",
+          "value": "No extra annotation or training for new scenes or classes; describe the target in text and get detections with counts"
+        },
+        {
+          "label": "Fine-grained conditional detection",
+          "value": "Filter by colour, clothing, posture and other attributes, not only coarse person/vehicle classes; e.g. 'the person wearing a yellow safety helmet'"
+        },
+        {
+          "label": "Counting and image Q&A",
+          "value": "Answers questions such as how many vehicles are in the image or how bright and visible the scene is; results can be written straight to a database"
+        },
+        {
+          "label": "Global scene understanding (6 tasks)",
+          "value": "Scene classification, multi-label recognition, target counting, image captioning, detailed captioning, visual question answering"
+        },
+        {
+          "label": "Region and spatial understanding (5 tasks)",
+          "value": "Region question answering, region captioning, region classification, object detection, referring-expression grounding"
+        },
+        {
+          "label": "Demo workbench",
+          "value": "Open-vocabulary target detection with multi-class queries, custom score threshold, per-class colouring, full JSON download (pixel coordinates and confidence)"
+        }
+      ],
+      "applications": [
+        "Industry-specific targets: power-component defects, worksite safety wear, river floating debris, road distress",
+        "Special imaging: infrared, low-light or multispectral, which need re-matched channels and data",
+        "Edge deployment where airborne or vehicle compute is limited and small models at high frame rate are needed",
+        "On-premises requirements where data must not leave the internal network"
+      ],
+      "selection": "YunKuan-2B is the detection brain. Pair it with the IAIR labeler for data preparation, the low-altitude perception workstation for delivery, or custom model development when your targets, sensors or latency targets are specific. Try it first with your own imagery before committing.",
+      "dataFlags": [
+        "16-bit imagery must first be converted to 8-bit; uploaded as-is it returns 0 targets.",
+        "Low-contrast thermal imagery needs the score threshold lowered to 0.25-0.30 (default 0.5 misses everything); extremely small targets below 10 pixels, strong backlight, fog and rain also degrade results.",
+        "Pixel-level semantic segmentation and cross-temporal change detection are not yet available in the current version.",
+        "Chinese class names require vocabulary mapping; English class names are recommended."
+      ],
+      "note": "",
+      "image": "/images/products/iair-yunkan-2b/main.jpg",
+      "imageAlt": "YunKuan-2B - Low-Altitude Perception Vision-Language Model",
+      "imageW": 1200,
+      "imageH": 546
+    },
+    {
+      "slug": "iair-labeler",
+      "model": "IAIR Labeler",
+      "series": "iair",
+      "name": "IAIR Labeler",
+      "subtitle": "Low-Altitude Data Annotation Platform",
+      "summary": "The IAIR Labeler is an annotation workbench for low-altitude imagery: catalogue indexing, task assignment, model pre-annotation, human review, risk queues and benchmark export all run in the same interface. A raw image from ingest to export follows one pipeline, and both annotation results and edit records are retained so they can be re-checked. The platform records who annotated what, what was changed and who reviewed it in a single record, and annotation versions map one-to-one to model versions so training data is reproducible and evaluation results can be rolled back and compared.",
+      "blurb": "IAIR Labeler low-altitude annotation platform: multi-source ingest, model pre-annotation with human review, risk queues and QA records, versioned annotations tied to model versions, export to train-ready samples, JSON labels and fixed benchmarks.",
+      "figcaption": "IAIR Labeler low-altitude annotation platform workbench",
+      "specs": [
+        {
+          "label": "Product / model",
+          "value": "IAIR Labeler low-altitude data annotation platform"
+        },
+        {
+          "label": "Annotation workflow",
+          "value": "Multi-source ingest (raw images, video, tracks and metadata) -> pre-annotation revision (rules, OCR and model drafts confirmed and edited by a human) -> QC and versioning (risk queues plus sampling lists, edits evidenced) -> export and feedback (labels exported per task, problem samples returned to the review queue)"
+        },
+        {
+          "label": "Task coverage",
+          "value": "Scene and environment state (scene class, urban function, observation conditions); detection and semantic segmentation (boxes with counts, pixel-level masks); OCR and event Q&A (text recognition, event description, question-answer pairs); image restoration and pairing (degradation type and severity, paired clean image)"
+        },
+        {
+          "label": "Deliverables",
+          "value": "Train-ready samples split by task; unified JSON label files (boxes, masks, text, QA pairs); metadata and QC records (source, time phase, editor, review conclusion); fixed benchmark evaluation sets for model-version comparison"
+        },
+        {
+          "label": "Versioning",
+          "value": "Annotation versions map one-to-one to model versions; training data reproducible, evaluation results rollback-comparable"
+        },
+        {
+          "label": "Audit trail",
+          "value": "Who annotated, what changed and who reviewed are recorded in one record"
+        }
+      ],
+      "applications": [
+        "Low-altitude imagery annotation and QA for detection, segmentation, OCR and event Q&A",
+        "Benchmark set construction for model-version comparison",
+        "Closed loop with YunKuan-2B: annotated data flows back to domain training"
+      ],
+      "selection": "Start here when you have raw low-altitude imagery and need trainable data. The exported samples feed YunKuan-2B domain training, closing the annotation-train-evaluate-feedback loop.",
+      "dataFlags": [
+        "The source page lists the platform's capabilities and deliverables; it does not publish licensing, seat counts or pricing."
+      ],
+      "note": "",
+      "image": "/images/products/iair-labeler/main.jpg",
+      "imageAlt": "IAIR Labeler - Low-Altitude Data Annotation Platform",
+      "imageW": 1200,
+      "imageH": 375
+    },
+    {
+      "slug": "iair-perception-workstation",
+      "model": "IAIR Perception Workstation",
+      "series": "iair",
+      "name": "IAIR Perception Workstation",
+      "subtitle": "Low-Altitude Perception Workstation",
+      "summary": "The low-altitude perception workstation puts the model, the annotation tools and the business interfaces into one machine: connect a monitor and use it. It runs on the internal network, works offline, and imagery does not need to leave the site - which suits industry customers with data-compliance and network-isolation requirements. It ships as an integrated workstation (tower or rack), an edge box (vehicle, airborne or portable), or a private server (server room, shared by multiple users), and connects directly to the HAWK, FALCON and EAGLE electro-optical and navigation products for an integrated payload-plus-model-plus-workbench delivery.",
+      "blurb": "IAIR Perception Workstation: integrated workstation, edge box or private server; single card from 8 GB with 16/24 GB options; fully offline internal-network deployment with machine-bound licence; outputs boxes + confidence + counts in JSON/CSV plus an HTTP API.",
+      "figcaption": "IAIR low-altitude perception workstation and browser workbench",
+      "specs": [
+        {
+          "label": "Product / model",
+          "value": "IAIR low-altitude perception workstation"
+        },
+        {
+          "label": "Form factors",
+          "value": "Integrated workstation (tower or rack, monitor-ready) / edge box (vehicle, airborne, portable) / private server (server room, multi-user)"
+        },
+        {
+          "label": "Compute",
+          "value": "Single card from 8 GB, with 16 / 24 GB options; selected by concurrent streams, image resolution and frame rate"
+        },
+        {
+          "label": "Deployment",
+          "value": "Fully offline, internal-network; licence bound to the machine, optional online activation"
+        },
+        {
+          "label": "Input",
+          "value": "Single image, batch directory, video-stream frame extraction, integration with existing EO payloads and ground stations"
+        },
+        {
+          "label": "Output",
+          "value": "Detection boxes + confidence + counts; JSON / CSV; HTTP API for business systems"
+        },
+        {
+          "label": "Bundled software",
+          "value": "Low-altitude perception workbench (browser interface), IAIR annotation tool (optional), model upgrade service"
+        },
+        {
+          "label": "Delivery and service",
+          "value": "On-site installation, environment configuration, model and threshold tuning, integration with customer systems; on-site training including annotation standards and result interpretation; one year of maintenance (three years optional) with model version upgrades and issue response"
+        },
+        {
+          "label": "Integration",
+          "value": "Directly integrates with HAWK, FALCON and EAGLE series EO and navigation products"
+        }
+      ],
+      "applications": [
+        "On-premises low-altitude imagery review and batch screening",
+        "Video-stream real-time alarming with configurable concurrency",
+        "Offline inspection and annotation where data must not leave the site"
+      ],
+      "selection": "Selection guidance from the source: for image review and batch screening an 8 GB integrated unit is sufficient; for video-stream real-time alarming start at 16 GB and write frame rate and concurrency into the acceptance criteria.",
+      "dataFlags": [
+        "The source page describes form factors and service scope but does not publish pricing."
+      ],
+      "note": "",
+      "image": "/images/products/iair-perception-workstation/main.jpg",
+      "imageAlt": "IAIR Perception Workstation - Low-Altitude Perception Workstation",
+      "imageW": 1200,
+      "imageH": 652
+    },
+    {
+      "slug": "iair-custom-model-dev",
+      "model": "IAIR Custom Model",
+      "series": "iair",
+      "name": "IAIR Custom Model Development",
+      "subtitle": "Custom Model Development Service",
+      "summary": "The general model covers most low-altitude scenes. When targets are very small, imaging is unusual (infrared, low light, multispectral), or there are hard requirements on accuracy and latency, training a version on your own data is more economical. The workflow is: ingest and annotate on the IAIR platform with model pre-annotation plus human review; fine-tune on the YunKuan-2B base, with quantisation and distillation when the model must run on edge devices; evaluate on both a public test set and the customer's business set so accuracy, recall, false-alarm rate and latency are all measured with a list of failure scenarios; then deliver weights, inference image, calling examples, the evaluation report and usage notes, with on-site deployment and tuning available.",
+      "blurb": "IAIR custom model development: ingest + annotation, fine-tuning and distillation on the YunKuan-2B base, dual-layer evaluation, delivery of weights + Docker inference image + API + report. Reference timeline 2-3 weeks small, 4-8 weeks full, +1-2 weeks edge adaptation.",
+      "figcaption": "IAIR custom model development workflow and deliverables",
+      "specs": [
+        {
+          "label": "Product / model",
+          "value": "IAIR custom model development service"
+        },
+        {
+          "label": "Step 1 - data ingest and annotation",
+          "value": "Ingest raw images, video and tracks on the IAIR annotation platform; model pre-annotation plus human review; deliver train-ready samples, annotation standards and QC records"
+        },
+        {
+          "label": "Step 2 - fine-tuning and distillation",
+          "value": "Domain fine-tuning on the YunKuan-2B base; quantisation and distillation to target compute and latency when deploying to edge devices"
+        },
+        {
+          "label": "Step 3 - evaluation",
+          "value": "Dual-layer evaluation on a public test set plus the customer business set: accuracy, recall, false-alarm rate and latency all reported, with a failure-scenario list"
+        },
+        {
+          "label": "Step 4 - delivery",
+          "value": "Model weights, inference image, calling examples, evaluation report, usage notes; on-site deployment and tuning available"
+        },
+        {
+          "label": "Deliverables - model",
+          "value": "Trained weights plus inference service (Docker image, adaptable to domestic environments)"
+        },
+        {
+          "label": "Deliverables - evaluation",
+          "value": "Per-scene, per-target accuracy / recall / latency report with failure cases"
+        },
+        {
+          "label": "Deliverables - interface",
+          "value": "HTTP API, batch detection script, JSON / CSV result format documentation"
+        },
+        {
+          "label": "Deliverables - data",
+          "value": "Annotated dataset and annotation standards (data ownership and usage rights per contract)"
+        },
+        {
+          "label": "Reference timeline - small scale",
+          "value": "2 to 3 weeks (data already prepared, few classes)"
+        },
+        {
+          "label": "Reference timeline - full custom",
+          "value": "4 to 8 weeks (capture and annotation from scratch, or with infrared / multispectral channels)"
+        },
+        {
+          "label": "Reference timeline - edge adaptation",
+          "value": "1 to 2 additional weeks on top of a custom build (quantisation and engineering)"
+        }
+      ],
+      "applications": [
+        "Small targets or unusual imaging (infrared, low light, multispectral)",
+        "Hard accuracy or latency requirements",
+        "Edge deployment with limited airborne or vehicle compute",
+        "On-premises data residency requirements"
+      ],
+      "selection": "The source offers one free evaluation round: send a batch of field imagery and the targets you need, and the returned report covers accuracy and failure scenarios before you decide whether a custom build is worthwhile.",
+      "dataFlags": [
+        "Timelines are reference ranges from the source page and depend on class count and data volume."
+      ],
+      "note": "",
+      "image": "/images/products/iair-custom-model-dev/main.jpg",
+      "imageAlt": "IAIR Custom Model Development - Custom Model Development Service",
+      "imageW": 993,
+      "imageH": 589
     }
   ]
 }

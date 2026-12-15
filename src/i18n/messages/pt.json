@@ -558,7 +558,11 @@
       "teso": "UAV atrelado",
       "sphere": "Inspeção em gaiola",
       "raze": "Asa tandem / asa fixa",
-      "dart": "Asa fixa / interceptador"
+      "dart": "Asa fixa / interceptador",
+      "hawk": "Designação EO/IR",
+      "falcon": "Navegação visual",
+      "eagle": "Sistemas autônomos",
+      "iair": "IA de baixa altitude"
     }
   }
 }

@@ -558,7 +558,11 @@
       "teso": "UAV cautivo",
       "sphere": "Inspección enjaulada",
       "raze": "Ala tándem / ala fija",
-      "dart": "Ala fija / interceptor"
+      "dart": "Ala fija / interceptor",
+      "hawk": "Designación EO/IR",
+      "falcon": "Navegación visual",
+      "eagle": "Sistemas autónomos",
+      "iair": "IA de baja altitud"
     }
   }
 }

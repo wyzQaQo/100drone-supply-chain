@@ -558,7 +558,11 @@
       "teso": "UAV captif",
       "sphere": "Inspection en cage",
       "raze": "Aile tandem / aile fixe",
-      "dart": "Aile fixe / intercepteur"
+      "dart": "Aile fixe / intercepteur",
+      "hawk": "Désignation EO/IR",
+      "falcon": "Navigation visuelle",
+      "eagle": "Systèmes autonomes",
+      "iair": "IA basse altitude"
     }
   }
 }

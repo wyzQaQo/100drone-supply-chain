@@ -8,6 +8,7 @@ import { formatDate } from "@/lib/utils";
 import { getTranslations } from "next-intl/server";
 import { BLOG_POSTS, localizedPost, localizedTag } from "@/lib/blog-posts";
 import { siteCopy } from "@/lib/site-l10n";
+import MarkdownContent from "@/components/blog/MarkdownContent";
 
 function ArrowLeft({ size = 12 }: { size?: number }) {
   return (
@@ -107,50 +108,7 @@ export default async function BlogPostPage({
         </div>
 
         {/* Content */}
-        <div className="prose prose-invert prose-headings:text-white/80 prose-headings:font-bold prose-p:text-white/40 prose-p:leading-relaxed prose-li:text-white/40 prose-strong:text-white/60 prose-a:text-[#00D4FF] prose-a:no-underline hover:prose-a:underline max-w-none">
-          {post.content.split("\n\n").map((paragraph, i) => {
-            if (paragraph.startsWith("## ")) {
-              return (
-                <h2
-                  key={i}
-                  className="font-bold text-xl text-white/70 mt-10 mb-4"
-                >
-                  {paragraph.replace("## ", "")}
-                </h2>
-              );
-            }
-            if (paragraph.startsWith("### ")) {
-              return (
-                <h3
-                  key={i}
-                  className="font-bold text-lg text-white/60 mt-8 mb-3"
-                >
-                  {paragraph.replace("### ", "")}
-                </h3>
-              );
-            }
-            if (paragraph.startsWith("- ")) {
-              return (
-                <ul key={i} className="space-y-2 my-4">
-                  {paragraph.split("\n").map((item, j) => (
-                    <li
-                      key={j}
-                      className="flex items-start gap-2 text-white/40 text-sm"
-                    >
-                      <span className="text-[#00D4FF]/40 mt-1">+</span>
-                      {item.replace("- ", "")}
-                    </li>
-                  ))}
-                </ul>
-              );
-            }
-            return (
-              <p key={i} className="text-white/40 leading-relaxed my-4">
-                {paragraph}
-              </p>
-            );
-          })}
-        </div>
+        <MarkdownContent content={post.content} />
 
         {/* CTA */}
         <div className="mt-16 p-8 border border-[#00D4FF]/10 bg-[#00D4FF]/[0.02]">

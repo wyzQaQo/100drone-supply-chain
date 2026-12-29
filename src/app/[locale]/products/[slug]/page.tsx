@@ -2,7 +2,7 @@ import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 import { getTranslations } from "next-intl/server";
 import { Link } from "@/i18n/routing";
-import { constructSlugMetadata } from "@/lib/metadata";
+import { constructSlugMetadata, pickMetadataTitle } from "@/lib/metadata";
 import { StructuredData } from "@/components/seo/StructuredData";
 import { productSchema, breadcrumbSchema } from "@/lib/structured-data";
 import { SITE } from "@/lib/constants";
@@ -34,11 +34,24 @@ export async function generateMetadata({
   const raw = PRODUCTS.find((x) => x.slug === slug);
   if (!raw) return {};
   const p = localizedProduct(raw, locale);
+  const sc = siteCopy(locale);
+  const cat = CATEGORIES.find((c) => c.slug === p.series);
+  const seriesLabel = sc.categories[p.series]?.label ?? (cat ? cat.label : p.subtitle);
+  const title = pickMetadataTitle(
+    [
+      `${p.name} (${p.model}) — ${p.subtitle} | ${SITE.name}`,
+      `${p.name} — ${p.subtitle} | ${SITE.name}`,
+      `${p.name} (${p.model}) — ${seriesLabel} | ${SITE.name}`,
+      `${p.name} — ${seriesLabel} | ${SITE.name}`,
+      `${p.name} (${p.model}) | ${SITE.name}`,
+    ],
+    locale
+  );
   return constructSlugMetadata({
     locale,
     prefix: "/products",
     slug: p.slug,
-    title: `${p.name} (${p.model}) — ${p.subtitle}`,
+    title,
     description: p.blurb,
     ogImage: `${SITE.url}${p.image}`,
   });
@@ -133,17 +146,17 @@ export default async function ProductDetailPage({
                 {t("requestQuote")}
               </Link>
               <a
-                href={`https://wa.me/${SITE.whatsapp.replace(/\+/g, "")}`}
+                href={SITE.whatsappUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="font-mono text-[11px] uppercase tracking-[0.15em] px-6 py-3 border border-white/15 text-white/60 hover:border-[#00D4FF]/40 hover:text-[#00D4FF] transition-all"
+                className="font-mono text-[11px] uppercase tracking-[0.15em] px-6 py-3 border border-white/15 text-white/70 hover:border-[#25D366]/60 hover:text-[#25D366] transition-all"
               >
-                WhatsApp
+                WhatsApp · {SITE.whatsappDisplay}
               </a>
             </div>
 
             {p.note && (
-              <p className="mt-6 border-l-2 border-amber-400/50 pl-4 text-amber-200/70 text-sm leading-relaxed">
+              <p className="mt-6 border-s-2 border-amber-400/50 ps-4 text-amber-200/70 text-sm leading-relaxed">
                 {p.note}
               </p>
             )}
@@ -152,14 +165,14 @@ export default async function ProductDetailPage({
 
         {/* Specifications */}
         {p.specs.length > 0 && (
-          <section className="mt-16">
+          <section className="cv-auto mt-16">
             <h2 className="font-bold text-2xl text-white/75 mb-6">{t("specs")}</h2>
-            <div className="overflow-hidden border border-white/[0.06]">
+            <div className="overflow-x-auto border border-white/[0.06]">
               <table className="w-full text-sm">
                 <tbody>
                   {p.specs.map((s, i) => (
                     <tr key={i} className={i % 2 ? "bg-white/[0.02]" : ""}>
-                      <th className="w-1/3 px-5 py-3 text-left font-medium text-white/50 align-top">
+                      <th className="w-1/3 px-5 py-3 text-start font-medium text-white/50 align-top">
                         {s.label}
                       </th>
                       <td className="px-5 py-3 text-white/75">{s.value}</td>
@@ -207,14 +220,14 @@ export default async function ProductDetailPage({
 
         {/* Related */}
         {related.length > 0 && (
-          <section className="mt-16">
+          <section className="cv-auto mt-16">
             <h2 className="font-bold text-xl text-white/70 mb-6">{t("related")}</h2>
             <div className="grid grid-cols-1 sm:grid-cols-3 gap-6">
               {related.map((r) => (
                 <Link
                   key={r.slug}
                   href={`/products/${r.slug}`}
-                  className="group border border-white/[0.06] bg-white/[0.01] hover:border-[#00D4FF]/25 transition-all duration-300"
+                  className="uav-card-container group border border-white/[0.06] bg-white/[0.01] hover:border-[#00D4FF]/25 transition-all duration-300"
                 >
                   <div className="bg-white/[0.02] overflow-hidden">
                     {/* eslint-disable-next-line @next/next/no-img-element */}

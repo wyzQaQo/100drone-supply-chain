@@ -4,7 +4,7 @@ import { useState, useEffect } from "react";
 import { Link } from "@/i18n/routing";
 import { motion, AnimatePresence } from "motion/react";
 import { List, X } from "@phosphor-icons/react";
-import { NAV_ITEMS, SITE } from "@/lib/constants";
+import { NAV_ITEMS } from "@/lib/constants";
 import { cn } from "@/lib/utils";
 import { useTranslations } from "next-intl";
 import { LanguageSwitcher } from "./LanguageSwitcher";
@@ -59,10 +59,10 @@ export function Navbar() {
             <span className="font-black text-xl md:text-2xl tracking-tighter text-[#EAEAEA] group-hover:text-[#00D4FF] transition-colors">
               100
               <span className="text-[#00D4FF] group-hover:text-[#EAEAEA] transition-colors">
-                DRONE
+                UAV
               </span>
             </span>
-            <span className="hidden md:block font-mono text-[10px] uppercase tracking-[0.18em] text-white/30 border-l border-white/10 pl-3">
+            <span className="hidden md:block font-mono text-[10px] uppercase tracking-[0.18em] text-white/30 border-s border-white/10 ps-3">
               {tf("brandTag")}
             </span>
           </Link>
@@ -130,6 +130,13 @@ export function Navbar() {
                   </Link>
                 </motion.div>
               ))}
+              <motion.div
+                initial={{ opacity: 0, y: 10 }}
+                animate={{ opacity: 1, y: 0 }}
+                transition={{ delay: 0.25 }}
+              >
+                <LanguageSwitcher />
+              </motion.div>
               <motion.div
                 initial={{ opacity: 0, y: 10 }}
                 animate={{ opacity: 1, y: 0 }}

@@ -1,0 +1,796 @@
+{
+  "tether-gps-100f": {
+    "subtitle": "Industrielle Fesseldrohnen-Bodenstromstation & 100-m-Glasfaser-Tether-Kit",
+    "summary": "Die TetherCore-100F (TC-GPS100F) kombiniert eine mobile 6-kW-Bodenstromstation mit einer automatischen 100-m-Winde für aramidverstärkte Glasfaser-Tetherkabel. Durch geregelte 400–800 V Gleichspannung und zweifasrige Singlemode-Glasfaser ermöglicht das System unterbrechungsfreien 24/7-Dauerflug und EMV-sichere 1-Gbps-Telemetrie für industrielle Multirotoren.",
+    "blurb": "TetherCore-100F (TC-GPS100F): 6 kW Dauer- / 8 kW Spitzenleistung, 100-m-Kevlar-Glasfaserkabel, 1-Gbps-Ethernet, IP54-Koffer.",
+    "imageAlt": "TetherCore-100F industrielle Bodenstromstation für Fesseldrohnen mit automatischer Seilwinde und Multirotor",
+    "figcaption": "TetherCore-100F (TC-GPS100F) 6-kW-Bodenstromstation und 100-m-Glasfaser-Tether-Kit",
+    "selection": "Wählen Sie TetherCore-100F, wenn ein industrieller Multirotor (8–35 kg MTOW) mehrstündigen Dauerbetrieb und störungsfreie Glasfaser-Telemetrie an einem 220-V-Wechselstromnetz oder Generator benötigt. Für Nutzlasten über 30 kg empfehlen sich unsere 40-kW-Drehstromsysteme Teso-60 und Teso-100.",
+    "note": "Das luftseitige DC-DC-Modul (12S / 14S / 18S) und die Glasfaser-Steckverbinder werden vor Auslieferung auf Ihren Kabelbaum abgestimmt.",
+    "specs": [
+      {
+        "label": "Produktmodell",
+        "value": "TetherCore-100F (TC-GPS100F)"
+      },
+      {
+        "label": "AC-Eingangsspannung",
+        "value": "110–240 V AC einphasig (50/60 Hz) oder 380 V AC dreiphasig optional"
+      },
+      {
+        "label": "Tether-Leitungsspannung",
+        "value": "400–800 V DC geregelt mit aktiver Spannungsabfall-Kompensation"
+      },
+      {
+        "label": "Dauer- / Spitzenleistung",
+        "value": "6 kW Dauerleistung / 8 kW Spitze (konfigurierbar bis 15-kW-Modul)"
+      },
+      {
+        "label": "Luftseitiger DC-DC-Wandler",
+        "value": "48 V / 12S–14S Ausgang, 950 g eloxiertes Alugehäuse, Zwangsluftkühlung"
+      },
+      {
+        "label": "Tether-Kabellänge",
+        "value": "100 m Standard (120 m / 150 m Trommeloptionen)"
+      },
+      {
+        "label": "Kabelaufbau",
+        "value": "Aramid-(Kevlar-)Zugkern + HV-Kupferleiter + zweifasrige Singlemode-Glasfaser"
+      },
+      {
+        "label": "Durchmesser & Zugfestigkeit",
+        "value": "3,6 mm Außendurchmesser; Bruchzugkraft >= 150 kgf"
+      },
+      {
+        "label": "Optische Datenbandbreite",
+        "value": "100 Mbps – 1 Gbps Vollduplex-Ethernet über Glasfaser (EMV-fest, < 2 ms Latenz)"
+      },
+      {
+        "label": "Motorisierte Smart-Winde",
+        "value": "Servowinde mit automatischer Zugkraftregelung (0–2,5 m/s) und Drehübertrager"
+      },
+      {
+        "label": "Notfall-Umschaltung",
+        "value": "Unterbrechungsfreie Übernahme durch Bord-LiPo-Backup bei AC-Netzausfall"
+      },
+      {
+        "label": "Gehäuse & Gesamtgewicht",
+        "value": "Rollbarer Industriekoffer IP54 (Windenkopf IP65), 28 kg Gesamtgewicht"
+      },
+      {
+        "label": "Betriebstemperatur",
+        "value": "-20 °C bis +55 °C"
+      },
+      {
+        "label": "Plattformkompatibilität",
+        "value": "Industrielle Multirotoren (8–35 kg MTOW), Teso-Serie und kundenspezifische OEM-Zellen"
+      }
+    ],
+    "applications": [
+      "24/7-Perimeterschutz, Hafenlogistik-Überwachung sowie Kontrolle von Raffinerien und Umspannwerken",
+      "Temporäres 5G/LTE-Notfall-Funkrelais (Cell-on-Wings) für Katastrophenschutz und Großveranstaltungen",
+      "Dauerhafte Hochleistungs-Luftbeleuchtung für nächtliche Infrastruktur- und Rettungseinsätze",
+      "EMV-belastete Industrieumgebungen, in denen klassische Funkstrecken durch Reflexionen gestört werden"
+    ]
+  },
+  "offshore-ndt-ut10": {
+    "subtitle": "Ultraschall-NDT-Inspektionsnutzlast für Offshore-Windkraft & Stahlbau",
+    "summary": "Die AeroNDT-UT10 (NDT-UT10M) ist eine drohnengestützte Kontakt-Ultraschall-Wanddickenmessnutzlast (UT) für Offshore-Windkrafttürme, Übergangsstücke, Faserverbund-Rotorblattholme und Industrietanks. Ein federnd gelagerter Carbon-Sondenarm mit automatischer Koppelgel-Mikrodosierung liefert reproduzierbare A-Scan-Messungen ohne Gerüst oder Industriekletterer.",
+    "blurb": "AeroNDT-UT10 (NDT-UT10M): 2,25/5-MHz-Ultraschall-Wanddickenmesser (1,0–250 mm Stahl, ±0,05 mm), 1,45 kg, seewasserfest IP55.",
+    "imageAlt": "Industrielle Inspektionsdrohne im Flug mit nach vorn gerichteter AeroNDT-UT10 Ultraschall-NDT-Sonde",
+    "figcaption": "AeroNDT-UT10 (NDT-UT10M) luftgestützte Ultraschall-NDT-Nutzlast an einem Inspektions-Multirotor",
+    "selection": "Wählen Sie AeroNDT-UT10, wenn Anlagenprüfer quantitative Wanddickenmessungen oder A-Scan-Prüfungen an Rotorblättern und Stahltürmen in großer Höhe oder offshore benötigen. Kompatibel mit windstabilen 10–30-kg-Inspektionsdrohnen inklusive CNC-Adapter.",
+    "note": "Prüfkopffrequenz (2,25 MHz / 5 MHz / trockene EMAT-Option) und Schnellwechselhalterung werden an Ihre Trägerplattform angepasst.",
+    "specs": [
+      {
+        "label": "Produktmodell",
+        "value": "AeroNDT-UT10 (NDT-UT10M)"
+      },
+      {
+        "label": "Ultraschall-Prüfkopf",
+        "value": "Wechselbarer Dual-Element-Kontaktprüfkopf 2,25 MHz / 5 MHz"
+      },
+      {
+        "label": "Messbereich Stahl",
+        "value": "1,0 mm – 250 mm (Auflösung 0,01 mm, Genauigkeit ±0,05 mm)"
+      },
+      {
+        "label": "Verbundwerkstoff / GFK-Prüfung",
+        "value": "2,0 mm – 80 mm Delaminations- und Klebefugenprüfung an Rotorblättern"
+      },
+      {
+        "label": "Kontaktmechanik",
+        "value": "Federnd gedämpfter Carbon-Ausleger mit schwenkbarem Ausrichtkopf"
+      },
+      {
+        "label": "Koppelmittelzuführung",
+        "value": "Automatischer 50-mL-Ultraschallgel-Mikrodosierer oder trockene Elastomerspitze"
+      },
+      {
+        "label": "Ausrichtkamera",
+        "value": "Integrierte 4K-Kontrollkamera mit LED-Arbeitslicht für den Kontaktpunkt"
+      },
+      {
+        "label": "Gesamtgewicht der Nutzlast",
+        "value": "1,45 kg (inkl. Schnellwechsel-Schwalbenschwanz und A-Scan-Logger)"
+      },
+      {
+        "label": "Korrosions- & Schutzart",
+        "value": "IP55 seewasserfest eloxiertes 6061-T6-Aluminium mit 316L-Edelstahlverschraubung"
+      },
+      {
+        "label": "Stromversorgung & Telemetrie",
+        "value": "24 V DC (6S) / 18 W typisch; MAVLink, CAN und Ethernet mit Live-A-Scan"
+      },
+      {
+        "label": "Windbereich im Betrieb",
+        "value": "Validiert bis 12 m/s (Beaufort 6) an 10–30-kg-Inspektionsdrohnen"
+      },
+      {
+        "label": "Betriebstemperatur",
+        "value": "-10 °C bis +50 °C"
+      },
+      {
+        "label": "Datenausgabe",
+        "value": "Georeferenzierte A-Scan-Signale, CSV/JSON-Protokolle und synchrone 4K-Aufnahmen"
+      }
+    ],
+    "applications": [
+      "Korrosions- und Wanddickenmessung an Offshore-Monopiles, Turmflanschen und Übergangsstücken",
+      "Ultraschallprüfung von Faserverbund-Blattholmen und Klebenähten an Windenergieanlagen",
+      "Wanddickenprüfung an Raffinerietanks, Fackeltürmen und Schiffsrümpfen ohne Einrüstung",
+      "Zustandsbewertung von Stahlhohlkastenbrücken und Hafenkrananlagen"
+    ]
+  },
+  "solar-ir-dual640": {
+    "subtitle": "Radiometrischer Dual-Sensor Wärmebild- & 4K-Optik-Gimbal für Solar & Wind",
+    "summary": "Der HelioScan-IR640 (HS-IR640T) vereint einen ungekühlten radiometrischen 640×512-LWIR-Wärmebildkern (NETD <= 40 mK), eine 48-MP-/4K-Kamera mit 30-fachem optischem Zoom und einen 1.200-m-Laser-Entfernungsmesser der Klasse 1 in einem 820 g leichten 3-Achs-FOC-Gimbal für Photovoltaik-Thermografie und Rotorblatt-Audits.",
+    "blurb": "HelioScan-IR640 (HS-IR640T): 640×512 radiometrische Thermografie (<=40 mK), 4K 30× opt. Zoom, 1.200-m-LRF, 820 g IP54-Gimbal.",
+    "imageAlt": "HelioScan-IR640 3-Achs-Inspektionsgimbal mit radiometrischem Wärmebildsensor und 4K-Optikkamera für UAV",
+    "figcaption": "HelioScan-IR640 (HS-IR640T) 3-Achs-Gimbal mit 640×512-Thermografie und 4K-Optik",
+    "selection": "Wählen Sie HelioScan-IR640 für schnelle berührungslose Thermografie und hochauflösende Sichtprüfung in Solarparks, Windparks und Umspannwerken. Kombinierbar mit Rylen-VTOL-Flächenflugzeugen oder industriellen Multirotoren.",
+    "note": "Erhältlich mit 13-mm- oder 19-mm-Germanium-Wärmebildobjektiv sowie offener MAVLink-/SDK-Dokumentation.",
+    "specs": [
+      {
+        "label": "Produktmodell",
+        "value": "HelioScan-IR640 (HS-IR640T)"
+      },
+      {
+        "label": "Wärmebilddetektor",
+        "value": "Ungekühltes VOx-Mikrobolometer, 640 × 512 px, 12 µm Pitch, 8–14 µm LWIR"
+      },
+      {
+        "label": "Thermische Empfindlichkeit (NETD)",
+        "value": "<= 40 mK bei f/1.0, 25 °C"
+      },
+      {
+        "label": "Radiometrische Genauigkeit",
+        "value": "±2 °C oder ±2 % (unterstützt IEC TS 62446-3 PV-Thermografie-Workflows)"
+      },
+      {
+        "label": "Tageslichtkamera",
+        "value": "1/1,8\"-CMOS, 48-MP-Fotos / 4K-60fps-Video, 30× optischer Zoom"
+      },
+      {
+        "label": "Laser-Entfernungsmesser (LRF)",
+        "value": "1.200 m Klasse 1 augensicher (±1 m) zur GPS-Fehlerlokalisierung"
+      },
+      {
+        "label": "Gimbal-Stabilisierung",
+        "value": "3-Achs bürstenlos FOC, Winkeljitter ±0,01°, Nickbereich -120° bis +45°"
+      },
+      {
+        "label": "Nutzlastgewicht",
+        "value": "820 g (inkl. schwingungsgedämpftem Schnellverschluss)"
+      },
+      {
+        "label": "Schutzart",
+        "value": "IP54 staub- und spritzwassergeschützt, schutzlackierte Elektronik für Küstenklima"
+      },
+      {
+        "label": "Video- & Steuerschnittstellen",
+        "value": "Ethernet RTSP (H.264/H.265), SBUS, UART/MAVLink, Bild-in-Bild-Stream"
+      },
+      {
+        "label": "Bordspeicher",
+        "value": "MicroSD bis 512 GB mit synchronisierten radiometrischen R-JPEG- und 4K-Dateien"
+      },
+      {
+        "label": "Betriebstemperatur",
+        "value": "-20 °C bis +55 °C"
+      }
+    ],
+    "applications": [
+      "Erfassung von Hot-Spots, Bypass-Dioden- und String-Fehlern in industriellen Freiflächen-Solarparks",
+      "Thermografie von Vorderkanten-Erosion und Feuchtigkeitseintritt an Onshore- und Offshore-Rotorblättern",
+      "Thermische Prüfung von Hochspannungsisolatoren, Transformatordurchführungen und Schaltanlagen",
+      "Fernwärmeleitungs- und Industriehallendach-Leckageortung"
+    ]
+  },
+  "xeno-100": {
+    "subtitle": "Schwerlast-Multirotor-UAV (100 kg Nutzlast)",
+    "summary": "Die Xeno-100 (BT-Q100) ist der leistungsstärkste Schwerlast-Multirotor der Xeno-Serie mit einteiliger Carbonfaser-Zelle für anspruchsvolle Schwerlastlogistik, Höhenversorgung und industrielle Einsätze.",
+    "blurb": "Xeno-100 (BT-Q100): 210 kg MTOW, 100 kg Nutzlast, 41 min leer / 15 min Volllast, 7.000 m Dienstgipfelhöhe, IP55.",
+    "imageAlt": "Xeno-100 BT-Q100 Schwerlast-Multirotor-Drohne mit 100 kg Nutzlast",
+    "figcaption": "Xeno-100 (BT-Q100) Flaggschiff-Schwerlast-Multirotor, 100 kg Nutzlast",
+    "selection": "Wählen Sie die Xeno-100 für schwere Materialtransporte bis 100 kg in Hochgebirgs-, Insel- oder Katastrophengebieten bei Windstärke 7 und Temperaturen von -40 °C bis +60 °C.",
+    "specs": [
+      {
+        "label": "Modell",
+        "value": "Xeno-100 (BT-Q100)"
+      },
+      {
+        "label": "Zellenmaterial",
+        "value": "Einteilige Carbonfaser-Formstruktur"
+      },
+      {
+        "label": "Radstand",
+        "value": "2.710 mm"
+      },
+      {
+        "label": "Max. Abfluggewicht (MTOW)",
+        "value": "210 kg"
+      },
+      {
+        "label": "Max. Nutzlast",
+        "value": "100 kg"
+      },
+      {
+        "label": "Flugzeit",
+        "value": "41 min (leer) / 15 min bei 100 kg Nutzlast"
+      },
+      {
+        "label": "Reisegeschwindigkeit / Max.",
+        "value": "43 km/h / 54 km/h"
+      },
+      {
+        "label": "Dienstgipfelhöhe",
+        "value": "7.000 m"
+      },
+      {
+        "label": "Windbeständigkeit",
+        "value": "Windstärke 7 (Beaufort)"
+      },
+      {
+        "label": "Schutzart & Temperatur",
+        "value": "IP55, -40 °C bis +60 °C"
+      }
+    ],
+    "applications": [
+      "Industrielle Schwerlastlogistik, Notfallversorgung mit Isolierbehältern, Brandbekämpfung und Luftvermessung in Hochgebirgs- und Kälteregionen"
+    ]
+  },
+  "xeno-60": {
+    "subtitle": "Schwerlast-Multirotor-UAV (60 kg Nutzlast)",
+    "summary": "Die Xeno-60 (BT-Q60) ist eine Schwerlast-Multirotor-Plattform aus Carbonfaser und Aluminiumlegierung für 60 kg Nutzlast, Höhenversorgung, Brandbekämpfung und großflächige Infrastrukturinspektion.",
+    "blurb": "Xeno-60 (BT-Q60): 141 kg MTOW, 60 kg Nutzlast, 71 min leer / 31 min bei 60 kg, 7.000 m Höhe, IP55.",
+    "imageAlt": "Xeno-60 BT-Q60 Schwerlast-Multirotor-Drohne mit 60 kg Nutzlast",
+    "figcaption": "Xeno-60 (BT-Q60) Schwerlast-Multirotor, 60 kg Nutzlast, 7.000 m Höhe",
+    "selection": "Ideal für Transport- und Inspektionsaufgaben im Bereich 30–60 kg Nutzlast mit bis zu 42 Minuten Flugzeit bei 30 kg Zuladung.",
+    "specs": [
+      {
+        "label": "Modell",
+        "value": "Xeno-60 (BT-Q60)"
+      },
+      {
+        "label": "Zellenmaterial",
+        "value": "Carbonfaser und Aluminiumlegierung"
+      },
+      {
+        "label": "Radstand",
+        "value": "2.710 mm"
+      },
+      {
+        "label": "Max. Abfluggewicht (MTOW)",
+        "value": "141 kg"
+      },
+      {
+        "label": "Max. Nutzlast",
+        "value": "60 kg"
+      },
+      {
+        "label": "Flugzeit",
+        "value": "71 min (leer) / 42 min bei 30 kg / 31 min bei 60 kg"
+      },
+      {
+        "label": "Reise- / Höchstgeschwindigkeit",
+        "value": "43 km/h / 54 km/h"
+      },
+      {
+        "label": "Dienstgipfelhöhe",
+        "value": "7.000 m"
+      },
+      {
+        "label": "Windbeständigkeit & Schutzart",
+        "value": "Windstärke 7, IP55 (-40 °C bis +60 °C)"
+      }
+    ],
+    "applications": [
+      "Schwerlast-Materialtransport, Notfallversorgung, Brandbekämpfung, Rettungseinsätze und Höhenvermessung"
+    ]
+  },
+  "xeno-30": {
+    "subtitle": "Schwerlast-Multirotor-UAV (30 kg Nutzlast)",
+    "summary": "Die Xeno-30 (BT-Q30) ist die kompakte Einstiegsplattform der Xeno-Schwerlastserie mit einteiliger Epoxid-Verbundzelle für 30 kg Nutzlast, bis zu 70 Minuten Leerflugzeit und IP55-Wetterschutz.",
+    "blurb": "Xeno-30 (BT-Q30): 72 kg MTOW, 30 kg Nutzlast, 70 min leer / 35 min Volllast, IP55, -40 bis +60 °C.",
+    "imageAlt": "Xeno-30 BT-Q30 Transport-Multirotor-Drohne mit 30 kg Nutzlast",
+    "figcaption": "Xeno-30 (BT-Q30) Schwerlast-Multirotor, 30 kg Nutzlast",
+    "selection": "Die Xeno-30 eignet sich für wirtschaftliche 30-kg-Transport-, Rettungshilfs- und Kartierungsaufgaben mit kompakter Transportgröße.",
+    "specs": [
+      {
+        "label": "Modell",
+        "value": "Xeno-30 (BT-Q30)"
+      },
+      {
+        "label": "Zellenmaterial",
+        "value": "Einteilige Epoxid-Schaum-Verbundstruktur"
+      },
+      {
+        "label": "Radstand",
+        "value": "1.870 mm"
+      },
+      {
+        "label": "Max. Abfluggewicht (MTOW)",
+        "value": "72 kg"
+      },
+      {
+        "label": "Max. Nutzlast",
+        "value": "30 kg"
+      },
+      {
+        "label": "Flugzeit",
+        "value": "70 min (leer) / 35 min (Volllast)"
+      },
+      {
+        "label": "Reise- / Höchstgeschwindigkeit",
+        "value": "43 km/h / 54 km/h"
+      },
+      {
+        "label": "Schutzart & Temperatur",
+        "value": "IP55, -40 °C bis +60 °C"
+      }
+    ],
+    "applications": [
+      "Logistiktransport und Materialverteilung",
+      "Notfallversorgung in Insel-, Gebirgs- und Katastrophengebieten",
+      "Feuerwehr- und Rettungseinsätze sowie Luftvermessung"
+    ]
+  },
+  "rylen-15": {
+    "subtitle": "Langstrecken-VTOL-Flächenflugdrohne",
+    "summary": "Die Rylen-15 (BT-V15) ist ein ultraleichtes VTOL-Flächenflugzeug aus Carbonfaser für schnelle mobile Vermessung, Kartierung und Infrastrukturüberwachung mit bis zu 3 Stunden Flugzeit.",
+    "blurb": "Rylen-15 (BT-V15) VTOL-Flächenflugdrohne: 15 kg MTOW, 2,5 kg Nutzlast, 3 h leer / 2 h Volllast, 7.000 m Höhe, IP55.",
+    "imageAlt": "Rylen-15 BT-V15 Langstrecken-VTOL-Flächenflugdrohne für Vermessung",
+    "figcaption": "Rylen-15 (BT-V15) VTOL-Flächenflugzeug, 2.400 mm Spannweite, 3 h Flugzeit",
+    "selection": "Wählen Sie die Rylen-15 für tragbare Kartierungs-, Pipeline- und Korridorinspektionen mit hoher Effizienz und 85 km/h Reisegeschwindigkeit.",
+    "specs": [
+      {
+        "label": "Modell",
+        "value": "Rylen-15 (BT-V15)"
+      },
+      {
+        "label": "Spannweite / Länge",
+        "value": "2.400 mm / 1.600 mm"
+      },
+      {
+        "label": "Max. Abfluggewicht (MTOW)",
+        "value": "15 kg"
+      },
+      {
+        "label": "Max. Nutzlast",
+        "value": "2,5 kg"
+      },
+      {
+        "label": "Flugzeit",
+        "value": "3 h (leer) / 2 h (Volllast)"
+      },
+      {
+        "label": "Reisegeschwindigkeit",
+        "value": "85 km/h"
+      },
+      {
+        "label": "Dienstgipfelhöhe & Wind",
+        "value": "7.000 m, Windstärke 6"
+      },
+      {
+        "label": "Schutzart & Temperatur",
+        "value": "IP55, -40 °C bis +60 °C"
+      }
+    ],
+    "applications": [
+      "Luftbildvermessung und Photogrammetrie in anspruchsvollem Gelände",
+      "Sicherheits- und Infrastrukturüberwachung mit EO/IR-Gimbals",
+      "Umweltmonitoring und landwirtschaftliche Bestandsaufnahme"
+    ]
+  },
+  "rylen-20": {
+    "subtitle": "Langstrecken-VTOL-Flächenflugdrohne (bis 8 h)",
+    "summary": "Die Rylen-20 (BT-V20) bietet mit 3.700 mm Spannweite bis zu 8 Stunden Leerflugzeit (6,5 Stunden mit 3 kg Nutzlast) für großräumige Kartierung, Küstenüberwachung und Energiekorridor-Inspektion.",
+    "blurb": "Rylen-20 (BT-V20) VTOL: 22 kg MTOW, 3 kg Nutzlast, 8 h leer / 6,5 h Volllast, 120 km/h max., 7.000 m Höhe.",
+    "imageAlt": "Rylen-20 BT-V20 Langstrecken-VTOL-Flächenflugdrohne im Flug",
+    "figcaption": "Rylen-20 (BT-V20) VTOL-Flächenflugzeug, 8 h Flugzeit, 3.700 mm Spannweite",
+    "selection": "Optimale Balance aus 6,5–8 Stunden Flugdauer und 120 km/h Höchstgeschwindigkeit für weitläufige Trassen- und Parkinspektionen.",
+    "specs": [
+      {
+        "label": "Modell",
+        "value": "Rylen-20 (BT-V20)"
+      },
+      {
+        "label": "Spannweite / Länge",
+        "value": "3.700 mm / 1.800 mm"
+      },
+      {
+        "label": "Max. Abfluggewicht (MTOW)",
+        "value": "22 kg"
+      },
+      {
+        "label": "Max. Nutzlast",
+        "value": "3 kg"
+      },
+      {
+        "label": "Flugzeit",
+        "value": "6,5 h bei 3 kg Nutzlast / 8 h (leer)"
+      },
+      {
+        "label": "Reise- / Höchstgeschwindigkeit",
+        "value": "72 km/h / 120 km/h"
+      },
+      {
+        "label": "Dienstgipfelhöhe & Schutzart",
+        "value": "7.000 m, Windstärke 6, IP55"
+      }
+    ],
+    "applications": [
+      "Großflächige Luftvermessung und 3D-Kartierung",
+      "Langzeit-Überwachung von Energiekorridoren, Küsten und Industrieanlagen",
+      "Einsatzaufklärung in entlegenen Regionen"
+    ]
+  },
+  "rylen-50": {
+    "subtitle": "Schwerlast-VTOL-Flächenflugdrohne (15 kg Nutzlast)",
+    "summary": "Die Rylen-50 (BT-V50) trägt bis zu 15 kg Sensorik oder Relais-Nutzlast bei 120 km/h Reisegeschwindigkeit und bis zu 4 Stunden Flugdauer für professionelle LiDAR-, Kartierungs- und Kommunikationsmissionen.",
+    "blurb": "Rylen-50 (BT-V50) VTOL: 50 kg MTOW, 15 kg Nutzlast, 4 h bei 10 kg / 2 h bei 15 kg, 130 km/h max., IP55.",
+    "imageAlt": "Rylen-50 BT-V50 großes VTOL-Flächenflugzeug mit 15 kg Nutzlast",
+    "figcaption": "Rylen-50 (BT-V50) Schwerlast-VTOL, 15 kg Nutzlast, 130 km/h Spitze",
+    "selection": "Die Rylen-50 ist die richtige Wahl für schwere LiDAR-, Multisensor- oder Funkrelais-Nutzlasten bis 15 kg über große Flächen.",
+    "specs": [
+      {
+        "label": "Modell",
+        "value": "Rylen-50 (BT-V50)"
+      },
+      {
+        "label": "Spannweite / Länge",
+        "value": "3.800 mm / 2.500 mm"
+      },
+      {
+        "label": "Max. Abfluggewicht (MTOW)",
+        "value": "50 kg"
+      },
+      {
+        "label": "Max. Nutzlast",
+        "value": "15 kg"
+      },
+      {
+        "label": "Flugzeit",
+        "value": "2 h bei 15 kg / 4 h bei 10 kg Nutzlast"
+      },
+      {
+        "label": "Reise- / Höchstgeschwindigkeit",
+        "value": "120 km/h / 130 km/h"
+      },
+      {
+        "label": "Dienstgipfelhöhe & Schutzart",
+        "value": "5.000 m, Windstärke 6, IP55"
+      }
+    ],
+    "applications": [
+      "Großflächige Vermessung mit LiDAR und Multispektral-Sensorik",
+      "Sicherheits- und Infrastrukturüberwachung",
+      "Kommunikationsrelais in Katastrophengebieten"
+    ]
+  },
+  "teso-100": {
+    "subtitle": "Schwerlast-Fesseldrohnensystem (40 kW)",
+    "summary": "Die Teso-100 (BT-XL100) ist die Hochleistungs-Fesseldrohne der Teso-Serie mit 60 kg Nutzlast und über 12 Stunden ununterbrochener Einsatzdauer über eine 40-kW-Gleichstrom-Bodenstation (1.000 V DC).",
+    "blurb": "Teso-100 (BT-XL100) Fesseldrohne: 141 kg MTOW, 60 kg Nutzlast, >=12 h Betrieb, 40-kW-Bodenstation, IP55.",
+    "imageAlt": "Teso-100 BT-XL100 Fesseldrohne mit 40-kW-Bodenstromstation",
+    "figcaption": "Teso-100 (BT-XL100) Schwerlast-Fesseldrohne mit 40-kW-Bodenstation",
+    "selection": "Für schwerste Dauerbeleuchtungs-, Hochleistungs-Relais- und 24-Stunden-Überwachungsaufgaben bis 60 kg Nutzlast an Drehstrom 380 V AC.",
+    "note": "Technische Daten vorbehaltlich endgültiger Herstellerbestätigung.",
+    "specs": [
+      {
+        "label": "Modell",
+        "value": "Teso-100 (BT-XL100)"
+      },
+      {
+        "label": "Max. Abfluggewicht / Nutzlast",
+        "value": "141 kg MTOW / 60 kg Nutzlast"
+      },
+      {
+        "label": "Einsatzdauer",
+        "value": ">= 12 h (kabelgebunden)"
+      },
+      {
+        "label": "Bodenstation Eingang / Ausgang",
+        "value": "AC 380 V ±10 % dreiphasig / DC 1.000 V, >= 40 kW"
+      },
+      {
+        "label": "Kabel-Zugfestigkeit & Windengeschwindigkeit",
+        "value": ">= 300 kg Zugfestigkeit, 0–2 m/s"
+      },
+      {
+        "label": "Schutzart & Temperatur",
+        "value": "IP55, -40 °C bis +60 °C"
+      }
+    ],
+    "applications": [
+      "Hochleistungs-Notfallbeleuchtung, Funkrelais und 24-Stunden-Überwachung für Raffinerien, Kraftwerke und Großbaustellen"
+    ]
+  },
+  "teso-60": {
+    "subtitle": "Fesseldrohnensystem der Mittelklasse (40 kW)",
+    "summary": "Die Teso-60 (BT-XL60) kombiniert eine Carbon-/Aluminium-Zelle mit 60 kg Nutzlast und über 12 Stunden Dauerbetrieb über die 40-kW-Bodenstation für zuverlässige Dauerbeleuchtung und Telekommunikationsrelais.",
+    "blurb": "Teso-60 (BT-XL60) Fesseldrohne: 141 kg MTOW, 60 kg Nutzlast, >=12 h Betrieb, 40-kW-Bodenstation, IP55.",
+    "imageAlt": "Teso-60 BT-XL60 Fesseldrohne mit 40-kW-Bodenstromstation",
+    "figcaption": "Teso-60 (BT-XL60) Fesseldrohne mit 40-kW-Bodenstation",
+    "selection": "Ausgewogene Schwerlast-Fesselplattform für langanhaltende industrielle Überwachungs-, Beleuchtungs- und Funkrelaisaufgaben.",
+    "note": "Technische Daten vorbehaltlich endgültiger Herstellerbestätigung.",
+    "specs": [
+      {
+        "label": "Modell",
+        "value": "Teso-60 (BT-XL60)"
+      },
+      {
+        "label": "Max. Abfluggewicht / Nutzlast",
+        "value": "141 kg MTOW / 60 kg Nutzlast"
+      },
+      {
+        "label": "Einsatzdauer",
+        "value": ">= 12 h (kabelgebunden)"
+      },
+      {
+        "label": "Bodenstation Leistung",
+        "value": ">= 40 kW, DC 1.000 V mit automatischer Spannungskompensation"
+      },
+      {
+        "label": "Schutzart & Temperatur",
+        "value": "IP55, -40 °C bis +60 °C"
+      }
+    ],
+    "applications": [
+      "24-Stunden-Anlagenüberwachung, Notfall-Funkrelais und kabelgebundene Baustellenbeleuchtung"
+    ]
+  },
+  "teso-30": {
+    "subtitle": "Kompaktes Fesseldrohnensystem",
+    "summary": "Die Teso-30 (BT-XL30) ist die Einstiegs-Fesseldrohne der Teso-Serie mit 72 kg MTOW, 42 kg Nutzlast und >= 12 Stunden Dauerbetrieb für Beleuchtung, Fassadenreinigung und Notfallkommunikation.",
+    "blurb": "Teso-30 (BT-XL30) Fesseldrohne: 72 kg MTOW, 42 kg Nutzlast, >=12 h Betrieb, 40-kW-Bodenstation, IP55.",
+    "imageAlt": "Teso-30 BT-XL30 Fesseldrohne mit 40-kW-Bodenstromstation",
+    "figcaption": "Teso-30 (BT-XL30) Fesselplattform mit 40-kW-Bodenstation, >=12 h Einsatzdauer",
+    "selection": "Wählen Sie die Teso-30 für kompakte Hochleistungs-Fesseleinsätze wie Glasfassadenreinigung, Beleuchtung und 24-Stunden-Monitoring.",
+    "specs": [
+      {
+        "label": "Modell",
+        "value": "Teso-30 (BT-XL30)"
+      },
+      {
+        "label": "Max. Abfluggewicht / Nutzlast",
+        "value": "72 kg MTOW / 42 kg Nutzlast"
+      },
+      {
+        "label": "Einsatzdauer",
+        "value": ">= 12 h (kabelgebunden)"
+      },
+      {
+        "label": "Bodenstation Ausgang",
+        "value": "DC 1.000 V, >= 40 kW (AC 380 V dreiphasig)"
+      },
+      {
+        "label": "Schutzart & Temperatur",
+        "value": "IP55, -40 °C bis +60 °C"
+      }
+    ],
+    "applications": [
+      "Kabelgebundene Beleuchtung, Hochhaus-Fassadenreinigung, Notfall-Funkrelais und 24-Stunden-Standortüberwachung"
+    ]
+  },
+  "sphere-1": {
+    "subtitle": "Käfiggeschützte Innenraum-Inspektionsdrohne",
+    "summary": "Die Sphere-1 (BT-LX1) ist eine 2,2 kg leichte, vollummantelte Vierrotor-Inspektionsdrohne für beengte und GNSS-freie Innenräume wie Brücken, Tunnel, Kessel und Rohrnetze — optional mit 500-g-Wanddickenmesser oder Tether-Kit.",
+    "blurb": "Sphere-1 (BT-LX1) Käfig-Inspektionsdrohne: 2,2 kg, 20 min leer / >=12 h mit Tether, GNSS-freie Innenrauminspektion.",
+    "imageAlt": "Sphere-1 BT-LX1 käfiggeschützte Innenraum-Inspektionsdrohne für GNSS-freie Räume",
+    "figcaption": "Sphere-1 (BT-LX1) Käfig-Inspektionsdrohne, 2,2 kg, Mantelschutz",
+    "selection": "Optimal für kollisionstolerante Inspektionen in Tunneln, Rohrsystemen, Brückenhohlkästen und Industrieanlagen ohne GPS-Empfang.",
+    "specs": [
+      {
+        "label": "Modell",
+        "value": "Sphere-1 (BT-LX1)"
+      },
+      {
+        "label": "Radstand / Gewicht",
+        "value": "450–500 mm / 2,2 kg"
+      },
+      {
+        "label": "Nutzlast",
+        "value": "Optionaler 500-g-Wanddickenmesser oder Kamera-Gimbal"
+      },
+      {
+        "label": "Flugzeit",
+        "value": "20 min (leer) / 15 min mit Messgerät / >= 12 h (Tether-Version)"
+      },
+      {
+        "label": "Rotorschutz & Betriebstemperatur",
+        "value": "Integrierter Schutzkäfig mit Mantelring, -10 °C bis +40 °C"
+      }
+    ],
+    "applications": [
+      "Inspektion von Brücken, Tunneln, Schächten und Rohrnetzen ohne GNSS-Signal",
+      "Strukturelle Wanddickenmessung in beengten Industrieanlagen"
+    ]
+  },
+  "raze-10": {
+    "subtitle": "Elektrisches Tandemflügel-Flächensystem",
+    "summary": "Die Raze-10 (BT-X10) ist eine elektrische Tandemflügel-Plattform aus Carbonfaserverbund mit 10 kg MTOW, 2,5 kg Nutzlast und 130 km/h Reisegeschwindigkeit für schnelle Fernaufklärung und präzise Testmissionen.",
+    "blurb": "Raze-10 (BT-X10) Tandemflügel-System: 10 kg MTOW, 2,5 kg Nutzlast, 130 km/h Reise, 2.500 m Höhe, -40 bis +60 °C.",
+    "imageAlt": "Raze-10 BT-X10 Tandemflügel-Flächenflugdrohne aus Carbonfaser mit 2,5 kg Nutzlast",
+    "figcaption": "Raze-10 (BT-X10) Tandemflügel-System, 2,5 kg Nutzlast",
+    "selection": "Wählen Sie die Raze-10 für katapult- oder rohrgestartete Hochgeschwindigkeits-Sensor- und Testmissionen bis 2,5 kg Nutzlast.",
+    "specs": [
+      {
+        "label": "Modell",
+        "value": "Raze-10 (BT-X10)"
+      },
+      {
+        "label": "Abmessungen",
+        "value": "1.600 mm × 1.100 mm"
+      },
+      {
+        "label": "Max. Abfluggewicht / Nutzlast",
+        "value": "10 kg / 2,5 kg"
+      },
+      {
+        "label": "Reise- / Höchstgeschwindigkeit",
+        "value": "130 km/h / >= 170 km/h"
+      },
+      {
+        "label": "Flugzeit & Dienstgipfelhöhe",
+        "value": ">= 30 min, 2.500 m (-40 °C bis +60 °C)"
+      }
+    ],
+    "applications": [
+      "Schnelle Fernaufklärung, Zieldarstellung und Forschungs- sowie Testflüge"
+    ]
+  },
+  "raze-180": {
+    "subtitle": "Langstrecken-Deltaflügel-UAV (14 h)",
+    "summary": "Die Raze-180 (BT-X180) ist eine Langstrecken-Deltaflügel-Plattform aus Carbonfaserverbund mit 200 kg MTOW, 50 kg Nutzlast, 14 Stunden Flugdauer und über 2.400 km Reichweite für maritime und großräumige Überwachung.",
+    "blurb": "Raze-180 (BT-X180) Langstrecken-Flächenflugzeug: 200 kg MTOW, 50 kg Nutzlast, 14 h Flugzeit, >=2.400 km Reichweite.",
+    "imageAlt": "Raze-180 BT-X180 Langstrecken-Deltaflügel-UAV mit 200 kg MTOW",
+    "figcaption": "Raze-180 (BT-X180) Langstrecken-Flächenflugzeug, 14 h Flugzeit, 2.400 km Reichweite",
+    "selection": "Konzipiert für sehr weite See- und Küstenüberwachungs- sowie Kommunikationsrelais-Missionen bis 50 kg Nutzlast.",
+    "specs": [
+      {
+        "label": "Modell",
+        "value": "Raze-180 (BT-X180)"
+      },
+      {
+        "label": "Max. Abfluggewicht / Nutzlast",
+        "value": "200 kg / 50 kg"
+      },
+      {
+        "label": "Reisegeschwindigkeit / Flugdauer",
+        "value": "180 km/h / 14 h (>= 2.400 km Reichweite)"
+      },
+      {
+        "label": "Dienstgipfelhöhe & Wind",
+        "value": "5.000 m, >= Windstärke 6"
+      },
+      {
+        "label": "Antrieb",
+        "value": "BE-52EFI Zweitakt-Einspritz-Kolbenmotor, >= 90 L Tank"
+      }
+    ],
+    "applications": [
+      "Großräumige See-, Küsten- und Infrastrukturüberwachung sowie Funkrelais"
+    ]
+  },
+  "raze-2": {
+    "subtitle": "Kompaktes Tandemflügel-System (2 kg)",
+    "summary": "Die Raze-2 (BT-X2) ist ein leichtes elektrisches Tandemflügel-System aus Carbonfaserverbund mit 2 kg MTOW, 0,5 kg Nutzlast und 150 km/h Reisegeschwindigkeit für mobile Test- und Aufklärungsaufgaben.",
+    "blurb": "Raze-2 (BT-X2) Tandemflügel-System: 2 kg MTOW, 0,5 kg Nutzlast, 150 km/h Reise, 2.000 m Höhe.",
+    "imageAlt": "Raze-2 BT-X2 leichtes elektrisches Tandemflügel-UAV mit 150 km/h Reisegeschwindigkeit",
+    "figcaption": "Raze-2 (BT-X2) leichtes Tandemflügel-UAV, 2 kg MTOW",
+    "selection": "Kompakte, schnell verlegbare Hochgeschwindigkeits-Plattform für Zieldarstellung, Training und leichte Sensoraufgaben.",
+    "specs": [
+      {
+        "label": "Modell",
+        "value": "Raze-2 (BT-X2)"
+      },
+      {
+        "label": "Abmessungen",
+        "value": "1.000 mm × 500 mm"
+      },
+      {
+        "label": "Max. Abfluggewicht / Nutzlast",
+        "value": "2 kg / 0,5 kg"
+      },
+      {
+        "label": "Reise- / Höchstgeschwindigkeit",
+        "value": "150 km/h / >= 180 km/h"
+      },
+      {
+        "label": "Flugzeit & Flughöhe",
+        "value": ">= 10 min, 2.000 m"
+      }
+    ],
+    "applications": [
+      "Schnelle Aufklärung, Systemtraining und Zieldarstellung in anspruchsvollem Gelände"
+    ]
+  },
+  "dart-5-bt-d5": {
+    "subtitle": "Hochgeschwindigkeits-Abfangdrohne (Counter-UAS)",
+    "summary": "Die Dart-5 (BT-D5) ist eine hochmanövrierfähige VTOL-Abfangplattform für den Luftraumschutz von Flughäfen, Kraftwerken und Industrieanlagen mit bis zu 360 km/h Geschwindigkeit und Netzfang-Option.",
+    "blurb": "Dart-5 (BT-D5) Counter-UAS-Abfangdrohne: <=5 kg, 360 km/h max., >=3 km Radius, IP55, VTOL mit Netzfang.",
+    "imageAlt": "Dart-5 BT-D5 Hochgeschwindigkeits-Abfangdrohne mit Netzfang-Nutzlast",
+    "figcaption": "Dart-5 (BT-D5) Counter-UAS-Abfangplattform, 360 km/h, 3 km Einsatzradius",
+    "selection": "Geeignet für kritische Infrastrukturen und Flughäfen, an denen unbefugte Kleindrohnen zuverlässig per Netzfang abgefangen werden müssen.",
+    "specs": [
+      {
+        "label": "Modell",
+        "value": "Dart-5 (BT-D5)"
+      },
+      {
+        "label": "Gewicht",
+        "value": "<= 5 kg"
+      },
+      {
+        "label": "Höchstgeschwindigkeit",
+        "value": "360 km/h"
+      },
+      {
+        "label": "Einsatzradius",
+        "value": ">= 3 km"
+      },
+      {
+        "label": "Schutzart & Startart",
+        "value": "IP55, vertikaler Start & Landung (VTOL), Netzfang-Modus"
+      }
+    ],
+    "applications": [
+      "Luftraumschutz für Flughäfen, Kraftwerke, Großveranstaltungen und Industrieparks"
+    ]
+  },
+  "dart1-bt-d1": {
+    "subtitle": "Leichtbau-Flächenflugdrohne (Handstart)",
+    "summary": "Die Dart1 (BT-D1) ist eine 3 kg leichte, hand- oder katapultstartbare Flächenflugdrohne mit 1.500 mm Spannweite, über 1 Stunde Flugdauer und IP55-Schutz für schnelle Katastrophen- und Geländeerfassung.",
+    "blurb": "Dart1 (BT-D1) Leichtbau-Flächenflugdrohne: 3 kg MTOW, 1.500 mm Spannweite, >1 h Flugzeit, 5.000 m Höhe, IP55.",
+    "imageAlt": "Dart1 BT-D1 leichte handstartbare Flächenflugdrohne für Geländeerfassung",
+    "figcaption": "Dart1 (BT-D1) leichte Flächenflugdrohne, 3 kg MTOW",
+    "selection": "Kompakte 3-kg-Plattform für Ein-Personen-Transport, schnelle Lageerkundung und Kartierung nach Unwettern oder Erdbeben.",
+    "specs": [
+      {
+        "label": "Modell",
+        "value": "Dart1 (BT-D1)"
+      },
+      {
+        "label": "Spannweite / MTOW",
+        "value": "1.500 mm / 3 kg"
+      },
+      {
+        "label": "Reise- / Höchstgeschwindigkeit",
+        "value": "45–65 km/h / 80 km/h"
+      },
+      {
+        "label": "Flugzeit & Dienstgipfelhöhe",
+        "value": "> 1 h, 5.000 m"
+      },
+      {
+        "label": "Schutzart & Temperatur",
+        "value": "IP55, -20 °C bis +55 °C"
+      }
+    ],
+    "applications": [
+      "Schnelle Katastrophen- und Schadensbewertung nach Erdbeben oder Hochwasser",
+      "Geländeinspektion und optische Fernerkundung"
+    ]
+  }
+}

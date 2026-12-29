@@ -7,6 +7,7 @@ import { SITE } from "@/lib/constants";
 import { Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/layout/Footer";
 import { StructuredData } from "@/components/seo/StructuredData";
+import { QuickInquiryPopover } from "@/components/ui/QuickInquiryPopover";
 import {
   organizationSchema,
   webSiteSchema,
@@ -19,11 +20,12 @@ export function generateStaticParams() {
 
 const LOCALE_NAMES: Record<string, string> = {
   en: "en_US",
-  ru: "ru_RU",
-  ar: "ar_SA",
+  de: "de_DE",
   es: "es_ES",
   fr: "fr_FR",
   pt: "pt_BR",
+  ar: "ar_SA",
+  ru: "ru_RU",
 };
 
 export async function generateMetadata({
@@ -34,10 +36,6 @@ export async function generateMetadata({
   const { locale } = await params;
   const localeName = LOCALE_NAMES[locale] || "en_US";
 
-  // No canonical here on purpose: a layout-level canonical is inherited by
-  // every descendant route, which would make the whole site declare itself a
-  // duplicate of one URL. Each page states its own canonical; this only sets
-  // the base used to resolve relative URLs and the og:locale.
   return {
     metadataBase: new URL(SITE.url),
     openGraph: {
@@ -55,16 +53,13 @@ export default async function LocaleLayout({
 }) {
   const { locale } = await params;
 
-  if (!routing.locales.includes(locale as "en" | "ru" | "ar" | "es" | "fr" | "pt")) {
+  if (!routing.locales.includes(locale as (typeof routing.locales)[number])) {
     notFound();
   }
 
   setRequestLocale(locale);
   const messages = await getMessages();
 
-  // The document element belongs here, not in the root layout: only this
-  // layout knows the locale, and <html lang> / dir have to change per locale.
-  // Arabic previously rendered as lang="en" dir="ltr".
   return (
     <html
       lang={locale}
@@ -73,9 +68,10 @@ export default async function LocaleLayout({
       suppressHydrationWarning
     >
       <body className="min-h-full flex flex-col bg-[#0A0A0A] text-[#EAEAEA]">
-        <div className="noise-overlay" />
+        {/* 纯 CSS 滚动进度指示条（Modern Web Guidance） */}
+        <div className="scroll-progress-bar" aria-hidden="true" />
+        <div className="noise-overlay" aria-hidden="true" />
         <NextIntlClientProvider messages={messages} locale={locale}>
-          {/* Site-wide entity graph: Organization + WebSite + Service catalogue. */}
           <StructuredData
             data={[
               organizationSchema(locale),
@@ -86,6 +82,7 @@ export default async function LocaleLayout({
           <Navbar />
           <main className="flex-1">{children}</main>
           <Footer />
+          <QuickInquiryPopover />
         </NextIntlClientProvider>
       </body>
     </html>

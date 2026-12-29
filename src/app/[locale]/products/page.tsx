@@ -129,7 +129,7 @@ export default async function ProductsPage({
             <Link
               key={p.slug}
               href={`/products/${p.slug}`}
-              className="group border border-white/[0.06] bg-white/[0.01] hover:border-[#00D4FF]/25 hover:bg-white/[0.03] transition-all duration-300 flex flex-col"
+              className="uav-card-container group border border-white/[0.06] bg-white/[0.01] hover:border-[#00D4FF]/25 hover:bg-white/[0.03] transition-all duration-300 flex flex-col"
             >
               <div className="relative bg-white/[0.02] overflow-hidden">
                 {/* eslint-disable-next-line @next/next/no-img-element */}
@@ -147,7 +147,7 @@ export default async function ProductsPage({
                 <p className="font-mono text-[10px] uppercase tracking-[0.15em] text-[#00D4FF]/50">
                   {t(`series.${p.series}`)} · {p.model}
                 </p>
-                <h2 className="font-bold text-lg text-white/80 group-hover:text-white transition-colors">
+                <h2 className="uav-card-title font-bold text-lg text-white/80 group-hover:text-white transition-colors">
                   {p.name}
                 </h2>
                 <p className="text-white/35 text-sm leading-snug">{p.subtitle}</p>

@@ -1,4 +1,5 @@
 import en from "@/content/site/en.json";
+import de from "@/content/site/de.json";
 import ar from "@/content/site/ar.json";
 import es from "@/content/site/es.json";
 import fr from "@/content/site/fr.json";
@@ -6,13 +7,7 @@ import pt from "@/content/site/pt.json";
 import ru from "@/content/site/ru.json";
 
 /**
- * Localized site copy for the strings that live in code rather than in the
- * next-intl bundles: breadcrumb labels, category labels/descriptions, the
- * JSON-LD Organization/Service catalogue, and manufacturing-hub JSON-LD.
- *
- * English is the reference shape (imported from the same file the translator
- * consumed), and every missing locale key falls back to it, so the build can
- * never break on a sparse translation.
+ * 站点级结构化本地化文案（面包屑、品类标签、JSON-LD 组织与服务目录）。
  */
 export interface SiteCategory {
   name?: string;
@@ -33,6 +28,7 @@ export interface SiteCopy {
 const enCopy = en as unknown as SiteCopy;
 
 const LOCALES: Record<string, SiteCopy> = {
+  de: de as unknown as SiteCopy,
   ar: ar as unknown as SiteCopy,
   es: es as unknown as SiteCopy,
   fr: fr as unknown as SiteCopy,

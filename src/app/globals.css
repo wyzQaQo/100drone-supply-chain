@@ -2,8 +2,13 @@
 
 /* ============================================
    100UAV — China UAV Supply Chain Partner
-   Tactical-Industrial Dark Theme
+   Tactical-Industrial Dark Theme + Modern Web Guidance
    ============================================ */
+
+/* 1. 跨文档平滑视图过渡 */
+@view-transition {
+  navigation: auto;
+}
 
 :root {
   --background: #0a0a0a;
@@ -38,7 +43,7 @@
 }
 
 /* ============================================
-   Base
+   Base + Modern Web Guidance Typography & Sizing
    ============================================ */
 
 * {
@@ -47,6 +52,8 @@
 
 html {
   scroll-behavior: smooth;
+  /* 4. 允许 height/block-size 与 auto 关键词平滑插值（用于原生 details 展开） */
+  interpolate-size: allow-keywords;
 }
 
 body {
@@ -56,6 +63,125 @@ body {
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
   overflow-x: hidden;
+}
+
+/* 2. 现代排版断行优化 */
+h1,
+h2,
+h3 {
+  text-wrap: balance;
+}
+
+p {
+  text-wrap: pretty;
+}
+
+/* 3. 首屏以下区段按需渲染，降低首屏布局与绘制开销 */
+.cv-auto {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 600px;
+}
+
+/* 4. 原生 details / summary 平滑展开动画 */
+details.mwg-details::details-content {
+  block-size: 0;
+  overflow: clip;
+  opacity: 0;
+  transition: block-size 0.28s ease, opacity 0.25s ease, content-visibility 0.28s allow-discrete;
+}
+
+details.mwg-details[open]::details-content {
+  block-size: auto;
+  opacity: 1;
+}
+
+/* 5. 表单延迟校验 (:user-invalid / :has(:user-invalid)) 与多行文本自适应高度 */
+textarea {
+  field-sizing: content;
+  min-block-size: 6.5rem;
+  max-block-size: 20rem;
+}
+
+:is(input, textarea, select):user-invalid {
+  border-color: rgba(230, 25, 25, 0.7);
+  box-shadow: 0 0 0 1px rgba(230, 25, 25, 0.25);
+}
+
+.form-invalid-hint {
+  display: none;
+}
+
+form:has(:user-invalid) .form-invalid-hint {
+  display: block;
+}
+
+/* 6. 产品卡片容器查询支持（不干扰 fixed/absolute 浮层） */
+.uav-card-container {
+  container-type: inline-size;
+}
+
+@container (min-width: 24rem) {
+  .uav-card-title {
+    font-size: 1.25rem;
+  }
+}
+
+/* 7. 纯 CSS 滚动进度条与原生 Popover 过渡 */
+.scroll-progress-bar {
+  position: fixed;
+  inset-block-start: 0;
+  inset-inline: 0;
+  block-size: 2px;
+  z-index: 60;
+  pointer-events: none;
+  background: linear-gradient(90deg, var(--accent), #4af626);
+  transform-origin: left center;
+  transform: scaleX(0);
+}
+
+[dir="rtl"] .scroll-progress-bar {
+  transform-origin: right center;
+}
+
+@supports (animation-timeline: scroll()) {
+  .scroll-progress-bar {
+    animation: scroll-progress-grow linear both;
+    animation-timeline: scroll(root block);
+  }
+}
+
+@keyframes scroll-progress-grow {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(1);
+  }
+}
+
+/* 原生 popover="auto" 快捷询盘卡定位与渐显过渡 */
+[popover].quick-inquiry-popover {
+  margin: 0;
+  inset: auto;
+  position: fixed;
+  bottom: 5.5rem;
+  right: 1.25rem;
+  width: min(21rem, calc(100vw - 2.5rem));
+  opacity: 0;
+  transform: translateY(10px) scale(0.97);
+  transition: opacity 0.22s ease, transform 0.22s ease, overlay 0.22s allow-discrete, display 0.22s allow-discrete;
+}
+
+[popover].quick-inquiry-popover:popover-open {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+}
+
+@starting-style {
+  [popover].quick-inquiry-popover:popover-open {
+    opacity: 0;
+    transform: translateY(10px) scale(0.97);
+  }
 }
 
 /* ============================================
@@ -215,7 +341,7 @@ body {
   content: '+';
   position: absolute;
   color: var(--text-dim);
-  font-family: var(--font-geist-mono);
+  font-family: var(--font-mono);
   font-size: 10px;
   line-height: 1;
 }
@@ -224,3 +350,30 @@ body {
 .crosshair-tr::after { top: -6px; right: -6px; }
 .crosshair-bl::before { bottom: -6px; left: -6px; }
 .crosshair-br::after { bottom: -6px; right: -6px; }
+
+/* ============================================
+   Reduced Motion Protection
+   ============================================ */
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  ::view-transition-group(*),
+  ::view-transition-old(*),
+  ::view-transition-new(*) {
+    animation-duration: 0.01ms !important;
+  }
+
+  .animate-pulse-glow,
+  .animate-terminal-blink,
+  .scroll-progress-bar {
+    animation: none !important;
+  }
+
+  details.mwg-details::details-content,
+  [popover].quick-inquiry-popover {
+    transition: none !important;
+  }
+}

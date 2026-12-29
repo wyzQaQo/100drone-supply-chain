@@ -63,7 +63,7 @@ const components: Components = {
     // eslint-disable-next-line @next/next/no-img-element
     <img
       src={src}
-      alt={alt ?? ""}
+      alt={alt || "100UAV technical engineering diagram"}
       loading="lazy"
       className="rounded border border-white/10 my-6 max-w-full h-auto"
     />

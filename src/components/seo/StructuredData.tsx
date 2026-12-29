@@ -1,8 +1,6 @@
 /**
- * Renders one or more JSON-LD objects as <script type="application/ld+json">.
- *
- * Null entries are dropped so callers can pass the result of schema builders
- * that return null when a page lacks the content a type requires.
+ * 渲染一个或多个 JSON-LD 结构化数据脚本。
+ * 将 `<` 转义为 `\u003c`，防止任何字符串序列提前闭合 script 标签。
  */
 export function StructuredData({
   data,
@@ -20,7 +18,7 @@ export function StructuredData({
           key={index}
           type="application/ld+json"
           dangerouslySetInnerHTML={{
-            __html: JSON.stringify(schema),
+            __html: JSON.stringify(schema).replace(/</g, "\\u003c"),
           }}
         />
       ))}

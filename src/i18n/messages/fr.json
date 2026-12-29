@@ -40,7 +40,7 @@
     "componentsSubtitle": "CONNECTEURS · CÂBLAGE · RF · ANTENNES · BATTERIES",
     "componentsDesc": "Accédez à des milliers de fabricants chinois qualifiés de composants via un point de contact unique. Nous sourçons, qualifions et consolidons les connecteurs, faisceaux de câbles, composants RF, antennes et systèmes d'alimentation.",
     "componentsFeatures": [
-      "Connecteurs haute fiabilité grade militaire et industriel",
+      "Connecteurs industriels haute fiabilité",
       "Conception et production de faisceaux de câbles sur mesure",
       "Composants RF : antennes, amplificateurs, filtres",
       "Sourcing de packs batteries Li-Po / Li-Ion",
@@ -81,7 +81,7 @@
     "supplierQualDesc": "Votre équipe d'ingénierie et qualité en Chine. Nous trouvons, auditons et qualifions les usines, réalisons des inspections et gérons l'ensemble du processus approvisionnement-expédition.",
     "supplierQualFeatures": [
       "Identification d'usines et correspondance de capacités",
-      "Audits d'usine sur site (ISO, AS9100, IATF)",
+      "Audits d'usine sur site (management qualité ISO 9001 et capabilité)",
       "Inspection et test avant expédition",
       "Documentation qualité et traçabilité",
       "Logistique d'exportation et dédouanement"
@@ -119,7 +119,7 @@
         "title": "Audit et Qualification",
         "desc": "Audits d'usine sur site, validation d'échantillons et vérification des capacités.",
         "details": [
-          "Audit ISO / AS9100",
+          "Audit ISO 9001 et procédé",
           "Inspection de la ligne de production",
           "Validation des échantillons"
         ]
@@ -216,12 +216,14 @@
     "name": "Nom",
     "namePlaceholder": "Votre nom",
     "email": "Email",
-    "emailPlaceholder": "vous@entreprise.com",
+    "emailPlaceholder": "achats@votreentreprise.fr",
     "message": "De quoi avez-vous besoin?",
     "messagePlaceholder": "Décrivez vos exigences en composants, assemblages ou projet...",
     "submit": "Envoyer la Demande",
-    "emailContact": "info@100uav.com",
-    "whatsapp": "WhatsApp"
+    "emailContact": "sales@100uav.com",
+    "whatsapp": "WhatsApp",
+    "validationError": "Veuillez renseigner tous les champs obligatoires avec une adresse e-mail professionnelle valide.",
+    "submittedNotice": "Demande validée. Pour une étude technique immédiate, écrivez-nous ou contactez-nous sur WhatsApp."
   },
   "footer": {
     "tagline": "Connecter les programmes UAV mondiaux à l'écosystème de fabrication complet de la Chine. Un contact. Des milliers de fournisseurs.",
@@ -243,7 +245,8 @@
     "servicesHeading": "SERVICES",
     "contactHeading": "CONTACT",
     "blurb": "Nous relions les programmes UAV mondiaux à l'écosystème industriel complet de la Chine. Un contact. Des milliers de fournisseurs.",
-    "rights": "Tous droits réservés."
+    "rights": "Tous droits réservés.",
+    "toggleMenu": "Ouvrir le menu"
   },
   "hubs": {
     "shenzhen": {
@@ -385,7 +388,7 @@
     "company": "Entreprise",
     "companyPlaceholder": "Nom de votre entreprise",
     "phone": "Téléphone",
-    "phonePlaceholder": "+33 6 00 00 00 00",
+    "phonePlaceholder": "+1 (786) 408-2951",
     "submit": "ENVOYER LE DEVIS",
     "formTitle": "Formulaire de demande",
     "name": "Nom *",
@@ -416,7 +419,7 @@
       "Références, plans ou fichiers 3D de chaque composant — STEP, IGES ou un PDF coté conviennent.",
       "Volume annuel cible et quantité de première commande, pour que le prix reflète le palier auquel vous achèterez réellement.",
       "Exigences de matériau et de procédé : nuance d'alliage, classe de tolérance, état de surface, revêtement ou anodisation.",
-      "Documents de conformité que le programme doit porter — CE, FCC, RoHS, REACH, statut ITAR ou certificat d'utilisateur final.",
+      "Documents de conformité que le programme doit porter — CE, FCC, RoHS, REACH ou documentation de conformité export.",
       "Destination de livraison et date requise, y compris si vous avez besoin de conditions FOB, CIF ou DDP."
     ],
     "processTitle": "Comment se déroule le traitement d'une demande",
@@ -442,7 +445,10 @@
         "title": "Production et logistique",
         "body": "Nous supervisons la série, organisons l'inspection avant expédition et remettons le fret groupé à votre transitaire ou au nôtre."
       }
-    ]
+    ],
+    "emailPlaceholder": "achats@votreentreprise.fr",
+    "validationError": "Veuillez renseigner tous les champs obligatoires avec une adresse e-mail professionnelle valide.",
+    "submittedNotice": "Demande validée. Pour une étude technique immédiate, écrivez-nous ou contactez-nous sur WhatsApp."
   },
   "blog": {
     "eyebrow": "Perspectives",
@@ -500,20 +506,20 @@
     "toggleMenu": "Ouvrir le menu"
   },
   "seo": {
-    "homeTitle": "100UAV — Partenaire Chaîne d'Approvisionnement UAV en Chine | Sourcing Composants Drones",
-    "homeDesc": "Accédez à l'écosystème complet de fabrication UAV de la Chine via un partenaire unique. Composants, ingénierie, sourcing et contrôle qualité pour programmes drones mondiaux.",
-    "servicesTitle": "Services Chaîne d'Approvisionnement UAV — Sourcing Composants, Ingénierie et Logistique",
-    "servicesDesc": "Services complets de sourcing composants UAV, pièces mécaniques, intégration charge utile, équipement soutien sol et qualification fournisseurs depuis la Chine.",
-    "supplyChainTitle": "Réseau Chaîne d'Approvisionnement UAV Chine — Centres de Fabrication et Capacités",
-    "supplyChainDesc": "Explorez les centres de fabrication UAV en Chine : Shenzhen (électronique), Dongguan (CNC), Suzhou (fibre de carbone) et Changzhou (câblage et batteries).",
-    "aboutTitle": "À Propos de 100UAV — Votre Partenaire Chaîne d'Approvisionnement UAV en Chine",
-    "aboutDesc": "Découvrez comment 100UAV connecte les programmes UAV mondiaux à l'écosystème de fabrication chinois. Plus de 500 fournisseurs qualifiés, support ingénierie sur site.",
-    "contactTitle": "Contacter 100UAV — Demande de Devis | Partenaire Chaîne d'Approvisionnement UAV",
-    "contactDesc": "Contactez 100UAV pour sourcing composants UAV, gestion chaîne d'approvisionnement et support ingénierie. Envoyez votre demande et recevez une réponse sous 24h.",
-    "blogTitle": "Perspectives Chaîne d'Approvisionnement UAV — Blog | 100UAV",
-    "blogDesc": "Articles d'experts sur l'écosystème de fabrication de drones en Chine, stratégies de sourcing composants, contrôle qualité et gestion chaîne d'approvisionnement.",
-    "productsTitle": "Plateformes UAV — Spécifications et charges | 100UAV",
-    "productsDesc": "Découvrez les plateformes UAV fournies par 100UAV : multirotor lourd, aile fixe VTOL, captives, inspection en cage, aile tandem et intercepteurs avec spécifications techniques."
+    "homeTitle": "100UAV — Partenaire Chaîne d'Approvisionnement UAV Chine",
+    "homeDesc": "Partenaire industriel en Chine pour stations captives fibre optique, charges NDT éolien/solaire, composants UAV et contrôle qualité.",
+    "servicesTitle": "Services Supply Chain UAV & Intégration Capteurs | 100UAV",
+    "servicesDesc": "Sourcing de composants UAV, usinage CNC, fibre de carbone, charges NDT et audits qualité ISO 9001 sur site en Chine.",
+    "supplyChainTitle": "Pôles Industriels UAV en Chine & Réseau Usines | 100UAV",
+    "supplyChainDesc": "Découvrez les pôles UAV chinois : Shenzhen électronique, Dongguan CNC, Suzhou fibre de carbone et Changzhou faisceaux et énergie.",
+    "aboutTitle": "À Propos de 100UAV — Partenaire Supply Chain UAV Chine",
+    "aboutDesc": "Comment 100UAV relie vos programmes de drones industriels aux usines auditées de Shenzhen, Dongguan, Suzhou et Changzhou.",
+    "contactTitle": "Contacter 100UAV — Demande de Devis (RFQ) UAV",
+    "contactDesc": "Contactez sales@100uav.com ou WhatsApp +1 (786) 408-2951 pour stations captives, charges NDT et sourcing UAV. Réponse sous 24 h.",
+    "blogTitle": "Guides Supply Chain & Ingénierie UAV en Chine | 100UAV",
+    "blogDesc": "Analyses techniques sur l'écosystème drone chinois, le sourcing composants, la fibre de carbone et le contrôle qualité AQL.",
+    "productsTitle": "Drones Industriels, Stations Captives & NDT | 100UAV",
+    "productsDesc": "Fiches techniques : stations captives fibre 100 m, jauges ultrasons NDT éolien, nacelles thermiques 640×512 et multirotors lourds."
   },
   "legal": {
     "eyebrow": "Mentions légales",
@@ -525,7 +531,7 @@
     "privacyUseTitle": "Utilisation des informations",
     "privacyUseBody": "Nous utilisons vos informations uniquement pour répondre à vos demandes, fournir nos services de chaîne d'approvisionnement et communiquer sur vos projets. Nous ne vendons ni ne partageons vos informations avec des tiers à des fins marketing.",
     "privacyContactTitle": "Contact",
-    "privacyContactBody": "Pour toute question sur cette politique, écrivez-nous à info@100uav.com.",
+    "privacyContactBody": "Pour toute question sur cette politique, écrivez-nous à sales@100uav.com.",
     "termsTitle": "Conditions d'Utilisation",
     "termsMetaDesc": "Conditions d'utilisation de 100UAV — règles d'usage de notre site et de nos services.",
     "termsIntro": "En accédant au site de 100UAV et en l'utilisant, vous acceptez les présentes conditions d'utilisation.",
@@ -536,7 +542,7 @@
     "termsLiabilityTitle": "Limitation de responsabilité",
     "termsLiabilityBody": "100UAV ne saurait être tenue responsable des dommages résultant de l'utilisation ou de l'impossibilité d'utiliser ce site ou nos services.",
     "termsContactTitle": "Contact",
-    "termsContactBody": "Pour toute question sur ces conditions, écrivez-nous à info@100uav.com."
+    "termsContactBody": "Pour toute question sur ces conditions, écrivez-nous à sales@100uav.com."
   },
   "products": {
     "eyebrow": "Produits",
@@ -558,7 +564,42 @@
       "teso": "UAV captif",
       "sphere": "Inspection en cage",
       "raze": "Aile tandem / aile fixe",
-      "dart": "Aile fixe / intercepteur"
+      "dart": "Aile fixe / intercepteur",
+      "tether-power": "Alimentation & Fibre Captive",
+      "ndt-payloads": "Charges NDT Éolien & Solaire"
     }
+  },
+  "featuredSystems": {
+    "eyebrow": "Systèmes Industriels Spécialisés",
+    "headline": "Alimentation Captive &\nCharges NDT Éolien\net Solaire",
+    "subtext": "Sous-systèmes industriels conçus pour le vol captif 24/7 sur fibre optique, la mesure d'épaisseur par ultrasons en mer et la thermographie solaire radiométrique.",
+    "viewAll": "Voir Tout le Catalogue",
+    "inspectSpecs": "Fiche Technique",
+    "faqEyebrow": "Aide à la Sélection Technique",
+    "faq": [
+      {
+        "q": "Comment un câble captif 400–800 V CC à fibre optique réduit-il la masse embarquée ?",
+        "a": "La transmission en haute tension 400–800 V CC divise le courant par 8 à 12 par rapport au 48 V, permettant de fournir 6 kW continus à 100 m via un câble aramide de 3,6 mm avec télémétrie optique insensible aux EMI."
+      },
+      {
+        "q": "Quels drones peuvent emporter la charge ultrasons AeroNDT-UT10 ?",
+        "a": "Avec 1,45 kg incluant son bras carbone amorti et son micro-doseur de gel 50 mL, AeroNDT-UT10 s'intègre sur les multirotors d'inspection de 10 à 30 kg (Beaufort 6) via interface rapide ou support CNC."
+      },
+      {
+        "q": "La nacelle HelioScan-IR640 fournit-elle des images R-JPEG radiométriques ?",
+        "a": "Oui. Son capteur VOx 640×512 (<= 40 mK NETD, ±2 °C) enregistre des clichés R-JPEG radiométriques synchronisés avec le zoom optique 30× 4K et les coordonnées GPS du télémètre 1 200 m."
+      }
+    ]
+  },
+  "quickInquiry": {
+    "triggerLabel": "Devis Rapide",
+    "buttonAria": "Ouvrir la carte de contact rapide 100UAV",
+    "badge": "Bureau Technique",
+    "title": "Lancer une Demande UAV",
+    "subtitle": "Échangez directement avec nos ingénieurs à Shenzhen pour stations captives, charges NDT ou consolidation de nomenclature.",
+    "emailLabel": "Ventes & Ingénierie",
+    "sla": "Réponse sous 24 h",
+    "rfqLink": "Formulaire RFQ",
+    "close": "Fermer la fenêtre"
   }
 }

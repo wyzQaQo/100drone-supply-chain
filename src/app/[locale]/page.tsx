@@ -3,6 +3,7 @@ import { constructMetadata } from "@/lib/metadata";
 import { getMessages } from "next-intl/server";
 import { Hero } from "@/components/home/Hero";
 import { WhyChina } from "@/components/home/WhyChina";
+import { FeaturedSystems } from "@/components/home/FeaturedSystems";
 import { ServicesSection } from "@/components/home/ServicesSection";
 import { SupplyChainProcess } from "@/components/home/SupplyChainProcess";
 import { ClientTypes } from "@/components/home/ClientTypes";
@@ -15,8 +16,6 @@ export async function generateMetadata({
   params: Promise<{ locale: string }>;
 }): Promise<Metadata> {
   const { locale } = await params;
-  // Passing only the path fell back to the English SITE defaults on all six
-  // locales. The translated homepage pair is already in the `seo` namespace.
   const t = (await getMessages({ locale })) as { seo: Record<string, string> };
   return constructMetadata({
     locale,
@@ -26,10 +25,17 @@ export async function generateMetadata({
   });
 }
 
-export default function HomePage() {
+export default async function HomePage({
+  params,
+}: {
+  params: Promise<{ locale: string }>;
+}) {
+  const { locale } = await params;
+
   return (
     <>
       <Hero />
+      <FeaturedSystems locale={locale} />
       <WhyChina />
       <ServicesSection />
       <SupplyChainProcess />

@@ -137,7 +137,7 @@ export default async function SupplyChainPage({
         {/* Platforms grid. The supply-chain network sources these UAV platforms;
             linking them here restores the product listing on this page and gives
             each product route a second on-page entry point. */}
-        <div className="mt-24">
+        <div className="cv-auto mt-24">
           <div className="mb-12">
             <span className="font-mono text-[10px] uppercase tracking-[0.22em] text-[#00D4FF]/60">
               {pt("eyebrow")}
@@ -154,7 +154,7 @@ export default async function SupplyChainPage({
               <Link
                 key={p.slug}
                 href={`/products/${p.slug}`}
-                className="group border border-white/[0.06] bg-white/[0.01] hover:border-[#00D4FF]/25 hover:bg-white/[0.03] transition-all duration-300 flex flex-col"
+                className="uav-card-container group border border-white/[0.06] bg-white/[0.01] hover:border-[#00D4FF]/25 hover:bg-white/[0.03] transition-all duration-300 flex flex-col"
               >
                 <div className="relative bg-white/[0.02] overflow-hidden">
                   {/* eslint-disable-next-line @next/next/no-img-element */}

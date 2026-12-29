@@ -2,10 +2,12 @@ export const SITE = {
   name: "100UAV",
   tagline: "China UAV Supply Chain Partner",
   description:
-    "Access China's complete UAV manufacturing ecosystem through a single partner. Components, engineering, sourcing, and quality control for global drone programs.",
+    "Access China's UAV manufacturing ecosystem through one partner: tethered UAV power stations, NDT payloads, components, and quality control.",
   url: "https://100uav.com",
-  email: "info@100uav.com",
-  whatsapp: "+8613800000000",
+  email: "sales@100uav.com",
+  whatsapp: "+17864082951",
+  whatsappDisplay: "+1 (786) 408-2951",
+  whatsappUrl: "https://wa.me/17864082951",
   location: "Shenzhen, Guangdong, China",
   foundingYear: 2018,
 };
@@ -77,7 +79,7 @@ export const SERVICES = [
     description:
       "Access thousands of qualified Chinese component manufacturers through a single point of contact. We source, qualify, and consolidate connectors, wiring harnesses, RF components, antennas, and power systems.",
     features: [
-      "High-reliability military & industrial-grade connectors",
+      "High-reliability industrial-grade connectors",
       "Custom wiring harness design & production",
       "RF components: antennas, amplifiers, filters",
       "Li-Po / Li-Ion battery pack sourcing",
@@ -138,7 +140,7 @@ export const SERVICES = [
       "Your engineering and quality team in China. We find, audit, and qualify factories, conduct inspections, and manage the entire procurement-to-shipment process.",
     features: [
       "Factory identification & capability matching",
-      "On-site factory audits (ISO, AS9100, IATF)",
+      "On-site factory audits (ISO 9001 quality management & process capability)",
       "Pre-shipment inspection & testing",
       "Quality documentation & traceability",
       "Export logistics & customs clearance",
@@ -158,7 +160,7 @@ export const CLIENT_TIERS = [
     tier: "System Integrators",
     description:
       "For companies building complete UAV solutions. We source components, manage sub-assembly supply chains, and ensure system-level compatibility.",
-    examples: ["Defense system integrators", "Industrial UAV solution providers", "Government project contractors"],
+    examples: ["Commercial & industrial integrators", "Industrial UAV solution providers", "Public infrastructure project contractors"],
   },
   {
     tier: "Enterprise & Government",

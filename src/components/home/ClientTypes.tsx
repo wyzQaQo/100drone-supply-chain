@@ -12,7 +12,7 @@ export function ClientTypes() {
   const isInView = useInView(ref, { once: true, margin: "-100px" });
 
   return (
-    <section ref={ref} className="relative py-24 md:py-32 border-t border-white/[0.04]">
+    <section ref={ref} className="cv-auto relative py-24 md:py-32 border-t border-white/[0.04]">
       <div className="max-w-[1400px] mx-auto px-6">
         {/* Header */}
         <div className="mb-16">

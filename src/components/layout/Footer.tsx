@@ -1,7 +1,7 @@
 "use client";
 
 import { Link } from "@/i18n/routing";
-import { Envelope, Phone, MapPin } from "@phosphor-icons/react";
+import { Envelope, WhatsappLogo, MapPin } from "@phosphor-icons/react";
 import { SITE, NAV_ITEMS, SERVICES } from "@/lib/constants";
 import { useTranslations } from "next-intl";
 
@@ -29,7 +29,7 @@ export function Footer() {
             <Link href="/" className="inline-block mb-6">
               <span className="font-black text-2xl tracking-tighter">
                 100
-                <span className="text-[#00D4FF]">DRONE</span>
+                <span className="text-[#00D4FF]">UAV</span>
               </span>
             </Link>
             <p className="text-white/40 text-sm leading-relaxed max-w-xs mb-6">
@@ -102,13 +102,13 @@ export function Footer() {
               </li>
               <li>
                 <a
-                  href={`https://wa.me/${SITE.whatsapp.replace(/\+/g, "")}`}
+                  href={SITE.whatsappUrl}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="text-white/50 text-sm hover:text-[#00D4FF] transition-colors flex items-center gap-2"
                 >
-                  <Phone size={14} className="text-white/30" />
-                  WhatsApp
+                  <WhatsappLogo size={14} weight="fill" className="text-[#25D366] shrink-0" aria-hidden="true" />
+                  <span>WhatsApp · {SITE.whatsappDisplay}</span>
                 </a>
               </li>
               <li className="flex items-start gap-2 text-white/50 text-sm">

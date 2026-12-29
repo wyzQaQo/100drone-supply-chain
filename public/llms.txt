@@ -1,31 +1,31 @@
 # 100UAV — China UAV Supply Chain Partner
 
-> 100UAV is a China-based UAV supply chain partner that sources drone components, connectors, wiring harnesses, payloads, and ground support equipment from vetted Shenzhen and Guangdong factories, and manages engineering support, quality inspection, and export logistics for drone programs outside China.
+> 100UAV is a China-based industrial UAV supply chain partner sourcing drone airframes, tethered UAV ground power stations & fiber-optic tether kits, offshore wind & solar NDT inspection payloads, connectors, wiring harnesses, and engineering quality control from vetted factories in Shenzhen, Dongguan, Suzhou, and Changzhou.
 
-100UAV operates as a single point of contact for international drone companies buying from Chinese manufacturers. The service covers supplier qualification, component sourcing, engineering support, pre-shipment quality control, and export documentation. The company is based in Shenzhen, Guangdong, China.
+100UAV operates as a single point of contact for international industrial drone companies buying from Chinese manufacturers. Services cover supplier qualification, component sourcing, tethered power & NDT payload integration, engineering support, pre-shipment quality control, and consolidated export logistics.
 
 ## Core pages
 
-- [100UAV — China UAV Supply Chain Partner](https://100uav.com/en): Overview of the sourcing, engineering, and quality-control services.
-- [Services](https://100uav.com/en/services): Component sourcing, engineering support, quality control, and China representation.
-- [Supply Chain](https://100uav.com/en/supply-chain): How the supplier qualification, consolidation, and export process works.
-- [About](https://100uav.com/en/about): Company background and operating model.
-- [Blog](https://100uav.com/en/blog): Guides on UAV sourcing, quality control, and the Shenzhen drone ecosystem.
-- [Contact](https://100uav.com/en/contact): Inquiry form and direct contact details.
+- [100UAV — China UAV Supply Chain Partner](https://100uav.com/): Overview of sourcing, tethered UAV power systems, NDT payloads, and quality control.
+- [UAV Platforms & Payloads](https://100uav.com/products): Full technical catalog including TetherCore-100F tethered ground power station, AeroNDT-UT10 ultrasonic wind inspection payload, HelioScan-IR640 radiometric thermal gimbal, and heavy-lift / VTOL platforms.
+- [Services](https://100uav.com/services): Component sourcing, mechanical structures, payload integration, ground support equipment, and supplier qualification.
+- [Supply Chain](https://100uav.com/supply-chain): China's four UAV manufacturing hubs (Shenzhen, Dongguan, Suzhou, Changzhou) and sourcing verification workflow.
+- [About](https://100uav.com/about): Company operating model and engineering workflow.
+- [Blog](https://100uav.com/blog): Technical guides on UAV sourcing, carbon fiber fabrication, and quality control.
+- [Contact](https://100uav.com/contact): RFQ intake form and direct engineering contact details.
 
-## Service catalogue
+## Featured Industrial Blue-Ocean Systems
 
-- **Drone component sourcing**: flight controllers, ESCs, motors, propellers, batteries, and connectors from vetted factories, with consolidated shipping and pre-shipment inspection.
-- **UAV engineering support**: airframe design review, bill-of-materials rationalisation, component substitution, and prototype iteration with Chinese manufacturing partners.
-- **Supply chain management**: supplier qualification, purchase order consolidation, production scheduling, and export documentation.
-- **Quality control and inspection**: incoming inspection, functional testing, and defect reporting before goods leave China.
-- **China sourcing representation**: factory visits, price negotiation, and supplier relationship management without opening a local office.
+- **TetherCore-100F (TC-GPS100F)**: 6 kW industrial tethered UAV ground power station with 100 m aramid-reinforced fiber-optic tether reel (400–800 V DC, 1 Gbps optical data link, IP54).
+- **AeroNDT-UT10 (NDT-UT10M)**: Offshore wind turbine blade & tower ultrasonic thickness NDT inspection payload (1.0–250 mm steel range, 1.45 kg, IP55 marine-grade).
+- **HelioScan-IR640 (HS-IR640T)**: Dual-sensor radiometric 640×512 thermal & 4K 30× optical gimbal with 1,200 m laser rangefinder for solar PV & wind blade inspection.
 
 ## Languages
 
-The site is published in English, Russian, Arabic, Spanish, French, and Portuguese. Each locale is available under its own path prefix (`/en`, `/ru`, `/ar`, `/es`, `/fr`, `/pt`).
+Published in English (`/`), German (`/de`), Spanish (`/es`), French (`/fr`), Portuguese (`/pt`), Arabic (`/ar`, RTL), and Russian (`/ru`).
 
 ## Contact
 
-- Email: info@100uav.com
+- Email: sales@100uav.com
+- WhatsApp: +1 (786) 408-2951 (https://wa.me/17864082951)
 - Location: Shenzhen, Guangdong, China

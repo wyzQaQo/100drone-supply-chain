@@ -1,5 +1,6 @@
 import { SITE, NAV_ITEMS } from "@/lib/constants";
 import { siteCopy } from "@/lib/site-l10n";
+import { routing } from "@/i18n/routing";
 
 /**
  * JSON-LD builders for 100UAV.
@@ -44,6 +45,17 @@ export function organizationSchema(locale = "en"): object {
     description: o.description,
     foundingDate: String(SITE.foundingYear),
     email: SITE.email,
+    telephone: SITE.whatsappDisplay,
+    contactPoint: [
+      {
+        "@type": "ContactPoint",
+        contactType: "sales",
+        email: SITE.email,
+        telephone: SITE.whatsappDisplay,
+        url: `${BASE_URL}/contact`,
+        availableLanguage: [...routing.locales],
+      },
+    ],
     address: {
       "@type": "PostalAddress",
       addressLocality: "Shenzhen",

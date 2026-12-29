@@ -8,16 +8,13 @@ interface SEOProps {
   path?: string;
   ogImage?: string;
   noIndex?: boolean;
-  /** Current locale. Non-default locales are prefixed onto the canonical. */
+  /** 当前语种；非默认语种将拼接为绝对路径前缀 */
   locale?: string;
 }
 
 /**
- * `localePrefix: "as-needed"` means English lives at `/services` while every
- * other locale lives at `/ru/services`, `/ar/services`, … A canonical that
- * drops the locale segment therefore points at a *different* document, and
- * every translated page declares itself a duplicate of the English one. The
- * prefix is rebuilt here from the routing config so it cannot drift.
+ * 基于 localePrefix: "as-needed" 构建规范路径：
+ * 英文主站保持无前缀兼容（如 /products），其余语种带 /<locale> 前缀。
  */
 function localePath(locale: string | undefined, path: string): string {
   const loc = locale && routing.locales.includes(locale as never) ? locale : routing.defaultLocale;
@@ -25,7 +22,7 @@ function localePath(locale: string | undefined, path: string): string {
   return `${prefix}${path}` || "/";
 }
 
-/** hreflang set for a path that is identical across locales, plus x-default -> English. */
+/** 生成全语种双向 hreflang 绝对 HTTPS 链接集合，并附带指向英文基准页的 x-default */
 function languageAlternates(path: string): Record<string, string> {
   const alts: Record<string, string> = Object.fromEntries(
     routing.locales.map((l) => [l, `${SITE.url}${localePath(l, path)}`])
@@ -34,30 +31,71 @@ function languageAlternates(path: string): Record<string, string> {
   return alts;
 }
 
-/**
- * Open Graph locale codes. `og:locale` was hardcoded to `en_US`, so a Russian
- * page told every social and AI crawler that read the OG block that it was the
- * English version — the one signal those crawlers trust over `<html lang>`.
- */
 const OG_LOCALES: Record<string, string> = {
   en: "en_US",
-  ru: "ru_RU",
-  ar: "ar_AR",
+  de: "de_DE",
   es: "es_ES",
   fr: "fr_FR",
-  pt: "pt_PT",
+  pt: "pt_BR",
+  ar: "ar_SA",
+  ru: "ru_RU",
 };
 
-/** Trim at a word boundary; Google truncates mid-word otherwise. */
+/** 严格对照 everyinfra/seo-skills markets.json 阈值 */
+export const TITLE_LIMITS: Record<string, number> = {
+  en: 60,
+  de: 65,
+  es: 60,
+  fr: 60,
+  pt: 60,
+  ar: 60,
+  ru: 55,
+};
+
+export const DESC_LIMITS: Record<string, number> = {
+  en: 155,
+  de: 150,
+  es: 155,
+  fr: 155,
+  pt: 155,
+  ar: 155,
+  ru: 160,
+};
+
+/** 避免在词边界截断后留下悬空介词、冠词或未闭合括号 */
+const DANGLING_TAIL_RE =
+  /\s+(?:de|del|la|el|en|para|por|con|y|au|aux|du|des|le|les|pour|à|et|of|for|to|in|with|and|on|the|a|an|für|und|mit|der|die|das|in|im|zu|zum|zur|com|em|e|para|и|в|для|с|на)$/i;
+
+/** 在词边界处安全截断，防止搜索引擎在词中或悬空介词处截断摘要 */
 function clamp(text: string, max: number): string {
   if (text.length <= max) return text;
   const cut = text.slice(0, max);
   const space = cut.lastIndexOf(" ");
-  return (space > max * 0.6 ? cut.slice(0, space) : cut).replace(/[\s|,–—-]+$/, "");
+  let out = (space > max * 0.55 ? cut.slice(0, space) : cut).replace(/[\s|,–—:-]+$/, "");
+  // 移除未闭合的左括号尾巴，例如 "(15 kg"
+  const openIdx = out.lastIndexOf("(");
+  if (openIdx !== -1 && out.indexOf(")", openIdx) === -1) {
+    out = out.slice(0, openIdx).replace(/[\s|,–—:-]+$/, "");
+  }
+  while (DANGLING_TAIL_RE.test(out)) {
+    out = out.replace(DANGLING_TAIL_RE, "").replace(/[\s|,–—:-]+$/, "");
+  }
+  return out;
 }
 
-const TITLE_MAX = 65;
-const DESC_MAX = 165;
+/**
+ * 从多个完整候选标题中按优先级挑选第一条严格满足当前语种 markets.json 字符上限的标题，
+ * 避免长产品/文章标题被硬截成半句话或丢失品牌词。
+ */
+export function pickMetadataTitle(candidates: string[], locale?: string): string {
+  const loc = locale && routing.locales.includes(locale as never) ? locale : routing.defaultLocale;
+  const limit = TITLE_LIMITS[loc] ?? 60;
+  for (const cand of candidates) {
+    const trimmed = cand.trim();
+    if (trimmed && trimmed.length <= limit) return trimmed;
+  }
+  return clamp(candidates[candidates.length - 1] ?? `${SITE.name} — ${SITE.tagline}`, limit);
+}
 
 export function constructMetadata({
   title,
@@ -67,18 +105,19 @@ export function constructMetadata({
   noIndex = false,
   locale,
 }: SEOProps = {}): Metadata {
-  // The `seo` strings in every catalog already end with "| 100UAV", and the
-  // brand was appended again here, so 48 of 66 URLs ran to 67-100 characters
-  // with the name twice. Append only when the title does not already carry it,
-  // then clamp — the brand suffix is the first thing Google drops anyway.
+  const loc = locale && routing.locales.includes(locale as never) ? locale : routing.defaultLocale;
+  const titleMax = TITLE_LIMITS[loc] ?? 60;
+  const descMax = DESC_LIMITS[loc] ?? 155;
+
   const fullTitle = !title
-    ? `${SITE.name} — ${SITE.tagline}`
+    ? clamp(`${SITE.name} — ${SITE.tagline}`, titleMax)
     : clamp(
         title.includes(SITE.name) ? title : `${title} | ${SITE.name}`,
-        TITLE_MAX
+        titleMax
       );
-  const fullDescription = clamp(description || SITE.description, DESC_MAX);
-  const url = `${SITE.url}${localePath(locale, path)}`;
+  const fullDescription = clamp(description || SITE.description, descMax);
+  const url = `${SITE.url}${localePath(loc, path)}`;
+  const ogUrl = ogImage.startsWith("http") ? ogImage : `${SITE.url}${ogImage}`;
 
   return {
     title: fullTitle,
@@ -94,15 +133,15 @@ export function constructMetadata({
       description: fullDescription,
       url,
       siteName: SITE.name,
-      locale: OG_LOCALES[locale ?? routing.defaultLocale] ?? "en_US",
+      locale: OG_LOCALES[loc] ?? "en_US",
       type: "website",
-      images: [{ url: ogImage, width: 1200, height: 630 }],
+      images: [{ url: ogUrl, width: 1200, height: 630 }],
     },
     twitter: {
       card: "summary_large_image",
       title: fullTitle,
       description: fullDescription,
-      images: [ogImage],
+      images: [ogUrl],
     },
     robots: noIndex
       ? { index: false, follow: false }
@@ -111,8 +150,7 @@ export function constructMetadata({
 }
 
 /**
- * Metadata for a route that exists only under a slug (a blog article): the
- * canonical is the article itself, in its own locale, not the blog index.
+ * 详情页（产品/文章）元数据构造器：确保自引用规范链接与双向 hreflang 指向当前语种下的详情页本身
  */
 export function constructSlugMetadata({
   locale,

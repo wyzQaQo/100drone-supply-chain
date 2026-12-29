@@ -1,19 +1,14 @@
 import type { MetadataRoute } from "next";
 import { SITE } from "@/lib/constants";
-import { BLOG_POSTS } from "@/data/blog";
+import { routing } from "@/i18n/routing";
+import { BLOG_POSTS } from "@/lib/blog-posts";
 import productsData from "@/data/products.json";
 
 /**
- * Root sitemap for https://100uav.com (served at /sitemap.xml, the path
- * advertised by robots.txt).
- *
- * `localePrefix: "as-needed"` puts English at the bare path (`/services`) and
- * every other locale behind a prefix (`/ru/services`), so English entries are
- * unprefixed. Every entry carries the full hreflang set so crawlers merge the
- * six language variants of each URL.
+ * 根级站点地图（/sitemap.xml），自动覆盖全部语种（en/de/es/fr/pt/ar/ru，不含 zh）、
+ * 静态页、博客文章页及全部 UAV 平台/蓝海系留电源与风电光伏 NDT 载荷详情页，
+ * 每条 URL 均附带完整双向 hreflang 与指向英文基准页的 x-default。
  */
-const LOCALES = ["en", "ru", "ar", "es", "fr", "pt"] as const;
-
 const STATIC_PATHS: Array<{
   path: string;
   changeFrequency: "weekly" | "monthly";
@@ -37,21 +32,45 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const entries: MetadataRoute.Sitemap = [];
 
   const href = (locale: string, path: string) =>
-    `${baseUrl}${locale === "en" ? "" : `/${locale}`}${path}`;
-  const alts = (path: string) =>
-    Object.fromEntries(LOCALES.map((l) => [l, href(l, path)]));
+    `${baseUrl}${locale === routing.defaultLocale ? "" : `/${locale}`}${path}` || `${baseUrl}/`;
 
-  for (const locale of LOCALES) {
+  const alts = (path: string): Record<string, string> => {
+    const map: Record<string, string> = Object.fromEntries(
+      routing.locales.map((l) => [l, href(l, path)])
+    );
+    map["x-default"] = href(routing.defaultLocale, path);
+    return map;
+  };
+
+  for (const locale of routing.locales) {
     for (const { path, changeFrequency, priority } of STATIC_PATHS) {
-      entries.push({ url: href(locale, path), lastModified, changeFrequency, priority, alternates: { languages: alts(path) } });
+      entries.push({
+        url: href(locale, path),
+        lastModified,
+        changeFrequency,
+        priority,
+        alternates: { languages: alts(path) },
+      });
     }
     for (const slug of BLOG_SLUGS) {
       const path = `/blog/${slug}`;
-      entries.push({ url: href(locale, path), lastModified, changeFrequency: "monthly", priority: 0.7, alternates: { languages: alts(path) } });
+      entries.push({
+        url: href(locale, path),
+        lastModified: new Date(BLOG_POSTS[slug].date),
+        changeFrequency: "monthly",
+        priority: 0.7,
+        alternates: { languages: alts(path) },
+      });
     }
     for (const slug of PRODUCT_SLUGS) {
       const path = `/products/${slug}`;
-      entries.push({ url: href(locale, path), lastModified, changeFrequency: "monthly", priority: 0.8, alternates: { languages: alts(path) } });
+      entries.push({
+        url: href(locale, path),
+        lastModified,
+        changeFrequency: "monthly",
+        priority: 0.8,
+        alternates: { languages: alts(path) },
+      });
     }
   }
 

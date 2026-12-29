@@ -1,5 +1,6 @@
 "use client";
 
+import { useState } from "react";
 import { motion } from "motion/react";
 import { Envelope, WhatsappLogo, MapPin, ArrowRight } from "@phosphor-icons/react";
 import { SITE } from "@/lib/constants";
@@ -8,6 +9,18 @@ import { Headline } from "@/components/ui/Headline";
 
 export function ContactClient() {
   const t = useTranslations("contact");
+  const [submitted, setSubmitted] = useState(false);
+
+  const handleSubmit = (e: React.FormEvent<HTMLFormElement>) => {
+    e.preventDefault();
+    const form = e.currentTarget;
+    if (!form.checkValidity()) {
+      form.reportValidity();
+      return;
+    }
+    setSubmitted(true);
+  };
+
   return (
     <div className="max-w-[1400px] mx-auto px-6">
       {/* Header */}
@@ -32,7 +45,7 @@ export function ContactClient() {
         >
           <h2 className="font-bold text-xl text-white/70 mb-8">{t("formTitle")}</h2>
 
-          <form className="space-y-6" onSubmit={(e) => e.preventDefault()}>
+          <form className="space-y-6" onSubmit={handleSubmit}>
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
               <div>
                 <label className="font-mono text-[9px] uppercase tracking-[0.15em] text-white/30 block mb-2">
@@ -41,7 +54,8 @@ export function ContactClient() {
                 <input
                   type="text"
                   required
-                  className="w-full bg-transparent border border-white/[0.08] px-4 py-3 text-sm text-white/70 focus:border-[#00D4FF]/40 focus:outline-none transition-colors placeholder:text-white/10"
+                  minLength={2}
+                  className="w-full bg-transparent border border-white/[0.08] px-4 py-3 text-sm text-white/70 focus:border-[#00D4FF]/40 focus:outline-none transition-colors placeholder:text-white/20"
                   placeholder={t("namePlaceholder")}
                 />
               </div>
@@ -51,7 +65,7 @@ export function ContactClient() {
                 </label>
                 <input
                   type="text"
-                  className="w-full bg-transparent border border-white/[0.08] px-4 py-3 text-sm text-white/70 focus:border-[#00D4FF]/40 focus:outline-none transition-colors placeholder:text-white/10"
+                  className="w-full bg-transparent border border-white/[0.08] px-4 py-3 text-sm text-white/70 focus:border-[#00D4FF]/40 focus:outline-none transition-colors placeholder:text-white/20"
                   placeholder={t("companyPlaceholder")}
                 />
               </div>
@@ -65,8 +79,8 @@ export function ContactClient() {
                 <input
                   type="email"
                   required
-                  className="w-full bg-transparent border border-white/[0.08] px-4 py-3 text-sm text-white/70 focus:border-[#00D4FF]/40 focus:outline-none transition-colors placeholder:text-white/10"
-                  placeholder="you@company.com"
+                  className="w-full bg-transparent border border-white/[0.08] px-4 py-3 text-sm text-white/70 focus:border-[#00D4FF]/40 focus:outline-none transition-colors placeholder:text-white/20"
+                  placeholder={t("emailPlaceholder")}
                 />
               </div>
               <div>
@@ -75,8 +89,8 @@ export function ContactClient() {
                 </label>
                 <input
                   type="tel"
-                  className="w-full bg-transparent border border-white/[0.08] px-4 py-3 text-sm text-white/70 focus:border-[#00D4FF]/40 focus:outline-none transition-colors placeholder:text-white/10"
-                  placeholder="+1 234 567 8900"
+                  className="w-full bg-transparent border border-white/[0.08] px-4 py-3 text-sm text-white/70 focus:border-[#00D4FF]/40 focus:outline-none transition-colors placeholder:text-white/20"
+                  placeholder={SITE.whatsappDisplay}
                 />
               </div>
             </div>
@@ -85,7 +99,7 @@ export function ContactClient() {
               <label className="font-mono text-[9px] uppercase tracking-[0.15em] text-white/30 block mb-2">
                 {t("serviceNeeded")}
               </label>
-              <select className="w-full bg-[#0A0A0A] border border-white/[0.08] px-4 py-3 text-sm text-white/50 focus:border-[#00D4FF]/40 focus:outline-none transition-colors">
+              <select className="w-full bg-[#0A0A0A] border border-white/[0.08] px-4 py-3 text-sm text-white/60 focus:border-[#00D4FF]/40 focus:outline-none transition-colors">
                 <option>{t("selectService")}</option>
                 <option>{t("serviceComponents")}</option>
                 <option>{t("serviceMechanical")}</option>
@@ -103,10 +117,21 @@ export function ContactClient() {
               <textarea
                 rows={6}
                 required
-                className="w-full bg-transparent border border-white/[0.08] px-4 py-3 text-sm text-white/70 focus:border-[#00D4FF]/40 focus:outline-none transition-colors placeholder:text-white/10 resize-none"
+                minLength={10}
+                className="w-full bg-transparent border border-white/[0.08] px-4 py-3 text-sm text-white/70 focus:border-[#00D4FF]/40 focus:outline-none transition-colors placeholder:text-white/20 resize-y"
                 placeholder={t("projectPlaceholder")}
               />
             </div>
+
+            <p className="form-invalid-hint text-xs text-[#E61919]" role="alert">
+              {t("validationError")}
+            </p>
+
+            {submitted && (
+              <p className="text-xs text-[#4AF626] border border-[#4AF626]/30 bg-[#4AF626]/10 px-4 py-3">
+                {t("submittedNotice")} ({SITE.email} · {SITE.whatsappDisplay})
+              </p>
+            )}
 
             <button
               type="submit"
@@ -134,36 +159,38 @@ export function ContactClient() {
               className="flex items-center gap-3 text-white/40 hover:text-white transition-colors group"
             >
               <div className="w-10 h-10 flex items-center justify-center border border-white/[0.08] group-hover:border-[#00D4FF]/30 transition-colors shrink-0">
-                <Envelope size={18} className="text-white/30 group-hover:text-[#00D4FF] transition-colors" />
+                <Envelope size={18} className="text-white/30 group-hover:text-[#00D4FF] transition-colors" aria-hidden="true" />
               </div>
               <div>
-                <div className="font-mono text-[9px] uppercase tracking-[0.15em] text-white/20">{t("emailLabel")}</div>
-                <div className="text-sm mt-0.5">{SITE.email}</div>
+                <div className="font-mono text-[9px] uppercase tracking-[0.15em] text-white/25">{t("emailLabel")}</div>
+                <div className="text-sm mt-0.5 text-white/80">{SITE.email}</div>
               </div>
             </a>
 
             <a
-              href={`https://wa.me/${SITE.whatsapp.replace(/\+/g, "")}`}
+              href={SITE.whatsappUrl}
               target="_blank"
               rel="noopener noreferrer"
               className="flex items-center gap-3 text-white/40 hover:text-white transition-colors group"
             >
-              <div className="w-10 h-10 flex items-center justify-center border border-white/[0.08] group-hover:border-[#4AF626]/30 transition-colors shrink-0">
-                <WhatsappLogo size={18} className="text-white/30 group-hover:text-[#4AF626] transition-colors" />
+              <div className="w-10 h-10 flex items-center justify-center border border-white/[0.08] group-hover:border-[#25D366]/40 transition-colors shrink-0">
+                <WhatsappLogo size={18} weight="fill" className="text-[#25D366]" aria-hidden="true" />
               </div>
               <div>
-                <div className="font-mono text-[9px] uppercase tracking-[0.15em] text-white/20">{t("whatsappLabel")}</div>
-                <div className="text-sm mt-0.5">{t("chatWithUs")}</div>
+                <div className="font-mono text-[9px] uppercase tracking-[0.15em] text-white/25">{t("whatsappLabel")}</div>
+                <div className="text-sm mt-0.5 text-white/80">
+                  {t("chatWithUs")} · {SITE.whatsappDisplay}
+                </div>
               </div>
             </a>
 
             <div className="flex items-start gap-3 text-white/30">
               <div className="w-10 h-10 flex items-center justify-center border border-white/[0.08] shrink-0">
-                <MapPin size={18} className="text-white/20" />
+                <MapPin size={18} className="text-white/20" aria-hidden="true" />
               </div>
               <div>
-                <div className="font-mono text-[9px] uppercase tracking-[0.15em] text-white/20">{t("locationLabel")}</div>
-                <div className="text-sm mt-0.5">{SITE.location}</div>
+                <div className="font-mono text-[9px] uppercase tracking-[0.15em] text-white/25">{t("locationLabel")}</div>
+                <div className="text-sm mt-0.5 text-white/60">{SITE.location}</div>
               </div>
             </div>
           </div>
@@ -179,18 +206,14 @@ export function ContactClient() {
                 {t("within24")}
               </span>
             </div>
-            <p className="text-white/25 text-sm leading-relaxed">
-              We review every inquiry and match it with suppliers in our network.
-              Complex projects may require additional technical discussion.
+            <p className="text-white/35 text-sm leading-relaxed">
+              {t("responseBody")}
             </p>
           </div>
         </motion.div>
       </div>
 
-      {/* The page carried 117 words of body copy — the thinnest URL on the site
-          and the one buyers land on last. These two sections answer the two
-          questions the form itself cannot: what to send, and what happens next. */}
-      <section className="mt-20 grid grid-cols-1 lg:grid-cols-2 gap-10">
+      <section className="cv-auto mt-20 grid grid-cols-1 lg:grid-cols-2 gap-10">
         <div>
           <h2 className="font-black text-xl md:text-2xl uppercase tracking-[-0.01em] text-white/80 mb-6">
             {t("rfqTitle")}

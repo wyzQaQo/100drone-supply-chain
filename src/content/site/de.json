@@ -1,0 +1,106 @@
+{
+  "crumbs": {
+    "home": "Startseite",
+    "products": "Produkte",
+    "services": "Leistungen",
+    "supplyChain": "Lieferkette",
+    "blog": "Fachwissen",
+    "about": "Über uns",
+    "contact": "Kontakt"
+  },
+  "categories": {
+    "tether-power": {
+      "name": "TetherCore-Serie",
+      "label": "Fesseldrohnen-Strom & Glasfaser",
+      "desc": "Industrielle Bodenstromstationen und 100-m-Glasfaser-Tether-Kits für unterbrechungsfreien 24/7-Dauerflug und EMV-sichere Gigabit-Telemetrie."
+    },
+    "ndt-payloads": {
+      "name": "ZfP- & Wärmebild-Nutzlasten",
+      "label": "Wind- & Solar-NDT-Nutzlasten",
+      "desc": "Drohnengestützte Ultraschall-Wanddickenmessgeräte (UT) und radiometrische 640×512-Wärmebild-/4K-Gimbals für Offshore-Windkraft und Solarparks."
+    },
+    "xeno": {
+      "name": "Xeno-Serie",
+      "label": "Schwerlast-Multirotor",
+      "desc": "Schwerlast-Multirotor-Transportdrohnen mit einteiliger Carbon-/Epoxid-Zelle für Logistik, Notfallversorgung, Brandbekämpfung und Luftvermessung."
+    },
+    "rylen": {
+      "name": "Rylen-Serie",
+      "label": "VTOL-Flächenflugzeug",
+      "desc": "Langstrecken-VTOL-Flächenflugdrohnen für Vermessung, Kartierung, Infrastrukturüberwachung und Einsatzaufklärung."
+    },
+    "teso": {
+      "name": "Teso-Serie",
+      "label": "Kabelgebundene UAV-Systeme",
+      "desc": "Fesseldrohnen mit 40-kW-Gleichstrom-Bodenstation für über 12 Stunden Dauerbeleuchtung, Funkrelais und 24-Stunden-Überwachung."
+    },
+    "sphere": {
+      "name": "Sphere-Serie",
+      "label": "Käfig-Innenrauminspektion",
+      "desc": "Geschützte Quadrocopter-Inspektionsdrohne mit Schutzkäfig für GNSS-freie Innenräume wie Brücken, Tunnel und Rohrleitungen."
+    },
+    "raze": {
+      "name": "Raze-Serie",
+      "label": "Tandem- & Flächenflügel",
+      "desc": "Tandemflügel- und Deltaflügel-Plattformen für Langstrecken-Inspektion, Datenerfassung und Sonderaufgaben."
+    },
+    "dart": {
+      "name": "Dart-Serie",
+      "label": "Leichtbau-Flächenflügel",
+      "desc": "Leichte Flächenflugdrohne für schnelle Geländeerfassung und Hochgeschwindigkeits-Abfangplattform für Luftraumsicherheit."
+    }
+  },
+  "serviceOfferings": [
+    {
+      "name": "Beschaffung von UAV-Komponenten",
+      "description": "Beschaffung von Flugsteuerungen, ESCs, Motoren, Propellern, Akkupacks und Industriesteckverbindern aus geprüften Werken in Shenzhen und Guangdong inklusive Konsolidierung und Vorversandprüfung.",
+      "serviceType": "UAV-Komponentenbeschaffung"
+    },
+    {
+      "name": "UAV-Engineering-Unterstützung",
+      "description": "Technische Begleitung für Drohnenprogramme: Zellendesign-Review, Stücklistenoptimierung, Bauteilesubstitution und Prototypen-Iteration mit Fertigungspartnern in China.",
+      "serviceType": "UAV-Engineering"
+    },
+    {
+      "name": "Supply-Chain-Management",
+      "description": "Durchgängiges UAV-Lieferkettenmanagement mit Lieferantenqualifizierung, Bestellkonsolidierung, Produktionssteuerung und Exportdokumentation für internationale Hersteller.",
+      "serviceType": "UAV-Supply-Chain-Management"
+    },
+    {
+      "name": "Qualitätskontrolle und Inspektion",
+      "description": "Qualitätssicherung vor dem Versand: Wareneingangsprüfung, Funktionsprüfungen und lückenlose Prüfberichte vor Warenausgang aus China.",
+      "serviceType": "UAV-Qualitätskontrolle"
+    },
+    {
+      "name": "Einkaufsvertretung vor Ort in China",
+      "description": "Ein zentraler Ansprechpartner vor Ort in China für internationale UAV-Unternehmen — Werksbesuche, Preisverhandlungen und Lieferantenbetreuung ohne eigene Niederlassung.",
+      "serviceType": "Einkaufsvertretung China"
+    }
+  ],
+  "org": {
+    "description": "Direkter Zugang zu Chinas UAV-Fertigungsökosystem über einen Partner: Fesseldrohnen-Stromstationen, Wind-/Solar-NDT-Nutzlasten, Komponenten und Qualitätskontrolle.",
+    "knowsAbout": [
+      "UAV-Supply-Chain-Management",
+      "Industrielle Fesseldrohnen-Stromversorgung und Glasfaser-Tether",
+      "Ultraschall-NDT- und Wärmebild-Nutzlasten für Wind- und Solarparks",
+      "Beschaffung von Drohnenkomponenten in China",
+      "Carbonfaser-Strukturbauteile für UAV",
+      "Qualitätskontrolle und Exportlogistik für Drohnensysteme"
+    ],
+    "slogan": "Ihr Partner für die UAV-Lieferkette in China"
+  },
+  "serviceCatalog": {
+    "name": "UAV-Lieferketten-Dienstleistungen in China",
+    "description": "Ein zentraler Partner für Chinas UAV-Fertigungsökosystem: Komponentenbeschaffung, Engineering, Lieferantenqualifizierung, Qualitätskontrolle und Exportkonsolidierung.",
+    "catalogName": "UAV-Supply-Chain-Leistungen",
+    "priceNote": "Auf Anfrage — kontaktieren Sie 100UAV für Preise und Lieferzeiten."
+  },
+  "itemLists": {
+    "uavPlatforms": "UAV-Plattformen & Nutzlasten",
+    "supplyChainServices": "UAV-Lieferketten-Leistungen",
+    "manufacturingHubs": "Chinas UAV-Fertigungszentren",
+    "manufacturingSpecialty": "Fertigungsschwerpunkt",
+    "china": "China"
+  },
+  "location": "Shenzhen, Guangdong, China"
+}

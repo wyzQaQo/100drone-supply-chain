@@ -1,4 +1,5 @@
 import productsData from "@/data/products.json";
+import de from "@/content/products/de.json";
 import ar from "@/content/products/ar.json";
 import es from "@/content/products/es.json";
 import fr from "@/content/products/fr.json";
@@ -6,16 +7,16 @@ import pt from "@/content/products/pt.json";
 import ru from "@/content/products/ru.json";
 
 /**
- * Per-locale product content produced by the Codex translation pass.
- *
- * Mirrors the verified blog pattern (`localizedPost`): the English
- * `src/data/products.json` stays the single source of truth for identifiers
- * (slug/model/name/series/image) and every locale overlays only its translated
- * prose fields. A product missing from a locale file falls back to English, so
- * a sparse translation can never break a build.
+ * 按语种叠加产品本地化文案：以英文 src/data/products.json 为主数据源（slug/model/image），
+ * 各语种 JSON 覆盖翻译后的规格、描述、应用场景与语义化 alt。
  */
 const CONTENT: Record<string, Record<string, Record<string, unknown>>> = {
-  ar, es, fr, pt, ru,
+  de,
+  ar,
+  es,
+  fr,
+  pt,
+  ru,
 };
 
 const TEXT_FIELDS = [

@@ -25,7 +25,7 @@ const STEPS = [
     title: "Audit & Qualify",
     description:
       "On-site factory audits, quality system reviews, and capability verification. We ensure suppliers meet your standards before production.",
-    details: ["ISO / AS9100 audit", "Production line inspection", "Sample validation"],
+    details: ["ISO 9001 & process audit", "Production line inspection", "Sample validation"],
   },
   {
     number: "04",
@@ -52,7 +52,7 @@ export function SupplyChainProcess() {
   });
 
   return (
-    <section ref={ref} className="relative py-24 md:py-32 border-t border-white/[0.04]">
+    <section ref={ref} className="cv-auto relative py-24 md:py-32 border-t border-white/[0.04]">
       <div className="max-w-[1400px] mx-auto px-6">
         {/* Header */}
         <div className="mb-20">

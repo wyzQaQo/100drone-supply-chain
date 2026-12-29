@@ -19,7 +19,7 @@ export function OneContactCTA() {
   const opacity = useTransform(scrollYProgress, [0, 0.3, 0.7, 1], [0.5, 1, 1, 0.5]);
 
   return (
-    <section ref={ref} className="relative py-24 md:py-36 border-t border-white/[0.04] overflow-hidden">
+    <section ref={ref} className="cv-auto relative py-24 md:py-36 border-t border-white/[0.04] overflow-hidden">
       {/* Background accent */}
       <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,_rgba(0,212,255,0.03)_0%,_transparent_70%)]" />
 

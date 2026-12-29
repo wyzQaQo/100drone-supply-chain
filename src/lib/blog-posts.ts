@@ -1,3 +1,4 @@
+import deContent from "@/content/blog/de.json";
 import arContent from "@/content/blog/ar.json";
 import esContent from "@/content/blog/es.json";
 import frContent from "@/content/blog/fr.json";
@@ -85,7 +86,7 @@ Shenzhen's advantage is not that it makes the best flight controller — it is t
 
 Dongguan's machine shops are tooled for aluminium and titanium at tolerances that consumer-electronics factories cannot hold. If a part needs a ±0.02 mm fit, this is the region that quotes it without a caveat.
 
-Suzhou's composites cluster grew out of aerospace subcontracting, which is why the process documentation is closer to AS9100 habits than to consumer-goods habits. That matters more than the material price when the part is flight-critical.
+Suzhou's composites cluster grew out of aerospace subcontracting, which is why the process documentation is closer to ISO 9001 industrial aerospace-style documentation than to consumer-goods habits. That matters more than the material price when the part is flight-critical.
 
 Changzhou's battery and harness base came from the electric-vehicle industry. The cell chemistry knowledge transfers directly; the pack-level safety and thermal design transfers less directly, because a drone pack has different failure modes than a vehicle pack.
 
@@ -116,7 +117,7 @@ Send a BOM, a target unit cost and an annual volume. Those three numbers decide 
 
 Before placing any orders, invest in proper supplier qualification:
 - On-site factory audits
-- Quality management system review (ISO 9001, AS9100)
+- Quality management system review (ISO 9001)
 - Production capability assessment
 - Reference checks with existing customers
 
@@ -389,6 +390,28 @@ Plan the tooling review into the schedule explicitly. A mould that is dimensiona
 // text. The body copy itself is still English (a translation project, not a
 // code fix); the headline and summary at least identify the page in-language.
 export const LOCALIZED_POST_META: Record<string, Record<string, { title: string; excerpt: string }>> = {
+  "de": {
+    "china-uav-supply-chain-guide": {
+      "title": "Leitfaden zur UAV-Lieferkette in China",
+      "excerpt": "Lernen Sie die vier chinesischen Fertigungscluster für Drohnenelektronik, CNC-Teile, Carbonfaser und Energiesysteme kennen."
+    },
+    "drone-component-sourcing-strategy": {
+      "title": "5 Strategien für die Beschaffung von Drohnenkomponenten",
+      "excerpt": "Ein praxiserprobter Leitfaden für B2B-Einkäufer: Lieferantenqualifizierung, Werksaudits und mehrstufige Qualitätskontrolle."
+    },
+    "quality-control-uav-manufacturing": {
+      "title": "Qualitätskontrolle in der UAV-Fertigung in China",
+      "excerpt": "Wie Sie Fertigungslinien, Toleranzen, AQL-Stichproben und Rückverfolgbarkeit vor dem Versand zuverlässig absichern."
+    },
+    "shenzhen-drone-ecosystem": {
+      "title": "Warum Shenzhen die globale Drohnenindustrie prägt",
+      "excerpt": "Wie das Elektronik- und Prototypen-Cluster in Shenzhen Entwicklungszyklen verkürzt und worauf Einkäufer achten sollten."
+    },
+    "carbon-fiber-drone-parts-china": {
+      "title": "Carbonfaser-Bauteile für UAV aus China beschaffen",
+      "excerpt": "Verfahren, Werkstoffzertifikate, Toleranzen und realistische Werkzeuglaufzeiten für Drohnenstrukturen aus Carbon."
+    }
+  },
   "es": {
     "china-uav-supply-chain-guide": {
       "title": "Guía Completa de la Cadena de Suministro de UAV de China",
@@ -505,6 +528,17 @@ export const LOCALIZED_POST_META: Record<string, Record<string, { title: string;
 // every locale, so the chip is the one piece of English left once the body is
 // translated.
 const TAG_LABELS: Record<string, Record<string, string>> = {
+  de: {
+    "Supply Chain": "Lieferkette",
+    Manufacturing: "Fertigung",
+    Sourcing: "Beschaffung",
+    Strategy: "Strategie",
+    "Quality Control": "Qualitätskontrolle",
+    Shenzhen: "Shenzhen",
+    Industry: "Branche",
+    Materials: "Werkstoffe",
+    Components: "Komponenten",
+  },
   ru: {
     "Supply Chain": "Цепочка поставок",
     Manufacturing: "Производство",
@@ -571,6 +605,7 @@ export function localizedTag(tag: string, locale: string): string {
 // on /ru/blog/... got a Russian headline over four thousand words of English.
 // The bodies live in src/content/blog/<locale>.json, keyed by slug.
 const BODY_CONTENT: Record<string, Record<string, string>> = {
+  de: deContent,
   ru: ruContent,
   es: esContent,
   fr: frContent,

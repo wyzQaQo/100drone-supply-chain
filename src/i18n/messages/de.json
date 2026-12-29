@@ -1,0 +1,605 @@
+{
+  "site": {
+    "name": "100UAV",
+    "tagline": "Ihr Partner für die UAV-Lieferkette in China"
+  },
+  "nav": {
+    "services": "Leistungen",
+    "supplyChain": "Lieferkette",
+    "about": "Über uns",
+    "blog": "Fachwissen",
+    "contact": "Kontakt",
+    "rfq": "ANFRAGE / RFQ",
+    "products": "Produkte"
+  },
+  "hero": {
+    "eyebrow": "Partner für die UAV-Lieferkette in China",
+    "headline": "Zugang zu Chinas\nUAV-Fertigungs-\nÖkosystem",
+    "subtext": "Industrielle Fesseldrohnen-Stromstationen, Wind-/Solar-NDT-Nutzlasten, Steckverbinder, Kabelbäume und Engineering-Qualitätskontrolle — über einen zentralen Partner.",
+    "cta_primary": "RFQ senden",
+    "cta_secondary": "Leistungen entdecken",
+    "key_message": "Ein Ansprechpartner. Hunderte geprüfte UAV-Fertiger in China."
+  },
+  "whyChina": {
+    "eyebrow": "Warum China",
+    "headline": "Das vollständigste\nDrohnen-Fertigungs-\nÖkosystem weltweit",
+    "subtext": "China fertigt den Großteil der weltweiten kommerziellen Drohnenkomponenten und bietet eine geschlossene Wertschöpfungskette — von Elektronik und Sensorik über Carbonstrukturen bis zur Nutzlast-Integration."
+  },
+  "stats": {
+    "suppliers": "Geprüfte Lieferanten",
+    "components": "Beschaffte Bauteile",
+    "countries": "Belieferte Länder",
+    "delivery": "Termintreue"
+  },
+  "services": {
+    "eyebrow": "Unsere Leistungen",
+    "headline": "Ihr Engineering-\nBüro in China",
+    "subtext": "Wir beschaffen nicht nur Teile — wir arbeiten als Ihr Lieferketten-, Qualitäts- und Engineering-Team direkt vor Ort in China.",
+    "inquire": "Anfragen",
+    "componentsSourcing": "UAV-Komponentenbeschaffung",
+    "componentsSubtitle": "STECKVERBINDER · KABELBÄUME · HF · ANTENNEN · AKKUS",
+    "componentsDesc": "Greifen Sie über einen Ansprechpartner auf geprüfte Komponentenhersteller in China zu. Wir beschaffen, qualifizieren und konsolidieren Steckverbinder, Kabelbäume, HF-Bauteile und Energiesysteme.",
+    "componentsFeatures": [
+      "Hochzuverlässige industrielle Steckverbinder",
+      "Kundenspezifische Kabelbäume und Hochvolt-Tetherkabel",
+      "HF-Komponenten: Antennen, Verstärker und Filter",
+      "Li-Po- und Li-Ion-Akkupacks nach Spezifikation",
+      "Bauteilkonsolidierung und Exportlogistik"
+    ],
+    "mechanicalParts": "Mechanik & Strukturbauteile",
+    "mechanicalSubtitle": "CNC · CARBONFASER · ZELLE · WERKZEUGBAU",
+    "mechanicalDesc": "Präzise mechanische Bauteile nach Ihren Zeichnungen — von 5-Achs-CNC-Aluminiumteilen bis zu einteiligen Carbonfaser-Flugzeugzellen.",
+    "mechanicalFeatures": [
+      "5-Achs-CNC-Bearbeitung (Aluminium, Titan, Edelstahl)",
+      "Carbonfaser-Layup und Autoklav-Fertigung",
+      "Spritzguss für Seriengehäuse",
+      "Tragende Zellen- und Gimbal-Strukturen",
+      "Schneller Prototypenbau und Kleinserien"
+    ],
+    "payloadIntegration": "Nutzlast-Integration",
+    "payloadSubtitle": "EO/IR · GIMBAL · ULTRASCHALL-NDT · SENSORIK",
+    "payloadDesc": "Integrieren Sie anspruchsvolle Sensorik in Ihre Drohnenplattformen — von radiometrischen Wärmebild-Gimbals bis zu Ultraschall-NDT-Prüfköpfen für Wind- und Solarparks.",
+    "payloadFeatures": [
+      "Radiometrische EO/IR-Gimbals (2-Achs & 3-Achs)",
+      "Ultraschall-Wanddicken-NDT-Nutzlasten für Windkraft",
+      "4K-Zoom- und Wärmebild-Inspektionskameras",
+      "Maßgeschneiderte CNC-Nutzlasthalterungen",
+      "Schnittstellen- und MAVLink-Kompatibilitätsprüfung"
+    ],
+    "groundSupport": "Bodenausrüstung & Tether-Systeme",
+    "groundSubtitle": "TETHER-STROM · BODENSTATION · PRÜFTECHNIK · WARTUNG",
+    "groundDesc": "Vollständige Bodenunterstützung einschließlich 100-m-Glasfaser-Tether-Stromstationen, mobiler Bodenkontrollstationen, Prüfausrüstung und Transportkoffer.",
+    "groundFeatures": [
+      "Industrielle Fesseldrohnen-Bodenstromstationen & Winden",
+      "Mobile Bodenkontrollstationen",
+      "Feldprüf- und Diagnosesysteme",
+      "Robuste IP54/IP65-Transportkoffer und Feldkits",
+      "Wartungs- und Servicewerkzeuge"
+    ],
+    "supplierQual": "Lieferantenqualifizierung & Steuerung",
+    "supplierQualSubtitle": "AUDIT · INSPEKTION · QUALIFIZIERUNG · VERSAND",
+    "supplierQualDesc": "Ihr Engineering- und Qualitätsteam in China: Wir identifizieren, auditieren und qualifizieren Werke, überwachen die Fertigung und steuern den gesamten Versand.",
+    "supplierQualFeatures": [
+      "Werksauswahl und Verfahrensabgleich",
+      "Vor-Ort-Werksaudits (ISO 9001 Qualitätsmanagement & Prozessfähigkeit)",
+      "Vorversandprüfung und Funktionskontrolle",
+      "Prüfdokumentation und Materialrückverfolgbarkeit",
+      "Exportabwicklung und Zollkonsolidierung"
+    ],
+    "needService": "Benötigen Sie diese Leistung?",
+    "needServiceBody": "Senden Sie uns Ihre Anforderungen — innerhalb von 48 Stunden erhalten Sie eine abgestimmte Lieferanten-Vorauswahl.",
+    "submitRfq": "RFQ senden"
+  },
+  "process": {
+    "eyebrow": "So arbeiten wir",
+    "headline": "Von der Anfrage bis\nzur Lieferung in 5 Schritten",
+    "steps": [
+      {
+        "number": "01",
+        "title": "Anforderungsanalyse",
+        "desc": "Sie senden uns Zeichnungen, Stückliste (BOM) und Qualitätsanforderungen.",
+        "details": [
+          "Technische Spezifikationsprüfung",
+          "Zielkosten-Analyse",
+          "Termin- und Losgrößenplanung"
+        ]
+      },
+      {
+        "number": "02",
+        "title": "Lieferanten-Matching",
+        "desc": "Wir gleichen Ihren Bedarf mit unserem Netzwerk aus geprüften Fachbetrieben ab.",
+        "details": [
+          "Verfahrens- und Toleranzabgleich",
+          "Lieferanten-Shortlist",
+          "Strukturierte RFQ-Ausschreibung"
+        ]
+      },
+      {
+        "number": "03",
+        "title": "Audit & Qualifizierung",
+        "desc": "Vor-Ort-Werksaudits, Musterprüfung und Verifizierung der Fertigungslinie.",
+        "details": [
+          "ISO-9001- & Prozessaudit",
+          "Prüfung der Produktionslinie",
+          "Erstbemusterung (FAI)"
+        ]
+      },
+      {
+        "number": "04",
+        "title": "Fertigung & Qualitätskontrolle",
+        "desc": "Serienbegleitung mit In-Line-Kontrollen und AQL-Vorversandprüfung.",
+        "details": [
+          "Meilenstein-Tracking",
+          "Fertigungsbegleitende Prüfung",
+          "Vorversand-Qualitätsbericht"
+        ]
+      },
+      {
+        "number": "05",
+        "title": "Konsolidierung & Versand",
+        "desc": "Zusammenführung mehrerer Werke, Exportdokumente und weltweite Luft-/Seefracht.",
+        "details": [
+          "Mehrwerk-Konsolidierung",
+          "Export- und Zolldokumentation",
+          "Weltweite Logistikabwicklung"
+        ]
+      }
+    ],
+    "subtext": "Fünf klare Schritte. Ein Ansprechpartner. Volle Transparenz in der Lieferkette."
+  },
+  "clients": {
+    "eyebrow": "Für wen wir arbeiten",
+    "headline": "Skalierbar für\nDrohnenprogramme\njeder Größenordnung",
+    "subtext": "Vom Prototypen-Start-up bis zum internationalen Industrie- und Energiebetreiber wächst unsere Lieferkette mit Ihrem Programm.",
+    "tier1": {
+      "title": "Drohnen-Start-ups & Hersteller",
+      "desc": "Vom ersten Funktionsmuster bis zur Serie: Wir verkürzen Entwicklungszeiten und vermeiden kostspielige Beschaffungsfehler in China.",
+      "examples": [
+        "Kommerzielle Drohnenhersteller",
+        "Industrielle UAV-Start-ups",
+        "Spezialanbieter für Inspektionsdrohnen"
+      ]
+    },
+    "tier2": {
+      "title": "Systemintegratoren",
+      "desc": "Für Unternehmen, die schlüsselfertige UAV-Gesamtsysteme liefern. Wir koordinieren Baugruppen, Tetherkits und Sensoren aus einer Hand.",
+      "examples": [
+        "Kommerzielle & Energie-Systemintegratoren",
+        "Anbieter industrieller UAV-Lösungen",
+        "Auftragnehmer für Infrastrukturprojekte"
+      ]
+    },
+    "tier3": {
+      "title": "Industrie- & Flottenbetreiber",
+      "desc": "Planbare Serienbeschaffung, Ersatzteilversorgung und dokumentierte Qualitätssicherung für große Inspektions- und Sicherheitsflotten.",
+      "examples": [
+        "Offshore-Wind- und Solarpark-Inspektionsflotten",
+        "Rettungs-, Feuerwehr- und Behördenprogramme",
+        "Agrar- und Logistik-Drohnenbetreiber"
+      ]
+    },
+    "typical": "Typische Kunden"
+  },
+  "oneContact": {
+    "eyebrow": "Ihr Team vor Ort in China",
+    "headline": "Ein Kontakt.\nDie gesamte Lieferkette.",
+    "subtext": "Wir sind kein anonymer Vermittler, sondern Ihr technisches Beschaffungs- und Qualitätsteam in China — ein verlässlicher Ansprechpartner statt Dutzender Einzellieferanten.",
+    "bullets": [
+      "Ein Ansprechpartner für geprüfte UAV-Fertiger in vier Clustern",
+      "Engineering-Know-how zur präzisen Umsetzung Ihrer Zeichnungen",
+      "Vor-Ort-Qualitätskontrolle an jedem Fertigungsstandort",
+      "Konsolidierte Exportlogistik aus einer Hand"
+    ],
+    "heroHeadline": "Ein Kontakt.\nGeprüfte UAV-Fertiger\nin ganz China.",
+    "heroSubtext": "Beenden Sie die mühsame Einzelsteuerung über Zeitzonen und Sprachgrenzen hinweg. Nutzen Sie 100UAV als zentralen Partner für Chinas UAV-Fertigungsökosystem.",
+    "props": [
+      {
+        "title": "Ihr Engineering-Büro",
+        "desc": "Technische Klärung, Zeichnungsprüfung und Prototypenbegleitung direkt im Werk."
+      },
+      {
+        "title": "Ihr Qualitätsteam",
+        "desc": "Werksaudits, fertigungsbegleitende Messungen und dokumentierte Vorversandprüfungen."
+      },
+      {
+        "title": "Ihr Supply-Chain-Team",
+        "desc": "Lieferantensteuerung, Terminüberwachung, Konsolidierung und Exportversand."
+      }
+    ],
+    "cta": "Jetzt RFQ starten"
+  },
+  "contactHome": {
+    "eyebrow": "Sprechen wir",
+    "headline": "Bereit für Chinas\nUAV-Lieferkette?",
+    "subtext": "Senden Sie uns Ihre Spezifikation. Sie erhalten innerhalb von 24 Stunden eine erste technische Einschätzung und Lieferanten-Zuordnung.",
+    "form_title": "Schnell-RFQ",
+    "name": "Name",
+    "namePlaceholder": "Ihr Name",
+    "email": "Geschäftliche E-Mail",
+    "emailPlaceholder": "einkauf@unternehmen.de",
+    "message": "Was benötigen Sie?",
+    "messagePlaceholder": "Beschreiben Sie Ihre Baugruppe, Fesseldrohnen- oder NDT-Anforderung...",
+    "submit": "Anfrage senden",
+    "emailContact": "sales@100uav.com",
+    "whatsapp": "WhatsApp",
+    "validationError": "Bitte füllen Sie alle Pflichtfelder mit einer gültigen geschäftlichen E-Mail-Adresse aus.",
+    "submittedNotice": "Ihre Anfrage wurde geprüft. Für eine sofortige Bearbeitung erreichen Sie uns direkt per E-Mail oder WhatsApp."
+  },
+  "footer": {
+    "tagline": "Verbindet internationale UAV-Programme mit Chinas Fertigungsökosystem. Ein Kontakt, geprüfte Werke.",
+    "operational": "BETRIEBSBEREIT",
+    "est": "SEIT",
+    "navigate": "NAVIGATION",
+    "services": [
+      "UAV-Komponentenbeschaffung",
+      "Mechanik & Strukturbauteile",
+      "Nutzlast-Integration",
+      "Bodenausrüstung & Tether-Systeme",
+      "Lieferantenqualifizierung & Steuerung"
+    ],
+    "contact": "KONTAKT",
+    "copyright": "ALLE RECHTE VORBEHALTEN.",
+    "privacy": "DATENSCHUTZ",
+    "terms": "AGB",
+    "brandTag": "UAV-Lieferkette",
+    "servicesHeading": "LEISTUNGEN",
+    "contactHeading": "KONTAKT",
+    "blurb": "Verbindet internationale UAV-Programme mit Chinas Fertigungsökosystem: Fesseldrohnen-Stromversorgung, NDT-Nutzlasten und Präzisionskomponenten.",
+    "rights": "Alle Rechte vorbehalten.",
+    "toggleMenu": "Menü umschalten"
+  },
+  "hubs": {
+    "shenzhen": {
+      "name": "Shenzhen",
+      "specialty": "Elektronik, PCB, Sensorik, Flugsteuerungen",
+      "desc": "Das globale Zentrum für Drohnenelektronik, schnelle Leiterplatten-Prototypen, Sensorik und UAV-Systemintegration."
+    },
+    "dongguan": {
+      "name": "Dongguan",
+      "specialty": "CNC-Zerspanung, Spritzguss, Steckverbinder",
+      "desc": "Hochkonzentriertes Präzisionscluster für 5-Achs-CNC-Bauteile, Formenbau und industrielle Steckverbinder."
+    },
+    "suzhou": {
+      "name": "Suzhou",
+      "specialty": "Carbonfaser, Verbundwerkstoffe, Präzisionsteile",
+      "desc": "Chinas Kompetenzzentrum für Carbonfaser-Leichtbaustrukturen, Prepreg-Verarbeitung und Präzisionsmechanik."
+    },
+    "changzhou": {
+      "name": "Changzhou",
+      "specialty": "Kabelbäume, Tetherkabel, Akkupacks",
+      "desc": "Führender Standort für konfektionierte Kabelbäume, Hochvolt-Verbindungen und industrielle Akkusysteme."
+    }
+  },
+  "supplyChain": {
+    "eyebrow": "Lieferkette",
+    "headline": "Chinas UAV-\nFertigungscluster",
+    "subtext": "Jede Stadt im chinesischen UAV-Fertigungsgürtel hat klare technologische Schwerpunkte. Wir ordnen jedes Bauteil dem richtigen Werk zu.",
+    "advantage": "Der Standortvorteil",
+    "advantage1": {
+      "title": "Cluster-Effekt",
+      "desc": "Spezialisierte Zulieferer liegen räumlich eng beieinander — komplette Prototypen entstehen in Wochen statt Quartalen."
+    },
+    "advantage2": {
+      "title": "Skalierung & Tempo",
+      "desc": "Kurze Werkzeuglaufzeiten und flexible Serienhochläufe vom Pilotlos bis zur industriellen Fertigung."
+    },
+    "advantage3": {
+      "title": "Geschlossenes Ökosystem",
+      "desc": "Vom Rohmaterial über CNC und Carbon bis zur geprüften Baugruppe liegen alle Fertigungsstufen in engem Verbund."
+    },
+    "hubs": {
+      "shenzhen": {
+        "specialty": "Elektronik, PCB, Sensorik, Flugsteuerungen",
+        "description": "Das globale Zentrum für Drohnenelektronik, schnelle Leiterplatten-Prototypen, Sensorik und UAV-Systemintegration."
+      },
+      "dongguan": {
+        "specialty": "CNC-Zerspanung, Spritzguss, Steckverbinder",
+        "description": "Hochkonzentriertes Präzisionscluster für 5-Achs-CNC-Bauteile, Formenbau und industrielle Steckverbinder."
+      },
+      "suzhou": {
+        "specialty": "Carbonfaser, Verbundwerkstoffe, Präzisionsmontage",
+        "description": "Kompetenzzentrum für Carbonfaser-Autoklavfertigung, Faserverbundzellen und strukturkritische Baugruppen."
+      },
+      "changzhou": {
+        "specialty": "Antriebe, ESCs, Kabelbäume & Energiesysteme",
+        "description": "Spezialisiert auf bürstenlose Antriebe, Hochvolt-Kabelkonfektionierung, Tether-Komponenten und Akkupacks."
+      }
+    },
+    "sourcingTitle": "So beschaffen wir über alle Cluster hinweg",
+    "sourcingLead": "Ein industrielles UAV-Programm berührt fast immer drei bis vier Fertigungsstädte, weil das beste Carbon-Layup selten neben dem besten CNC-Werk liegt. Wir strukturieren den Ablauf klar nach Fachkompetenz.",
+    "sourcingStep1Title": "Anforderungsprüfung.",
+    "sourcingStep1Body": "Stückliste (BOM), Zielpreis, Jahresmenge und Konformitätsumfang bestimmen die passenden Fertigungscluster.",
+    "sourcingStep2Title": "Lieferanten-Shortlist.",
+    "sourcingStep2Body": "Drei bis fünf Werke je Teilefamilie — ausgewählt nach realer Prozessfähigkeit statt allein nach Preis.",
+    "sourcingStep3Title": "Bemusterung & Audit.",
+    "sourcingStep3Body": "Physische Muster gegen Zeichnung vermessen sowie Vor-Ort-Prüfung der tatsächlichen Produktionslinie.",
+    "sourcingStep4Title": "Pilotserie.",
+    "sourcingStep4Body": "Kleine Vorserie vor dem Serienhochlauf, damit Werkzeug- oder Prozessfragen frühzeitig gelöst werden.",
+    "verifyTitle": "Was Sie vor der Freigabe prüfen sollten",
+    "verifyLead": "Die meisten Lieferprobleme sind Dokumentationslücken. Diese vier Prüfungen sichern Ihr Projekt frühzeitig ab.",
+    "verify1Title": "Prozessfähigkeitsdaten.",
+    "verify1Body": "Nachweisbare Messdaten auf kritischen Funktionsmaßen statt allgemeiner Prospektangaben.",
+    "verify2Title": "Materialrückverfolgbarkeit.",
+    "verify2Body": "Chargennachweise für Aluminiumlegierungen und Carbon-Prepreg bis zum Rohstoffhersteller.",
+    "verify3Title": "Prüfberichte.",
+    "verify3Body": "Datierte und signierte Erstbemusterungs- und Fertigungsprüfberichte direkt gegen Ihre Zeichnung.",
+    "verify4Title": "Export- & Konformitätsprüfung.",
+    "verify4Body": "Frühzeitige Klärung erforderlicher CE-, RoHS-, REACH- oder Exportdokumente vor Produktionsstart."
+  },
+  "about": {
+    "eyebrow": "Über uns",
+    "headline": "Internationale UAV-\nProgramme mit Chinas\nFertigung verbinden",
+    "mission": "Unsere Aufgabe",
+    "missionText1": "100UAV wurde gegründet, um eine zentrale Hürde zu lösen: Internationale Drohnenunternehmen benötigen Chinas leistungsfähige UAV-Zulieferindustrie, doch die direkte Steuerung vieler Werke über Sprach-, Zeitzonen- und Qualitätsgrenzen hinweg bindet enorme Ressourcen.",
+    "missionText2": "Wir agieren als Ihr Engineering-Büro, Qualitätsteam und Supply-Chain-Management direkt in China — mit einem festen Ansprechpartner für geprüfte Werke in Shenzhen, Dongguan, Suzhou und Changzhou.",
+    "difference": "Was uns unterscheidet",
+    "differenceItems": [
+      "Netzwerk geprüfter UAV-Zulieferer in vier Kernclustern",
+      "Technisches Team direkt vor Ort in den Fertigungsregionen",
+      "Ingenieurkompetenz für saubere Umsetzung Ihrer Zeichnungen",
+      "Dokumentierte Qualitätskontrolle mit Vor-Ort-Prüfung",
+      "Ein Ansprechpartner — klare Kommunikation ohne Reibungsverlust",
+      "Konsolidierte Exportlogistik über mehrere Werke hinweg"
+    ],
+    "team": "Unser Team",
+    "teamText": "Unser Team vereint Fachleute aus UAV-Entwicklung, Elektronikfertigung und internationalem Einkauf, um globale Drohnenprogramme zuverlässig mit der chinesischen Werkhalle zu verbinden.",
+    "clientsTitle": "Mit wem wir zusammenarbeiten",
+    "clientsLead": "Unsere Kunden sind UAV-Unternehmen, die über einzelne Lieferanten hinausgewachsen sind, aber kein eigenes Büro in China aufbauen möchten.",
+    "clients": [
+      "Drohnen-OEMs für Zellen, Antriebe, Fesseldrohnen-Stromsysteme und Nutzlasten in Serie.",
+      "Energie-, Infrastruktur- und Sicherheitsprogramme mit hohen Anforderungen an Qualitätsrückverfolgbarkeit.",
+      "Inspektions- und Agrardrohnen-Hersteller mit Fokus auf Lebensdauer und Stückkosten.",
+      "Technische Distributoren, die eigene UAV-Produktlinien ohne eigenes Werkzeuglager aufbauen."
+    ],
+    "processTitle": "Ablauf einer Zusammenarbeit",
+    "processLead": "Die meisten Programme beginnen mit einer einzelnen Baugruppe oder Nutzlast und wachsen nach der ersten erfolgreichen Lieferung.",
+    "process": [
+      {
+        "step": "01",
+        "title": "Umfang & Machbarkeit",
+        "body": "Wir prüfen Zeichnungen und Stückzahlen, bestätigen geeignete Fertigungsverfahren und benennen Kostentreiber vor dem Angebot."
+      },
+      {
+        "step": "02",
+        "title": "Lieferantenqualifizierung",
+        "body": "Kandidatenwerke werden hinsichtlich Maschinenpark, Kapazität und ISO-9001-Qualitätssystem geprüft."
+      },
+      {
+        "step": "03",
+        "title": "Muster & Freigabe",
+        "body": "Muster werden mit Messprotokollen und Materialzeugnissen geliefert. Die Serie startet erst nach Ihrer schriftlichen Freigabe."
+      },
+      {
+        "step": "04",
+        "title": "Serie & Versand",
+        "body": "Wir begleiten die Fertigung vor Ort, führen AQL-Prüfungen durch und konsolidieren Ihre Sendung für den Export."
+      }
+    ]
+  },
+  "contact": {
+    "eyebrow": "Kontakt",
+    "headline": "Schildern Sie uns\nIhren Bedarf",
+    "subtext": "Senden Sie uns Ihre Spezifikation. Sie erhalten innerhalb von 24 Stunden eine erste technische Rückmeldung und Lieferantenzuordnung.",
+    "contactInfo": "Kontaktinformationen",
+    "emailLabel": "E-Mail",
+    "whatsappLabel": "WhatsApp",
+    "locationLabel": "Standort",
+    "form_title": "Angebotsanfrage (RFQ)",
+    "company": "Unternehmen",
+    "companyPlaceholder": "Ihr Firmenname",
+    "phone": "Telefon",
+    "phonePlaceholder": "+1 (786) 408-2951",
+    "submit": "RFQ SENDEN",
+    "formTitle": "RFQ-Formular",
+    "name": "Name *",
+    "namePlaceholder": "Vor- und Nachname",
+    "email": "Geschäftliche E-Mail *",
+    "emailPlaceholder": "einkauf@unternehmen.de",
+    "phoneWhatsapp": "Telefon / WhatsApp",
+    "serviceNeeded": "Benötigte Leistung",
+    "selectService": "Leistung auswählen...",
+    "serviceComponents": "UAV-Komponentenbeschaffung",
+    "serviceMechanical": "Mechanik & Strukturbauteile",
+    "servicePayload": "Nutzlast-Integration (NDT / EO-IR)",
+    "serviceGround": "Bodenausrüstung & Tether-Stromstationen",
+    "serviceSupplierQual": "Lieferantenqualifizierung & QC",
+    "serviceMultiple": "Mehrere Leistungen / Sonstiges",
+    "message": "Anforderungen *",
+    "messagePlaceholder": "Stückliste (BOM), Jahresmengen, Toleranzen, gewünschte Liefertermine...",
+    "submitRfq": "RFQ SENDEN",
+    "reachUs": "Direkter Kontakt",
+    "chatWithUs": "Direkt schreiben",
+    "responseTime": "Reaktionszeit",
+    "within24": "Innerhalb von 24 Stunden",
+    "responseBody": "Jede Anfrage wird direkt von einem Beschaffungsingenieur geprüft — nicht von einem allgemeinen Postfach.",
+    "projectDetails": "Projektdetails *",
+    "projectPlaceholder": "Beschreiben Sie Ihr Bauteil, Ihre Fesseldrohnen- oder NDT-Anforderung inklusive Stückzahlen und Zeitplan.",
+    "rfqTitle": "Was Ihre RFQ enthalten sollte",
+    "rfqLead": "Eine vollständige Anfrage verkürzt die Lieferantenauswahl von Wochen auf wenige Tage. Diese fünf Angaben helfen unseren Ingenieuren am meisten:",
+    "rfqItems": [
+      "Teilenummern, 2D-Zeichnungen oder 3D-Modelle (STEP, IGES oder bemaßtes PDF).",
+      "Geplante Jahresmenge und Erstlosgröße für eine realistische Preisstaffel.",
+      "Werkstoff-, Toleranz- und Oberflächenanforderungen (Legierung, Eloxal, Schutzart).",
+      "Erforderliche Konformitäts- und Exportdokumente (CE, FCC, RoHS, REACH).",
+      "Zielort, gewünschter Liefertermin sowie bevorzugte Incoterms (FOB, CIF oder DDP)."
+    ],
+    "processTitle": "Ablauf Ihrer Anfrage",
+    "processLead": "Jede Anfrage durchläuft vier transparente Schritte mit einem festen Ansprechpartner bis zur Auslieferung.",
+    "process": [
+      {
+        "step": "01",
+        "title": "Eingangsprüfung",
+        "body": "Wir prüfen Ihre Unterlagen, melden offene Punkte und bestätigen den Projektumfang innerhalb eines Werktags."
+      },
+      {
+        "step": "02",
+        "title": "Lieferantenauswahl",
+        "body": "Ihr Ingenieur wählt passende geprüfte Werke aus und holt vergleichbare Angebote parallel ein."
+      },
+      {
+        "step": "03",
+        "title": "Muster & Prüfung",
+        "body": "Vorserienmuster werden mit Mess- und Funktionsberichten vor Serienfreigabe geliefert."
+      },
+      {
+        "step": "04",
+        "title": "Serienfertigung & Logistik",
+        "body": "Wir begleiten Produktion, Vorversandprüfung und konsolidierte Frachtabwicklung."
+      }
+    ],
+    "validationError": "Bitte füllen Sie alle Pflichtfelder mit einer gültigen geschäftlichen E-Mail-Adresse aus.",
+    "submittedNotice": "Ihre Anfrage wurde geprüft. Für eine sofortige Bearbeitung erreichen Sie uns direkt per E-Mail oder WhatsApp."
+  },
+  "blog": {
+    "eyebrow": "Fachwissen",
+    "headline": "UAV-Lieferkette\nWissenszentrum",
+    "subtext": "Praxiswissen zu Chinas Drohnen-Fertigungsökosystem, Beschaffungsstrategien und Qualitätsmanagement.",
+    "readMore": "Artikel lesen",
+    "published": "Veröffentlicht",
+    "indexSubtext": "Fundierte Fachbeiträge zu Chinas Drohnenfertigung, Lieferantenqualifizierung und Qualitätskontrolle.",
+    "topicsTitle": "Unsere Schwerpunktthemen",
+    "topicsLead": "Jeder Beitrag basiert auf realen Beschaffungsprojekten — von Toleranzprüfungen über Werkzeuglaufzeiten bis zur Exportkonsolidierung.",
+    "topics": [
+      "Cluster-Struktur: Welche Stadt in China welche UAV-Baugruppen führend fertigt.",
+      "Beschaffungsstrategie: Wie Sie Werke qualifizieren und Angebote sauber vergleichen.",
+      "Qualitätskontrolle: Prüfpunkte, AQL-Stichproben und lückenlose Rückverfolgbarkeit.",
+      "Werkstoffe & Verfahren: Carbonfaser-Layup, CNC-Toleranzen und Oberflächenschutz.",
+      "Logistik & Konformität: Sammeltransporte, Exportpapiere und CE/RoHS-Dokumentation."
+    ],
+    "startTitle": "Empfohlener Einstieg",
+    "startLead": "Wenn Sie erstmals UAV-Bauteile aus China beschaffen, empfehlen wir diese drei Leitfäden in folgender Reihenfolge:",
+    "start": [
+      {
+        "n": "01",
+        "title": "Leitfaden zur UAV-Lieferkette in China",
+        "body": "Der Überblick über alle vier Fertigungscluster und ihre jeweiligen Kernkompetenzen."
+      },
+      {
+        "n": "02",
+        "title": "5 Strategien für die Komponentenbeschaffung",
+        "body": "Wie Sie Werke auditieren, RFQs sauber strukturieren und Angebote vergleichbar machen."
+      },
+      {
+        "n": "03",
+        "title": "Qualitätskontrolle in der UAV-Fertigung",
+        "body": "Welche Prüfungen und Zertifikate Ihre Serie vor Ausschuss und Verzögerungen schützen."
+      }
+    ],
+    "read": "Lesen",
+    "readArticle": "Artikel lesen",
+    "backToInsights": "Zurück zur Übersicht",
+    "ctaTitle": "Benötigen Sie UAV-Systeme oder Bauteile aus China?",
+    "ctaBody": "Senden Sie Ihre RFQ und erhalten Sie innerhalb von 48 Stunden eine passende Lieferantenauswahl.",
+    "ctaButton": "RFQ senden"
+  },
+  "common": {
+    "backToHome": "Zur Startseite",
+    "notFound": "Seite nicht gefunden",
+    "notFoundDesc": "Die gesuchte Seite existiert nicht oder wurde verschoben.",
+    "error404": "[FEHLER 404]",
+    "ctaRfq": "RFQ senden",
+    "ctaContact": "Kontakt aufnehmen",
+    "notFoundTitle": "Seite nicht gefunden",
+    "notFoundBody": "Die gesuchte Seite existiert nicht oder wurde verschoben.",
+    "notFoundCta": "Zur Startseite",
+    "switchLanguage": "Sprache wechseln",
+    "toggleMenu": "Menü umschalten"
+  },
+  "seo": {
+    "homeTitle": "100UAV — Ihr Partner für die UAV-Lieferkette in China",
+    "homeDesc": "Direkter Zugang zu Chinas UAV-Fertigung: Fesseldrohnen-Stromstationen, Wind-/Solar-NDT-Nutzlasten, Komponenten und Qualitätskontrolle.",
+    "servicesTitle": "UAV-Beschaffung, Nutzlast-Integration & QC in China | 100UAV",
+    "servicesDesc": "Beschaffung von UAV-Komponenten, CNC- und Carbonstrukturen, Fesseldrohnen-Systemen, NDT-Sensorik sowie Vor-Ort-Qualitätskontrolle.",
+    "supplyChainTitle": "Chinas UAV-Fertigungscluster & Lieferketten-Netzwerk | 100UAV",
+    "supplyChainDesc": "Entdecken Sie Chinas UAV-Cluster: Shenzhen Elektronik, Dongguan CNC, Suzhou Carbonfaser und Changzhou Kabelbäume & Energiesysteme.",
+    "aboutTitle": "Über 100UAV — Ihr UAV-Supply-Chain-Partner in China",
+    "aboutDesc": "Erfahren Sie, wie 100UAV internationale Drohnenprogramme mit geprüften Werken in Shenzhen, Dongguan, Suzhou und Changzhou verbindet.",
+    "contactTitle": "Kontakt & Anfrage (RFQ) für UAV-Projekte | 100UAV",
+    "contactDesc": "Senden Sie Ihre UAV-Anfrage an sales@100uav.com oder WhatsApp +1 (786) 408-2951. Technische Rückmeldung innerhalb von 24 Stunden.",
+    "blogTitle": "UAV-Lieferkette & Engineering-Fachwissen aus China | 100UAV",
+    "blogDesc": "Praxisguides zu Chinas Drohnen-Ökosystem, Lieferantenqualifizierung, Carbonfaser-Fertigung und AQL-Qualitätskontrolle.",
+    "productsTitle": "Industrie-UAV, Fesseldrohnen-Strom & NDT-Nutzlasten | 100UAV",
+    "productsDesc": "Technische Daten: 100-m-Glasfaser-Bodenstationen, Offshore-Wind-Ultraschall-NDT, 640×512-Wärmebild-Gimbals und Schwerlast-Drohnen."
+  },
+  "legal": {
+    "eyebrow": "Rechtliches",
+    "privacyTitle": "Datenschutzerklärung",
+    "privacyMetaDesc": "Datenschutzerklärung von 100UAV — Umgang mit Ihren geschäftlichen Anfragedaten.",
+    "privacyIntro": "100UAV schützt Ihre geschäftlichen Daten. Diese Erklärung erläutert, welche Informationen wir bei der Nutzung unserer Website oder bei RFQ-Anfragen verarbeiten.",
+    "privacyCollectTitle": "Erhobene Daten",
+    "privacyCollectBody": "Wir verarbeiten ausschließlich Daten, die Sie freiwillig über unsere Anfrageformulare oder Kontaktwege übermitteln: Name, geschäftliche E-Mail, Unternehmen, Telefonnummer und Projektangaben.",
+    "privacyUseTitle": "Verwendung der Daten",
+    "privacyUseBody": "Ihre Angaben werden ausschließlich zur Bearbeitung Ihrer Anfrage, zur Angebotserstellung und zur Projektkommunikation verwendet. Eine Weitergabe zu Marketingzwecken findet nicht statt.",
+    "privacyContactTitle": "Kontakt",
+    "privacyContactBody": "Bei Fragen zum Datenschutz wenden Sie sich bitte an sales@100uav.com.",
+    "termsTitle": "Nutzungsbedingungen",
+    "termsMetaDesc": "Nutzungsbedingungen von 100UAV für Website und technische Produktinformationen.",
+    "termsIntro": "Mit dem Zugriff auf die Website von 100UAV erklären Sie sich mit den folgenden Nutzungsbedingungen einverstanden.",
+    "termsUseTitle": "Nutzung der Website",
+    "termsUseBody": "Diese Website informiert über unsere UAV-Lieferkettenleistungen und technischen Produktspezifikationen. Technische Änderungen bleiben vorbehalten.",
+    "termsIpTitle": "Geistiges Eigentum",
+    "termsIpBody": "Alle Texte, Grafiken und Strukturinhalte dieser Website sind Eigentum von 100UAV und urheberrechtlich geschützt.",
+    "termsLiabilityTitle": "Haftungsbeschränkung",
+    "termsLiabilityBody": "100UAV übernimmt keine Haftung für mittelbare Schäden aus der Nutzung oder Nichtverfügbarkeit dieser Website.",
+    "termsContactTitle": "Kontakt",
+    "termsContactBody": "Bei Fragen zu diesen Bedingungen erreichen Sie uns unter sales@100uav.com."
+  },
+  "products": {
+    "eyebrow": "Produkte",
+    "headline": "UAV-Plattformen\n& Nutzlasten",
+    "subtext": "Technische Spezifikationen für industrielle UAV-Systeme über 100UAV — Fesseldrohnen-Bodenstromstationen, Wind-/Solar-NDT-Nutzlasten, Schwerlast-Multirotoren und VTOL-Flächenflugzeuge.",
+    "all": "Alle",
+    "specs": "Technische Spezifikationen",
+    "applications": "Typische Einsatzbereiche",
+    "selection": "Auswahlhilfe",
+    "related": "Ähnliche Systeme",
+    "requestQuote": "Angebot anfordern",
+    "sourceNote": "Technischer Hinweis",
+    "ctaTitle": "Benötigen Sie ein konkretes Angebot?",
+    "ctaBody": "Senden Sie uns Ihre Anforderungen — innerhalb von 24 Stunden erhalten Sie Verfügbarkeit, Konfigurationsoptionen und Preise.",
+    "ctaButton": "RFQ senden",
+    "series": {
+      "tether-power": "Fesseldrohnen-Strom & Glasfaser",
+      "ndt-payloads": "Wind- & Solar-NDT-Nutzlasten",
+      "xeno": "Schwerlast-Multirotor",
+      "rylen": "VTOL-Flächenflugzeug",
+      "teso": "Kabelgebundene UAV",
+      "sphere": "Käfig-Innenrauminspektion",
+      "raze": "Tandem- / Flächenflügel",
+      "dart": "Leichtbau-Flächenflügel"
+    }
+  },
+  "featuredSystems": {
+    "eyebrow": "Industrielle Spezialsysteme",
+    "headline": "Fesseldrohnen-Strom &\nWind-/Solar-NDT-\nNutzlasten",
+    "subtext": "Industrielle Subsysteme für unterbrechungsfreien 24/7-Dauerflug, Offshore-Windkraft-Ultraschallprüfung (UT) und radiometrische Photovoltaik-Thermografie.",
+    "viewAll": "Gesamtkatalog ansehen",
+    "inspectSpecs": "Technische Daten",
+    "faqEyebrow": "Technische Vorauswahl (FAQ)",
+    "faq": [
+      {
+        "q": "Wie reduziert ein 400–800-V-DC-Glasfaser-Tether das Kabelgewicht an der Drohne?",
+        "a": "Durch Hochspannungstransport bei 400–800 V DC sinkt der Leitungsstrom gegenüber 48-V-Systemen um das 8- bis 12-Fache. Ein nur 3,6 mm starkes Aramid-Glasfaserkabel überträgt so dauerhaft 6 kW auf 100 m Höhe bei 100 % EMV-sicherer Gigabit-Telemetrie."
+      },
+      {
+        "q": "Welche Trägerdrohnen eignen sich für die Ultraschall-Nutzlast AeroNDT-UT10?",
+        "a": "Mit 1,45 kg Gesamtgewicht inklusive gedämpftem Carbon-Ausleger und 50-mL-Koppelgel-Dosierer passt AeroNDT-UT10 auf windstabile Inspektions-Multirotoren der 10–30-kg-Klasse (Beaufort 6) per Schnellwechsel- oder CNC-Adapter."
+      },
+      {
+        "q": "Unterstützt HelioScan-IR640 radiometrische R-JPEG-Daten für Solarpark-Audits?",
+        "a": "Ja. Der 640×512-VOx-Kern (<= 40 mK NETD, ±2 °C Genauigkeit) speichert pixelgenaue radiometrische R-JPEG-Dateien synchron mit 48-MP-/4K-30×-Zoom-Aufnahmen und 1.200-m-Laser-GPS-Koordinaten."
+      }
+    ]
+  },
+  "quickInquiry": {
+    "triggerLabel": "Schnellanfrage",
+    "buttonAria": "100UAV Schnellanfrage öffnen",
+    "badge": "Technischer Vertrieb",
+    "title": "UAV-Anfrage direkt starten",
+    "subtitle": "Sprechen Sie direkt mit unseren Beschaffungsingenieuren für Fesseldrohnen-Bodenstationen, NDT-Nutzlasten oder Stücklisten.",
+    "emailLabel": "Vertrieb & Technik",
+    "sla": "Antwort in 24 Std.",
+    "rfqLink": "Zum RFQ-Formular",
+    "close": "Schnellanfrage schließen"
+  }
+}

@@ -9,20 +9,22 @@ import { routing } from "@/i18n/routing";
 
 const LOCALE_LABELS: Record<string, string> = {
   en: "EN",
-  ru: "RU",
-  ar: "AR",
+  de: "DE",
   es: "ES",
   fr: "FR",
   pt: "PT",
+  ar: "AR",
+  ru: "RU",
 };
 
 const LOCALE_NAMES: Record<string, string> = {
   en: "English",
-  ru: "Русский",
-  ar: "العربية",
+  de: "Deutsch",
   es: "Español",
   fr: "Français",
   pt: "Português",
+  ar: "العربية",
+  ru: "Русский",
 };
 
 export function LanguageSwitcher() {
@@ -65,13 +67,13 @@ export function LanguageSwitcher() {
             initial={{ opacity: 0, y: 4 }}
             animate={{ opacity: 1, y: 0 }}
             exit={{ opacity: 0, y: 4 }}
-            className="absolute right-0 top-full mt-2 py-1 border border-white/[0.08] bg-[#111111]/95 backdrop-blur-xl min-w-[140px]"
+            className="absolute end-0 top-full mt-2 py-1 border border-white/[0.08] bg-[#111111]/95 backdrop-blur-xl min-w-[148px] z-50"
           >
             {routing.locales.map((loc) => (
               <button
                 key={loc}
                 onClick={() => switchLocale(loc)}
-                className={`w-full text-left px-3 py-2 font-mono text-[10px] uppercase tracking-[0.1em] transition-colors ${
+                className={`w-full text-start px-3 py-2 font-mono text-[10px] uppercase tracking-[0.1em] transition-colors ${
                   loc === locale
                     ? "text-[#00D4FF] bg-[#00D4FF]/5"
                     : "text-white/40 hover:text-white/70 hover:bg-white/[0.03]"

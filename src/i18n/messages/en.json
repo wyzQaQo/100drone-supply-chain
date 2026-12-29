@@ -40,7 +40,7 @@
     "componentsSubtitle": "CONNECTORS · WIRING · RF · ANTENNAS · BATTERIES",
     "componentsDesc": "Access thousands of qualified Chinese component manufacturers through a single point of contact. We source, qualify, and consolidate connectors, wiring harnesses, RF components, antennas, and power systems.",
     "componentsFeatures": [
-      "High-reliability military & industrial-grade connectors",
+      "High-reliability industrial-grade connectors",
       "Custom wiring harness design & production",
       "RF components: antennas, amplifiers, filters",
       "Li-Po / Li-Ion battery pack sourcing",
@@ -81,7 +81,7 @@
     "supplierQualDesc": "Your engineering and quality team in China. We find, audit, and qualify factories, conduct inspections, and manage the entire procurement-to-shipment process.",
     "supplierQualFeatures": [
       "Factory identification & capability matching",
-      "On-site factory audits (ISO, AS9100, IATF)",
+      "On-site factory audits (ISO 9001 quality management & process capability)",
       "Pre-shipment inspection & testing",
       "Quality documentation & traceability",
       "Export logistics & customs clearance"
@@ -119,7 +119,7 @@
         "title": "Audit & Qualification",
         "desc": "On-site factory audits, sample validation, and capability verification.",
         "details": [
-          "ISO / AS9100 audit",
+          "ISO 9001 & process audit",
           "Production line inspection",
           "Sample validation"
         ]
@@ -164,7 +164,7 @@
       "title": "System Integrators",
       "desc": "For companies building complete UAV solutions. We source components, manage sub-assembly supply chains, and ensure system-level compatibility.",
       "examples": [
-        "Defense system integrators",
+        "Commercial & utility system integrators",
         "Industrial UAV solution providers",
         "Government project contractors"
       ]
@@ -216,12 +216,14 @@
     "name": "Name",
     "namePlaceholder": "Your name",
     "email": "Email",
-    "emailPlaceholder": "you@company.com",
+    "emailPlaceholder": "engineering@yourcompany.com",
     "message": "What do you need?",
     "messagePlaceholder": "Describe your component, assembly, or project requirements...",
     "submit": "Send Inquiry",
-    "emailContact": "info@100uav.com",
-    "whatsapp": "WhatsApp"
+    "emailContact": "sales@100uav.com",
+    "whatsapp": "WhatsApp",
+    "validationError": "Please complete all required fields with a valid business email before submitting.",
+    "submittedNotice": "RFQ draft validated. For immediate engineering review, email or message us directly."
   },
   "footer": {
     "tagline": "Connecting global UAV programs with China's complete manufacturing ecosystem. One contact. Thousands of suppliers.",
@@ -243,7 +245,8 @@
     "servicesHeading": "SERVICES",
     "contactHeading": "CONTACT",
     "blurb": "Connecting global UAV programs with China's complete manufacturing ecosystem. One contact. Thousands of suppliers.",
-    "rights": "All rights reserved."
+    "rights": "All rights reserved.",
+    "toggleMenu": "Toggle menu"
   },
   "hubs": {
     "shenzhen": {
@@ -344,7 +347,7 @@
     "clientsLead": "Our clients are UAV companies that have outgrown single-supplier relationships but are not ready to open their own China office.",
     "clients": [
       "Drone OEMs sourcing airframes, propulsion and payload hardware at production volume.",
-      "Defence and public-safety programs that need documented traceability and end-user certification.",
+      "Enterprise, energy, and public-safety programs that require documented quality traceability.",
       "Agricultural and inspection drone makers balancing unit cost against field service life.",
       "Component distributors adding UAV lines without holding inventory or tooling."
     ],
@@ -385,7 +388,7 @@
     "company": "Company",
     "companyPlaceholder": "Your company name",
     "phone": "Phone",
-    "phonePlaceholder": "+1 555 000 0000",
+    "phonePlaceholder": "+1 (786) 408-2951",
     "submit": "SUBMIT RFQ",
     "formTitle": "RFQ Form",
     "name": "Name *",
@@ -416,7 +419,7 @@
       "Part numbers, drawings or 3D files for every component in scope — STEP, IGES or a dimensioned PDF all work.",
       "Target annual volume and first-order quantity, so quoted pricing reflects the tier you will actually buy at.",
       "Material and process requirements: alloy grade, tolerance class, surface finish, and any coating or anodizing spec.",
-      "Compliance documents the program must carry — CE, FCC, RoHS, REACH, ITAR status, or an end-user certificate.",
+      "Compliance documents the program must carry — CE, FCC, RoHS, REACH, or destination import/export compliance documentation.",
       "Delivery destination and required date, including whether you need FOB, CIF or DDP terms."
     ],
     "processTitle": "How the RFQ Process Works",
@@ -442,7 +445,10 @@
         "title": "Production and logistics",
         "body": "We supervise the run, arrange pre-shipment inspection, and hand off consolidated freight to your forwarder or ours."
       }
-    ]
+    ],
+    "emailPlaceholder": "engineering@yourcompany.com",
+    "validationError": "Please complete all required fields with a valid business email before submitting.",
+    "submittedNotice": "RFQ draft validated. For immediate engineering review, email or message us directly."
   },
   "blog": {
     "eyebrow": "Insights",
@@ -500,20 +506,20 @@
     "toggleMenu": "Toggle menu"
   },
   "seo": {
-    "homeTitle": "100UAV — China UAV Supply Chain Partner | Drone Components Sourcing",
-    "homeDesc": "Access China's complete UAV manufacturing ecosystem through a single partner. Components, engineering, sourcing, and quality control for global drone programs.",
-    "servicesTitle": "UAV Supply Chain Services — Components Sourcing, Engineering & Logistics",
-    "servicesDesc": "Comprehensive UAV components sourcing, mechanical parts, payload integration, ground support equipment, and supplier qualification services from China.",
-    "supplyChainTitle": "China UAV Supply Chain Network — Manufacturing Hubs & Capabilities",
-    "supplyChainDesc": "Explore China's UAV manufacturing hubs: Shenzhen (electronics), Dongguan (CNC), Suzhou (carbon fiber), and Changzhou (wiring & batteries).",
+    "homeTitle": "100UAV — Industrial UAV Supply Chain Partner China",
+    "homeDesc": "China UAV supply chain partner for tethered drone ground power stations, offshore wind & solar NDT payloads, components, and QC.",
+    "servicesTitle": "UAV Supply Chain Services & Payload Integration | 100UAV",
+    "servicesDesc": "UAV components sourcing, CNC & carbon structures, tethered power systems, NDT payload integration, and on-site ISO 9001 factory QC.",
+    "supplyChainTitle": "China UAV Manufacturing Hubs & Supply Network | 100UAV",
+    "supplyChainDesc": "Explore China's UAV hubs: Shenzhen electronics, Dongguan CNC, Suzhou carbon fiber, and Changzhou power harnesses & batteries.",
     "aboutTitle": "About 100UAV — Your China UAV Supply Chain Partner",
-    "aboutDesc": "Learn how 100UAV connects global UAV programs with China's manufacturing ecosystem. 500+ qualified suppliers, on-the-ground engineering support.",
-    "contactTitle": "Contact 100UAV — Submit RFQ | UAV Supply Chain Partner",
-    "contactDesc": "Contact 100UAV for UAV component sourcing, supply chain management, and engineering support. Send your RFQ and get a response within 24 hours.",
-    "blogTitle": "UAV Supply Chain Insights — Blog | 100UAV",
-    "blogDesc": "Expert articles on China's drone manufacturing ecosystem, component sourcing strategies, quality control, and supply chain management.",
-    "productsTitle": "UAV Platforms — Specifications & Payloads | 100UAV",
-    "productsDesc": "Browse the UAV platforms supplied through 100UAV: heavy-lift multirotor, VTOL fixed-wing, tethered, caged inspection, tandem-wing and interceptor systems with translated technical specifications."
+    "aboutDesc": "How 100UAV connects global industrial drone programs with audited Chinese factories across Shenzhen, Dongguan, Suzhou, and Changzhou.",
+    "contactTitle": "Contact 100UAV — Submit Industrial UAV RFQ",
+    "contactDesc": "Contact 100UAV at sales@100uav.com or WhatsApp +1 (786) 408-2951 for tethered power kits, NDT payloads, and UAV component RFQs.",
+    "blogTitle": "UAV Supply Chain Insights & Engineering Guides | 100UAV",
+    "blogDesc": "Engineering guides on China's drone ecosystem, carbon fiber fabrication, supplier qualification, and AQL quality control.",
+    "productsTitle": "Industrial UAV Platforms, Tethered Power & NDT | 100UAV",
+    "productsDesc": "Technical specs for TetherCore 100m fiber tethered power stations, wind ultrasonic NDT payloads, thermal gimbals, and heavy-lift UAVs."
   },
   "legal": {
     "eyebrow": "Legal",
@@ -525,7 +531,7 @@
     "privacyUseTitle": "How We Use Information",
     "privacyUseBody": "We use your information solely to respond to your inquiries, provide supply chain services, and communicate about your projects. We do not sell or share your information with third parties for marketing purposes.",
     "privacyContactTitle": "Contact",
-    "privacyContactBody": "For questions about this policy, contact us at info@100uav.com.",
+    "privacyContactBody": "For questions about this policy, contact us at sales@100uav.com.",
     "termsTitle": "Terms of Service",
     "termsMetaDesc": "100UAV terms of service — conditions for using our website and services.",
     "termsIntro": "By accessing and using the 100UAV website, you agree to these terms of service.",
@@ -536,7 +542,7 @@
     "termsLiabilityTitle": "Limitation of Liability",
     "termsLiabilityBody": "100UAV shall not be liable for any damages arising from the use or inability to use this website or our services.",
     "termsContactTitle": "Contact",
-    "termsContactBody": "For questions about these terms, contact us at info@100uav.com."
+    "termsContactBody": "For questions about these terms, contact us at sales@100uav.com."
   },
   "products": {
     "eyebrow": "Products",
@@ -558,7 +564,42 @@
       "teso": "Tethered UAV",
       "sphere": "Caged Indoor Inspection",
       "raze": "Tandem-Wing / Fixed-Wing",
-      "dart": "Fixed-Wing / Interceptor"
+      "dart": "Fixed-Wing / Interceptor",
+      "tether-power": "Tethered Power & Comms",
+      "ndt-payloads": "Wind & Solar NDT Payloads"
     }
+  },
+  "featuredSystems": {
+    "eyebrow": "Industrial Blue-Ocean Systems",
+    "headline": "Tethered Power &\nWind / Solar NDT\nPayloads",
+    "subtext": "Purpose-built industrial subsystems engineered for 24/7 tethered station-keeping, offshore wind ultrasonic thickness gauging, and radiometric solar PV thermography.",
+    "viewAll": "View Full Catalog",
+    "inspectSpecs": "Technical Specs",
+    "faqEyebrow": "Engineering Selection Quick-Check",
+    "faq": [
+      {
+        "q": "How does a 400–800 V DC fiber-optic tether reduce drone payload penalty?",
+        "a": "Stepping ground power up to 400–800 V DC lowers line current by 8–12× compared with 48 V cables, allowing a 3.6 mm aramid-reinforced tether with dual-core optical fiber to deliver 6 kW continuously at 100 m while keeping cable weight low and telemetry 100% EMI-immune."
+      },
+      {
+        "q": "What UAV platforms can carry the AeroNDT-UT10 ultrasonic thickness payload?",
+        "a": "At 1.45 kg including its spring-damped carbon contact boom and 50 mL auto-gel dispenser, AeroNDT-UT10 integrates onto 10–30 kg wind-resistant inspection multirotors (Beaufort 6) via standard dovetail or custom CNC brackets."
+      },
+      {
+        "q": "Does HelioScan-IR640 support radiometric R-JPEG export for solar PV audits?",
+        "a": "Yes. Its 640 × 512 uncooled VOx core (<= 40 mK NETD, ±2 °C accuracy) logs per-pixel radiometric R-JPEG frames alongside synchronized 48 MP / 4K 30× zoom stills and 1,200 m laser rangefinder GPS coordinates."
+      }
+    ]
+  },
+  "quickInquiry": {
+    "triggerLabel": "Quick RFQ",
+    "buttonAria": "Open 100UAV quick inquiry card",
+    "badge": "Direct Engineering Desk",
+    "title": "Start an Industrial UAV RFQ",
+    "subtitle": "Speak directly with our Shenzhen sourcing engineers for tethered power kits, wind/solar NDT payloads, or BOM consolidation.",
+    "emailLabel": "Engineering Sales",
+    "sla": "Reply within 24h",
+    "rfqLink": "Full RFQ Form",
+    "close": "Close quick inquiry"
   }
 }

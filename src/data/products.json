@@ -1,6 +1,20 @@
 {
   "categories": [
     {
+      "slug": "tether-power",
+      "name": "TetherCore Series",
+      "label": "Tethered Power & Comms",
+      "desc": "Industrial tethered UAV ground power stations and aramid-reinforced fiber-optic tether kits for 24/7 continuous flight, EMI-immune Gigabit telemetry, and high-altitude lighting or relay.",
+      "count": 1
+    },
+    {
+      "slug": "ndt-payloads",
+      "name": "NDT & Thermal Payloads",
+      "label": "Wind & Solar NDT Payloads",
+      "desc": "Contact ultrasonic thickness (UT) gauges and radiometric dual-sensor thermal/4K optical gimbals engineered for offshore wind turbine blades, monopiles, and utility-scale solar PV inspection.",
+      "count": 2
+    },
+    {
       "slug": "xeno",
       "name": "Xeno Series",
       "label": "Heavy-Lift Multirotor",
@@ -44,6 +58,237 @@
     }
   ],
   "products": [
+    {
+      "slug": "tether-gps-100f",
+      "model": "TC-GPS100F",
+      "series": "tether-power",
+      "name": "TetherCore-100F",
+      "subtitle": "Industrial Tethered UAV Ground Power Station & 100m Fiber-Optic Tether Kit",
+      "summary": "The TetherCore-100F (TC-GPS100F) is a portable 6 kW industrial tethered UAV ground power station paired with an automated 100 m aramid-reinforced fiber-optic tether reel. By transmitting regulated 400–800 V DC power alongside dual-core single-mode optical fiber, it enables uninterrupted 24/7 station-keeping and interference-free 1 Gbps telemetry for commercial hexacopters and heavy-lift multirotors.",
+      "blurb": "TetherCore-100F (TC-GPS100F): 6 kW continuous / 8 kW peak ground power, 100 m Kevlar fiber-optic tether, 1 Gbps Ethernet link, IP54 flight case.",
+      "image": "/images/products/tether-gps-100f/main.jpg",
+      "imageAlt": "TetherCore-100F industrial tethered UAV ground power station with automated winch and hovering multirotor",
+      "imageW": 800,
+      "imageH": 800,
+      "figcaption": "TetherCore-100F (TC-GPS100F) 6 kW tethered UAV ground power station and 100 m fiber-optic tether kit",
+      "specs": [
+        {
+          "label": "Product model",
+          "value": "TetherCore-100F (TC-GPS100F)"
+        },
+        {
+          "label": "AC input power",
+          "value": "110–240 V AC single-phase (50/60 Hz) or 380 V AC 3-phase option"
+        },
+        {
+          "label": "Tether line voltage",
+          "value": "400–800 V DC regulated with active line-drop compensation"
+        },
+        {
+          "label": "Continuous / peak output",
+          "value": "6 kW continuous / 8 kW peak (configurable up to 15 kW module)"
+        },
+        {
+          "label": "Airborne DC-DC converter",
+          "value": "48 V / 12S–14S output, 950 g anodized aluminum housing, forced-air cooled"
+        },
+        {
+          "label": "Tether cable length",
+          "value": "100 m standard (120 m / 150 m reel options)"
+        },
+        {
+          "label": "Cable construction",
+          "value": "Aramid (Kevlar) strength core + high-voltage copper + dual-core single-mode optical fiber"
+        },
+        {
+          "label": "Cable outer diameter & tensile strength",
+          "value": "3.6 mm OD; >= 150 kgf breaking tensile strength"
+        },
+        {
+          "label": "Optical data bandwidth",
+          "value": "100 Mbps – 1 Gbps full-duplex Ethernet over fiber (EMI-immune, < 2 ms latency)"
+        },
+        {
+          "label": "Motorized smart winch",
+          "value": "Closed-loop auto-tension servo reel (0–2.5 m/s) with electro-optical rotary slip ring"
+        },
+        {
+          "label": "Fail-safe backup handover",
+          "value": "Seamless switchover to onboard backup LiPo battery upon AC interruption"
+        },
+        {
+          "label": "Ground station enclosure & weight",
+          "value": "IP54 wheeled industrial flight case (IP65 winch head), 28 kg total"
+        },
+        {
+          "label": "Operating temperature",
+          "value": "-20 °C to +55 °C"
+        },
+        {
+          "label": "Platform compatibility",
+          "value": "Industrial multirotors (8–35 kg MTOW), Teso series, and custom OEM airframes"
+        }
+      ],
+      "applications": [
+        "24/7 perimeter monitoring, port logistics oversight, and refinery flare/substation surveillance",
+        "Temporary 5G/LTE emergency telecom relay (Cell-on-Wings) for disaster recovery and large outdoor events",
+        "Persistent high-lumen aerial floodlighting for night infrastructure maintenance and rescue scenes",
+        "EMI-heavy industrial environments where standard RF video downlinks suffer multipath interference"
+      ],
+      "selection": "Choose TetherCore-100F when an industrial multirotor (8–35 kg MTOW) needs continuous multi-hour flight with secure high-bandwidth optical telemetry from a single-phase 220 V generator or mains outlet. For payloads above 30 kg, pair with our 40 kW Teso-60 or Teso-100 three-phase platforms.",
+      "dataFlags": [],
+      "note": "Airborne DC-DC voltage rail (12S / 14S / 18S) and fiber connector interfaces are configured to your airframe wiring harness prior to shipment."
+    },
+    {
+      "slug": "offshore-ndt-ut10",
+      "model": "NDT-UT10M",
+      "series": "ndt-payloads",
+      "name": "AeroNDT-UT10",
+      "subtitle": "Offshore Wind Turbine & Steel Structure Ultrasonic NDT Inspection Payload",
+      "summary": "The AeroNDT-UT10 (NDT-UT10M) is a drone-mounted contact ultrasonic thickness (UT) non-destructive testing payload engineered for offshore wind turbine towers, transition pieces, composite blade spar caps, and industrial storage tanks. A compliant spring-damped carbon probe boom with automated couplant micro-dispensing captures repeatable A-scan thickness readings without rope-access crews or scaffolding.",
+      "blurb": "AeroNDT-UT10 (NDT-UT10M): 2.25/5 MHz ultrasonic thickness gauge payload (1.0–250 mm steel, ±0.05 mm), 1.45 kg, IP55 marine-grade for wind & tank NDT.",
+      "image": "/images/products/offshore-ndt-ut10/main.jpg",
+      "imageAlt": "Industrial inspection quadcopter flying with AeroNDT-UT10 forward ultrasonic thickness NDT probe boom",
+      "imageW": 1280,
+      "imageH": 720,
+      "figcaption": "AeroNDT-UT10 (NDT-UT10M) airborne ultrasonic thickness NDT payload deployed on an inspection multirotor",
+      "specs": [
+        {
+          "label": "Product model",
+          "value": "AeroNDT-UT10 (NDT-UT10M)"
+        },
+        {
+          "label": "Ultrasonic transducer",
+          "value": "Dual-element 2.25 MHz / 5 MHz interchangeable UT contact probe"
+        },
+        {
+          "label": "Steel thickness range",
+          "value": "1.0 mm – 250 mm (0.01 mm resolution, ±0.05 mm accuracy)"
+        },
+        {
+          "label": "Composite / FRP inspection",
+          "value": "2.0 mm – 80 mm wind blade spar-cap delamination & bond-line check"
+        },
+        {
+          "label": "Probe contact mechanism",
+          "value": "Compliant spring-damped carbon-fiber boom with pitch swivel alignment"
+        },
+        {
+          "label": "Couplant delivery",
+          "value": "Automated 50 mL ultrasonic gel micro-dispenser or dry-couple elastomer tip"
+        },
+        {
+          "label": "Alignment camera",
+          "value": "Integrated 4K optical contact-point verification camera with LED fill light"
+        },
+        {
+          "label": "Payload total weight",
+          "value": "1.45 kg (including quick-release dovetail mount and A-scan logger)"
+        },
+        {
+          "label": "Corrosion & ingress protection",
+          "value": "IP55 marine-grade anodized 6061-T6 aluminum with 316L stainless fasteners"
+        },
+        {
+          "label": "Power & telemetry interface",
+          "value": "24 V DC (6S) / 18 W typical; MAVLink, CAN, and Ethernet live A-scan downlink"
+        },
+        {
+          "label": "Operating wind envelope",
+          "value": "Validated up to 12 m/s (Beaufort 6) on 10–30 kg industrial inspection UAVs"
+        },
+        {
+          "label": "Operating temperature",
+          "value": "-10 °C to +50 °C"
+        },
+        {
+          "label": "Data deliverables",
+          "value": "Geotagged A-scan waveforms, CSV/JSON thickness logs, synchronized 4K stills"
+        }
+      ],
+      "applications": [
+        "Offshore and onshore wind turbine monopile, tower flange, and transition-piece corrosion wall-thickness gauging",
+        "Wind turbine composite blade spar-cap and adhesive bond-line ultrasonic NDT verification",
+        "Refinery pressure vessels, flare stacks, ballast tanks, and marine hull thickness surveys without scaffolding",
+        "Bridge steel box girders and port crane structural integrity assessments"
+      ],
+      "selection": "Select AeroNDT-UT10 when asset integrity teams require quantitative wall-thickness or subsurface composite A-scan readings at height or offshore. It pairs directly with 10–30 kg wind-resistant inspection airframes and ships with custom CNC mounting brackets on request.",
+      "dataFlags": [],
+      "note": "Transducer frequency (2.25 MHz / 5 MHz / EMAT dry option) and mounting interface are matched to your target coating thickness and UAV carrier."
+    },
+    {
+      "slug": "solar-ir-dual640",
+      "model": "HS-IR640T",
+      "series": "ndt-payloads",
+      "name": "HelioScan-IR640",
+      "subtitle": "Dual-Sensor Radiometric Thermal & 4K Optical Solar PV / Wind Inspection Gimbal",
+      "summary": "The HelioScan-IR640 (HS-IR640T) integrates a 640 × 512 radiometric LWIR thermal core (<= 40 mK NETD), a 48 MP / 4K 30× optical zoom camera, and a 1,200 m Class-1 laser rangefinder inside an 820 g 3-axis FOC stabilized gimbal. Built for utility-scale solar PV thermography workflows and wind turbine blade erosion audits, it delivers synchronized radiometric R-JPEG thermal maps and crisp visual defect documentation.",
+      "blurb": "HelioScan-IR640 (HS-IR640T): 640×512 radiometric thermal (<=40 mK), 4K 30× optical zoom, 1,200 m LRF, 3-axis 820 g IP54 gimbal for solar & wind NDT.",
+      "image": "/images/products/solar-ir-dual640/main.jpg",
+      "imageAlt": "HelioScan-IR640 dual-sensor radiometric thermal and 4K optical 3-axis UAV inspection gimbal payload",
+      "imageW": 1280,
+      "imageH": 533,
+      "figcaption": "HelioScan-IR640 (HS-IR640T) radiometric 640×512 thermal and 4K optical 3-axis UAV gimbal",
+      "specs": [
+        {
+          "label": "Product model",
+          "value": "HelioScan-IR640 (HS-IR640T)"
+        },
+        {
+          "label": "Thermal detector",
+          "value": "Uncooled VOx microbolometer, 640 × 512 px, 12 µm pitch, 8–14 µm LWIR"
+        },
+        {
+          "label": "Thermal sensitivity (NETD)",
+          "value": "<= 40 mK @ f/1.0, 25 °C"
+        },
+        {
+          "label": "Radiometric accuracy",
+          "value": "±2 °C or ±2% (supports IEC TS 62446-3 solar PV thermography workflows)"
+        },
+        {
+          "label": "Visible-light camera",
+          "value": "1/1.8\" CMOS, 48 MP stills / 4K 60fps video, 30× optical zoom"
+        },
+        {
+          "label": "Laser rangefinder (LRF)",
+          "value": "1,200 m Class-1 eye-safe LRF (±1 m accuracy) for GPS defect geolocation"
+        },
+        {
+          "label": "Gimbal stabilization",
+          "value": "3-axis brushless FOC, angular jitter ±0.01°, pitch -120° to +45°"
+        },
+        {
+          "label": "Payload weight",
+          "value": "820 g (including quick-release vibration-damped mount)"
+        },
+        {
+          "label": "Environmental sealing",
+          "value": "IP54 dust & splash resistant, conformal-coated PCB for coastal humidity"
+        },
+        {
+          "label": "Video & control interfaces",
+          "value": "Ethernet RTSP (H.264/H.265), SBUS, UART/MAVLink, dual-stream picture-in-picture"
+        },
+        {
+          "label": "Onboard storage",
+          "value": "MicroSD up to 512 GB with synchronized R-JPEG radiometric & 4K stills"
+        },
+        {
+          "label": "Operating temperature",
+          "value": "-20 °C to +55 °C"
+        }
+      ],
+      "applications": [
+        "Utility-scale solar PV farm hot-spot, bypass-diode, junction-box, and string fault mapping",
+        "Onshore and offshore wind turbine blade leading-edge erosion and moisture-ingress thermography",
+        "High-voltage transmission line insulator, transformer bushing, and substation thermal audits",
+        "District heating pipelines and industrial building envelope thermal loss surveys"
+      ],
+      "selection": "Choose HelioScan-IR640 for rapid non-contact thermal and high-magnification visual inspection across multi-megawatt solar arrays, wind farms, and power grids. Combine with Rylen VTOL fixed-wing platforms or multirotor carriers depending on site acreage.",
+      "dataFlags": [],
+      "note": "Available with 13 mm or 19 mm germanium thermal lens options and open MAVLink / SDK integration documentation."
+    },
     {
       "slug": "xeno-100",
       "model": "BT-Q100",
@@ -635,7 +880,7 @@
       "series": "teso",
       "name": "Teso-100",
       "subtitle": "Tethered UAV System",
-      "summary": "The Teso / 天索 Series is a tethered UAV system platform developed by Baotong Defense. The Teso-100 (BT-XL100) is the high-capacity tethered platform of the series, carrying a 60 kg mission payload with 12+ hour endurance fed through the tether cable from a 40 kW ground power unit for sustained station-keeping and heavy persistent payloads.",
+      "summary": "The Teso Series is a tethered UAV system platform developed by Baotong Defense. The Teso-100 (BT-XL100) is the high-capacity tethered platform of the series, carrying a 60 kg mission payload with 12+ hour endurance fed through the tether cable from a 40 kW ground power unit for sustained station-keeping and heavy persistent payloads.",
       "blurb": "Teso-100 (BT-XL100) tethered UAV: 141 kg MTOW, 60 kg payload, 12+ h endurance, 40 kW tether box, IP55. Full translated specifications.",
       "image": "/images/products/teso-100/main.jpg",
       "imageAlt": "Teso-100 BT-XL100 tethered drone with 40 kW ground power station",
@@ -741,7 +986,7 @@
       "series": "teso",
       "name": "Teso-30",
       "subtitle": "Tethered UAV System",
-      "summary": "The Teso / 天索 Series is a tethered UAV system platform developed by Baotong Defense, using a one-piece epoxy-foam molded airframe and optimized aerodynamic design. It is intended for tethered lighting, emergency communications, glass-facade cleaning, and other persistent aerial work.",
+      "summary": "The Teso Series is a tethered UAV system platform developed by Baotong Defense, using a one-piece epoxy-foam molded airframe and optimized aerodynamic design. It is intended for tethered lighting, emergency communications, glass-facade cleaning, and other persistent aerial work.",
       "blurb": "Teso-30 (BT-XL30) tethered UAV: 72 kg MTOW, 42 kg payload, 12+ h endurance, 40 kW tether box, IP55. Full translated specifications including ground tether unit.",
       "image": "/images/products/teso-30/main.jpg",
       "imageAlt": "Teso-30 BT-XL30 tethered drone with 40 kW ground power station",
@@ -845,7 +1090,7 @@
       "series": "teso",
       "name": "Teso-60",
       "subtitle": "Tethered UAV System",
-      "summary": "The Teso / 天索 Series is a tethered UAV system platform developed by Baotong Defense. The Teso-60 (BT-XL60) is the medium tethered platform of the series, built for persistent aerial work with a carbon-fibre and aluminium airframe, a 60 kg mission payload and 12+ hour endurance fed through the tether cable from a 40 kW ground power unit.",
+      "summary": "The Teso Series is a tethered UAV system platform developed by Baotong Defense. The Teso-60 (BT-XL60) is the medium tethered platform of the series, built for persistent aerial work with a carbon-fibre and aluminium airframe, a 60 kg mission payload and 12+ hour endurance fed through the tether cable from a 40 kW ground power unit.",
       "blurb": "Teso-60 (BT-XL60) tethered UAV: 141 kg MTOW, 60 kg payload, 12+ h endurance, 40 kW tether box, IP55. Full translated specifications.",
       "image": "/images/products/teso-60/main.jpg",
       "imageAlt": "Teso-60 BT-XL60 tethered drone with 40 kW ground power station",

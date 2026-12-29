@@ -1,20 +1,29 @@
 "use client";
 
-import { useRef } from "react";
+import { useRef, useState } from "react";
 import { motion } from "motion/react";
-import { Link } from "@/i18n/routing";
 import { ArrowRight, Envelope, WhatsappLogo } from "@phosphor-icons/react";
 import { SITE } from "@/lib/constants";
-import { cn } from "@/lib/utils";
 import { useTranslations } from "next-intl";
 import { Headline } from "@/components/ui/Headline";
 
 export function ContactCTA() {
   const ref = useRef<HTMLElement>(null);
   const t = useTranslations("contactHome");
+  const [submitted, setSubmitted] = useState(false);
+
+  const handleSubmit = (e: React.FormEvent<HTMLFormElement>) => {
+    e.preventDefault();
+    const form = e.currentTarget;
+    if (!form.checkValidity()) {
+      form.reportValidity();
+      return;
+    }
+    setSubmitted(true);
+  };
 
   return (
-    <section ref={ref} className="relative py-24 md:py-32 border-t border-white/[0.04] overflow-hidden">
+    <section ref={ref} className="cv-auto relative py-24 md:py-32 border-t border-white/[0.04] overflow-hidden">
       {/* Background */}
       <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_bottom,_rgba(0,212,255,0.04)_0%,_transparent_70%)]" />
 
@@ -62,20 +71,20 @@ export function ContactCTA() {
                 href={`mailto:${SITE.email}`}
                 className="inline-flex items-center gap-2.5 px-6 py-3 border border-white/[0.08] hover:border-[#00D4FF]/30 hover:bg-white/[0.02] transition-all group"
               >
-                <Envelope size={16} className="text-[#00D4FF]/50 group-hover:text-[#00D4FF] transition-colors" />
+                <Envelope size={16} className="text-[#00D4FF]/50 group-hover:text-[#00D4FF] transition-colors" aria-hidden="true" />
                 <span className="font-mono text-[10px] uppercase tracking-[0.15em] text-white/50 group-hover:text-white transition-colors">
                   {SITE.email}
                 </span>
               </a>
               <a
-                href={`https://wa.me/${SITE.whatsapp.replace(/\+/g, "")}`}
+                href={SITE.whatsappUrl}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-2.5 px-6 py-3 border border-white/[0.08] hover:border-[#4AF626]/30 hover:bg-white/[0.02] transition-all group"
               >
-                <WhatsappLogo size={16} className="text-white/30 group-hover:text-[#4AF626] transition-colors" />
+                <WhatsappLogo size={16} weight="fill" className="text-[#25D366]" aria-hidden="true" />
                 <span className="font-mono text-[10px] uppercase tracking-[0.15em] text-white/50 group-hover:text-white transition-colors">
-                  {t("whatsapp")}
+                  {t("whatsapp")} · {SITE.whatsappDisplay}
                 </span>
               </a>
             </motion.div>
@@ -92,14 +101,16 @@ export function ContactCTA() {
               {t("form_title")}
             </h3>
 
-            <form className="space-y-5" onSubmit={(e) => e.preventDefault()}>
+            <form className="space-y-5" onSubmit={handleSubmit}>
               <div>
                 <label className="font-mono text-[9px] uppercase tracking-[0.15em] text-white/30 block mb-2">
                   {t("name")}
                 </label>
                 <input
                   type="text"
-                  className="w-full bg-transparent border border-white/[0.08] px-4 py-3 text-sm text-white/70 focus:border-[#00D4FF]/40 focus:outline-none transition-colors placeholder:text-white/15"
+                  required
+                  minLength={2}
+                  className="w-full bg-transparent border border-white/[0.08] px-4 py-3 text-sm text-white/70 focus:border-[#00D4FF]/40 focus:outline-none transition-colors placeholder:text-white/20"
                   placeholder={t("namePlaceholder")}
                 />
               </div>
@@ -110,7 +121,8 @@ export function ContactCTA() {
                 </label>
                 <input
                   type="email"
-                  className="w-full bg-transparent border border-white/[0.08] px-4 py-3 text-sm text-white/70 focus:border-[#00D4FF]/40 focus:outline-none transition-colors placeholder:text-white/15"
+                  required
+                  className="w-full bg-transparent border border-white/[0.08] px-4 py-3 text-sm text-white/70 focus:border-[#00D4FF]/40 focus:outline-none transition-colors placeholder:text-white/20"
                   placeholder={t("emailPlaceholder")}
                 />
               </div>
@@ -121,10 +133,22 @@ export function ContactCTA() {
                 </label>
                 <textarea
                   rows={4}
-                  className="w-full bg-transparent border border-white/[0.08] px-4 py-3 text-sm text-white/70 focus:border-[#00D4FF]/40 focus:outline-none transition-colors placeholder:text-white/15 resize-none"
+                  required
+                  minLength={10}
+                  className="w-full bg-transparent border border-white/[0.08] px-4 py-3 text-sm text-white/70 focus:border-[#00D4FF]/40 focus:outline-none transition-colors placeholder:text-white/20 resize-y"
                   placeholder={t("messagePlaceholder")}
                 />
               </div>
+
+              <p className="form-invalid-hint text-xs text-[#E61919]" role="alert">
+                {t("validationError")}
+              </p>
+
+              {submitted && (
+                <p className="text-xs text-[#4AF626] border border-[#4AF626]/30 bg-[#4AF626]/10 px-3.5 py-2.5">
+                  {t("submittedNotice")} ({SITE.email})
+                </p>
+              )}
 
               <button
                 type="submit"

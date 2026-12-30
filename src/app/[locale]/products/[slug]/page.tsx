@@ -238,7 +238,7 @@ export default async function ProductDetailPage({
                       height={r.imageH}
                       loading="lazy"
                       decoding="async"
-                      className="w-full h-40 object-cover transition duration-500 group-hover:scale-[1.03]"
+                      className="w-full aspect-[16/10] object-cover transition duration-500 group-hover:scale-[1.03]"
                     />
                   </div>
                   <div className="p-4">

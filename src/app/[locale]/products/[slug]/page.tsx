@@ -110,7 +110,7 @@ export default async function ProductDetailPage({
 
         {/* Hero: image + summary */}
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-16 items-start">
-          <figure className="border border-white/[0.06] bg-white/[0.02] p-4">
+          <figure className="border border-white/[0.06] bg-white/[0.02] overflow-hidden">
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
               src={p.image}
@@ -119,10 +119,10 @@ export default async function ProductDetailPage({
               height={p.imageH}
               loading="eager"
               decoding="async"
-              className="w-full h-auto object-contain"
+              className="w-full aspect-[4/3] object-cover"
             />
             {p.figcaption && (
-              <figcaption className="mt-3 text-center font-mono text-[10px] uppercase tracking-[0.1em] text-white/30">
+              <figcaption className="px-4 py-3 text-center font-mono text-[10px] uppercase tracking-[0.1em] text-white/30">
                 {p.figcaption}
               </figcaption>
             )}
@@ -238,7 +238,7 @@ export default async function ProductDetailPage({
                       height={r.imageH}
                       loading="lazy"
                       decoding="async"
-                      className="w-full h-40 object-contain p-3 transition duration-500 group-hover:scale-[1.03]"
+                      className="w-full h-40 object-cover transition duration-500 group-hover:scale-[1.03]"
                     />
                   </div>
                   <div className="p-4">

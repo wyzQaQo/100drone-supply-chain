@@ -140,7 +140,7 @@ export default async function ProductsPage({
                   height={p.imageH}
                   loading="lazy"
                   decoding="async"
-                  className="w-full h-52 object-contain p-3 transition duration-500 group-hover:scale-[1.03]"
+                  className="w-full h-52 object-cover transition duration-500 group-hover:scale-[1.03]"
                 />
               </div>
               <div className="p-5 flex flex-col gap-1">

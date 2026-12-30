@@ -80,7 +80,7 @@ export async function FeaturedSystems({ locale }: { locale: string }) {
                   height={p.imageH}
                   loading="lazy"
                   decoding="async"
-                  className="w-full h-56 object-contain p-4 transition-transform duration-500 group-hover:scale-[1.03]"
+                  className="w-full h-56 object-cover transition-transform duration-500 group-hover:scale-[1.03]"
                 />
               </div>
               <div className="p-6 flex flex-col flex-1">

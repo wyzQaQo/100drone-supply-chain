@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="100UAV Industrial Drone Logo">
+  <polygon points="16,4 48,4 60,16 60,48 48,60 16,60 4,48 4,16" fill="#0A0F1A" stroke="#00D4FF" stroke-width="2.4"/>
+  <line x1="18" y1="18" x2="46" y2="46" stroke="#E2E8F0" stroke-width="3.6" stroke-linecap="round"/>
+  <line x1="46" y1="18" x2="18" y2="46" stroke="#E2E8F0" stroke-width="3.6" stroke-linecap="round"/>
+  <circle cx="17" cy="17" r="6.5" fill="none" stroke="#00D4FF" stroke-width="2.6"/>
+  <circle cx="47" cy="17" r="6.5" fill="none" stroke="#00D4FF" stroke-width="2.6"/>
+  <circle cx="17" cy="47" r="6.5" fill="none" stroke="#00D4FF" stroke-width="2.6"/>
+  <circle cx="47" cy="47" r="6.5" fill="none" stroke="#00D4FF" stroke-width="2.6"/>
+  <polygon points="32,23 41,32 32,41 23,32" fill="#00D4FF"/>
+  <circle cx="32" cy="32" r="3" fill="#0A0F1A"/>
+</svg>

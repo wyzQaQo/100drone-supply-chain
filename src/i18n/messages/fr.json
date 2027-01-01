@@ -15,7 +15,7 @@
   "hero": {
     "eyebrow": "Fabricant Direct ISO 9001 de Drones Industriels",
     "headline": "Plateformes UAV\nde Précision &\nFabrication OEM",
-    "subtext": "Fabrication interne de cellules en fibre de carbone forte charge, stations captives 400–800 V CC, charges NDT éolien/solaire et sous-ensembles CNC 5 axes — construits et testés en vol sur nos propres lignes.",
+    "subtext": "Fabrication interne de cellules en fibre de carbone forte charge, stations captives 400–800 V CC, charges NDT éolien/solaire et sous-ensembles CNC 5 axes — construits et testés en vol sur nos propres lignes. [Xeno-60 multirotor forte charge (BT-Q60)](/fr/products/xeno-60) [station d'alimentation TetherCore-100F (TC-GPS100F)](/fr/products/tether-gps-100f)",
     "cta_primary": "Demander un Devis Usine",
     "cta_secondary": "Voir Nos Capacités",
     "key_message": "Directement de Notre Usine. Conçu, Fabriqué et Testé en Vol en Interne."
@@ -34,11 +34,11 @@
   "services": {
     "eyebrow": "Capacités Directes d'Usine",
     "headline": "Production Interne\nde la Matière Première\nau Vol de Réception",
-    "subtext": "Aucun intermédiaire commercial — vous échangez directement avec les ingénieurs et ateliers qui fabriquent vos cellules, stations d'alimentation et charges utiles.",
+    "subtext": "Aucun intermédiaire commercial — vous échangez directement avec les ingénieurs et ateliers qui fabriquent vos cellules, stations d'alimentation et charges utiles. [Xeno-60 multirotor forte charge (BT-Q60)](/fr/products/xeno-60) [station d'alimentation TetherCore-100F (TC-GPS100F)](/fr/products/tether-gps-100f)",
     "inquire": "Demander un devis",
     "componentsSourcing": "Avionique, Puissance & Faisceaux",
     "componentsSubtitle": "PCBA · FAISCEAUX · PUISSANCE CAPTIVE · BATTERIES",
-    "componentsDesc": "Assemblage SMT interne, faisceaux aéronautiques PTFE/silicone, électronique captive 400–800 V CC et packs batteries haute décharge avec contrôle AOI 100 % et rodage pleine charge.",
+    "componentsDesc": "Assemblage SMT interne, faisceaux aéronautiques PTFE/silicone, électronique captive 400–800 V CC et packs batteries haute décharge avec contrôle AOI 100 % et rodage pleine charge. [Teso-60 drone captif (BT-XL60)](/fr/products/teso-60) [station d'alimentation TetherCore-100F (TC-GPS100F)](/fr/products/tether-gps-100f)",
     "componentsFeatures": [
       "Lignes SMT sous contrôle ESD et PCBA industriel",
       "Faisceaux de câblage PTFE/silicone sur mesure",
@@ -48,7 +48,7 @@
     ],
     "mechanicalParts": "CNC 5 Axes & Cellules Carbone",
     "mechanicalSubtitle": "CNC · FIBRE DE CARBONE · AUTOCLAVE · MOULES",
-    "mechanicalDesc": "Fabrication directe de structures de précision : pièces CNC 5 axes en aluminium 7075-T6 et titane (±0,01 mm) et cellules monocoques en fibre de carbone polymérisées en autoclave.",
+    "mechanicalDesc": "Fabrication directe de structures de précision : pièces CNC 5 axes en aluminium 7075-T6 et titane (±0,01 mm) et cellules monocoques en fibre de carbone polymérisées en autoclave. [Rylen-50 VTOL voilure fixe (BT-V50)](/fr/products/rylen-50) [Xeno-100 multirotor forte charge (BT-Q100)](/fr/products/xeno-100)",
     "mechanicalFeatures": [
       "Usinage CNC 5 axes (aluminium 7075-T6, titane, inox)",
       "Drapage préimprégné carbone et cuisson autoclave",
@@ -58,7 +58,7 @@
     ],
     "payloadIntegration": "Intégration Charges Utiles & CND",
     "payloadSubtitle": "EO/IR · THERMIQUE · CND ULTRASONS · NACELLE",
-    "payloadDesc": "Intégration mécanique, électrique et logicielle de nacelles thermiques radiométriques 640×512, sondes ultrasonores d'épaisseur (UT) et capteurs de mission directement sur nos lignes.",
+    "payloadDesc": "Intégration mécanique, électrique et logicielle de nacelles thermiques radiométriques 640×512, sondes ultrasonores d'épaisseur (UT) et capteurs de mission directement sur nos lignes. [charge AeroNDT-UT10 ultrasons (NDT-UT10M)](/fr/products/offshore-ndt-ut10) [gimbal HelioScan-IR640 double capteur (HS-IR640T)](/fr/products/solar-ir-dual640)",
     "payloadFeatures": [
       "Nacelles EO/IR thermiques stabilisées 2 et 3 axes",
       "Bras de contact CND ultrasons (UT) embarqués",
@@ -68,7 +68,7 @@
     ],
     "groundSupport": "Stations Sol & Systèmes Captifs",
     "groundSubtitle": "STATION CAPTIVE · GCS · LANCEMENT · BANCS",
-    "groundDesc": "Infrastructure sol complète fabriquée en interne : stations d'alimentation captive 6 kW–40 kW CC, consoles GCS durcies, rails de lancement et kits de maintenance terrain.",
+    "groundDesc": "Infrastructure sol complète fabriquée en interne : stations d'alimentation captive 6 kW–40 kW CC, consoles GCS durcies, rails de lancement et kits de maintenance terrain. [Teso-100 drone captif (BT-XL100)](/fr/products/teso-100) [station d'alimentation TetherCore-100F (TC-GPS100F)](/fr/products/tether-gps-100f)",
     "groundFeatures": [
       "Stations sol captives 6 kW à 40 kW CC",
       "Enrouleurs fibre optique à tension régulée automatiquement",
@@ -78,7 +78,7 @@
     ],
     "supplierQual": "Ingénierie OEM/ODM & QA Vol",
     "supplierQualSubtitle": "DFM · ISO 9001 · ESSAI EN VOL · EXPORT",
-    "supplierQualDesc": "Fabrication OEM et ODM complète, de l'analyse CAD/DFM et prototypes EVT jusqu'à la série ISO 9001, rodage pleine charge, vol de réception et expédition internationale directe.",
+    "supplierQualDesc": "Fabrication OEM et ODM complète, de l'analyse CAD/DFM et prototypes EVT jusqu'à la série ISO 9001, rodage pleine charge, vol de réception et expédition internationale directe. [station d'alimentation TetherCore-100F (TC-GPS100F)](/fr/products/tether-gps-100f) [Xeno-60 multirotor forte charge (BT-Q60)](/fr/products/xeno-60)",
     "supplierQualFeatures": [
       "Revue DFM directe en usine et allègement structural",
       "Traçabilité documentée des lots et matières ISO 9001",
@@ -273,7 +273,7 @@
   "supplyChain": {
     "eyebrow": "Fabrication Interne",
     "headline": "Lignes & Ateliers\nde Production UAV",
-    "subtext": "Chaque plateforme 100UAV, station captive et charge CND est fabriquée dans nos quatre ateliers internes intégrés — pour un prix direct usine, une itération rapide et zéro intermédiaire.",
+    "subtext": "Chaque plateforme 100UAV, station captive et charge CND est fabriquée dans nos quatre ateliers internes intégrés — pour un prix direct usine, une itération rapide et zéro intermédiaire. [Xeno-60 multirotor forte charge (BT-Q60)](/fr/products/xeno-60) [station d'alimentation TetherCore-100F (TC-GPS100F)](/fr/products/tether-gps-100f)",
     "advantage": "Pourquoi la Fabrication OEM Directe",
     "advantage1": {
       "title": "Intégration Verticale Sous Un Toit",
@@ -291,26 +291,26 @@
       "avionics": {
         "name": "Atelier Avionique, Puissance & SMT",
         "specialty": "400–800 V CC · Contrôle Vol · PCBA · Blindage EMI",
-        "description": "Lignes SMT ESD et électronique haute tension produisant stations captives 6 kW–40 kW, convertisseurs embarqués CC-CC et cartes PCBA contrôlées AOI 100 %."
+        "description": "Lignes SMT ESD et électronique haute tension produisant stations captives 6 kW–40 kW, convertisseurs embarqués CC-CC et cartes PCBA contrôlées AOI 100 %. [Teso-60 drone captif (BT-XL60)](/fr/products/teso-60) [station d'alimentation TetherCore-100F (TC-GPS100F)](/fr/products/tether-gps-100f)"
       },
       "cnc": {
         "name": "CNC 5 Axes & Outillage de Précision",
         "specialty": "Alu 7075-T6 · Titane · Moules · ±0,01 mm CMM",
-        "description": "Centres CNC 5 axes internes réalisant pièces structurales, verrous rapides de nacelles, bras CND ultrasons et boîtiers étanches validés sur CMM."
+        "description": "Centres CNC 5 axes internes réalisant pièces structurales, verrous rapides de nacelles, bras CND ultrasons et boîtiers étanches validés sur CMM. [Rylen-50 VTOL voilure fixe (BT-V50)](/fr/products/rylen-50) [Xeno-100 multirotor forte charge (BT-Q100)](/fr/products/xeno-100)"
       },
       "composites": {
         "name": "Laboratoire Composites Carbone & Cellules",
         "specialty": "Préimprégné T700/T800 · Autoclave · Monocoque",
-        "description": "Salles climatisées de drapage préimprégné, stockage réfrigéré tracé par lot et autoclaves moulant des cellules haute rigidité contrôlées par ultrasons."
+        "description": "Salles climatisées de drapage préimprégné, stockage réfrigéré tracé par lot et autoclaves moulant des cellules haute rigidité contrôlées par ultrasons. [Xeno-100 multirotor forte charge (BT-Q100)](/fr/products/xeno-100) [Rylen-50 VTOL voilure fixe (BT-V50)](/fr/products/rylen-50)"
       },
       "assembly": {
         "name": "Centre Faisceaux, Propulsion & Essais Vol",
         "specialty": "Faisceaux PTFE · Enrouleurs Fibre · Vol Réception",
-        "description": "Lignes finales pour faisceaux aéronautiques, tambours fibre optique renforcés aramide, équilibrage moteurs/hélices, burn-in thermique et essais en vol."
+        "description": "Lignes finales pour faisceaux aéronautiques, tambours fibre optique renforcés aramide, équilibrage moteurs/hélices, burn-in thermique et essais en vol. [charge AeroNDT-UT10 ultrasons (NDT-UT10M)](/fr/products/offshore-ndt-ut10) [gimbal HelioScan-IR640 double capteur (HS-IR640T)](/fr/products/solar-ir-dual640)"
       }
     },
     "sourcingTitle": "Notre Séquence de Production en 4 Étapes",
-    "sourcingLead": "Parce que moulage, usinage, électronique et essais en vol dépendent d'une seule direction industrielle, votre programme suit une chaîne transparente du plan à l'expédition.",
+    "sourcingLead": "Parce que moulage, usinage, électronique et essais en vol dépendent d'une seule direction industrielle, votre programme suit une chaîne transparente du plan à l'expédition. [Xeno-60 multirotor forte charge (BT-Q60)](/fr/products/xeno-60) [station d'alimentation TetherCore-100F (TC-GPS100F)](/fr/products/tether-gps-100f)",
     "sourcingStep1Title": "DFM et gel technique.",
     "sourcingStep1Body": "Nos ingénieurs mécanique et électronique valident CAD, masse utile, indice IP et exigences normatives avant de lancer l'outillage.",
     "sourcingStep2Title": "Outillage interne et prototype EVT.",
@@ -320,7 +320,7 @@
     "sourcingStep4Title": "Production série et burn-in.",
     "sourcingStep4Body": "Fabrication série ISO 9001 avec lots tracés, suivi SPC continu et 100 % de tests puissance et réception en vol avant mise en caisse.",
     "verifyTitle": "Jalons Internes de Contrôle Qualité",
-    "verifyLead": "La qualité est vérifiée directement à chaque poste de nos lignes — attestée par des rapports signés associés à chaque numéro de série.",
+    "verifyLead": "La qualité est vérifiée directement à chaque poste de nos lignes — attestée par des rapports signés associés à chaque numéro de série. [Xeno-60 multirotor forte charge (BT-Q60)](/fr/products/xeno-60) [station d'alimentation TetherCore-100F (TC-GPS100F)](/fr/products/tether-gps-100f)",
     "verify1Title": "Capabilité procédé et données CMM.",
     "verify1Body": "Interfaces CNC critiques et alésages contrôlés sur CMM avec indices Cpk réels, loin des simples promesses de catalogue.",
     "verify2Title": "Traçabilité matières et préimprégnés.",
@@ -334,8 +334,8 @@
     "eyebrow": "À propos de 100UAV",
     "headline": "Fabricant Industriel\nIntégré de Drones &\nCharges Utiles",
     "mission": "Notre Mission Industrielle",
-    "missionText1": "Fondé en 2018, 100UAV est un fabricant dédié aux plateformes UAV industrielles et charges utiles de mission. Plutôt que de sous-traiter en ordre dispersé, nous avons réuni en interne le moulage carbone, la CNC 5 axes, l'électronique haute tension et les essais en vol.",
-    "missionText2": "Nos équipes produisent aujourd'hui directement des multirotors forte charge, VTOL voilure fixe, stations captives 400–800 V CC et charges CND éolien/solaire pour OEMs, intégrateurs et flottes mondiales.",
+    "missionText1": "Fondé en 2018, 100UAV est un fabricant dédié aux plateformes UAV industrielles et charges utiles de mission. [station d'alimentation TetherCore-100F (TC-GPS100F)](/fr/products/tether-gps-100f) [Xeno-100 multirotor forte charge (BT-Q100)](/fr/products/xeno-100) Plutôt que de sous-traiter en ordre dispersé, nous avons réuni en interne le moulage carbone, la CNC 5 axes, l'électronique haute tension et les essais en vol.",
+    "missionText2": "Nos équipes produisent aujourd'hui directement des multirotors forte charge, VTOL voilure fixe, stations captives 400–800 V CC et charges CND éolien/solaire pour OEMs, intégrateurs et flottes mondiales. [gimbal HelioScan-IR640 double capteur (HS-IR640T)](/fr/products/solar-ir-dual640) [Rylen-50 VTOL voilure fixe (BT-V50)](/fr/products/rylen-50)",
     "difference": "Pourquoi Choisir Notre Usine",
     "differenceItems": [
       "Quatre ateliers internes intégrés verticalement sous ISO 9001",
@@ -346,9 +346,9 @@
       "Zéro marge d'intermédiaire et fabrication OEM/ODM flexible"
     ],
     "team": "Notre Équipe Ingénierie & Production",
-    "teamText": "Nos spécialistes composites aéronautiques, usineurs CNC 5 axes, ingénieurs puissance et pilotes d'essai travaillent sur un site unique, garantissant des cycles courts et une validation matérielle immédiate.",
+    "teamText": "Nos spécialistes composites aéronautiques, usineurs CNC 5 axes, ingénieurs puissance et pilotes d'essai travaillent sur un site unique, garantissant des cycles courts et une validation matérielle immédiate. [Xeno-60 multirotor forte charge (BT-Q60)](/fr/products/xeno-60) [station d'alimentation TetherCore-100F (TC-GPS100F)](/fr/products/tether-gps-100f)",
     "clientsTitle": "Pour Qui Nous Produisons",
-    "clientsLead": "Nous fabriquons pour des marques de drones, intégrateurs et exploitants exigeant responsabilité directe d'usine et régularité en série.",
+    "clientsLead": "Nous fabriquons pour des marques de drones, intégrateurs et exploitants exigeant responsabilité directe d'usine et régularité en série. [Teso-30 drone captif (BT-XL30)](/fr/products/teso-30) [Xeno-60 multirotor forte charge (BT-Q60)](/fr/products/xeno-60)",
     "clients": [
       "OEMs UAV commandant cellules carbone, faisceaux et groupes propulsifs sur mesure.",
       "Intégrateurs éolien offshore, solaire PV et réseaux déployant stations captives et CND.",
@@ -356,7 +356,7 @@
       "Acteurs robotique aérienne passant des prototypes EVT à la série récurrente."
     ],
     "processTitle": "Déroulement d'un Programme Usine",
-    "processLead": "La plupart des partenariats OEM débutent par une revue technique ou un lot pilote avant de passer en cadence série planifiée.",
+    "processLead": "La plupart des partenariats OEM débutent par une revue technique ou un lot pilote avant de passer en cadence série planifiée. [Xeno-30 multirotor forte charge (BT-Q30)](/fr/products/xeno-30) [station d'alimentation TetherCore-100F (TC-GPS100F)](/fr/products/tether-gps-100f)",
     "process": [
       {
         "step": "01",
@@ -383,7 +383,7 @@
   "contact": {
     "eyebrow": "Contact Direct Usine",
     "headline": "Demander un Devis\nDirect d'Usine",
-    "subtext": "Envoyez vos plans CAD, spécifications charges utiles ou volumes visés. Nos ingénieurs répondent sous 24 h avec avis DFM et tarif usine.",
+    "subtext": "Envoyez vos plans CAD, spécifications charges utiles ou volumes visés. [Xeno-60 multirotor forte charge (BT-Q60)](/fr/products/xeno-60) [station d'alimentation TetherCore-100F (TC-GPS100F)](/fr/products/tether-gps-100f) Nos ingénieurs répondent sous 24 h avec avis DFM et tarif usine.",
     "contactInfo": "Coordonnées de l'Usine",
     "emailLabel": "Ventes Ingénierie",
     "whatsappLabel": "WhatsApp",
@@ -460,9 +460,9 @@
     "subtext": "Retours techniques de nos ateliers composites, CNC, électronique de puissance et essais en vol.",
     "readMore": "Lire l'article",
     "published": "Publié",
-    "indexSubtext": "Guides pratiques issus de notre usine sur la fabrication verticale d'UAV, le moulage carbone en autoclave et la qualité ISO 9001.",
+    "indexSubtext": "Guides pratiques issus de notre usine sur la fabrication verticale d'UAV, le moulage carbone en autoclave et la qualité ISO 9001. [Xeno-60 multirotor forte charge (BT-Q60)](/fr/products/xeno-60) [station d'alimentation TetherCore-100F (TC-GPS100F)](/fr/products/tether-gps-100f)",
     "topicsTitle": "Sujets Traités Par Nos Ingénieurs",
-    "topicsLead": "Chaque article reflète notre travail réel en atelier : outillages, courbes de cuisson, stations captives haute tension et normes d'inspection.",
+    "topicsLead": "Chaque article reflète notre travail réel en atelier : outillages, courbes de cuisson, stations captives haute tension et normes d'inspection. [Xeno-60 multirotor forte charge (BT-Q60)](/fr/products/xeno-60) [station d'alimentation TetherCore-100F (TC-GPS100F)](/fr/products/tether-gps-100f)",
     "topics": [
       "Fabrication verticale UAV : comment l'intégration composites, CNC et avionique supprime les dérives dimensionnelles.",
       "Choix d'usine OEM/ODM : vérifier le parc machines, les indices Cpk et les bancs d'essai réels.",
@@ -471,7 +471,7 @@
       "Puissance captive & CND : thermique 400–800 V CC, fibre optique anti-EMI et étanchéité IP55."
     ],
     "startTitle": "Ordre de Lecture Conseillé",
-    "startLead": "Si vous préparez un programme OEM UAV ou évaluez une production directe usine, commencez par ces trois guides.",
+    "startLead": "Si vous préparez un programme OEM UAV ou évaluez une production directe usine, commencez par ces trois guides. [Xeno-60 multirotor forte charge (BT-Q60)](/fr/products/xeno-60) [station d'alimentation TetherCore-100F (TC-GPS100F)](/fr/products/tether-gps-100f)",
     "start": [
       {
         "n": "01",
@@ -551,7 +551,7 @@
   "products": {
     "eyebrow": "Catalogue Usine",
     "headline": "Plateformes UAV\n& Charges Utiles",
-    "subtext": "Spécifications directes d'usine des plateformes industrielles 100UAV — multirotors forte charge, VTOL voilure fixe, stations captives, inspection en cage et charges CND.",
+    "subtext": "Spécifications directes d'usine des plateformes industrielles 100UAV — multirotors forte charge, VTOL voilure fixe, stations captives, inspection en cage et charges CND. [Xeno-60 multirotor forte charge (BT-Q60)](/fr/products/xeno-60) [station d'alimentation TetherCore-100F (TC-GPS100F)](/fr/products/tether-gps-100f)",
     "all": "Tous",
     "specs": "Spécifications Techniques",
     "applications": "Applications Types",

@@ -26,7 +26,7 @@ export const BLOG_POSTS: Record<
     tags: ["Manufacturing", "Engineering"],
     excerpt:
       "How vertically integrated in-house workshops control airframe tolerances, tethered power reliability, and OEM lead times without multi-vendor handoffs.",
-    content: `Building flight-critical industrial UAV platforms requires tight alignment between composite structures, CNC metal interfaces, high-voltage power electronics, and final flight calibration. When those stages are split across unrelated workshops, small dimensional or electrical mismatches compound into months of rework.
+    content: `Building flight-critical industrial UAV platforms requires tight alignment between composite structures, CNC metal interfaces, high-voltage power electronics, and final flight calibration. [TetherCore-100F (TC-GPS100F) 系留供电站](/products/tether-gps-100f) When those stages are split across unrelated workshops, small dimensional or electrical mismatches compound into months of rework.
 
 ## The Four Integrated Workshops Under One Roof
 
@@ -89,9 +89,9 @@ Share your STEP drawings, mission payload mass, operating environment, and targe
     tags: ["OEM/ODM", "Engineering"],
     excerpt:
       "How industrial drone teams verify real factory equipment, Cpk capability, composite traceability, and flight-test infrastructure before locking production.",
-    content: `Selecting an OEM/ODM manufacturing partner for an industrial UAV platform is an engineering decision, not a catalog price comparison. Five concrete technical checks separate a vertically integrated factory from a brokered trading desk.
+    content: `Selecting an OEM/ODM manufacturing partner for an industrial UAV platform is an engineering decision, not a catalog price comparison. [Teso-30 系留多旋翼 (BT-XL30)](/products/teso-30) Five concrete technical checks separate a vertically integrated factory from a brokered trading desk.
 
-## 1. Verify In-House Equipment & Core Processes
+## 1. [Xeno-30 重型多旋翼 (BT-Q30)](/products/xeno-30) Verify In-House Equipment & Core Processes
 
 Before releasing tooling funds, confirm which critical operations happen on the factory's own floor:
 - Dedicated 5-axis CNC spindles and CMM inspection rooms
@@ -133,7 +133,7 @@ For a custom-tooled industrial UAV platform or NDT payload, plan six to eight we
     tags: ["Quality Control", "Manufacturing"],
     excerpt:
       "Inside our three-stage ISO 9001 factory inspection framework covering incoming materials, CMM/AOI process gates, burn-in, and flight acceptance logs.",
-    content: `Reliability in offshore wind inspection, firefighting logistics, and 24/7 tethered operations is engineered on the factory floor long before an aircraft reaches the field. Our ISO 9001 quality system enforces three mandatory inspection stages on every serial build.
+    content: `Reliability in offshore wind inspection, firefighting logistics, and 24/7 tethered operations is engineered on the factory floor long before an aircraft reaches the field. [Teso-60 系留多旋翼 (BT-XL60)](/products/teso-60) Our ISO 9001 quality system enforces three mandatory inspection stages on every serial build.
 
 ## The Three-Stage Factory QC Framework
 
@@ -186,7 +186,7 @@ Every finished aircraft, ground power station, and payload leaves our facility w
     tags: ["Manufacturing", "Industry"],
     excerpt:
       "Why running composite airframes, 5-axis CNC, power electronics, and flight-test bays inside one factory beats fragmented subcontracting for industrial UAV programs.",
-    content: `Industrial UAV platforms—especially heavy-lift multirotors, 400–800 V DC tethered systems, and airborne NDT inspection payloads—operate at the intersection of aerospace structures, high-voltage power conversion, and precision optics. Building them reliably demands tight vertical integration.
+    content: `Industrial UAV platforms—especially heavy-lift multirotors, 400–800 V DC tethered systems, and airborne NDT inspection payloads—operate at the intersection of aerospace structures, high-voltage power conversion, and precision optics. [Xeno-100 重型多旋翼 (BT-Q100)](/products/xeno-100) Building them reliably demands tight vertical integration.
 
 ## Why Fragmented Assembly Breaks Down
 
@@ -217,7 +217,7 @@ Many industrial drone programs start with 10 to 50 units per year—far too spec
     tags: ["Materials", "Manufacturing"],
     excerpt:
       "An engineering guide from our composites lab covering T700/T800 prepreg layup, autoclave curing, void limits, and mold design for industrial UAV airframes.",
-    content: `Carbon-fiber composites define the payload capacity, wind resistance, and fatigue life of modern industrial UAVs. Choosing the right layup method, fiber grade, and curing cycle directly governs both flight performance and unit economics.
+    content: `Carbon-fiber composites define the payload capacity, wind resistance, and fatigue life of modern industrial UAVs. [Rylen-50 VTOL 固定翼 (BT-V50)](/products/rylen-50) Choosing the right layup method, fiber grade, and curing cycle directly governs both flight performance and unit economics.
 
 ## Structural Airframe Families We Mold In-House
 

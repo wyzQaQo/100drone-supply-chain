@@ -15,7 +15,7 @@
   "hero": {
     "eyebrow": "Fabricante Directo ISO 9001 de UAV y Cargas Útiles",
     "headline": "Plataformas UAV\nde Precisión y\nFabricación OEM",
-    "subtext": "Fabricación propia de fuselajes de fibra de carbono de carga pesada, estaciones cautivas de 400–800 V CC, cargas NDT para eólica y solar, y subconjuntos CNC de 5 ejes — construidos y probados en vuelo en nuestra planta.",
+    "subtext": "Fabricación propia de fuselajes de fibra de carbono de carga pesada, estaciones cautivas de 400–800 V CC, cargas NDT para eólica y solar, y subconjuntos CNC de 5 ejes — construidos y probados en vuelo en nuestra planta. [Xeno-60 multirrotor de carga pesada (BT-Q60)](/es/products/xeno-60) [estación de potencia TetherCore-100F (TC-GPS100F)](/es/products/tether-gps-100f)",
     "cta_primary": "Solicitar Cotización Directa",
     "cta_secondary": "Ver Capacidades",
     "key_message": "Directo de Nuestra Planta. Diseñado, Fabricado y Probado en Vuelo."
@@ -34,11 +34,11 @@
   "services": {
     "eyebrow": "Capacidades Directas de Planta",
     "headline": "Producción Propia\nDesde Materia Prima\nHasta Prueba de Vuelo",
-    "subtext": "Sin intermediarios ni terceros — colabora directamente con los ingenieros y talleres que fabrican sus fuselajes, estaciones de potencia y cargas útiles.",
+    "subtext": "Sin intermediarios ni terceros — colabora directamente con los ingenieros y talleres que fabrican sus fuselajes, estaciones de potencia y cargas útiles. [Xeno-60 multirrotor de carga pesada (BT-Q60)](/es/products/xeno-60) [estación de potencia TetherCore-100F (TC-GPS100F)](/es/products/tether-gps-100f)",
     "inquire": "Cotizar",
     "componentsSourcing": "Aviónica, Potencia y Arneses",
     "componentsSubtitle": "PCBA · ARNESES · POTENCIA CAUTIVA · BATERÍAS",
-    "componentsDesc": "Ensamblaje SMT propio, arneses aeroespaciales de PTFE/silicona, electrónica cautiva de 400–800 V CC e integración de baterías de alta descarga con AOI al 100 % y burn-in a plena carga.",
+    "componentsDesc": "Ensamblaje SMT propio, arneses aeroespaciales de PTFE/silicona, electrónica cautiva de 400–800 V CC e integración de baterías de alta descarga con AOI al 100 % y burn-in a plena carga. [Teso-60 UAV de anclaje (BT-XL60)](/es/products/teso-60) [estación de potencia TetherCore-100F (TC-GPS100F)](/es/products/tether-gps-100f)",
     "componentsFeatures": [
       "Líneas SMT con control ESD y PCBA industrial",
       "Arneses aeroespaciales a medida en PTFE/silicona",
@@ -48,7 +48,7 @@
     ],
     "mechanicalParts": "CNC 5 Ejes y Fuselajes de Carbono",
     "mechanicalSubtitle": "CNC · FIBRA DE CARBONO · AUTOCLAVE · MOLDES",
-    "mechanicalDesc": "Fabricación directa de estructuras de precisión: desde soportes CNC de 5 ejes en aluminio 7075-T6 y titanio (±0,01 mm) hasta fuselajes monocasco de fibra de carbono curados en autoclave.",
+    "mechanicalDesc": "Fabricación directa de estructuras de precisión: desde soportes CNC de 5 ejes en aluminio 7075-T6 y titanio (±0,01 mm) hasta fuselajes monocasco de fibra de carbono curados en autoclave. [Rylen-50 VTOL ala fija (BT-V50)](/es/products/rylen-50) [Xeno-100 multirrotor de carga pesada (BT-Q100)](/es/products/xeno-100)",
     "mechanicalFeatures": [
       "Mecanizado CNC 5 ejes (aluminio 7075-T6, titanio, acero)",
       "Laminado prepreg y moldeo en autoclave de fuselajes",
@@ -58,7 +58,7 @@
     ],
     "payloadIntegration": "Integración de Cargas Útiles y NDT",
     "payloadSubtitle": "EO/IR · TÉRMICA · NDT ULTRASÓNICO · GIMBAL",
-    "payloadDesc": "Integración mecánica, eléctrica y de firmware de gimbals térmicos radiométricos 640×512, sondas ultrasónicas de espesor (UT) y sensores de misión directamente en nuestra línea de montaje.",
+    "payloadDesc": "Integración mecánica, eléctrica y de firmware de gimbals térmicos radiométricos 640×512, sondas ultrasónicas de espesor (UT) y sensores de misión directamente en nuestra línea de montaje. [carga AeroNDT-UT10 de medición ultrasónica (NDT-UT10M)](/es/products/offshore-ndt-ut10) [gimbal HelioScan-IR640 de doble sensor (HS-IR640T)](/es/products/solar-ir-dual640)",
     "payloadFeatures": [
       "Gimbals EO/IR estabilizados de 2 y 3 ejes",
       "Brazos de contacto NDT ultrasónicos (UT) aerotransportados",
@@ -68,7 +68,7 @@
     ],
     "groundSupport": "Estaciones Terrestres y Cautivas",
     "groundSubtitle": "ESTACIÓN CAUTIVA · GCS · LANZAMIENTO · BANCOS",
-    "groundDesc": "Infraestructura terrestre completa fabricada en planta: estaciones de energía cautiva de 6 kW a 40 kW CC, consolas GCS robustas, rieles de lanzamiento y kits de mantenimiento.",
+    "groundDesc": "Infraestructura terrestre completa fabricada en planta: estaciones de energía cautiva de 6 kW a 40 kW CC, consolas GCS robustas, rieles de lanzamiento y kits de mantenimiento. [Teso-100 UAV de anclaje (BT-XL100)](/es/products/teso-100) [estación de potencia TetherCore-100F (TC-GPS100F)](/es/products/tether-gps-100f)",
     "groundFeatures": [
       "Estaciones terrestres cautivas de 6 kW a 40 kW CC",
       "Carretes de fibra óptica con control automático de tensión",
@@ -78,7 +78,7 @@
     ],
     "supplierQual": "Ingeniería OEM/ODM y QA de Vuelo",
     "supplierQualSubtitle": "DFM · ISO 9001 · PRUEBA DE VUELO · EXPORTACIÓN",
-    "supplierQualDesc": "Fabricación OEM y ODM integral desde revisión CAD/DFM y prototipos EVT hasta producción en serie ISO 9001, burn-in de carga, vuelos de aceptación y despacho global directo.",
+    "supplierQualDesc": "Fabricación OEM y ODM integral desde revisión CAD/DFM y prototipos EVT hasta producción en serie ISO 9001, burn-in de carga, vuelos de aceptación y despacho global directo. [estación de potencia TetherCore-100F (TC-GPS100F)](/es/products/tether-gps-100f) [Xeno-60 multirrotor de carga pesada (BT-Q60)](/es/products/xeno-60)",
     "supplierQualFeatures": [
       "Revisión DFM directa en planta y optimización de peso",
       "Trazabilidad documental de lotes y materiales ISO 9001",
@@ -273,7 +273,7 @@
   "supplyChain": {
     "eyebrow": "Fabricación Propia",
     "headline": "Líneas y Talleres\nde Producción UAV",
-    "subtext": "Cada plataforma 100UAV, estación cautiva y carga NDT se fabrica en nuestros cuatro talleres propios integrados — ofreciendo precios directos de fábrica, iteración ágil y cero intermediarios.",
+    "subtext": "Cada plataforma 100UAV, estación cautiva y carga NDT se fabrica en nuestros cuatro talleres propios integrados — ofreciendo precios directos de fábrica, iteración ágil y cero intermediarios. [Xeno-60 multirrotor de carga pesada (BT-Q60)](/es/products/xeno-60) [estación de potencia TetherCore-100F (TC-GPS100F)](/es/products/tether-gps-100f)",
     "advantage": "Por Qué Fabricación OEM Directa",
     "advantage1": {
       "title": "Integración Vertical Bajo Un Techo",
@@ -291,26 +291,26 @@
       "avionics": {
         "name": "Taller de Aviónica, Potencia y SMT",
         "specialty": "400–800 V CC · Control de Vuelo · PCBA · Apantallamiento EMI",
-        "description": "Líneas SMT con control ESD y electrónica de potencia de alto voltaje que fabrican estaciones cautivas de 6 kW–40 kW, módulos CC-CC aéreos y PCBA con AOI al 100 %."
+        "description": "Líneas SMT con control ESD y electrónica de potencia de alto voltaje que fabrican estaciones cautivas de 6 kW–40 kW, módulos CC-CC aéreos y PCBA con AOI al 100 %. [Teso-60 UAV de anclaje (BT-XL60)](/es/products/teso-60) [estación de potencia TetherCore-100F (TC-GPS100F)](/es/products/tether-gps-100f)"
       },
       "cnc": {
         "name": "CNC 5 Ejes y Utillaje de Precisión",
         "specialty": "Aluminio 7075-T6 · Titanio · Moldes · ±0,01 mm CMM",
-        "description": "Centros propios CNC de 5 ejes para uniones estructurales, monturas de gimbal de liberación rápida, brazos NDT ultrasónicos y carcasas estancas verificadas en CMM."
+        "description": "Centros propios CNC de 5 ejes para uniones estructurales, monturas de gimbal de liberación rápida, brazos NDT ultrasónicos y carcasas estancas verificadas en CMM. [Rylen-50 VTOL ala fija (BT-V50)](/es/products/rylen-50) [Xeno-100 multirrotor de carga pesada (BT-Q100)](/es/products/xeno-100)"
       },
       "composites": {
         "name": "Laboratorio de Fibra de Carbono y Fuselajes",
         "specialty": "Prepreg T700/T800 · Curado en Autoclave · Monocasco",
-        "description": "Salas climatizadas de laminado prepreg, almacenamiento refrigerado con control de lote y autoclaves para fuselajes de alta rigidez verificados por ultrasonido."
+        "description": "Salas climatizadas de laminado prepreg, almacenamiento refrigerado con control de lote y autoclaves para fuselajes de alta rigidez verificados por ultrasonido. [Xeno-100 multirrotor de carga pesada (BT-Q100)](/es/products/xeno-100) [Rylen-50 VTOL ala fija (BT-V50)](/es/products/rylen-50)"
       },
       "assembly": {
         "name": "Centro de Arneses, Propulsión y Vuelo",
         "specialty": "Arneses PTFE · Tambores de Fibra · Vuelo de Aceptación",
-        "description": "Líneas de montaje final para arneses aeroespaciales, tambores cautivos con refuerzo de aramida, balanceo dinámico de motores, burn-in térmico y pruebas de vuelo."
+        "description": "Líneas de montaje final para arneses aeroespaciales, tambores cautivos con refuerzo de aramida, balanceo dinámico de motores, burn-in térmico y pruebas de vuelo. [carga AeroNDT-UT10 de medición ultrasónica (NDT-UT10M)](/es/products/offshore-ndt-ut10) [gimbal HelioScan-IR640 de doble sensor (HS-IR640T)](/es/products/solar-ir-dual640)"
       }
     },
     "sourcingTitle": "Secuencia de Producción en 4 Etapas",
-    "sourcingLead": "Al operar moldeo, mecanizado, electrónica y pruebas de vuelo bajo nuestra propia dirección de ingeniería, su programa avanza en una sola línea transparente de planos a despacho.",
+    "sourcingLead": "Al operar moldeo, mecanizado, electrónica y pruebas de vuelo bajo nuestra propia dirección de ingeniería, su programa avanza en una sola línea transparente de planos a despacho. [Xeno-60 multirrotor de carga pesada (BT-Q60)](/es/products/xeno-60) [estación de potencia TetherCore-100F (TC-GPS100F)](/es/products/tether-gps-100f)",
     "sourcingStep1Title": "DFM y cierre de ingeniería.",
     "sourcingStep1Body": "Nuestros ingenieros mecánicos y eléctricos auditan CAD, peso de carga útil, grado IP y normativa antes de mecanizar moldes.",
     "sourcingStep2Title": "Utillaje propio y prototipo EVT.",
@@ -320,7 +320,7 @@
     "sourcingStep4Title": "Producción en serie y burn-in.",
     "sourcingStep4Body": "Manufactura ISO 9001 con materiales trazables por lote, SPC continuo y 100 % de pruebas eléctricas y de aceptación en vuelo.",
     "verifyTitle": "Controles de Calidad Internos en Planta",
-    "verifyLead": "La calidad se verifica directamente en cada estación de nuestra línea — respaldada por registros firmados junto a cada número de serie.",
+    "verifyLead": "La calidad se verifica directamente en cada estación de nuestra línea — respaldada por registros firmados junto a cada número de serie. [Xeno-60 multirrotor de carga pesada (BT-Q60)](/es/products/xeno-60) [estación de potencia TetherCore-100F (TC-GPS100F)](/es/products/tether-gps-100f)",
     "verify1Title": "Capacidad de proceso y datos CMM.",
     "verify1Body": "Interfaces CNC críticas y alojamientos estructurales medidos en CMM con datos Cpk documentados, no cifras genéricas de catálogo.",
     "verify2Title": "Trazabilidad de materia prima y prepreg.",
@@ -334,8 +334,8 @@
     "eyebrow": "Sobre 100UAV",
     "headline": "Fabricante Industrial\nIntegrado de UAV y\nCargas Útiles",
     "mission": "Nuestra Misión de Planta",
-    "missionText1": "100UAV se fundó en 2018 como fabricante dedicado de plataformas UAV industriales y cargas útiles de misión. En lugar de intermediar piezas entre talleres externos, construimos talleres propios integrados de fibra de carbono, CNC de 5 ejes, electrónica de potencia y pruebas de vuelo.",
-    "missionText2": "Hoy fabricamos directamente multirrotores de carga pesada, VTOL de ala fija, estaciones cautivas de 400–800 V CC y cargas NDT para eólica y solar destinados a OEMs, integradores y flotas globales.",
+    "missionText1": "100UAV se fundó en 2018 como fabricante dedicado de plataformas UAV industriales y cargas útiles de misión. [estación de potencia TetherCore-100F (TC-GPS100F)](/es/products/tether-gps-100f) [Xeno-100 multirrotor de carga pesada (BT-Q100)](/es/products/xeno-100) En lugar de intermediar piezas entre talleres externos, construimos talleres propios integrados de fibra de carbono, CNC de 5 ejes, electrónica de potencia y pruebas de vuelo.",
+    "missionText2": "Hoy fabricamos directamente multirrotores de carga pesada, VTOL de ala fija, estaciones cautivas de 400–800 V CC y cargas NDT para eólica y solar destinados a OEMs, integradores y flotas globales. [gimbal HelioScan-IR640 de doble sensor (HS-IR640T)](/es/products/solar-ir-dual640) [Rylen-50 VTOL ala fija (BT-V50)](/es/products/rylen-50)",
     "difference": "Por Qué Elegir Nuestra Planta",
     "differenceItems": [
       "Cuatro talleres propios integrados verticalmente bajo ISO 9001",
@@ -346,9 +346,9 @@
       "Cero márgenes de intermediarios con fabricación OEM/ODM flexible"
     ],
     "team": "Nuestro Equipo de Ingeniería y Planta",
-    "teamText": "Reunimos técnicos de compuestos aeroespaciales, operarios CNC de 5 ejes, ingenieros de potencia y pilotos de prueba en un mismo campus. Esta cercanía mantiene plazos cortos y valida cada cambio directamente en hardware.",
+    "teamText": "Reunimos técnicos de compuestos aeroespaciales, operarios CNC de 5 ejes, ingenieros de potencia y pilotos de prueba en un mismo campus. [Xeno-60 multirrotor de carga pesada (BT-Q60)](/es/products/xeno-60) [estación de potencia TetherCore-100F (TC-GPS100F)](/es/products/tether-gps-100f) Esta cercanía mantiene plazos cortos y valida cada cambio directamente en hardware.",
     "clientsTitle": "Para Quién Fabricamos",
-    "clientsLead": "Construimos para marcas de drones industriales, integradores y operadores que exigen responsabilidad directa de fábrica y continuidad en serie.",
+    "clientsLead": "Construimos para marcas de drones industriales, integradores y operadores que exigen responsabilidad directa de fábrica y continuidad en serie. [Teso-30 UAV de anclaje (BT-XL30)](/es/products/teso-30) [Xeno-60 multirrotor de carga pesada (BT-Q60)](/es/products/xeno-60)",
     "clients": [
       "OEMs de UAV que requieren fuselajes de carbono, arneses y subconjuntos de propulsión a medida.",
       "Integradores de energía eólica marina, solar PV y redes con estaciones cautivas y cargas NDT.",
@@ -356,7 +356,7 @@
       "Empresas de robótica aérea que escalan de prototipos EVT a lotes recurrentes."
     ],
     "processTitle": "Cómo Opera un Programa en Planta",
-    "processLead": "La mayoría de los clientes OEM inician con una revisión técnica o lote piloto y escalan hacia producción en serie programada.",
+    "processLead": "La mayoría de los clientes OEM inician con una revisión técnica o lote piloto y escalan hacia producción en serie programada. [Xeno-30 multirrotor de carga pesada (BT-Q30)](/es/products/xeno-30) [estación de potencia TetherCore-100F (TC-GPS100F)](/es/products/tether-gps-100f)",
     "process": [
       {
         "step": "01",
@@ -383,7 +383,7 @@
   "contact": {
     "eyebrow": "Contacto Directo de Fábrica",
     "headline": "Solicite Cotización\nDirecta de Planta",
-    "subtext": "Envíe sus planos CAD, especificaciones de carga útil o volumen objetivo. Nuestros ingenieros responden en 24 horas con DFM y precio directo.",
+    "subtext": "Envíe sus planos CAD, especificaciones de carga útil o volumen objetivo. [Xeno-60 multirrotor de carga pesada (BT-Q60)](/es/products/xeno-60) [estación de potencia TetherCore-100F (TC-GPS100F)](/es/products/tether-gps-100f) Nuestros ingenieros responden en 24 horas con DFM y precio directo.",
     "contactInfo": "Información de Planta",
     "emailLabel": "Ventas de Ingeniería",
     "whatsappLabel": "WhatsApp",
@@ -460,9 +460,9 @@
     "subtext": "Artículos técnicos desde nuestros talleres de compuestos, CNC, electrónica de potencia y pruebas de vuelo.",
     "readMore": "Leer artículo",
     "published": "Publicado",
-    "indexSubtext": "Guías prácticas desde nuestra planta sobre fabricación vertical de UAV, moldeo de carbono en autoclave y control de calidad ISO 9001.",
+    "indexSubtext": "Guías prácticas desde nuestra planta sobre fabricación vertical de UAV, moldeo de carbono en autoclave y control de calidad ISO 9001. [Xeno-60 multirrotor de carga pesada (BT-Q60)](/es/products/xeno-60) [estación de potencia TetherCore-100F (TC-GPS100F)](/es/products/tether-gps-100f)",
     "topicsTitle": "Sobre Qué Escriben Nuestros Ingenieros",
-    "topicsLead": "Cada nota surge del trabajo real en nuestras líneas — utillajes, ciclos de autoclave, potencia cautiva de alto voltaje y protocolos de inspección.",
+    "topicsLead": "Cada nota surge del trabajo real en nuestras líneas — utillajes, ciclos de autoclave, potencia cautiva de alto voltaje y protocolos de inspección. [Xeno-60 multirrotor de carga pesada (BT-Q60)](/es/products/xeno-60) [estación de potencia TetherCore-100F (TC-GPS100F)](/es/products/tether-gps-100f)",
     "topics": [
       "Fabricación vertical de UAV: cómo integrar compuestos, CNC y aviónica elimina acumulación de tolerancias.",
       "Selección de fábrica OEM/ODM: verificar maquinaria propia, datos Cpk y bancos de prueba reales.",
@@ -471,7 +471,7 @@
       "Potencia cautiva y NDT: diseño térmico 400–800 V CC, fibra óptica inmune a EMI y sellado IP55."
     ],
     "startTitle": "Orden de Lectura Recomendado",
-    "startLead": "Si planifica un programa OEM de UAV o evalúa fabricación directa en planta, comience con estas tres guías técnicas.",
+    "startLead": "Si planifica un programa OEM de UAV o evalúa fabricación directa en planta, comience con estas tres guías técnicas. [Xeno-60 multirrotor de carga pesada (BT-Q60)](/es/products/xeno-60) [estación de potencia TetherCore-100F (TC-GPS100F)](/es/products/tether-gps-100f)",
     "start": [
       {
         "n": "01",
@@ -551,7 +551,7 @@
   "products": {
     "eyebrow": "Catálogo de Fábrica",
     "headline": "Plataformas UAV\ny Cargas Útiles",
-    "subtext": "Especificaciones directas de fábrica para plataformas industriales 100UAV: multirrotores de carga pesada, VTOL de ala fija, estaciones cautivas, inspección en jaula y cargas NDT.",
+    "subtext": "Especificaciones directas de fábrica para plataformas industriales 100UAV: multirrotores de carga pesada, VTOL de ala fija, estaciones cautivas, inspección en jaula y cargas NDT. [Xeno-60 multirrotor de carga pesada (BT-Q60)](/es/products/xeno-60) [estación de potencia TetherCore-100F (TC-GPS100F)](/es/products/tether-gps-100f)",
     "all": "Todos",
     "specs": "Especificaciones Técnicas",
     "applications": "Aplicaciones Típicas",

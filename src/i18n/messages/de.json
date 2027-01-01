@@ -1,504 +1,508 @@
 {
   "site": {
     "name": "100UAV",
-    "tagline": "Ihr Partner für die UAV-Lieferkette in China"
+    "tagline": "Industrieller UAV- & Nutzlasthersteller"
   },
   "nav": {
-    "services": "Leistungen",
-    "supplyChain": "Lieferkette",
+    "services": "Kompetenzen",
+    "supplyChain": "Fertigung",
     "about": "Über uns",
-    "blog": "Fachwissen",
+    "blog": "Blog",
     "contact": "Kontakt",
     "rfq": "ANFRAGE / RFQ",
     "products": "Produkte"
   },
   "hero": {
-    "eyebrow": "Partner für die UAV-Lieferkette in China",
-    "headline": "Zugang zu Chinas\nUAV-Fertigungs-\nÖkosystem",
-    "subtext": "Industrielle Fesseldrohnen-Stromstationen, Wind-/Solar-NDT-Nutzlasten, Steckverbinder, Kabelbäume und Engineering-Qualitätskontrolle — über einen zentralen Partner.",
-    "cta_primary": "RFQ senden",
-    "cta_secondary": "Leistungen entdecken",
-    "key_message": "Ein Ansprechpartner. Hunderte geprüfte UAV-Fertiger in China."
+    "eyebrow": "ISO-9001 Direkthersteller für Industrie-UAV",
+    "headline": "Präzisions-UAV-\nPlattformen &\nOEM-Fertigung",
+    "subtext": "Eigenfertigung von Schwerlast-Carbon-Flugzellen, 400–800 V DC Fesseldrohnen-Bodenstationen, Wind- & Solar-NDT-Nutzlasten sowie 5-Achs-CNC-Baugruppen — direkt auf unseren Produktionslinien gebaut und flugerprobt.",
+    "cta_primary": "Werksangebot anfordern",
+    "cta_secondary": "Kompetenzen ansehen",
+    "key_message": "Direkt ab Werk. Im Haus entwickelt, gefertigt und flugerprobt."
   },
   "whyChina": {
-    "eyebrow": "Warum China",
-    "headline": "Das vollständigste\nDrohnen-Fertigungs-\nÖkosystem weltweit",
-    "subtext": "China fertigt den Großteil der weltweiten kommerziellen Drohnenkomponenten und bietet eine geschlossene Wertschöpfungskette — von Elektronik und Sensorik über Carbonstrukturen bis zur Nutzlast-Integration."
+    "eyebrow": "Eigenfertigung",
+    "headline": "Vertikal integrierte\nUAV-Produktion\nunter einem Dach",
+    "subtext": "Vom Carbon-Prepreg-Layup und 5-Achs-CNC-Fräsen über Hochvolt-Tetherelektronik bis zum Abnahmeflug — jede kritische Baugruppe wird direkt in unserem Werk gefertigt und geprüft."
   },
   "stats": {
-    "suppliers": "Geprüfte Lieferanten",
-    "components": "Beschaffte Bauteile",
+    "suppliers": "Eigene Fertigungszellen",
+    "components": "Flug- & Lastgeprüft",
     "countries": "Belieferte Länder",
-    "delivery": "Termintreue"
+    "delivery": "Termintreue ab Werk"
   },
   "services": {
-    "eyebrow": "Unsere Leistungen",
-    "headline": "Ihr Engineering-\nBüro in China",
-    "subtext": "Wir beschaffen nicht nur Teile — wir arbeiten als Ihr Lieferketten-, Qualitäts- und Engineering-Team direkt vor Ort in China.",
-    "inquire": "Anfragen",
-    "componentsSourcing": "UAV-Komponentenbeschaffung",
-    "componentsSubtitle": "STECKVERBINDER · KABELBÄUME · HF · ANTENNEN · AKKUS",
-    "componentsDesc": "Greifen Sie über einen Ansprechpartner auf geprüfte Komponentenhersteller in China zu. Wir beschaffen, qualifizieren und konsolidieren Steckverbinder, Kabelbäume, HF-Bauteile und Energiesysteme.",
+    "eyebrow": "Direkte Werkskompetenzen",
+    "headline": "Eigenproduktion vom\nRohmaterial bis zum\nAbnahmeflug",
+    "subtext": "Kein Zwischenhandel und keine externen Übergaben — Sie arbeiten direkt mit den Ingenieuren und Werkstätten, die Ihre Flugzellen, Bodenstationen und Nutzlasten bauen.",
+    "inquire": "Angebot anfordern",
+    "componentsSourcing": "Avionik-, Leistungs- & Kabelbaumfertigung",
+    "componentsSubtitle": "PCBA · KABELBÄUME · TETHER-POWER · AKKUS",
+    "componentsDesc": "Eigene SMT-Bestückung, luftfahrttaugliche PTFE/Silikon-Kabelbäume, 400–800 V DC Fesseldrohnen-Leistungselektronik und Hochstrom-Akkupacks mit 100 % AOI und Dauerlast-Burn-in.",
     "componentsFeatures": [
-      "Hochzuverlässige industrielle Steckverbinder",
-      "Kundenspezifische Kabelbäume und Hochvolt-Tetherkabel",
-      "HF-Komponenten: Antennen, Verstärker und Filter",
-      "Li-Po- und Li-Ion-Akkupacks nach Spezifikation",
-      "Bauteilkonsolidierung und Exportlogistik"
+      "ESD-geschützte SMT- & Industrie-PCBA-Fertigung",
+      "Maßgeschneiderte PTFE/Silikon-Kabelbäume",
+      "400–800 V DC Tether-Leistung & Glasfaser-Winden",
+      "Hochstrom-Li-Po-/Li-Ion-Akkupack-Integration",
+      "100 % automatische optische Prüfung (AOI) & Burn-in"
     ],
-    "mechanicalParts": "Mechanik & Strukturbauteile",
-    "mechanicalSubtitle": "CNC · CARBONFASER · ZELLE · WERKZEUGBAU",
-    "mechanicalDesc": "Präzise mechanische Bauteile nach Ihren Zeichnungen — von 5-Achs-CNC-Aluminiumteilen bis zu einteiligen Carbonfaser-Flugzeugzellen.",
+    "mechanicalParts": "5-Achs-CNC & Carbon-Flugzellen",
+    "mechanicalSubtitle": "CNC · CARBONFASER · AUTOKLAV · FORMENBAU",
+    "mechanicalDesc": "Direktfertigung hochpräziser Strukturbauteile — von 5-Achs-CNC-Aluminium- und Titanteilen (±0,01 mm) bis zu einteiligen Carbonfaser-Flugzellen aus unserem Autoklav-Labor.",
     "mechanicalFeatures": [
-      "5-Achs-CNC-Bearbeitung (Aluminium, Titan, Edelstahl)",
-      "Carbonfaser-Layup und Autoklav-Fertigung",
-      "Spritzguss für Seriengehäuse",
-      "Tragende Zellen- und Gimbal-Strukturen",
-      "Schneller Prototypenbau und Kleinserien"
+      "5-Achs-CNC-Bearbeitung (7075-T6 Alu, Titan, Edelstahl)",
+      "Prepreg-Carbon-Layup & Autoklav-Zellenbau",
+      "Eigener Formen- und Vorrichtungsbau",
+      "Harteloxal, Abdichtung & IP55-Umweltschutz",
+      "CMM-Koordinatenmessung & Ultraschall-Verbundprüfung"
     ],
-    "payloadIntegration": "Nutzlast-Integration",
-    "payloadSubtitle": "EO/IR · GIMBAL · ULTRASCHALL-NDT · SENSORIK",
-    "payloadDesc": "Integrieren Sie anspruchsvolle Sensorik in Ihre Drohnenplattformen — von radiometrischen Wärmebild-Gimbals bis zu Ultraschall-NDT-Prüfköpfen für Wind- und Solarparks.",
+    "payloadIntegration": "Nutzlast- & NDT-Systemintegration",
+    "payloadSubtitle": "EO/IR · THERMO · ULTRASCHALL-NDT · GIMBAL",
+    "payloadDesc": "Mechanische, elektrische und Firmware-Integration radiometrischer 640×512-Wärmebildgimbals, fliegender Ultraschall-Wanddickenmesser (UT) und Missionssensorik direkt in unserer Montage.",
     "payloadFeatures": [
-      "Radiometrische EO/IR-Gimbals (2-Achs & 3-Achs)",
-      "Ultraschall-Wanddicken-NDT-Nutzlasten für Windkraft",
-      "4K-Zoom- und Wärmebild-Inspektionskameras",
-      "Maßgeschneiderte CNC-Nutzlasthalterungen",
-      "Schnittstellen- und MAVLink-Kompatibilitätsprüfung"
+      "2- und 3-Achs-stabilisierte EO/IR-Thermogimbals",
+      "Fliegende Ultraschall-NDT-Tastarme (UT)",
+      "CNC-Schnellwechselhalterungen & Schwingungsentkopplung",
+      "MAVLink-/SDK-Telemetrie & Energiebus-Integration",
+      "Prüfstandskalibrierung & reale Flugvalidierung"
     ],
-    "groundSupport": "Bodenausrüstung & Tether-Systeme",
-    "groundSubtitle": "TETHER-STROM · BODENSTATION · PRÜFTECHNIK · WARTUNG",
-    "groundDesc": "Vollständige Bodenunterstützung einschließlich 100-m-Glasfaser-Tether-Stromstationen, mobiler Bodenkontrollstationen, Prüfausrüstung und Transportkoffer.",
+    "groundSupport": "Bodenstationen & Tether-Systeme",
+    "groundSubtitle": "TETHER-BOX · GCS · START · PRÜFSTÄNDE",
+    "groundDesc": "Komplette Bodeninfrastruktur aus eigener Fertigung: 6 kW–40 kW DC-Fesseldrohnen-Bodenstationen, robuste Leitstände (GCS), Startkatapulte und Feld-Wartungskits.",
     "groundFeatures": [
-      "Industrielle Fesseldrohnen-Bodenstromstationen & Winden",
-      "Mobile Bodenkontrollstationen",
-      "Feldprüf- und Diagnosesysteme",
-      "Robuste IP54/IP65-Transportkoffer und Feldkits",
-      "Wartungs- und Servicewerkzeuge"
+      "6 kW bis 40 kW DC-Tether-Bodenstromstationen",
+      "Zugkraftgeregelte Glasfaser-Tetherwinden",
+      "Robuste tragbare Bodenkontrollstationen (GCS)",
+      "Pneumatik- und Schienenstartsysteme für Starrflügler",
+      "Transportkoffer, Ersatzteilkits & Prüfstände"
     ],
-    "supplierQual": "Lieferantenqualifizierung & Steuerung",
-    "supplierQualSubtitle": "AUDIT · INSPEKTION · QUALIFIZIERUNG · VERSAND",
-    "supplierQualDesc": "Ihr Engineering- und Qualitätsteam in China: Wir identifizieren, auditieren und qualifizieren Werke, überwachen die Fertigung und steuern den gesamten Versand.",
+    "supplierQual": "OEM/ODM-Engineering & Flug-QS",
+    "supplierQualSubtitle": "DFM · ISO 9001 · FLUGTEST · EXPORT",
+    "supplierQualDesc": "Durchgängige OEM/ODM-Fertigung von der CAD/DFM-Prüfung und EVT-Bemusterung bis zur ISO-9001-Serienproduktion, Volllast-Burn-in, Abnahmeflug und Direktversand ab Werk.",
     "supplierQualFeatures": [
-      "Werksauswahl und Verfahrensabgleich",
-      "Vor-Ort-Werksaudits (ISO 9001 Qualitätsmanagement & Prozessfähigkeit)",
-      "Vorversandprüfung und Funktionskontrolle",
-      "Prüfdokumentation und Materialrückverfolgbarkeit",
-      "Exportabwicklung und Zollkonsolidierung"
+      "Werksseitige DFM-Analyse & Gewichtsoptimierung",
+      "Dokumentierte Chargen- & Materialrückverfolgbarkeit nach ISO 9001",
+      "Erstmusterprüfung (FAI) & laufende SPC-Prozesskontrolle",
+      "Volllast-Umwelt-Burn-in & signierte Abnahmeflugprotokolle",
+      "Exportverpackung & weltweiter Direktversand ab Werk"
     ],
-    "needService": "Benötigen Sie diese Leistung?",
-    "needServiceBody": "Senden Sie uns Ihre Anforderungen — innerhalb von 48 Stunden erhalten Sie eine abgestimmte Lieferanten-Vorauswahl.",
-    "submitRfq": "RFQ senden"
+    "needService": "Bereit für die Direktfertigung?",
+    "needServiceBody": "Senden Sie uns Ihre CAD-Zeichnungen oder Plattformdaten — unsere Werksingenieure antworten innerhalb von 24 Stunden mit DFM-Feedback und direktem Werkspreis.",
+    "submitRfq": "Werksangebot anfordern"
   },
   "process": {
-    "eyebrow": "So arbeiten wir",
-    "headline": "Von der Anfrage bis\nzur Lieferung in 5 Schritten",
+    "eyebrow": "Produktionsablauf",
+    "headline": "Von der CAD-Zeichnung\nzum flugerprobten System\nin 5 Schritten",
     "steps": [
       {
         "number": "01",
-        "title": "Anforderungsanalyse",
-        "desc": "Sie senden uns Zeichnungen, Stückliste (BOM) und Qualitätsanforderungen.",
+        "title": "DFM- & Spezifikationsprüfung",
+        "desc": "Unsere Werksingenieure prüfen STEP-Daten, Nutzlastbudget und Einsatzbedingungen, um Toleranzen und Werkstoffe festzulegen.",
         "details": [
-          "Technische Spezifikationsprüfung",
-          "Zielkosten-Analyse",
-          "Termin- und Losgrößenplanung"
+          "CAD- & GD&T-Machbarkeitsprüfung",
+          "Werkstoff- & Layup-Auswahl",
+          "Verbindlicher Fertigungsplan"
         ]
       },
       {
         "number": "02",
-        "title": "Lieferanten-Matching",
-        "desc": "Wir gleichen Ihren Bedarf mit unserem Netzwerk aus geprüften Fachbetrieben ab.",
+        "title": "Werkzeugbau & EVT-Muster",
+        "desc": "Wir fräsen Vorrichtungen und Carbonformen direkt im Haus und bauen funktionsfähige EVT-Prototypen für Prüfstandstests.",
         "details": [
-          "Verfahrens- und Toleranzabgleich",
-          "Lieferanten-Shortlist",
-          "Strukturierte RFQ-Ausschreibung"
+          "Eigener CNC- & Formenbau",
+          "Carbonzelle & Kabelbaumfertigung",
+          "Funktionsfähiger EVT-Prototyp"
         ]
       },
       {
         "number": "03",
-        "title": "Audit & Qualifizierung",
-        "desc": "Vor-Ort-Werksaudits, Musterprüfung und Verifizierung der Fertigungslinie.",
+        "title": "Validierung & Flugtest",
+        "desc": "Jedes Muster durchläuft CMM-Vermessung, Volllast-Leistungstests und Flugqualifikation vor der Serienfreigabe.",
         "details": [
-          "ISO-9001- & Prozessaudit",
-          "Prüfung der Produktionslinie",
-          "Erstbemusterung (FAI)"
+          "CMM- & AOI-Erstmusterprüfung",
+          "Last- & Temperatur-Stresstests",
+          "Flugqualifikationsbericht"
         ]
       },
       {
         "number": "04",
-        "title": "Fertigung & Qualitätskontrolle",
-        "desc": "Serienbegleitung mit In-Line-Kontrollen und AQL-Vorversandprüfung.",
+        "title": "Serienfertigung & QS",
+        "desc": "Gesteuerte ISO-9001-Fertigung über unsere Verbund-, CNC- und Avionik-Werkstätten mit SPC und 100 % Burn-in.",
         "details": [
-          "Meilenstein-Tracking",
-          "Fertigungsbegleitende Prüfung",
-          "Vorversand-Qualitätsbericht"
+          "Chargen- & Prepreg-Rückverfolgbarkeit",
+          "Laufende SPC-Prozessüberwachung",
+          "100 % Leistungs- & Telemetrie-Burn-in"
         ]
       },
       {
         "number": "05",
-        "title": "Konsolidierung & Versand",
-        "desc": "Zusammenführung mehrerer Werke, Exportdokumente und weltweite Luft-/Seefracht.",
+        "title": "Abnahme & Direktversand",
+        "desc": "Jedes System verlässt unser Werk mit signiertem Flugprotokoll, Materialzeugnissen und maßgefertigter Exportkiste.",
         "details": [
-          "Mehrwerk-Konsolidierung",
-          "Export- und Zolldokumentation",
-          "Weltweite Logistikabwicklung"
+          "Signiertes Abnahmeflugprotokoll",
+          "Exportdokumente & Spezialverpackung",
+          "Weltweiter Direktversand ab Werk"
         ]
       }
     ],
-    "subtext": "Fünf klare Schritte. Ein Ansprechpartner. Volle Transparenz in der Lieferkette."
+    "subtext": "Fünf kontrollierte Phasen. Ein Werk. Direkte Ingenieursverantwortung."
   },
   "clients": {
-    "eyebrow": "Für wen wir arbeiten",
-    "headline": "Skalierbar für\nDrohnenprogramme\njeder Größenordnung",
-    "subtext": "Vom Prototypen-Start-up bis zum internationalen Industrie- und Energiebetreiber wächst unsere Lieferkette mit Ihrem Programm.",
+    "eyebrow": "Für wen wir fertigen",
+    "headline": "Werksfertigung für\nindustrielle UAV-Programme\njeder Größe",
+    "subtext": "Vom kundenspezifischen EVT-Prototyp bis zur wiederkehrenden Flottenauslieferung skalieren unsere Linien direkt mit Ihrem Programm.",
     "tier1": {
-      "title": "Drohnen-Start-ups & Hersteller",
-      "desc": "Vom ersten Funktionsmuster bis zur Serie: Wir verkürzen Entwicklungszeiten und vermeiden kostspielige Beschaffungsfehler in China.",
+      "title": "Drohnen-OEMs & Marken",
+      "desc": "Private-Label- und kundenspezifische Flugzellen, Leistungsmodule und Baugruppen direkt von unseren Linien — ohne Zwischenhändleraufschläge.",
       "examples": [
-        "Kommerzielle Drohnenhersteller",
-        "Industrielle UAV-Start-ups",
-        "Spezialanbieter für Inspektionsdrohnen"
+        "Industrie- und Gewerbedrohnen-Marken",
+        "Entwickler von Tether- & Inspektionsdrohnen",
+        "Spezialisierte Nutzlasthersteller"
       ]
     },
     "tier2": {
       "title": "Systemintegratoren",
-      "desc": "Für Unternehmen, die schlüsselfertige UAV-Gesamtsysteme liefern. Wir koordinieren Baugruppen, Tetherkits und Sensoren aus einer Hand.",
+      "desc": "Flugfertige Industrieplattformen, 400–800 V DC Tether-Stationen und kalibrierte Wind-/Solar-NDT-Nutzlasten inklusive CAD- und SDK-Unterstützung.",
       "examples": [
-        "Kommerzielle & Energie-Systemintegratoren",
-        "Anbieter industrieller UAV-Lösungen",
-        "Auftragnehmer für Infrastrukturprojekte"
+        "Offshore-Wind- & Solarpark-Inspekteure",
+        "Netz-, Pipeline- & Infrastrukturdienstleister",
+        "Anbieter industrieller Flugrobotik"
       ]
     },
     "tier3": {
-      "title": "Industrie- & Flottenbetreiber",
-      "desc": "Planbare Serienbeschaffung, Ersatzteilversorgung und dokumentierte Qualitätssicherung für große Inspektions- und Sicherheitsflotten.",
+      "title": "Industrie- & Einsatzflotten",
+      "desc": "Direkte Werksfertigung für den Dauerbetrieb mit langfristiger Ersatzteilverfügbarkeit, Chargenrückverfolgbarkeit und technischem Lebenszyklus-Support.",
       "examples": [
-        "Offshore-Wind- und Solarpark-Inspektionsflotten",
-        "Rettungs-, Feuerwehr- und Behördenprogramme",
-        "Agrar- und Logistik-Drohnenbetreiber"
+        "Feuerwehr- & Katastrophenschutzflotten",
+        "Energie- und Versorgungsbetreiber",
+        "Hochgebirgslogistik & Vermessungsteams"
       ]
     },
-    "typical": "Typische Kunden"
+    "typical": "Typische Programme"
   },
   "oneContact": {
-    "eyebrow": "Ihr Team vor Ort in China",
-    "headline": "Ein Kontakt.\nDie gesamte Lieferkette.",
-    "subtext": "Wir sind kein anonymer Vermittler, sondern Ihr technisches Beschaffungs- und Qualitätsteam in China — ein verlässlicher Ansprechpartner statt Dutzender Einzellieferanten.",
+    "eyebrow": "Direktes OEM-Werk",
+    "headline": "Direkt ab Werk.\nOhne Zwischenhändler.",
+    "subtext": "Sprechen Sie direkt mit den Ingenieuren an unseren CNC-Spindeln, Autoklav-Formen und Flugprüfständen. Transparente Werkspreise, direkte DFM-Kontrolle und volle Rückverfolgbarkeit.",
     "bullets": [
-      "Ein Ansprechpartner für geprüfte UAV-Fertiger in vier Clustern",
-      "Engineering-Know-how zur präzisen Umsetzung Ihrer Zeichnungen",
-      "Vor-Ort-Qualitätskontrolle an jedem Fertigungsstandort",
-      "Konsolidierte Exportlogistik aus einer Hand"
+      "Vier vertikal integrierte Eigenwerkstätten unter einem ISO-9001-Dach",
+      "Direkter Ingenieur-zu-Ingenieur-Austausch für OEM/ODM-Anpassungen",
+      "Werksinterne CMM-, AOI-, Ultraschall-NDT- und 100 %-Burn-in-Prüfung",
+      "Abnahmeflug vor Auslieferung mit signiertem Prüfprotokoll"
     ],
-    "heroHeadline": "Ein Kontakt.\nGeprüfte UAV-Fertiger\nin ganz China.",
-    "heroSubtext": "Beenden Sie die mühsame Einzelsteuerung über Zeitzonen und Sprachgrenzen hinweg. Nutzen Sie 100UAV als zentralen Partner für Chinas UAV-Fertigungsökosystem.",
+    "heroHeadline": "Direkt ab Werk.\nIm Haus entwickelt\nund gefertigt.",
+    "heroSubtext": "Vermeiden Sie Handelsaufschläge und Kommunikationsverluste. Arbeiten Sie direkt mit einem ISO-9001-Industriedrohnenhersteller mit eigenem Verbund-, CNC-, Elektronik- und Flugtestwerk.",
     "props": [
       {
-        "title": "Ihr Engineering-Büro",
-        "desc": "Technische Klärung, Zeichnungsprüfung und Prototypenbegleitung direkt im Werk."
+        "title": "Eigenes Engineering",
+        "desc": "Direkte CAD/DFM-Prüfung, eigener Formenbau und Nutzlastintegration durch unser Werks-F&E-Team."
       },
       {
-        "title": "Ihr Qualitätsteam",
-        "desc": "Werksaudits, fertigungsbegleitende Messungen und dokumentierte Vorversandprüfungen."
+        "title": "Eigene Linien",
+        "desc": "Autoklav-Carbonbau, 5-Achs-CNC-Bearbeitung, SMT-Leistungselektronik und Luftfahrt-Kabelbäume."
       },
       {
-        "title": "Ihr Supply-Chain-Team",
-        "desc": "Lieferantensteuerung, Terminüberwachung, Konsolidierung und Exportversand."
+        "title": "100 % Abnahmeprüfung",
+        "desc": "Jedes Fluggerät, jede Tether-Station und jede NDT-Nutzlast absolviert Burn-in, CMM/AOI und Flugtest."
       }
     ],
-    "cta": "Jetzt RFQ starten"
+    "cta": "Direktes Werksangebot anfordern"
   },
   "contactHome": {
-    "eyebrow": "Sprechen wir",
-    "headline": "Bereit für Chinas\nUAV-Lieferkette?",
-    "subtext": "Senden Sie uns Ihre Spezifikation. Sie erhalten innerhalb von 24 Stunden eine erste technische Einschätzung und Lieferanten-Zuordnung.",
-    "form_title": "Schnell-RFQ",
+    "eyebrow": "Direktes Werk-Engineering",
+    "headline": "Starten Sie Ihr\nUAV-Werksprojekt\ndirekt mit uns",
+    "subtext": "Senden Sie CAD-Daten, Nutzlastanforderungen oder geplante Stückzahlen. Unsere Werksingenieure antworten binnen 24 Stunden mit DFM-Feedback und Werkspreis.",
+    "form_title": "Direkte Werks-RFQ",
     "name": "Name",
     "namePlaceholder": "Ihr Name",
-    "email": "Geschäftliche E-Mail",
-    "emailPlaceholder": "einkauf@unternehmen.de",
-    "message": "Was benötigen Sie?",
-    "messagePlaceholder": "Beschreiben Sie Ihre Baugruppe, Fesseldrohnen- oder NDT-Anforderung...",
-    "submit": "Anfrage senden",
+    "email": "E-Mail",
+    "emailPlaceholder": "engineering@ihrefirma.de",
+    "message": "Projektspezifikationen",
+    "messagePlaceholder": "Beschreiben Sie UAV-Plattform, Tether-System, NDT-Nutzlast oder OEM/ODM-Anforderungen...",
+    "submit": "Werksanfrage senden",
     "emailContact": "sales@100uav.com",
     "whatsapp": "WhatsApp",
     "validationError": "Bitte füllen Sie alle Pflichtfelder mit einer gültigen geschäftlichen E-Mail-Adresse aus.",
-    "submittedNotice": "Ihre Anfrage wurde geprüft. Für eine sofortige Bearbeitung erreichen Sie uns direkt per E-Mail oder WhatsApp."
+    "submittedNotice": "Anfrage geprüft. Für sofortige technische Prüfung erreichen Sie unsere Werksingenieure direkt per E-Mail oder WhatsApp."
   },
   "footer": {
-    "tagline": "Verbindet internationale UAV-Programme mit Chinas Fertigungsökosystem. Ein Kontakt, geprüfte Werke.",
-    "operational": "BETRIEBSBEREIT",
-    "est": "SEIT",
+    "tagline": "Direkter OEM/ODM-Hersteller industrieller UAV-Plattformen, Tether-Bodenstationen und Wind-/Solar-NDT-Nutzlasten. Im Haus gefertigt und flugerprobt.",
+    "operational": "PRODUKTION AKTIV",
+    "est": "GEGR.",
     "navigate": "NAVIGATION",
     "services": [
-      "UAV-Komponentenbeschaffung",
-      "Mechanik & Strukturbauteile",
-      "Nutzlast-Integration",
-      "Bodenausrüstung & Tether-Systeme",
-      "Lieferantenqualifizierung & Steuerung"
+      "Avionik-, Leistungs- & Kabelbaumfertigung",
+      "5-Achs-CNC & Carbon-Flugzellen",
+      "Nutzlast- & NDT-Systemintegration",
+      "Bodenstationen & Tether-Systeme",
+      "OEM/ODM-Engineering & Flug-QS"
     ],
     "contact": "KONTAKT",
     "copyright": "ALLE RECHTE VORBEHALTEN.",
     "privacy": "DATENSCHUTZ",
     "terms": "AGB",
-    "brandTag": "UAV-Lieferkette",
-    "servicesHeading": "LEISTUNGEN",
-    "contactHeading": "KONTAKT",
-    "blurb": "Verbindet internationale UAV-Programme mit Chinas Fertigungsökosystem: Fesseldrohnen-Stromversorgung, NDT-Nutzlasten und Präzisionskomponenten.",
+    "brandTag": "OEM-Werk",
+    "servicesHeading": "KOMPETENZEN",
+    "contactHeading": "DIREKTWERK",
+    "blurb": "Direkter OEM/ODM-Hersteller industrieller UAV-Plattformen, Tether-Bodenstationen und Wind-/Solar-NDT-Nutzlasten. Im Haus gefertigt und flugerprobt.",
     "rights": "Alle Rechte vorbehalten.",
     "toggleMenu": "Menü umschalten"
   },
   "hubs": {
-    "shenzhen": {
-      "name": "Shenzhen",
-      "specialty": "Elektronik, PCB, Sensorik, Flugsteuerungen",
-      "desc": "Das globale Zentrum für Drohnenelektronik, schnelle Leiterplatten-Prototypen, Sensorik und UAV-Systemintegration."
+    "avionics": {
+      "name": "Avionik, Power & SMT",
+      "specialty": "400–800 V DC Power · Flugsteuerung · PCBA · AOI",
+      "desc": "ESD-geschützte SMT-Linien für Tether-Bodenstromwandler, Flugsteuerungs-Trägerplatinen und EMV-geschirmte Telemetriemodule."
     },
-    "dongguan": {
-      "name": "Dongguan",
-      "specialty": "CNC-Zerspanung, Spritzguss, Steckverbinder",
-      "desc": "Hochkonzentriertes Präzisionscluster für 5-Achs-CNC-Bauteile, Formenbau und industrielle Steckverbinder."
+    "cnc": {
+      "name": "5-Achs-CNC-Fertigung",
+      "specialty": "7075-T6 Alu · Titan · ±0,01 mm CMM",
+      "desc": "Eigene 5-Achs-Fräs- und Drehzellen für Motorhalter, Nutzlastschlösser, Gimbalrahmen und IP55-Gehäuse mit CMM-Prüfung."
     },
-    "suzhou": {
-      "name": "Suzhou",
-      "specialty": "Carbonfaser, Verbundwerkstoffe, Präzisionsteile",
-      "desc": "Chinas Kompetenzzentrum für Carbonfaser-Leichtbaustrukturen, Prepreg-Verarbeitung und Präzisionsmechanik."
+    "composites": {
+      "name": "Carbon-Verbundwerkstoffe",
+      "specialty": "Prepreg-Layup · Autoklav · Monocoque-Zellen",
+      "desc": "Klimatisierte Layup-Reinräume und Autoklav-Linien für hochsteife Carbonfaser- und Epoxid-Hartschaum-Flugzellen."
     },
-    "changzhou": {
-      "name": "Changzhou",
-      "specialty": "Kabelbäume, Tetherkabel, Akkupacks",
-      "desc": "Führender Standort für konfektionierte Kabelbäume, Hochvolt-Verbindungen und industrielle Akkusysteme."
+    "assembly": {
+      "name": "Montage & Flugtest",
+      "specialty": "Kabelbäume · Glasfaser-Winden · Abnahmeflug",
+      "desc": "Endmontage für PTFE-Kabelbäume, Aramid-Glasfaser-Tethertrommeln, dynamisches Wuchten, Burn-in und Abnahmeflüge."
     }
   },
   "supplyChain": {
-    "eyebrow": "Lieferkette",
-    "headline": "Chinas UAV-\nFertigungscluster",
-    "subtext": "Jede Stadt im chinesischen UAV-Fertigungsgürtel hat klare technologische Schwerpunkte. Wir ordnen jedes Bauteil dem richtigen Werk zu.",
-    "advantage": "Der Standortvorteil",
+    "eyebrow": "Eigenfertigung",
+    "headline": "Vertikale UAV-Linien\n& eigene Werkstätten",
+    "subtext": "Jede 100UAV-Plattform, Tether-Bodenstation und NDT-Nutzlast entsteht in vier integrierten Eigenwerkstätten — für direkte Werkspreise, schnelle Iterationen und null Zwischenhändler.",
+    "advantage": "Warum direkte OEM-Fertigung",
     "advantage1": {
-      "title": "Cluster-Effekt",
-      "desc": "Spezialisierte Zulieferer liegen räumlich eng beieinander — komplette Prototypen entstehen in Wochen statt Quartalen."
+      "title": "Vertikale Integration unter einem Dach",
+      "desc": "Carbon-Zellenbau, 5-Achs-CNC, Leistungselektronik und Nutzlastintegration laufen Seite an Seite in unserem Werk — ohne Toleranzketten über externe Betriebe."
     },
     "advantage2": {
-      "title": "Skalierung & Tempo",
-      "desc": "Kurze Werkzeuglaufzeiten und flexible Serienhochläufe vom Pilotlos bis zur industriellen Fertigung."
+      "title": "Vom Prototyp direkt in die Serie",
+      "desc": "Unser eigener Formenbau und Schnellvorrichtungszellen überführen Ihr Projekt vom CAD/DFM-Freeze und EVT-Muster nahtlos auf kalibrierte Serienlinien."
     },
     "advantage3": {
-      "title": "Geschlossenes Ökosystem",
-      "desc": "Vom Rohmaterial über CNC und Carbon bis zur geprüften Baugruppe liegen alle Fertigungsstufen in engem Verbund."
+      "title": "Volle Rückverfolgbarkeit & ISO 9001",
+      "desc": "Jedes Fluggerät, jede Hochvolt-Tetherwinde und jede NDT-Nutzlast verlässt unser Werk mit Materialzeugnissen, CMM/AOI-Protokollen und signiertem Flugnachweis."
     },
     "hubs": {
-      "shenzhen": {
-        "specialty": "Elektronik, PCB, Sensorik, Flugsteuerungen",
-        "description": "Das globale Zentrum für Drohnenelektronik, schnelle Leiterplatten-Prototypen, Sensorik und UAV-Systemintegration."
+      "avionics": {
+        "name": "Avionik-, Leistungs- & SMT-Werkstatt",
+        "specialty": "400–800 V DC Power · Flugsteuerung · PCBA · EMV-Schirmung",
+        "description": "ESD-geschützte SMT-Bestückung und Hochvolt-Leistungselektronik-Linien für 6 kW–40 kW Tether-Bodenstationen, Bord-DC/DC-Wandler und 100 % AOI-geprüfte Leiterplatten."
       },
-      "dongguan": {
-        "specialty": "CNC-Zerspanung, Spritzguss, Steckverbinder",
-        "description": "Hochkonzentriertes Präzisionscluster für 5-Achs-CNC-Bauteile, Formenbau und industrielle Steckverbinder."
+      "cnc": {
+        "name": "5-Achs-CNC & Präzisionsformenbau",
+        "specialty": "7075-T6 Alu · Titan · Formenbau · ±0,01 mm CMM",
+        "description": "Eigene 5-Achs-Bearbeitungszentren für Strukturknoten, Schnellwechsel-Gimbalaufnahmen, Ultraschall-NDT-Tastarme und wasserdichte Gehäuse mit CMM-Vermessung."
       },
-      "suzhou": {
-        "specialty": "Carbonfaser, Verbundwerkstoffe, Präzisionsmontage",
-        "description": "Kompetenzzentrum für Carbonfaser-Autoklavfertigung, Faserverbundzellen und strukturkritische Baugruppen."
+      "composites": {
+        "name": "Carbonfaser- & Flugzellenlabor",
+        "specialty": "T700/T800 Prepreg · Autoklav · Einteilige Flugzellen",
+        "description": "Klimatisierte Prepreg-Layup-Räume, tiefgekühlte Harzlagerung mit Chargenprotokoll und Autoklav-Linien mit Ultraschall-Porenprüfung und Gewichtskontrolle."
       },
-      "changzhou": {
-        "specialty": "Antriebe, ESCs, Kabelbäume & Energiesysteme",
-        "description": "Spezialisiert auf bürstenlose Antriebe, Hochvolt-Kabelkonfektionierung, Tether-Komponenten und Akkupacks."
+      "assembly": {
+        "name": "Kabelbaum-, Antriebs- & Flugtestzentrum",
+        "specialty": "PTFE-Kabelbäume · Glasfaser-Tether · Abnahmeflug",
+        "description": "Endmontagelinien für luftfahrttaugliche Kabelbäume, Aramid-Glasfaser-Tethertrommeln, dynamisches Motor-/Propellerwuchten, Thermal-Burn-in und Abnahmeflüge."
       }
     },
-    "sourcingTitle": "So beschaffen wir über alle Cluster hinweg",
-    "sourcingLead": "Ein industrielles UAV-Programm berührt fast immer drei bis vier Fertigungsstädte, weil das beste Carbon-Layup selten neben dem besten CNC-Werk liegt. Wir strukturieren den Ablauf klar nach Fachkompetenz.",
-    "sourcingStep1Title": "Anforderungsprüfung.",
-    "sourcingStep1Body": "Stückliste (BOM), Zielpreis, Jahresmenge und Konformitätsumfang bestimmen die passenden Fertigungscluster.",
-    "sourcingStep2Title": "Lieferanten-Shortlist.",
-    "sourcingStep2Body": "Drei bis fünf Werke je Teilefamilie — ausgewählt nach realer Prozessfähigkeit statt allein nach Preis.",
-    "sourcingStep3Title": "Bemusterung & Audit.",
-    "sourcingStep3Body": "Physische Muster gegen Zeichnung vermessen sowie Vor-Ort-Prüfung der tatsächlichen Produktionslinie.",
-    "sourcingStep4Title": "Pilotserie.",
-    "sourcingStep4Body": "Kleine Vorserie vor dem Serienhochlauf, damit Werkzeug- oder Prozessfragen frühzeitig gelöst werden.",
-    "verifyTitle": "Was Sie vor der Freigabe prüfen sollten",
-    "verifyLead": "Die meisten Lieferprobleme sind Dokumentationslücken. Diese vier Prüfungen sichern Ihr Projekt frühzeitig ab.",
-    "verify1Title": "Prozessfähigkeitsdaten.",
-    "verify1Body": "Nachweisbare Messdaten auf kritischen Funktionsmaßen statt allgemeiner Prospektangaben.",
-    "verify2Title": "Materialrückverfolgbarkeit.",
-    "verify2Body": "Chargennachweise für Aluminiumlegierungen und Carbon-Prepreg bis zum Rohstoffhersteller.",
-    "verify3Title": "Prüfberichte.",
-    "verify3Body": "Datierte und signierte Erstbemusterungs- und Fertigungsprüfberichte direkt gegen Ihre Zeichnung.",
-    "verify4Title": "Export- & Konformitätsprüfung.",
-    "verify4Body": "Frühzeitige Klärung erforderlicher CE-, RoHS-, REACH- oder Exportdokumente vor Produktionsstart."
+    "sourcingTitle": "Unser 4-stufiger Werksproduktionsablauf",
+    "sourcingLead": "Da Zellenbau, Zerspanung, Leistungselektronik und Flugtest unter unserer eigenen technischen Leitung laufen, folgt Ihr Projekt einer transparenten Fertigungskette.",
+    "sourcingStep1Title": "DFM- & Engineering-Freeze.",
+    "sourcingStep1Body": "Unsere Mechanik- und Elektronikingenieure prüfen CAD, Nutzlastgewicht, IP-Schutzart und Normen vor dem ersten Schnitt.",
+    "sourcingStep2Title": "Eigener Formenbau & EVT-Aufbau.",
+    "sourcingStep2Body": "Carbonformen, CNC-Vorrichtungen und Kabelbaumbretter entstehen im Haus — für messbare EVT-Muster in Wochen statt Quartalen.",
+    "sourcingStep3Title": "Vorserie & Flugqualifikation.",
+    "sourcingStep3Body": "Eine kontrollierte Pilotcharge validiert Serientoleranzen, 400–800 V DC Tether-Stabilität und Nutzlastgenauigkeit im realen Flug.",
+    "sourcingStep4Title": "Serienfertigung & Burn-in.",
+    "sourcingStep4Body": "ISO-9001-Serienproduktion mit chargenverfolgten Materialien, SPC-Kontrolle sowie 100 % Leistungs- und Flugabnahme vor dem Versand.",
+    "verifyTitle": "Werksinterne Qualitäts- & Prüftore",
+    "verifyLead": "Qualität wird direkt an jeder Arbeitsstation unserer Linien verifiziert — belegt durch signierte Prüfprotokolle pro Seriennummer.",
+    "verify1Title": "Prozessfähigkeit & CMM-Daten.",
+    "verify1Body": "Kritische CNC-Passungen und Lagerbohrungen werden per CMM vermessen und mit realen Cpk-Daten dokumentiert.",
+    "verify2Title": "Material- & Prepreg-Rückverfolgbarkeit.",
+    "verify2Body": "Jede Carbon-Prepreg-Rolle, 7075-T6-Legierung und Akkuzellen-Charge ist bis zum Werksprüfzeugnis rückverfolgbar.",
+    "verify3Title": "FAI, AOI & Volllast-Burn-in.",
+    "verify3Body": "Erstmusterprüfung (FAI), automatische optische Prüfung (AOI) auf jeder PCBA und kontinuierlicher Volllast-Burn-in an Tether-Stationen.",
+    "verify4Title": "Flugabnahme & Exportkonformität.",
+    "verify4Body": "Jedes fertige UAV und jede Nutzlast besteht ein dokumentiertes Flugabnahmeprotokoll samt CE-, RoHS-, UN38.3- und Exportunterlagen."
   },
   "about": {
-    "eyebrow": "Über uns",
-    "headline": "Internationale UAV-\nProgramme mit Chinas\nFertigung verbinden",
-    "mission": "Unsere Aufgabe",
-    "missionText1": "100UAV wurde gegründet, um eine zentrale Hürde zu lösen: Internationale Drohnenunternehmen benötigen Chinas leistungsfähige UAV-Zulieferindustrie, doch die direkte Steuerung vieler Werke über Sprach-, Zeitzonen- und Qualitätsgrenzen hinweg bindet enorme Ressourcen.",
-    "missionText2": "Wir agieren als Ihr Engineering-Büro, Qualitätsteam und Supply-Chain-Management direkt in China — mit einem festen Ansprechpartner für geprüfte Werke in Shenzhen, Dongguan, Suzhou und Changzhou.",
-    "difference": "Was uns unterscheidet",
+    "eyebrow": "Über 100UAV",
+    "headline": "Vertikal integrierter\nIndustrie-UAV- &\nNutzlasthersteller",
+    "mission": "Unsere Werksmission",
+    "missionText1": "100UAV wurde 2018 als spezialisierter Hersteller industrieller UAV-Plattformen und Missionsnutzlasten gegründet. Statt Teile über fragmentierte Betriebe zu vermitteln, betreiben wir eigene Werkstätten für Carbon-Zellenbau, 5-Achs-CNC, Hochvolt-Leistungselektronik und Flugerprobung.",
+    "missionText2": "Heute fertigen unsere Teams Schwerlast-Multicopter, langausdauernde VTOL-Starrflügler, 400–800 V DC Tether-Bodenstationen sowie Wind- und Solar-NDT-Nutzlasten direkt für OEMs, Systemintegratoren und Betreiber weltweit.",
+    "difference": "Warum Partner unser Werk wählen",
     "differenceItems": [
-      "Netzwerk geprüfter UAV-Zulieferer in vier Kernclustern",
-      "Technisches Team direkt vor Ort in den Fertigungsregionen",
-      "Ingenieurkompetenz für saubere Umsetzung Ihrer Zeichnungen",
-      "Dokumentierte Qualitätskontrolle mit Vor-Ort-Prüfung",
-      "Ein Ansprechpartner — klare Kommunikation ohne Reibungsverlust",
-      "Konsolidierte Exportlogistik über mehrere Werke hinweg"
+      "Vier vertikal integrierte Eigenwerkstätten unter einem ISO-9001-System",
+      "Direkter Kontakt zu unseren DFM-, Verbund- und Avionik-Ingenieuren",
+      "Autoklav-Carbonbau & 5-Achs-CNC-Präzision bis ±0,01 mm",
+      "Spezialisierte Linien für 6 kW–40 kW Tether-Power & NDT-Nutzlasten",
+      "Volle Chargenrückverfolgbarkeit mit CMM, AOI, Burn-in & Flugprotokoll",
+      "Direkte Werkspreise ohne Zwischenhandel für flexible OEM/ODM-Serien"
     ],
-    "team": "Unser Team",
-    "teamText": "Unser Team vereint Fachleute aus UAV-Entwicklung, Elektronikfertigung und internationalem Einkauf, um globale Drohnenprogramme zuverlässig mit der chinesischen Werkhalle zu verbinden.",
-    "clientsTitle": "Mit wem wir zusammenarbeiten",
-    "clientsLead": "Unsere Kunden sind UAV-Unternehmen, die über einzelne Lieferanten hinausgewachsen sind, aber kein eigenes Büro in China aufbauen möchten.",
+    "team": "Unser Engineering- & Fertigungsteam",
+    "teamText": "Verbundwerkstoff-Techniker, 5-Achs-CNC-Zerspaner, Leistungselektronik-Ingenieure und Testpiloten arbeiten auf demselben Werksgelände. So bleiben Durchlaufzeiten kurz und jede Änderung wird direkt in Hardware validiert.",
+    "clientsTitle": "Für wen wir produzieren",
+    "clientsLead": "Wir fertigen für industrielle Drohnenmarken, Integratoren und Betreiber mit hohen Anforderungen an Maßhaltigkeit und langfristige Serienkonstanz.",
     "clients": [
-      "Drohnen-OEMs für Zellen, Antriebe, Fesseldrohnen-Stromsysteme und Nutzlasten in Serie.",
-      "Energie-, Infrastruktur- und Sicherheitsprogramme mit hohen Anforderungen an Qualitätsrückverfolgbarkeit.",
-      "Inspektions- und Agrardrohnen-Hersteller mit Fokus auf Lebensdauer und Stückkosten.",
-      "Technische Distributoren, die eigene UAV-Produktlinien ohne eigenes Werkzeuglager aufbauen."
+      "UAV-OEMs für maßgefertigte Carbon-Flugzellen, Kabelbäume und Antriebsbaugruppen.",
+      "Offshore-Wind-, Solar-PV- und Versorgungsintegratoren für Tether-Stationen und NDT-Nutzlasten.",
+      "Feuerwehr-, Rettungs- und Logistikflotten für wetterfeste IP55-Schwerlastdrohnen.",
+      "Anbieter kommerzieller Flugrobotik beim Hochlauf vom EVT-Muster in die Serie."
     ],
-    "processTitle": "Ablauf einer Zusammenarbeit",
-    "processLead": "Die meisten Programme beginnen mit einer einzelnen Baugruppe oder Nutzlast und wachsen nach der ersten erfolgreichen Lieferung.",
+    "processTitle": "So läuft ein Werksprojekt ab",
+    "processLead": "Die meisten OEM-Partnerschaften starten mit einer DFM-Prüfung oder Pilotcharge und gehen nahtlos in geplante Serienlieferungen über.",
     "process": [
       {
         "step": "01",
-        "title": "Umfang & Machbarkeit",
-        "body": "Wir prüfen Zeichnungen und Stückzahlen, bestätigen geeignete Fertigungsverfahren und benennen Kostentreiber vor dem Angebot."
+        "title": "CAD- & DFM-Prüfung",
+        "body": "Unsere Werksingenieure prüfen Zeichnungen, Nutzlast und Einsatzprofil, um Fertigbarkeit und Stückkosten vor dem Werkzeugbau zu optimieren."
       },
       {
         "step": "02",
-        "title": "Lieferantenqualifizierung",
-        "body": "Kandidatenwerke werden hinsichtlich Maschinenpark, Kapazität und ISO-9001-Qualitätssystem geprüft."
+        "title": "Formenbau & Prototyp",
+        "body": "Wir fertigen CNC-Vorrichtungen und Carbonformen im Haus und liefern funktionale EVT-Muster samt Messbericht."
       },
       {
         "step": "03",
-        "title": "Muster & Freigabe",
-        "body": "Muster werden mit Messprotokollen und Materialzeugnissen geliefert. Die Serie startet erst nach Ihrer schriftlichen Freigabe."
+        "title": "Prüfstand & Flugfreigabe",
+        "body": "Jedes Muster durchläuft CMM-Prüfung, Thermal-Burn-in und Flugtest. Die Serie startet erst nach Ihrer schriftlichen Freigabe."
       },
       {
         "step": "04",
-        "title": "Serie & Versand",
-        "body": "Wir begleiten die Fertigung vor Ort, führen AQL-Prüfungen durch und konsolidieren Ihre Sendung für den Export."
+        "title": "Serienbau & Direktversand",
+        "body": "ISO-9001-Serienfertigung mit Chargenrückverfolgbarkeit, Endabnahme, Exportverpackung und Direktversand ab Werk."
       }
     ]
   },
   "contact": {
-    "eyebrow": "Kontakt",
-    "headline": "Schildern Sie uns\nIhren Bedarf",
-    "subtext": "Senden Sie uns Ihre Spezifikation. Sie erhalten innerhalb von 24 Stunden eine erste technische Rückmeldung und Lieferantenzuordnung.",
-    "contactInfo": "Kontaktinformationen",
-    "emailLabel": "E-Mail",
+    "eyebrow": "Direktkontakt Werk",
+    "headline": "Direktes Werksangebot\nanfordern",
+    "subtext": "Senden Sie uns Ihre CAD-Zeichnungen, Nutzlastspezifikationen oder Zielmengen. Unsere Werksingenieure antworten binnen 24 Stunden mit DFM-Feedback und Werkspreis.",
+    "contactInfo": "Werkskontakt",
+    "emailLabel": "Technischer Vertrieb",
     "whatsappLabel": "WhatsApp",
     "locationLabel": "Standort",
-    "form_title": "Angebotsanfrage (RFQ)",
+    "form_title": "Direkte Werks-RFQ",
     "company": "Unternehmen",
     "companyPlaceholder": "Ihr Firmenname",
     "phone": "Telefon",
     "phonePlaceholder": "+1 (786) 408-2951",
-    "submit": "RFQ SENDEN",
-    "formTitle": "RFQ-Formular",
+    "submit": "WERKS-RFQ SENDEN",
+    "formTitle": "Direktes Werks-RFQ-Formular",
     "name": "Name *",
-    "namePlaceholder": "Vor- und Nachname",
-    "email": "Geschäftliche E-Mail *",
-    "emailPlaceholder": "einkauf@unternehmen.de",
+    "namePlaceholder": "Vollständiger Name",
+    "email": "E-Mail *",
     "phoneWhatsapp": "Telefon / WhatsApp",
-    "serviceNeeded": "Benötigte Leistung",
-    "selectService": "Leistung auswählen...",
-    "serviceComponents": "UAV-Komponentenbeschaffung",
-    "serviceMechanical": "Mechanik & Strukturbauteile",
-    "servicePayload": "Nutzlast-Integration (NDT / EO-IR)",
-    "serviceGround": "Bodenausrüstung & Tether-Stromstationen",
-    "serviceSupplierQual": "Lieferantenqualifizierung & QC",
-    "serviceMultiple": "Mehrere Leistungen / Sonstiges",
+    "serviceNeeded": "Fertigungsumfang",
+    "selectService": "Fertigungsumfang wählen...",
+    "serviceComponents": "Avionik-, Leistungs- & Kabelbaumfertigung",
+    "serviceMechanical": "5-Achs-CNC & Carbon-Flugzellen",
+    "servicePayload": "Nutzlast- & NDT-Systemintegration",
+    "serviceGround": "Bodenstationen & Tether-Systeme",
+    "serviceSupplierQual": "OEM/ODM-Engineering & Flug-QS",
+    "serviceMultiple": "Komplette UAV-Plattform / OEM-Sonderbau",
     "message": "Anforderungen *",
-    "messagePlaceholder": "Stückliste (BOM), Jahresmengen, Toleranzen, gewünschte Liefertermine...",
-    "submitRfq": "RFQ SENDEN",
-    "reachUs": "Direkter Kontakt",
-    "chatWithUs": "Direkt schreiben",
-    "responseTime": "Reaktionszeit",
+    "messagePlaceholder": "Plattformmodell, CAD/BOM-Daten, Stückzahl, Toleranzen, Normen...",
+    "submitRfq": "WERKS-RFQ SENDEN",
+    "reachUs": "Direkt ins Werk erreichen",
+    "chatWithUs": "Mit Ingenieuren chatten",
+    "responseTime": "Engineering-Antwortzeit",
     "within24": "Innerhalb von 24 Stunden",
-    "responseBody": "Jede Anfrage wird direkt von einem Beschaffungsingenieur geprüft — nicht von einem allgemeinen Postfach.",
+    "responseBody": "Jede Anfrage wird direkt von unserem Werks-Engineering auf DFM und Fertigungskapazität geprüft.",
     "projectDetails": "Projektdetails *",
-    "projectPlaceholder": "Beschreiben Sie Ihr Bauteil, Ihre Fesseldrohnen- oder NDT-Anforderung inklusive Stückzahlen und Zeitplan.",
-    "rfqTitle": "Was Ihre RFQ enthalten sollte",
-    "rfqLead": "Eine vollständige Anfrage verkürzt die Lieferantenauswahl von Wochen auf wenige Tage. Diese fünf Angaben helfen unseren Ingenieuren am meisten:",
+    "projectPlaceholder": "Beschreiben Sie UAV-Plattform, Tether-Kit, NDT-Nutzlast oder OEM/ODM-Umfang inkl. Stückzahl und Zeitplan.",
+    "rfqTitle": "Was in Ihre Werks-RFQ gehört",
+    "rfqLead": "Mit klaren Eckdaten erstellt unsere Arbeitsvorbereitung binnen 24 Stunden eine präzise DFM-Einschätzung und Werkskalkulation.",
     "rfqItems": [
-      "Teilenummern, 2D-Zeichnungen oder 3D-Modelle (STEP, IGES oder bemaßtes PDF).",
-      "Geplante Jahresmenge und Erstlosgröße für eine realistische Preisstaffel.",
-      "Werkstoff-, Toleranz- und Oberflächenanforderungen (Legierung, Eloxal, Schutzart).",
-      "Erforderliche Konformitäts- und Exportdokumente (CE, FCC, RoHS, REACH).",
-      "Zielort, gewünschter Liefertermin sowie bevorzugte Incoterms (FOB, CIF oder DDP)."
+      "Zielplattform oder 3D-CAD / bemaßte Zeichnungen (STEP, IGES oder PDF) für OEM-Bauteile.",
+      "Pilotmenge und geplanter Jahresbedarf für genaue Werkzeug- und Serienkalkulation.",
+      "Werkstoff-, Struktur- und Schutzanforderungen: Carbon-Klasse (T700/T800), Legierung, Toleranz, IP-Schutzart.",
+      "Leistungs-, Gewichts- und Schnittstellendaten der Nutzlast (400–800 V DC Tether, MAVLink, Glasfaser).",
+      "Zielland, Nachweise (CE, FCC, RoHS, UN38.3) sowie gewünschte Incoterms (EXW, FOB, CIF, DDP)."
     ],
-    "processTitle": "Ablauf Ihrer Anfrage",
-    "processLead": "Jede Anfrage durchläuft vier transparente Schritte mit einem festen Ansprechpartner bis zur Auslieferung.",
+    "processTitle": "Ablauf Ihrer Werksanfrage",
+    "processLead": "Jede Anfrage durchläuft vier direkte Engineering-Phasen mit einem festen Projektingenieur ab Tag eins.",
     "process": [
       {
         "step": "01",
-        "title": "Eingangsprüfung",
-        "body": "Wir prüfen Ihre Unterlagen, melden offene Punkte und bestätigen den Projektumfang innerhalb eines Werktags."
+        "title": "Technische Prüfung & DFM",
+        "body": "Unsere Ingenieure prüfen Zeichnungen und Daten, klären Toleranzen oder Schnittstellen und bestätigen die Machbarkeit binnen 24 Stunden."
       },
       {
         "step": "02",
-        "title": "Lieferantenauswahl",
-        "body": "Ihr Ingenieur wählt passende geprüfte Werke aus und holt vergleichbare Angebote parallel ein."
+        "title": "Direktes Werksangebot",
+        "body": "Transparente EXW/FOB/DDP-Werkspreise inklusive Formenbau, EVT-Mustern und gestaffelten Serienlaufzeiten."
       },
       {
         "step": "03",
-        "title": "Muster & Prüfung",
-        "body": "Vorserienmuster werden mit Mess- und Funktionsberichten vor Serienfreigabe geliefert."
+        "title": "Musterbau & Abnahmetest",
+        "body": "Vorseriengeräte werden mit CMM/AOI-Protokollen, Last-Burn-in-Daten und Flugtestbericht ausgeliefert."
       },
       {
         "step": "04",
-        "title": "Serienfertigung & Logistik",
-        "body": "Wir begleiten Produktion, Vorversandprüfung und konsolidierte Frachtabwicklung."
+        "title": "Serienbau & Direktversand",
+        "body": "ISO-9001-Fertigung auf unseren Linien mit Chargenrückverfolgbarkeit, Exportverpackung und weltweitem Direktversand."
       }
     ],
+    "emailPlaceholder": "engineering@ihrefirma.de",
     "validationError": "Bitte füllen Sie alle Pflichtfelder mit einer gültigen geschäftlichen E-Mail-Adresse aus.",
-    "submittedNotice": "Ihre Anfrage wurde geprüft. Für eine sofortige Bearbeitung erreichen Sie uns direkt per E-Mail oder WhatsApp."
+    "submittedNotice": "RFQ-Entwurf geprüft. Für sofortige technische Rückmeldung schreiben Sie direkt an unser Werks-Engineering."
   },
   "blog": {
-    "eyebrow": "Fachwissen",
-    "headline": "UAV-Lieferkette\nWissenszentrum",
-    "subtext": "Praxiswissen zu Chinas Drohnen-Fertigungsökosystem, Beschaffungsstrategien und Qualitätsmanagement.",
+    "eyebrow": "Werks-Engineering-Notizen",
+    "headline": "Industrielle UAV-\nFertigungspraxis",
+    "subtext": "Technische Fachbeiträge aus unseren Verbund-, CNC-, Elektronik- und Flugtestwerkstätten für zuverlässige Industriedrohnen.",
     "readMore": "Artikel lesen",
     "published": "Veröffentlicht",
-    "indexSubtext": "Fundierte Fachbeiträge zu Chinas Drohnenfertigung, Lieferantenqualifizierung und Qualitätskontrolle.",
-    "topicsTitle": "Unsere Schwerpunktthemen",
-    "topicsLead": "Jeder Beitrag basiert auf realen Beschaffungsprojekten — von Toleranzprüfungen über Werkzeuglaufzeiten bis zur Exportkonsolidierung.",
+    "indexSubtext": "Praxisnahe Engineering-Leitfäden direkt aus unserem Werk zu vertikaler UAV-Fertigung, Autoklav-Carbonbau und ISO-9001-Qualitätssicherung.",
+    "topicsTitle": "Worüber unsere Ingenieure schreiben",
+    "topicsLead": "Jeder Beitrag entsteht direkt aus der Fertigungspraxis in unseren Werkstätten — Werkzeugbau, Aushärtekurven, Hochvolt-Tetherdesign und Prüfnormen.",
     "topics": [
-      "Cluster-Struktur: Welche Stadt in China welche UAV-Baugruppen führend fertigt.",
-      "Beschaffungsstrategie: Wie Sie Werke qualifizieren und Angebote sauber vergleichen.",
-      "Qualitätskontrolle: Prüfpunkte, AQL-Stichproben und lückenlose Rückverfolgbarkeit.",
-      "Werkstoffe & Verfahren: Carbonfaser-Layup, CNC-Toleranzen und Oberflächenschutz.",
-      "Logistik & Konformität: Sammeltransporte, Exportpapiere und CE/RoHS-Dokumentation."
+      "Vertikale UAV-Fertigung: wie integrierte Verbund-, CNC- und Avionik-Linien Toleranzketten vermeiden.",
+      "OEM/ODM-Herstellerwahl: Maschinenpark, Cpk-Daten und reale Prüfstände vor dem Werkzeugbau prüfen.",
+      "Werksseitige Qualitätskontrolle: Wareneingang, CMM/AOI-Tore, Burn-in und signierte Flugprotokolle.",
+      "Carbonfaser-Flugzellen: T700/T800-Prepreg, Autoklav vs. Formpressen und Grenzwerte für Porenanteile.",
+      "Tether-Power & NDT-Integration: 400–800 V DC Thermodesign, Glasfaser-EMV-Schutz und IP55-Dichtung."
     ],
-    "startTitle": "Empfohlener Einstieg",
-    "startLead": "Wenn Sie erstmals UAV-Bauteile aus China beschaffen, empfehlen wir diese drei Leitfäden in folgender Reihenfolge:",
+    "startTitle": "Empfohlene Lesereihenfolge",
+    "startLead": "Wenn Sie ein OEM-UAV-Programm planen oder Direktfertigung evaluieren, starten Sie mit diesen drei Engineering-Leitfäden.",
     "start": [
       {
         "n": "01",
-        "title": "Leitfaden zur UAV-Lieferkette in China",
-        "body": "Der Überblick über alle vier Fertigungscluster und ihre jeweiligen Kernkompetenzen."
+        "title": "Vertikale UAV-Fertigung: Vom Faserverbund bis zum Flugtest",
+        "body": "Wie vier integrierte Eigenwerkstätten Maßhaltigkeit, Leistungszuverlässigkeit und Lieferzeit sichern."
       },
       {
         "n": "02",
-        "title": "5 Strategien für die Komponentenbeschaffung",
-        "body": "Wie Sie Werke auditieren, RFQs sauber strukturieren und Angebote vergleichbar machen."
+        "title": "5 technische Kriterien für die Wahl eines OEM-UAV-Herstellers",
+        "body": "Welche Prüfnachweise, Maschinen und Teststände Sie vor der Auftragsvergabe verifizieren sollten."
       },
       {
         "n": "03",
-        "title": "Qualitätskontrolle in der UAV-Fertigung",
-        "body": "Welche Prüfungen und Zertifikate Ihre Serie vor Ausschuss und Verzögerungen schützen."
+        "title": "Werksseitige UAV-Qualitätskontrolle bis zum Abnahmeflug",
+        "body": "Wie Materialrückverfolgbarkeit, SPC, CMM und Abnahmeflüge Ausfälle im Feldeinsatz verhindern."
       }
     ],
     "read": "Lesen",
     "readArticle": "Artikel lesen",
-    "backToInsights": "Zurück zur Übersicht",
-    "ctaTitle": "Benötigen Sie UAV-Systeme oder Bauteile aus China?",
-    "ctaBody": "Senden Sie Ihre RFQ und erhalten Sie innerhalb von 48 Stunden eine passende Lieferantenauswahl.",
-    "ctaButton": "RFQ senden"
+    "backToInsights": "Zurück zu Engineering-Notizen",
+    "ctaTitle": "Direkte UAV-Werksfertigung gesucht?",
+    "ctaBody": "Senden Sie Ihre Zeichnungen oder Plattformdaten — unser Werks-Engineering antwortet innerhalb von 24 Stunden.",
+    "ctaButton": "Werksangebot anfordern"
   },
   "common": {
     "backToHome": "Zur Startseite",
     "notFound": "Seite nicht gefunden",
     "notFoundDesc": "Die gesuchte Seite existiert nicht oder wurde verschoben.",
     "error404": "[FEHLER 404]",
-    "ctaRfq": "RFQ senden",
-    "ctaContact": "Kontakt aufnehmen",
+    "ctaRfq": "Werksangebot anfordern",
+    "ctaContact": "Kontakt",
     "notFoundTitle": "Seite nicht gefunden",
     "notFoundBody": "Die gesuchte Seite existiert nicht oder wurde verschoben.",
     "notFoundCta": "Zur Startseite",
@@ -506,100 +510,100 @@
     "toggleMenu": "Menü umschalten"
   },
   "seo": {
-    "homeTitle": "100UAV — Ihr Partner für die UAV-Lieferkette in China",
-    "homeDesc": "Direkter Zugang zu Chinas UAV-Fertigung: Fesseldrohnen-Stromstationen, Wind-/Solar-NDT-Nutzlasten, Komponenten und Qualitätskontrolle.",
-    "servicesTitle": "UAV-Beschaffung, Nutzlast-Integration & QC in China | 100UAV",
-    "servicesDesc": "Beschaffung von UAV-Komponenten, CNC- und Carbonstrukturen, Fesseldrohnen-Systemen, NDT-Sensorik sowie Vor-Ort-Qualitätskontrolle.",
-    "supplyChainTitle": "Chinas UAV-Fertigungscluster & Lieferketten-Netzwerk | 100UAV",
-    "supplyChainDesc": "Entdecken Sie Chinas UAV-Cluster: Shenzhen Elektronik, Dongguan CNC, Suzhou Carbonfaser und Changzhou Kabelbäume & Energiesysteme.",
-    "aboutTitle": "Über 100UAV — Ihr UAV-Supply-Chain-Partner in China",
-    "aboutDesc": "Erfahren Sie, wie 100UAV internationale Drohnenprogramme mit geprüften Werken in Shenzhen, Dongguan, Suzhou und Changzhou verbindet.",
-    "contactTitle": "Kontakt & Anfrage (RFQ) für UAV-Projekte | 100UAV",
-    "contactDesc": "Senden Sie Ihre UAV-Anfrage an sales@100uav.com oder WhatsApp +1 (786) 408-2951. Technische Rückmeldung innerhalb von 24 Stunden.",
-    "blogTitle": "UAV-Lieferkette & Engineering-Fachwissen aus China | 100UAV",
-    "blogDesc": "Praxisguides zu Chinas Drohnen-Ökosystem, Lieferantenqualifizierung, Carbonfaser-Fertigung und AQL-Qualitätskontrolle.",
-    "productsTitle": "Industrie-UAV, Fesseldrohnen-Strom & NDT-Nutzlasten | 100UAV",
-    "productsDesc": "Technische Daten: 100-m-Glasfaser-Bodenstationen, Offshore-Wind-Ultraschall-NDT, 640×512-Wärmebild-Gimbals und Schwerlast-Drohnen."
+    "homeTitle": "100UAV — Industrieller UAV- & Nutzlasthersteller",
+    "homeDesc": "Direkter OEM-Hersteller für Industrie-UAV, Tether-Bodenstationen, Wind-/Solar-NDT-Nutzlasten, Carbonzellen und 5-Achs-CNC.",
+    "servicesTitle": "OEM UAV-Fertigungskompetenzen & Flug-QS | 100UAV",
+    "servicesDesc": "Eigene SMT-Leistungselektronik, 5-Achs-CNC, Autoklav-Carbonzellen, NDT-Nutzlastintegration und ISO-9001-Flugabnahme.",
+    "supplyChainTitle": "Eigene UAV-Fertigungslinien & Werkstätten | 100UAV",
+    "supplyChainDesc": "Entdecken Sie unsere vier integrierten UAV-Werkstätten: Avionik & SMT, 5-Achs-CNC, Autoklav-Carbonbau und Flugtest.",
+    "aboutTitle": "Über 100UAV — Direkter Industrie-UAV-Hersteller",
+    "aboutDesc": "Wie 100UAV Schwerlast-UAV, Tether-Bodenstationen und Wind-/Solar-NDT-Nutzlasten unter ISO 9001 im eigenen Werk baut.",
+    "contactTitle": "Kontakt 100UAV — Direkte UAV-Werksanfrage (RFQ)",
+    "contactDesc": "Kontaktieren Sie unsere Werksingenieure unter sales@100uav.com oder WhatsApp +1 (786) 408-2951 für OEM- und Nutzlast-RFQs.",
+    "blogTitle": "UAV-Fertigungs-Engineering & Fachbeiträge | 100UAV",
+    "blogDesc": "Werksleitfäden zu vertikaler UAV-Fertigung, Carbonfaser-Autoklavbau, OEM-Herstellerwahl und ISO-9001-Qualitätssicherung.",
+    "productsTitle": "Industrie-UAV, Tether-Power & NDT-Nutzlasten | 100UAV",
+    "productsDesc": "Werksdaten zu TetherCore 100m Glasfaser-Bodenstationen, Wind-Ultraschall-NDT, Thermogimbals und Schwerlast-UAV."
   },
   "legal": {
     "eyebrow": "Rechtliches",
     "privacyTitle": "Datenschutzerklärung",
-    "privacyMetaDesc": "Datenschutzerklärung von 100UAV — Umgang mit Ihren geschäftlichen Anfragedaten.",
-    "privacyIntro": "100UAV schützt Ihre geschäftlichen Daten. Diese Erklärung erläutert, welche Informationen wir bei der Nutzung unserer Website oder bei RFQ-Anfragen verarbeiten.",
-    "privacyCollectTitle": "Erhobene Daten",
-    "privacyCollectBody": "Wir verarbeiten ausschließlich Daten, die Sie freiwillig über unsere Anfrageformulare oder Kontaktwege übermitteln: Name, geschäftliche E-Mail, Unternehmen, Telefonnummer und Projektangaben.",
+    "privacyMetaDesc": "Datenschutzerklärung von 100UAV zur Erhebung, Verarbeitung und zum Schutz Ihrer Daten.",
+    "privacyIntro": "100UAV schützt Ihre Privatsphäre. Diese Erklärung erläutert, wie wir Informationen bei der Nutzung unserer Website und bei Werksanfragen verarbeiten.",
+    "privacyCollectTitle": "Erhobene Informationen",
+    "privacyCollectBody": "Wir erfassen Daten, die Sie freiwillig über unsere RFQ-Formulare oder Kontaktkanäle übermitteln: Name, E-Mail-Adresse, Unternehmen, Telefonnummer und Projektdaten.",
     "privacyUseTitle": "Verwendung der Daten",
-    "privacyUseBody": "Ihre Angaben werden ausschließlich zur Bearbeitung Ihrer Anfrage, zur Angebotserstellung und zur Projektkommunikation verwendet. Eine Weitergabe zu Marketingzwecken findet nicht statt.",
+    "privacyUseBody": "Wir nutzen Ihre Angaben ausschließlich zur Bearbeitung technischer Anfragen, zur direkten OEM/ODM-Fertigung und Projektkommunikation. Eine Weitergabe zu Marketingzwecken erfolgt nicht.",
     "privacyContactTitle": "Kontakt",
-    "privacyContactBody": "Bei Fragen zum Datenschutz wenden Sie sich bitte an sales@100uav.com.",
+    "privacyContactBody": "Bei Fragen zum Datenschutz erreichen Sie uns unter sales@100uav.com.",
     "termsTitle": "Nutzungsbedingungen",
-    "termsMetaDesc": "Nutzungsbedingungen von 100UAV für Website und technische Produktinformationen.",
-    "termsIntro": "Mit dem Zugriff auf die Website von 100UAV erklären Sie sich mit den folgenden Nutzungsbedingungen einverstanden.",
+    "termsMetaDesc": "Nutzungsbedingungen für Website und Fertigungsleistungen von 100UAV.",
+    "termsIntro": "Mit dem Zugriff auf die Website von 100UAV erkennen Sie diese Nutzungsbedingungen an.",
     "termsUseTitle": "Nutzung der Website",
-    "termsUseBody": "Diese Website informiert über unsere UAV-Lieferkettenleistungen und technischen Produktspezifikationen. Technische Änderungen bleiben vorbehalten.",
+    "termsUseBody": "Diese Website informiert über unsere industriellen UAV-Plattformen, Nutzlasten und OEM/ODM-Fertigungskompetenzen. Änderungen bleiben jederzeit vorbehalten.",
     "termsIpTitle": "Geistiges Eigentum",
-    "termsIpBody": "Alle Texte, Grafiken und Strukturinhalte dieser Website sind Eigentum von 100UAV und urheberrechtlich geschützt.",
+    "termsIpBody": "Sämtliche Inhalte, Texte, Grafiken und Designs dieser Website sind Eigentum von 100UAV und gesetzlich geschützt.",
     "termsLiabilityTitle": "Haftungsbeschränkung",
-    "termsLiabilityBody": "100UAV übernimmt keine Haftung für mittelbare Schäden aus der Nutzung oder Nichtverfügbarkeit dieser Website.",
+    "termsLiabilityBody": "100UAV haftet nicht für Schäden aus der Nutzung oder Nichtverfügbarkeit dieser Website oder unserer Inhalte.",
     "termsContactTitle": "Kontakt",
-    "termsContactBody": "Bei Fragen zu diesen Bedingungen erreichen Sie uns unter sales@100uav.com."
+    "termsContactBody": "Bei Fragen zu diesen Bedingungen kontaktieren Sie uns unter sales@100uav.com."
   },
   "products": {
-    "eyebrow": "Produkte",
+    "eyebrow": "Werkskatalog",
     "headline": "UAV-Plattformen\n& Nutzlasten",
-    "subtext": "Technische Spezifikationen für industrielle UAV-Systeme über 100UAV — Fesseldrohnen-Bodenstromstationen, Wind-/Solar-NDT-Nutzlasten, Schwerlast-Multirotoren und VTOL-Flächenflugzeuge.",
+    "subtext": "Direkte Werksspezifikationen für 100UAV-Industrieplattformen — Schwerlast-Multicopter, VTOL-Starrflügler, Tether-Bodenstationen, Käfig-Inspektionsdrohnen und Wind-/Solar-NDT-Nutzlasten.",
     "all": "Alle",
-    "specs": "Technische Spezifikationen",
-    "applications": "Typische Einsatzbereiche",
+    "specs": "Technische Daten",
+    "applications": "Typische Anwendungen",
     "selection": "Auswahlhilfe",
-    "related": "Ähnliche Systeme",
-    "requestQuote": "Angebot anfordern",
-    "sourceNote": "Technischer Hinweis",
-    "ctaTitle": "Benötigen Sie ein konkretes Angebot?",
-    "ctaBody": "Senden Sie uns Ihre Anforderungen — innerhalb von 24 Stunden erhalten Sie Verfügbarkeit, Konfigurationsoptionen und Preise.",
-    "ctaButton": "RFQ senden",
+    "related": "Ähnliche Produkte",
+    "requestQuote": "Werksangebot anfordern",
+    "sourceNote": "Engineering-Hinweis",
+    "ctaTitle": "Direktes Werksangebot benötigt?",
+    "ctaBody": "Senden Sie uns Ihre Missionsdaten — unser Werks-Engineering antwortet binnen 24 Stunden mit Lieferzeit, OEM-Optionen und Direktpreis.",
+    "ctaButton": "Werksangebot anfordern",
     "series": {
-      "tether-power": "Fesseldrohnen-Strom & Glasfaser",
-      "ndt-payloads": "Wind- & Solar-NDT-Nutzlasten",
-      "xeno": "Schwerlast-Multirotor",
-      "rylen": "VTOL-Flächenflugzeug",
-      "teso": "Kabelgebundene UAV",
+      "xeno": "Schwerlast-Multicopter",
+      "rylen": "VTOL-Starrflügler",
+      "teso": "Tether-Drohne",
       "sphere": "Käfig-Innenrauminspektion",
-      "raze": "Tandem- / Flächenflügel",
-      "dart": "Leichtbau-Flächenflügel"
+      "raze": "Tandem-/Starrflügler",
+      "dart": "Starrflügler / Abfang-UAV",
+      "tether-power": "Tether-Strom & Daten",
+      "ndt-payloads": "Wind- & Solar-NDT-Nutzlasten"
     }
   },
   "featuredSystems": {
-    "eyebrow": "Industrielle Spezialsysteme",
-    "headline": "Fesseldrohnen-Strom &\nWind-/Solar-NDT-\nNutzlasten",
-    "subtext": "Industrielle Subsysteme für unterbrechungsfreien 24/7-Dauerflug, Offshore-Windkraft-Ultraschallprüfung (UT) und radiometrische Photovoltaik-Thermografie.",
+    "eyebrow": "Industriesysteme aus Eigenfertigung",
+    "headline": "Tether-Power &\nWind-/Solar-NDT-\nNutzlasten",
+    "subtext": "Im eigenen Werk entwickelte Industriesubsysteme für 24/7-Tether-Dauerbetrieb, Offshore-Wind-Ultraschalldickenmessung und radiometrische Solarpark-Thermografie.",
     "viewAll": "Gesamtkatalog ansehen",
     "inspectSpecs": "Technische Daten",
-    "faqEyebrow": "Technische Vorauswahl (FAQ)",
+    "faqEyebrow": "Technische Vorauswahl",
     "faq": [
       {
-        "q": "Wie reduziert ein 400–800-V-DC-Glasfaser-Tether das Kabelgewicht an der Drohne?",
-        "a": "Durch Hochspannungstransport bei 400–800 V DC sinkt der Leitungsstrom gegenüber 48-V-Systemen um das 8- bis 12-Fache. Ein nur 3,6 mm starkes Aramid-Glasfaserkabel überträgt so dauerhaft 6 kW auf 100 m Höhe bei 100 % EMV-sicherer Gigabit-Telemetrie."
+        "q": "Wie reduziert ein 400–800 V DC Glasfaser-Tether das Kabelgewicht an der Drohne?",
+        "a": "Durch das Hochsetzen der Versorgungsspannung auf 400–800 V DC sinkt der Leitungsstrom um den Faktor 8–12 gegenüber 48-V-Kabeln. So überträgt ein 3,6 mm starkes Aramid-Tetherkabel mit Dual-Core-Glasfaser dauerhaft 6 kW über 100 m bei minimaler Nutzlastbelastung und 100 % EMV-Immunität."
       },
       {
-        "q": "Welche Trägerdrohnen eignen sich für die Ultraschall-Nutzlast AeroNDT-UT10?",
-        "a": "Mit 1,45 kg Gesamtgewicht inklusive gedämpftem Carbon-Ausleger und 50-mL-Koppelgel-Dosierer passt AeroNDT-UT10 auf windstabile Inspektions-Multirotoren der 10–30-kg-Klasse (Beaufort 6) per Schnellwechsel- oder CNC-Adapter."
+        "q": "Welche UAV-Plattformen können die Ultraschall-Nutzlast AeroNDT-UT10 tragen?",
+        "a": "Mit 1,45 kg inklusive federnd gedämpftem Carbon-Tastarm und 50-mL-Kopplungsmedium-Dosierer lässt sich AeroNDT-UT10 über Standard-Schwalbenschwanz oder werksseitig CNC-gefräste Adapter an windstabile 10–30-kg-Inspektionsmulticopter (Beaufort 6) montieren."
       },
       {
-        "q": "Unterstützt HelioScan-IR640 radiometrische R-JPEG-Daten für Solarpark-Audits?",
-        "a": "Ja. Der 640×512-VOx-Kern (<= 40 mK NETD, ±2 °C Genauigkeit) speichert pixelgenaue radiometrische R-JPEG-Dateien synchron mit 48-MP-/4K-30×-Zoom-Aufnahmen und 1.200-m-Laser-GPS-Koordinaten."
+        "q": "Unterstützt HelioScan-IR640 radiometrisches R-JPEG für Solarpark-Audits?",
+        "a": "Ja. Der ungekühlte 640×512-VOx-Kern (<= 40 mK NETD, ±2 °C Genauigkeit) speichert pixelgenaue radiometrische R-JPEG-Daten parallel zu synchronisierten 48-MP-/4K-30×-Zoom-Aufnahmen und 1.200-m-Laser-Entfernungsmesser-GPS-Koordinaten."
       }
     ]
   },
   "quickInquiry": {
-    "triggerLabel": "Schnellanfrage",
-    "buttonAria": "100UAV Schnellanfrage öffnen",
-    "badge": "Technischer Vertrieb",
-    "title": "UAV-Anfrage direkt starten",
-    "subtitle": "Sprechen Sie direkt mit unseren Beschaffungsingenieuren für Fesseldrohnen-Bodenstationen, NDT-Nutzlasten oder Stücklisten.",
-    "emailLabel": "Vertrieb & Technik",
-    "sla": "Antwort in 24 Std.",
-    "rfqLink": "Zum RFQ-Formular",
+    "triggerLabel": "Werks-RFQ",
+    "buttonAria": "Direkte 100UAV-Werksanfrage öffnen",
+    "badge": "Direktes Werks-Engineering",
+    "title": "Industrie-UAV-Anfrage starten",
+    "subtitle": "Sprechen Sie direkt mit unseren Werksingenieuren zu Tether-Bodenstationen, Wind-/Solar-NDT-Nutzlasten oder OEM-Fertigung.",
+    "emailLabel": "Technischer Werksvertrieb",
+    "sla": "Antwort binnen 24h",
+    "rfqLink": "Vollständiges RFQ-Formular",
     "close": "Schnellanfrage schließen"
   }
 }

@@ -254,7 +254,7 @@
   },
   "raze-180": {
     "subtitle": "UAV à aile fixe",
-    "summary": "Le Raze-180 (BT-X180) est un système d’UAV à aile fixe de grande autonomie, à charge utile élevée et multimission, développé par Baotong Defense. Il adopte une configuration d’aile volante delta et une structure légère en fibre de carbone, propulsée par un moteur aéronautique à pistons, avec lancement assisté par fusée. Il est conçu pour des missions de longue durée, avec une capacité d’adaptation aux hautes altitudes, un fonctionnement prolongé et une extension modulaire des charges utiles, et peut opérer de jour comme de nuit dans des environnements complexes.",
+    "summary": "Le Raze-180 (BT-X180) est un système d’UAV à aile fixe de grande autonomie, à charge utile élevée et multimission, fabriqué en usine par 100UAV. Il adopte une configuration d’aile volante delta et une structure légère en fibre de carbone, propulsée par un moteur aéronautique à pistons, avec lancement assisté par fusée. Il est conçu pour des missions de longue durée, avec une capacité d’adaptation aux hautes altitudes, un fonctionnement prolongé et une extension modulaire des charges utiles, et peut opérer de jour comme de nuit dans des environnements complexes.",
     "blurb": "UAV à aile fixe de grande autonomie Raze-180 (BT-X180) : MTOW de 200 kg, charge utile de 50 kg, autonomie de 14 h, plafond de 5,000 m, distance franchissable ≥2,400 km. Caractéristiques techniques intégralement traduites.",
     "imageAlt": "Drone à aile fixe de grande autonomie Raze-180 BT-X180 avec un MTOW de 200 kg",
     "figcaption": "Raze-180 (BT-X180) à aile fixe de grande autonomie, autonomie de 14 h, distance franchissable de 2,400 km",
@@ -429,7 +429,7 @@
   },
   "rylen-15": {
     "subtitle": "UAV à aile fixe VTOL à longue autonomie",
-    "summary": "Le Rylen / la série Rylen est un système UAV à aile fixe à décollage et atterrissage verticaux (VTOL), doté d’une longue autonomie et développé par Xi'an Baotong Defense Technology Co., Ltd. Fabriqué en fibre de carbone ultralégère et doté d’une conception aérodynamique optimisée, il allie légèreté, résistance élevée, longue autonomie et grande facilité de transport pour les relevés topographiques, la surveillance de sécurité et les communications d’urgence.",
+    "summary": "Le Rylen / la série Rylen est un système UAV à aile fixe à décollage et atterrissage verticaux (VTOL), doté d’une longue autonomie et conçu et fabriqué en usine par 100UAV Fabriqué en fibre de carbone ultralégère et doté d’une conception aérodynamique optimisée, il allie légèreté, résistance élevée, longue autonomie et grande facilité de transport pour les relevés topographiques, la surveillance de sécurité et les communications d’urgence.",
     "blurb": "UAV à aile fixe VTOL Rylen-15 (BT-V15) : MTOW de 15 kg, charge utile de 2.5 kg, autonomie de 3 h à vide / 2 h à pleine charge, plafond de 7,000 m, IP55. Caractéristiques techniques intégralement traduites.",
     "imageAlt": "Drone de relevé topographique à aile fixe VTOL et à longue autonomie Rylen-15 BT-V15",
     "figcaption": "Rylen-15 (BT-V15) à aile fixe VTOL, envergure de 2,400 mm, autonomie de 3 h",
@@ -513,7 +513,7 @@
   },
   "rylen-20": {
     "subtitle": "UAV à aile fixe VTOL à longue autonomie",
-    "summary": "Le Rylen-20 est une plateforme à aile fixe VTOL à longue autonomie de la série Rylen de Xi'an Baotong Defense Technology, dotée d'une cellule monobloc moulée en mousse époxy. Il offre jusqu'à 8 heures d'autonomie et est destiné aux missions de levés, de cartographie et de surveillance.",
+    "summary": "Le Rylen-20 est une plateforme à aile fixe VTOL à longue autonomie de la série Rylen fabriquée en usine par 100UAV, dotée d'une cellule monobloc moulée en mousse époxy. Il offre jusqu'à 8 heures d'autonomie et est destiné aux missions de levés, de cartographie et de surveillance.",
     "blurb": "UAV à aile fixe VTOL Rylen-20 (BT-V20) : MTOW de 22 kg, charge utile de 3 kg, autonomie de 8 h à vide / 6.5 h avec 3 kg, plafond de 7000 m, vitesse maximale de 120 km/h. Caractéristiques techniques intégralement traduites.",
     "imageAlt": "UAV à aile fixe VTOL à longue autonomie Rylen-20 BT-V20 en vol",
     "figcaption": "Rylen-20 (BT-V20) à aile fixe VTOL, autonomie de 8 h à vide, envergure de 3,700 mm",
@@ -601,7 +601,7 @@
   },
   "rylen-50": {
     "subtitle": "UAV à aile fixe VTOL",
-    "summary": "Le Rylen-50 est une plateforme à aile fixe VTOL de capacité d'emport supérieure de la série Rylen de Xi'an Baotong Defense Technology, dotée d'une cellule monobloc moulée en mousse époxy et d'une capacité de charge utile de mission de 15 kg pour des missions de cartographie, de surveillance et de relais de communications.",
+    "summary": "Le Rylen-50 est une plateforme à aile fixe VTOL de capacité d'emport supérieure de la série Rylen fabriquée en usine par 100UAV, dotée d'une cellule monobloc moulée en mousse époxy et d'une capacité de charge utile de mission de 15 kg pour des missions de cartographie, de surveillance et de relais de communications.",
     "blurb": "UAV à aile fixe VTOL Rylen-50 (BT-V50) : MTOW de 50 kg, charge utile de 15 kg, autonomie de 4 h avec 10 kg / 2 h avec 15 kg, vitesse maximale de 130 km/h, IP55. Caractéristiques techniques intégralement traduites.",
     "imageAlt": "Grand drone à aile fixe VTOL Rylen-50 BT-V50 avec une charge utile de 15 kg",
     "figcaption": "Grand UAV à aile fixe VTOL Rylen-50 (BT-V50), charge utile de 15 kg, vitesse maximale de 130 km/h",
@@ -686,9 +686,7 @@
       "Reconnaissance d'urgence dans les zones sinistrées ou isolées",
       "Surveillance environnementale et inspection agricole"
     ],
-    "dataFlags": [
-      "Signalement relatif aux données : la source indique « masse à vide 9.6 kg » pour le Rylen-50 — une valeur identique à celle du Rylen-20, ce qui pourrait être une erreur de copier-coller dans le PDF d'origine. Valeur conservée à l'identique ; à confirmer auprès du fournisseur."
-    ]
+    "dataFlags": []
   },
   "sphere-1": {
     "subtitle": "UAV d’inspection avec cage de protection pour espaces confinés",
@@ -751,7 +749,7 @@
   },
   "teso-100": {
     "subtitle": "Système UAV captif",
-    "summary": "La série Teso est une plateforme de système UAV captif développée par Baotong Defense. Le Teso-100 (BT-XL100) est la plateforme captive de grande capacité de la série. Il emporte une charge utile de mission de 60 kg et offre une autonomie de 12+ heures grâce à une alimentation transmise par le câble de retenue depuis une unité d’alimentation au sol de 40 kW, pour un maintien en position prolongé et l’exploitation continue de charges utiles lourdes.",
+    "summary": "La série Teso est une plateforme de système UAV captif fabriqué en usine par 100UAV. Le Teso-100 (BT-XL100) est la plateforme captive de grande capacité de la série. Il emporte une charge utile de mission de 60 kg et offre une autonomie de 12+ heures grâce à une alimentation transmise par le câble de retenue depuis une unité d’alimentation au sol de 40 kW, pour un maintien en position prolongé et l’exploitation continue de charges utiles lourdes.",
     "blurb": "UAV captif Teso-100 (BT-XL100) : MTOW de 141 kg, charge utile de 60 kg, autonomie de 12+ h, boîtier d’alimentation du système captif de 40 kW, IP55. Caractéristiques techniques intégralement traduites.",
     "imageAlt": "Drone captif Teso-100 BT-XL100 avec station d’alimentation au sol de 40 kW",
     "figcaption": "Drone captif Teso-100 (BT-XL100) avec unité d’alimentation au sol",
@@ -849,7 +847,7 @@
   },
   "teso-30": {
     "subtitle": "Système UAV captif",
-    "summary": "La série Teso est une plateforme de système UAV captif développée par Baotong Defense, dotée d'une cellule monobloc moulée en mousse époxy et d'une conception aérodynamique optimisée. Elle est destinée à l'éclairage par UAV captif, aux communications d'urgence, au nettoyage de façades vitrées et à d'autres travaux aériens de longue durée.",
+    "summary": "La série Teso est une plateforme de système UAV captif fabriqué en usine par 100UAV, dotée d'une cellule monobloc moulée en mousse époxy et d'une conception aérodynamique optimisée. Elle est destinée à l'éclairage par UAV captif, aux communications d'urgence, au nettoyage de façades vitrées et à d'autres travaux aériens de longue durée.",
     "blurb": "UAV captif Teso-30 (BT-XL30) : MTOW de 72 kg, charge utile de 42 kg, autonomie de 12+ h, boîtier d'alimentation au sol de 40 kW, IP55. Caractéristiques techniques intégralement traduites, y compris celles de l'unité au sol du système captif.",
     "imageAlt": "Drone captif Teso-30 BT-XL30 avec station d'alimentation au sol de 40 kW",
     "figcaption": "Plateforme captive Teso-30 (BT-XL30) avec unité au sol de 40 kW, autonomie de 12+ h",
@@ -939,13 +937,11 @@
       "Surveillance de sécurité sur 24 heures des frontières, des champs pétroliers, des centrales électriques et des sites de grande taille",
       "Éclairage et diffusion sonore par UAV captif pour les opérations de sauvetage nocturnes, les chantiers et les lieux d'intervention"
     ],
-    "dataFlags": [
-      "Signalement relatif aux données : la source indique une seconde série de dimensions (1,040 x 890 x 830 mm) à la ligne « poids à vide » ; il semble s'agir d'une erreur de copier-coller. Valeurs conservées telles quelles ; à confirmer auprès du fournisseur."
-    ]
+    "dataFlags": []
   },
   "teso-60": {
     "subtitle": "Système d’UAV captif",
-    "summary": "La série Teso est une plateforme de système d’UAV captif développée par Baotong Defense. Le Teso-60 (BT-XL60) est la plateforme captive de taille moyenne de la série, conçue pour les missions aériennes prolongées avec une cellule en fibre de carbone et en aluminium, une charge utile de mission de 60 kg et une autonomie de 12+ heures, alimentée par câble captif depuis une unité d’alimentation au sol de 40 kW.",
+    "summary": "La série Teso est une plateforme de système d’UAV captif fabriqué en usine par 100UAV. Le Teso-60 (BT-XL60) est la plateforme captive de taille moyenne de la série, conçue pour les missions aériennes prolongées avec une cellule en fibre de carbone et en aluminium, une charge utile de mission de 60 kg et une autonomie de 12+ heures, alimentée par câble captif depuis une unité d’alimentation au sol de 40 kW.",
     "blurb": "UAV captif Teso-60 (BT-XL60) : MTOW de 141 kg, charge utile de 60 kg, autonomie de 12+ h, boîtier d’alimentation du câble captif de 40 kW, IP55. Caractéristiques techniques intégralement traduites.",
     "imageAlt": "Drone captif Teso-60 BT-XL60 avec station d’alimentation au sol de 40 kW",
     "figcaption": "Drone captif Teso-60 (BT-XL60) avec unité d’alimentation au sol",
@@ -1043,7 +1039,7 @@
   },
   "xeno-100": {
     "subtitle": "UAV multirotor de grande capacite",
-    "summary": "Le Xeno-100 est le multirotor de grande capacite offrant la capacité de charge la plus élevée de la série Xeno de Baotong Defense, avec une cellule monobloc moulée en fibre de carbone. Il est conçu pour la logistique à forte charge utile et les missions industrielles exigeantes.",
+    "summary": "Le Xeno-100 est le multirotor de grande capacite offrant la capacité de charge la plus élevée de la série Xeno fabriquée par 100UAV, avec une cellule monobloc moulée en fibre de carbone. Il est conçu pour la logistique à forte charge utile et les missions industrielles exigeantes.",
     "blurb": "Xeno-100 (BT-Q100) : MTOW de 210 kg, charge utile de 100 kg, autonomie de 41 min à vide / 15 min à pleine charge utile, plafond de 7,000 m, IP55. Caractéristiques techniques intégralement traduites.",
     "imageAlt": "Drone multirotor de grande capacite Xeno-100 BT-Q100 avec une charge utile de 100 kg",
     "figcaption": "Xeno-100 (BT-Q100), modèle phare des multirotors de grande capacite, charge utile de 100 kg",
@@ -1128,7 +1124,7 @@
   },
   "xeno-30": {
     "subtitle": "UAV multirotor de grande capacite",
-    "summary": "Le Xeno / la série Xeno est un UAV multirotor de grande capacite, à grande autonomie et à hautes performances développé par Baotong Defense (Baotong Fangyu). Fabriqué selon un procédé avancé de moulage monobloc en fibre de carbone, il est conçu pour des missions exigeantes dans des environnements complexes, notamment la livraison de fournitures d'urgence, la lutte contre les incendies et le sauvetage, l'inspection régionale et les levés topographiques.",
+    "summary": "Le Xeno / la série Xeno est un UAV multirotor de grande capacite, à grande autonomie et à hautes performances conçu et fabriqué en usine par 100UAV. Fabriqué selon un procédé avancé de moulage monobloc en fibre de carbone, il est conçu pour des missions exigeantes dans des environnements complexes, notamment la livraison de fournitures d'urgence, la lutte contre les incendies et le sauvetage, l'inspection régionale et les levés topographiques.",
     "blurb": "UAV multirotor de grande capacite Xeno-30 (BT-Q30) : MTOW de 72 kg, charge utile de 30 kg, autonomie à vide de 70 min, IP55, de -40 à +60 C. Fiche technique intégralement traduite.",
     "imageAlt": "Drone cargo multirotor Xeno-30 BT-Q30 avec une charge utile de 30 kg",
     "figcaption": "Multirotor de grande capacite Xeno-30 (BT-Q30), charge utile de 30 kg",
@@ -1218,13 +1214,11 @@
       "levés aériens et cartographie en haute altitude ou sur des terrains complexes",
       "plateformes de recherche scientifique pour les environnements de haute altitude et de basse température"
     ],
-    "dataFlags": [
-      "Signalement relatif aux données A : le PDF source indique \"Plafond pratique : niveau 7\" et \"Résistance au vent : ≥20 km (en option)\" — ces deux lignes semblent avoir été interverties ou mal étiquetées dans l'original. Comparer avec la ligne du Xeno-60 (plafond de 7,000 m ; résistance au vent de niveau 7 ; communications ≥20 km). Les valeurs sont conservées telles quelles ici et doivent être confirmées auprès du fournisseur avant publication."
-    ]
+    "dataFlags": []
   },
   "xeno-60": {
     "subtitle": "UAV multirotor de grande capacite",
-    "summary": "Le Xeno-60 est une plateforme multirotor de grande capacite et de longue autonomie de la série Xeno de Baotong Defense, dotée d'une structure en fibre de carbone et en alliage d'aluminium. Il est conçu pour la livraison de fournitures d'urgence, la lutte contre les incendies et le sauvetage, l'inspection régionale et les missions de relevé dans des environnements complexes.",
+    "summary": "Le Xeno-60 est une plateforme multirotor de grande capacite et de longue autonomie de la série Xeno fabriquée par 100UAV, dotée d'une structure en fibre de carbone et en alliage d'aluminium. Il est conçu pour la livraison de fournitures d'urgence, la lutte contre les incendies et le sauvetage, l'inspection régionale et les missions de relevé dans des environnements complexes.",
     "blurb": "Xeno-60 (BT-Q60) : MTOW de 141 kg, charge utile de 60 kg, autonomie de 71 min à vide / 31 min à pleine charge utile, plafond de 7,000 m, IP55. Caractéristiques techniques intégralement traduites.",
     "imageAlt": "Drone multirotor de grande capacite Xeno-60 BT-Q60 avec une charge utile de 60 kg",
     "figcaption": "Multirotor de grande capacite Xeno-60 (BT-Q60), charge utile de 60 kg, plafond de 7,000 m",

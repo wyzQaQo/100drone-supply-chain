@@ -2,8 +2,8 @@
   "crumbs": {
     "home": "Home",
     "products": "Products",
-    "services": "Services",
-    "supplyChain": "Supply Chain",
+    "services": "Capabilities",
+    "supplyChain": "Manufacturing",
     "blog": "Blog",
     "about": "About",
     "contact": "Contact"
@@ -22,7 +22,7 @@
     "xeno": {
       "name": "Xeno Series",
       "label": "Heavy-Lift Multirotor",
-      "desc": "Heavy-lift, long-endurance multirotor cargo UAVs with one-piece carbon-fibre / epoxy-foam airframes for logistics, emergency supply delivery, firefighting and aerial surveying."
+      "desc": "Heavy-lift, long-endurance multirotor cargo UAVs with one-piece carbon-fiber / epoxy-foam airframes for logistics, emergency relief delivery, firefighting and aerial surveying."
     },
     "rylen": {
       "name": "Rylen Series",
@@ -52,55 +52,55 @@
   },
   "serviceOfferings": [
     {
-      "name": "Drone Component Sourcing",
-      "description": "Sourcing of UAV components — flight controllers, ESCs, motors, propellers, batteries, and connectors — from vetted Shenzhen and Guangdong factories, with consolidated shipping and pre-shipment inspection.",
-      "serviceType": "UAV component sourcing"
+      "name": "Avionics, Power & Harness Production",
+      "description": "In-house SMT PCBA assembly, custom aerospace PTFE/silicone wire harnesses, 400–800 V DC tethered power electronics, and high-discharge battery pack integration with 100% AOI and burn-in testing.",
+      "serviceType": "UAV avionics and power manufacturing"
     },
     {
-      "name": "UAV Engineering Support",
-      "description": "Engineering support for drone programs including airframe design review, bill-of-materials rationalisation, component substitution, and prototype iteration with Chinese manufacturing partners.",
-      "serviceType": "UAV engineering support"
+      "name": "5-Axis CNC & Composite Airframes",
+      "description": "Direct factory 5-axis CNC machining of 7075-T6 aluminum and titanium hardware alongside autoclave-cured carbon-fiber and epoxy-foam industrial UAV airframes verified by CMM.",
+      "serviceType": "UAV CNC and composite airframe manufacturing"
     },
     {
-      "name": "Supply Chain Management",
-      "description": "End-to-end UAV supply chain management covering supplier qualification, purchase order consolidation, production scheduling, and export documentation for drone manufacturers outside China.",
-      "serviceType": "UAV supply chain management"
+      "name": "Payload & NDT System Integration",
+      "description": "In-house mechanical, electrical, and firmware integration of radiometric 640×512 thermal gimbals, airborne ultrasonic thickness (UT) NDT probes, and stabilized mission payloads.",
+      "serviceType": "UAV payload and NDT integration"
     },
     {
-      "name": "Quality Control and Inspection",
-      "description": "Pre-shipment quality control for drone components, including incoming inspection, functional testing, and defect reporting before goods leave China.",
-      "serviceType": "UAV quality control"
+      "name": "Ground Support & Tether Stations",
+      "description": "In-house fabrication of 6 kW to 40 kW DC tethered UAV ground power stations, automated fiber-optic tether reels, rugged ground control consoles, and launch rails.",
+      "serviceType": "UAV ground support equipment manufacturing"
     },
     {
-      "name": "China Sourcing Representation",
-      "description": "Acting as a single on-the-ground contact in China for international drone companies that need factory visits, price negotiation, and supplier relationship management without opening a local office.",
-      "serviceType": "China sourcing representation"
+      "name": "OEM/ODM Engineering & Flight QA",
+      "description": "End-to-end OEM/ODM drone manufacturing from DFM drawing review and EVT prototyping through ISO 9001 serial production, full-load burn-in, acceptance flight testing, and direct export dispatch.",
+      "serviceType": "OEM ODM UAV manufacturing"
     }
   ],
   "org": {
-    "description": "Access China's complete UAV manufacturing ecosystem through a single partner. Components, engineering, sourcing, and quality control for global drone programs.",
+    "description": "Vertically integrated OEM/ODM industrial UAV manufacturer building heavy-lift carbon-fiber platforms, tethered ground power stations, offshore wind & solar NDT payloads, and 5-axis CNC hardware in-house.",
     "knowsAbout": [
-      "UAV supply chain management",
-      "Drone component sourcing",
-      "Carbon fiber airframe manufacturing",
-      "FPV drone assembly",
-      "UAV quality control and inspection",
-      "China export logistics for drone parts"
+      "Industrial UAV OEM manufacturing",
+      "Carbon-fiber autoclave airframe production",
+      "5-axis CNC aerospace machining",
+      "Tethered UAV ground power stations",
+      "Offshore wind and solar NDT drone payloads",
+      "ISO 9001 UAV quality assurance and flight testing"
     ],
-    "slogan": "China UAV Supply Chain Partner"
+    "slogan": "Industrial UAV & Payload Manufacturer"
   },
   "serviceCatalog": {
-    "name": "China UAV Supply Chain Services",
-    "description": "A single partner for the complete Chinese UAV manufacturing ecosystem: component sourcing, engineering support, supply chain management, quality control, and China-based representation for international drone programs.",
-    "catalogName": "UAV Supply Chain Services",
-    "priceNote": "Enquiry only — contact 100UAV for pricing and lead time."
+    "name": "100UAV In-House Manufacturing Capabilities",
+    "description": "Vertically integrated direct OEM/ODM manufacturing for industrial UAV programs: avionics and tethered power electronics, 5-axis CNC machining, autoclave carbon airframes, NDT payload integration, and ISO 9001 flight QA.",
+    "catalogName": "In-House UAV Manufacturing Capabilities",
+    "priceNote": "Direct factory quote on enquiry — contact 100UAV for pricing and lead time."
   },
   "itemLists": {
-    "uavPlatforms": "UAV Platforms",
-    "supplyChainServices": "UAV Supply Chain Services",
-    "manufacturingHubs": "China UAV Manufacturing Hubs",
-    "manufacturingSpecialty": "Manufacturing specialty",
-    "china": "China"
+    "uavPlatforms": "Factory-Built UAV Platforms",
+    "supplyChainServices": "In-House UAV Manufacturing Capabilities",
+    "manufacturingHubs": "100UAV In-House Production Workshops",
+    "manufacturingSpecialty": "Workshop capability",
+    "china": "In-House Facility"
   },
-  "location": "Shenzhen, Guangdong, China"
+  "location": "ISO 9001 Industrial UAV Facility"
 }

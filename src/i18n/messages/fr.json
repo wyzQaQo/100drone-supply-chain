@@ -1,605 +1,609 @@
 {
   "site": {
     "name": "100UAV",
-    "tagline": "Partenaire Chaîne d'Approvisionnement UAV en Chine"
+    "tagline": "Fabricant Industriel de Drones et Charges Utiles"
   },
   "nav": {
-    "services": "Services",
-    "supplyChain": "Chaîne d'Approvisionnement",
-    "about": "À Propos",
+    "services": "Capacités",
+    "supplyChain": "Fabrication",
+    "about": "À propos",
     "blog": "Blog",
     "contact": "Contact",
-    "rfq": "DEMANDER UN DEVIS",
+    "rfq": "DEVIS / RFQ",
     "products": "Produits"
   },
   "hero": {
-    "eyebrow": "Partenaire Chaîne d'Approvisionnement UAV en Chine",
-    "headline": "Accédez à l'Écosystème\nde Fabrication UAV\nen Chine",
-    "subtext": "Composants, connecteurs, faisceaux de câbles, intégration de charge utile, équipement de soutien au sol et support technique — le tout via un seul partenaire.",
-    "cta_primary": "Demander un Devis",
-    "cta_secondary": "Explorer les Services",
-    "key_message": "Un Contact. Des Milliers de Fournisseurs Chinois d'UAV."
+    "eyebrow": "Fabricant Direct ISO 9001 de Drones Industriels",
+    "headline": "Plateformes UAV\nde Précision &\nFabrication OEM",
+    "subtext": "Fabrication interne de cellules en fibre de carbone forte charge, stations captives 400–800 V CC, charges NDT éolien/solaire et sous-ensembles CNC 5 axes — construits et testés en vol sur nos propres lignes.",
+    "cta_primary": "Demander un Devis Usine",
+    "cta_secondary": "Voir Nos Capacités",
+    "key_message": "Directement de Notre Usine. Conçu, Fabriqué et Testé en Vol en Interne."
   },
   "whyChina": {
-    "eyebrow": "Pourquoi la Chine",
-    "headline": "L'Écosystème de Fabrication\nde Drones le Plus Complet au Monde",
-    "subtext": "La Chine produit la majorité des composants de drones commerciaux mondiaux et possède l'un des écosystèmes de fabrication UAV les plus complets — de l'électronique et des connecteurs aux cellules et à l'intégration de charge utile."
+    "eyebrow": "Fabrication Interne",
+    "headline": "Production UAV\nIntégrée Verticalement\nSous Un Même Toit",
+    "subtext": "Du drapage préimprégné carbone et de l'usinage CNC 5 axes à l'électronique de puissance captive et aux essais en vol de réception, chaque sous-système critique est fabriqué et vérifié dans notre usine."
   },
   "stats": {
-    "suppliers": "Fournisseurs Qualifiés",
-    "components": "Composants Sourcés",
-    "countries": "Pays Desservis",
-    "delivery": "Livraison à Temps"
+    "suppliers": "Cellules de Production Propres",
+    "components": "Testés en Charge et en Vol",
+    "countries": "Pays Livrés",
+    "delivery": "Expédition Ponctuelle Usine"
   },
   "services": {
-    "eyebrow": "Ce Que Nous Faisons",
-    "headline": "Votre Bureau\nd'Ingénierie en Chine",
-    "subtext": "Nous ne nous contentons pas de sourcer des pièces — nous sommes votre équipe chaîne d'approvisionnement, équipe qualité et équipe d'ingénierie sur le terrain en Chine.",
-    "inquire": "Demander",
-    "componentsSourcing": "Sourcing de Composants UAV",
-    "componentsSubtitle": "CONNECTEURS · CÂBLAGE · RF · ANTENNES · BATTERIES",
-    "componentsDesc": "Accédez à des milliers de fabricants chinois qualifiés de composants via un point de contact unique. Nous sourçons, qualifions et consolidons les connecteurs, faisceaux de câbles, composants RF, antennes et systèmes d'alimentation.",
+    "eyebrow": "Capacités Directes d'Usine",
+    "headline": "Production Interne\nde la Matière Première\nau Vol de Réception",
+    "subtext": "Aucun intermédiaire commercial — vous échangez directement avec les ingénieurs et ateliers qui fabriquent vos cellules, stations d'alimentation et charges utiles.",
+    "inquire": "Demander un devis",
+    "componentsSourcing": "Avionique, Puissance & Faisceaux",
+    "componentsSubtitle": "PCBA · FAISCEAUX · PUISSANCE CAPTIVE · BATTERIES",
+    "componentsDesc": "Assemblage SMT interne, faisceaux aéronautiques PTFE/silicone, électronique captive 400–800 V CC et packs batteries haute décharge avec contrôle AOI 100 % et rodage pleine charge.",
     "componentsFeatures": [
-      "Connecteurs industriels haute fiabilité",
-      "Conception et production de faisceaux de câbles sur mesure",
-      "Composants RF : antennes, amplificateurs, filtres",
-      "Sourcing de packs batteries Li-Po / Li-Ion",
-      "Consolidation de composants et logistique"
+      "Lignes SMT sous contrôle ESD et PCBA industriel",
+      "Faisceaux de câblage PTFE/silicone sur mesure",
+      "Alimentation captive 400–800 V CC et enrouleurs fibre optique",
+      "Intégration de packs intelligents Li-Po / Li-Ion",
+      "Inspection optique automatique (AOI) 100 % et burn-in"
     ],
-    "mechanicalParts": "Pièces Mécaniques et Structures",
-    "mechanicalSubtitle": "CNC · FIBRE DE CARBONE · CELLULE · MOULES",
-    "mechanicalDesc": "Composants mécaniques de précision fabriqués selon vos spécifications. Des pièces en aluminium usinées CNC aux structures de cellule en fibre de carbone.",
+    "mechanicalParts": "CNC 5 Axes & Cellules Carbone",
+    "mechanicalSubtitle": "CNC · FIBRE DE CARBONE · AUTOCLAVE · MOULES",
+    "mechanicalDesc": "Fabrication directe de structures de précision : pièces CNC 5 axes en aluminium 7075-T6 et titane (±0,01 mm) et cellules monocoques en fibre de carbone polymérisées en autoclave.",
     "mechanicalFeatures": [
-      "Usinage CNC 5 axes (aluminium, titane, acier)",
-      "Stratification et fabrication de fibre de carbone",
-      "Moulage par injection pour volumes de production",
-      "Composants structurels de cellule",
-      "Prototypage rapide et production en petites séries"
+      "Usinage CNC 5 axes (aluminium 7075-T6, titane, inox)",
+      "Drapage préimprégné carbone et cuisson autoclave",
+      "Fabrication interne de moules et outillages rapides",
+      "Anodisation dure, étanchéité et protection IP55",
+      "Contrôle tridimensionnel CMM et CND ultrasons"
     ],
-    "payloadIntegration": "Systèmes d'Intégration de Charge Utile",
-    "payloadSubtitle": "EO/IR · NACELLE · CAMÉRA · CAPTEUR",
-    "payloadDesc": "Intégrez des charges utiles sophistiquées dans vos plateformes UAV. Nous sourçons nacelles, caméras, capteurs EO/IR et assurons une intégration mécanique et électrique transparente.",
+    "payloadIntegration": "Intégration Charges Utiles & CND",
+    "payloadSubtitle": "EO/IR · THERMIQUE · CND ULTRASONS · NACELLE",
+    "payloadDesc": "Intégration mécanique, électrique et logicielle de nacelles thermiques radiométriques 640×512, sondes ultrasonores d'épaisseur (UT) et capteurs de mission directement sur nos lignes.",
     "payloadFeatures": [
-      "Systèmes de nacelle EO/IR (2 et 3 axes)",
-      "Intégration de caméras haute résolution",
-      "Charges utiles d'imagerie thermique",
-      "Solutions de montage de charge utile sur mesure",
-      "Vérification de compatibilité contrôleur de vol"
+      "Nacelles EO/IR thermiques stabilisées 2 et 3 axes",
+      "Bras de contact CND ultrasons (UT) embarqués",
+      "Fixations CNC rapides et amortissement vibratoire",
+      "Intégration MAVLink / SDK et bus d'alimentation",
+      "Calibration sur banc et validation en vol réel"
     ],
-    "groundSupport": "Équipement de Soutien au Sol",
-    "groundSubtitle": "LANCEUR · STATION SOL · TEST · MAINTENANCE",
-    "groundDesc": "Solutions complètes de soutien au sol incluant systèmes de lancement, stations de contrôle au sol, équipements de test et outils de maintenance pour opérations UAV professionnelles.",
+    "groundSupport": "Stations Sol & Systèmes Captifs",
+    "groundSubtitle": "STATION CAPTIVE · GCS · LANCEMENT · BANCS",
+    "groundDesc": "Infrastructure sol complète fabriquée en interne : stations d'alimentation captive 6 kW–40 kW CC, consoles GCS durcies, rails de lancement et kits de maintenance terrain.",
     "groundFeatures": [
+      "Stations sol captives 6 kW à 40 kW CC",
+      "Enrouleurs fibre optique à tension régulée automatiquement",
+      "Stations de contrôle sol portables durcies (GCS)",
       "Systèmes de lancement pneumatiques et sur rail",
-      "Stations de contrôle au sol portables",
-      "Équipement de test et diagnostic de terrain",
-      "Valises de transport et kits de terrain",
-      "Outillage de maintenance et réparation"
+      "Valises de transport, kits de rechange et bancs d'essai"
     ],
-    "supplierQual": "Qualification et Gestion des Fournisseurs",
-    "supplierQualSubtitle": "AUDIT · INSPECTION · QUALIFICATION · EXPÉDITION",
-    "supplierQualDesc": "Votre équipe d'ingénierie et qualité en Chine. Nous trouvons, auditons et qualifions les usines, réalisons des inspections et gérons l'ensemble du processus approvisionnement-expédition.",
+    "supplierQual": "Ingénierie OEM/ODM & QA Vol",
+    "supplierQualSubtitle": "DFM · ISO 9001 · ESSAI EN VOL · EXPORT",
+    "supplierQualDesc": "Fabrication OEM et ODM complète, de l'analyse CAD/DFM et prototypes EVT jusqu'à la série ISO 9001, rodage pleine charge, vol de réception et expédition internationale directe.",
     "supplierQualFeatures": [
-      "Identification d'usines et correspondance de capacités",
-      "Audits d'usine sur site (management qualité ISO 9001 et capabilité)",
-      "Inspection et test avant expédition",
-      "Documentation qualité et traçabilité",
-      "Logistique d'exportation et dédouanement"
+      "Revue DFM directe en usine et allègement structural",
+      "Traçabilité documentée des lots et matières ISO 9001",
+      "Inspection premier article (FAI) et suivi SPC en ligne",
+      "Rodage environnemental pleine charge et procès-verbaux de vol",
+      "Caisses export sur mesure et expédition directe usine"
     ],
-    "needService": "Besoin de ce service ?",
-    "needServiceBody": "Envoyez-nous vos exigences et nous vous mettrons en relation avec des fournisseurs qualifiés sous 48 heures.",
-    "submitRfq": "Envoyer la demande"
+    "needService": "Prêt à fabriquer directement en usine ?",
+    "needServiceBody": "Transmettez vos plans CAD ou spécifications — nos ingénieurs répondent sous 24 h avec une revue DFM et un tarif direct usine.",
+    "submitRfq": "Demander un Devis Usine"
   },
   "process": {
-    "eyebrow": "Comment Ça Marche",
-    "headline": "De la Demande à la\nLivraison en 5 Étapes",
+    "eyebrow": "Processus de Production",
+    "headline": "Du Plan CAD à la\nLivraison Testée en Vol\nen 5 Étapes",
     "steps": [
       {
         "number": "01",
-        "title": "Définition des Exigences",
-        "desc": "Vous nous envoyez vos spécifications de composants, plans et exigences de qualité.",
+        "title": "Revue DFM & Spécifications",
+        "desc": "Nos ingénieurs d'usine analysent vos fichiers STEP, bilan de masse et contraintes terrain pour verrouiller tolérances et matériaux.",
         "details": [
-          "Revue des spécifications techniques",
-          "Analyse du coût cible",
-          "Planification des délais"
+          "Revue de faisabilité CAD et GD&T",
+          "Sélection matériaux et drapage",
+          "Planning industriel cible"
         ]
       },
       {
         "number": "02",
-        "title": "Mise en Relation Fournisseurs",
-        "desc": "Nous comparons vos exigences avec plus de 500 fournisseurs qualifiés dans notre réseau.",
+        "title": "Outillage & Prototype EVT",
+        "desc": "Nous usinons montages et moules composites en interne et assemblons des prototypes fonctionnels prêts pour essais sur banc.",
         "details": [
-          "Mise en correspondance des capacités",
-          "Présélection des fournisseurs",
-          "Diffusion des demandes"
+          "Moules et outillages CNC internes",
+          "Cellule carbone et faisceaux",
+          "Prototype EVT fonctionnel"
         ]
       },
       {
         "number": "03",
-        "title": "Audit et Qualification",
-        "desc": "Audits d'usine sur site, validation d'échantillons et vérification des capacités.",
+        "title": "Validation & Essai en Vol",
+        "desc": "Chaque prototype passe le contrôle CMM, les essais de puissance pleine charge et la qualification en vol avant la série.",
         "details": [
-          "Audit ISO 9001 et procédé",
-          "Inspection de la ligne de production",
-          "Validation des échantillons"
+          "Premier article CMM et AOI",
+          "Essais thermiques et de charge",
+          "Rapport de qualification en vol"
         ]
       },
       {
         "number": "04",
-        "title": "Production et Contrôle Qualité",
-        "desc": "Fabrication avec contrôle qualité en ligne et inspection avant expédition.",
+        "title": "Production Série & QC",
+        "desc": "Fabrication ISO 9001 maîtrisée dans nos ateliers composites, CNC et avionique avec SPC continu et rodage 100 %.",
         "details": [
-          "Suivi des jalons",
-          "Inspection en ligne",
-          "Contrôle avant expédition"
+          "Traçabilité lots et préimprégnés",
+          "Suivi SPC en cours de production",
+          "Rodage 100 % puissance et télémétrie"
         ]
       },
       {
         "number": "05",
-        "title": "Consolidation et Expédition",
-        "desc": "Consolidation multi-fournisseurs, documentation d'exportation et logistique mondiale.",
+        "title": "Réception & Expédition Directe",
+        "desc": "Chaque système part avec carnet de vol de réception signé, certificats matières, emballage export et livraison directe.",
         "details": [
-          "Groupage multi-fournisseurs",
-          "Documents d'exportation",
-          "Logistique mondiale"
+          "Procès-verbal de vol signé",
+          "Conformité et caisses export",
+          "Expédition internationale directe"
         ]
       }
     ],
-    "subtext": "Cinq étapes. Un seul contact. Zéro casse-tête de chaîne d'approvisionnement."
+    "subtext": "Cinq étapes maîtrisées. Un seul site industriel. Responsabilité directe d'ingénierie."
   },
   "clients": {
-    "eyebrow": "Qui Nous Servons",
-    "headline": "Conçu pour les\nProgrammes de Drones\nà Toute Échelle",
-    "subtext": "Des startups en phase de prototype aux programmes gouvernementaux — nos services de chaîne d'approvisionnement évoluent avec vous.",
+    "eyebrow": "Pour Qui Nous Fabriquons",
+    "headline": "Production Usine pour\nProgrammes UAV Industriels\nà Toute Échelle",
+    "subtext": "Des prototypes EVT sur mesure aux livraisons récurrentes de flottes — nos lignes évoluent directement avec votre programme.",
     "tier1": {
-      "title": "Startups et Marques de Drones",
-      "desc": "Du prototype à la production. Nous aidons les startups de drones à naviguer dans l'écosystème de fabrication chinois, réduisant le délai de mise sur le marché et les coûts de développement.",
+      "title": "OEM & Marques de Drones",
+      "desc": "Cellules, modules de puissance et sous-ensembles en marque blanche ou sur cahier des charges fabriqués en interne sans marge d'intermédiaire.",
       "examples": [
-        "Marques de drones commerciaux",
-        "Startups de drones grand public",
-        "Développeurs d'applications de niche"
+        "Marques de drones industriels et professionnels",
+        "Concepteurs de drones captifs et d'inspection",
+        "Fabricants spécialisés de charges utiles"
       ]
     },
     "tier2": {
       "title": "Intégrateurs de Systèmes",
-      "desc": "Pour les entreprises construisant des solutions UAV complètes. Nous sourçons les composants, gérons les chaînes d'approvisionnement de sous-ensembles et assurons la compatibilité au niveau système.",
+      "desc": "Plateformes industrielles prêtes au vol, stations captives 400–800 V CC et charges CND calibrées avec support CAD et SDK direct.",
       "examples": [
-        "Intégrateurs de systèmes de défense",
-        "Fournisseurs de solutions UAV industrielles",
-        "Contractants de projets gouvernementaux"
+        "Intégrateurs inspection éolien offshore et solaire PV",
+        "Opérateurs réseaux électriques et pipelines",
+        "Fournisseurs de robotique aérienne industrielle"
       ]
     },
     "tier3": {
-      "title": "Entreprises et Gouvernement",
-      "desc": "Approvisionnement à l'échelle pour grands programmes. Gestion dédiée de la chaîne d'approvisionnement, assurance qualité et partenariats de fabrication à long terme.",
+      "title": "Flottes Entreprises & Sécurité Civile",
+      "desc": "Production directe de flottes pour opérations continues, soutenue par la continuité pièces détachées, la traçabilité par lot et le support ingénierie.",
       "examples": [
-        "Programmes de police et patrouille frontalière",
-        "Flottes d'inspection énergétique",
-        "Opérations UAV agricoles"
+        "Flottes secours et lutte anti-incendie",
+        "Opérateurs d'inspection énergétique",
+        "Équipes logistique haute altitude et cartographie"
       ]
     },
-    "typical": "Clients Typiques"
+    "typical": "Programmes Types"
   },
   "oneContact": {
-    "eyebrow": "Votre Équipe Opérationnelle en Chine",
-    "headline": "Un Contact.\nChaîne d'Approvisionnement Complète.",
-    "subtext": "Nous ne sommes pas un agent d'achat. Nous sommes votre bureau d'ingénierie dédié, équipe qualité et gestion de chaîne d'approvisionnement sur le terrain en Chine. Une relation remplace des dizaines de relations fournisseurs.",
+    "eyebrow": "Usine OEM Directe",
+    "headline": "Direct d'Usine.\nZéro Intermédiaire.",
+    "subtext": "Échangez directement avec les ingénieurs qui pilotent nos centres CNC, autoclaves et zones d'essais en vol. Tarifs directs usine, maîtrise DFM et traçabilité intégrale.",
     "bullets": [
-      "Un point de contact pour plus de 500 fournisseurs qualifiés",
-      "Expertise en ingénierie pour traduire vos spécifications en production",
-      "Contrôle qualité sur site dans chaque centre de fabrication",
-      "Consolidation multi-fournisseurs pour une logistique sans faille"
+      "Quatre ateliers intégrés verticalement sous certification ISO 9001",
+      "Échange direct d'ingénieur à ingénieur pour développements OEM/ODM",
+      "Contrôles internes CMM, AOI, CND ultrasons et burn-in 100 %",
+      "Essai en vol de réception avant expédition avec rapport signé"
     ],
-    "heroHeadline": "Un Contact.\nDes Milliers de\nFournisseurs UAV en Chine.",
-    "heroSubtext": "Cessez de gérer des dizaines de relations fournisseurs dans des usines, des villes et des langues différentes. Laissez 100UAV être votre point de contact unique pour tout l'écosystème de fabrication UAV chinois.",
+    "heroHeadline": "Direct d'Usine.\nConçu et Fabriqué\nen Interne.",
+    "heroSubtext": "Évitez les courtiers et marges empilées. Collaborez directement avec un fabricant industriel ISO 9001 doté de ses propres ateliers composites, CNC 5 axes, puissance et essais en vol.",
     "props": [
       {
-        "title": "Votre Bureau d'Ingénierie",
-        "desc": "Traduction technique, revue de conception et support d'ingénierie sur le terrain en Chine."
+        "title": "Ingénierie Interne",
+        "desc": "Revue CAD/DFM directe, outillages sur mesure et intégration charges utiles par notre bureau R&D."
       },
       {
-        "title": "Votre Équipe Qualité",
-        "desc": "Audits en usine, inspections en ligne et vérification qualité avant expédition."
+        "title": "Lignes Propres",
+        "desc": "Cuisson carbone autoclave, CNC 5 axes, électronique de puissance SMT et faisceaux aéronautiques."
       },
       {
-        "title": "Votre Équipe Chaîne d'Approvisionnement",
-        "desc": "Gestion des fournisseurs, suivi de production, groupage et logistique."
+        "title": "100 % Essais Réception",
+        "desc": "Chaque drone, station captive et charge CND valide burn-in, contrôles CMM/AOI et vol d'acceptation."
       }
     ],
-    "cta": "Lancer votre demande"
+    "cta": "Demander un Devis Direct Usine"
   },
   "contactHome": {
-    "eyebrow": "Parlons",
-    "headline": "Prêt à Accéder\nà la Chaîne d'Approvisionnement\nde Drones Chinoise?",
-    "subtext": "Envoyez-nous vos exigences. Nous répondrons sous 24 heures avec une proposition préliminaire de fournisseurs et de sourcing.",
-    "form_title": "Demande de Devis Rapide",
+    "eyebrow": "Bureau d'Ingénierie Usine",
+    "headline": "Lancez Votre Projet\nUAV Directement\nen Usine",
+    "subtext": "Envoyez vos plans CAD, spécifications charges utiles ou volumes cibles. Nos ingénieurs d'usine répondent sous 24 h avec avis DFM et tarif direct.",
+    "form_title": "RFQ Direct Usine",
     "name": "Nom",
     "namePlaceholder": "Votre nom",
-    "email": "Email",
-    "emailPlaceholder": "achats@votreentreprise.fr",
-    "message": "De quoi avez-vous besoin?",
-    "messagePlaceholder": "Décrivez vos exigences en composants, assemblages ou projet...",
-    "submit": "Envoyer la Demande",
+    "email": "E-mail",
+    "emailPlaceholder": "engineering@votreentreprise.com",
+    "message": "Spécifications du projet",
+    "messagePlaceholder": "Décrivez plateforme UAV, station captive, charge CND ou besoin OEM/ODM...",
+    "submit": "Envoyer la RFQ Usine",
     "emailContact": "sales@100uav.com",
     "whatsapp": "WhatsApp",
-    "validationError": "Veuillez renseigner tous les champs obligatoires avec une adresse e-mail professionnelle valide.",
-    "submittedNotice": "Demande validée. Pour une étude technique immédiate, écrivez-nous ou contactez-nous sur WhatsApp."
+    "validationError": "Veuillez remplir tous les champs requis avec un e-mail professionnel valide.",
+    "submittedNotice": "Brouillon RFQ validé. Pour une revue immédiate, contactez nos ingénieurs d'usine par e-mail ou WhatsApp."
   },
   "footer": {
-    "tagline": "Connecter les programmes UAV mondiaux à l'écosystème de fabrication complet de la Chine. Un contact. Des milliers de fournisseurs.",
-    "operational": "OPÉRATIONNEL",
-    "est": "DEPUIS",
+    "tagline": "Fabricant OEM/ODM direct de plateformes UAV industrielles, stations captives et charges CND éolien/solaire. Conçu et testé en vol en interne.",
+    "operational": "PRODUCTION ACTIVE",
+    "est": "FONDÉ EN",
     "navigate": "NAVIGATION",
     "services": [
-      "Sourcing de composants UAV",
-      "Pièces mécaniques et structures",
-      "Systèmes d'intégration de charge utile",
-      "Équipements de soutien au sol",
-      "Qualification et gestion des fournisseurs"
+      "Avionique, Puissance & Faisceaux",
+      "CNC 5 Axes & Cellules Carbone",
+      "Intégration Charges Utiles & CND",
+      "Stations Sol & Systèmes Captifs",
+      "Ingénierie OEM/ODM & QA Vol"
     ],
     "contact": "CONTACT",
     "copyright": "TOUS DROITS RÉSERVÉS.",
     "privacy": "CONFIDENTIALITÉ",
     "terms": "CONDITIONS",
-    "brandTag": "Chaîne d'Approvisionnement",
-    "servicesHeading": "SERVICES",
-    "contactHeading": "CONTACT",
-    "blurb": "Nous relions les programmes UAV mondiaux à l'écosystème industriel complet de la Chine. Un contact. Des milliers de fournisseurs.",
+    "brandTag": "Usine OEM",
+    "servicesHeading": "CAPACITÉS",
+    "contactHeading": "USINE DIRECTE",
+    "blurb": "Fabricant OEM/ODM direct de plateformes UAV industrielles, stations captives et charges CND éolien/solaire. Fabriqué et testé en vol en interne.",
     "rights": "Tous droits réservés.",
-    "toggleMenu": "Ouvrir le menu"
+    "toggleMenu": "Basculer le menu"
   },
   "hubs": {
-    "shenzhen": {
-      "name": "Shenzhen",
-      "specialty": "Électronique, PCB, Capteurs, Contrôleurs de Vol",
-      "desc": "La capitale mondiale de l'électronique grand public et de l'innovation drones. Abrite des milliers de fabricants de PCB, distributeurs de composants et centres R&D UAV."
+    "avionics": {
+      "name": "Avionique, Puissance & SMT",
+      "specialty": "400–800 V CC · Contrôle Vol · PCBA · AOI",
+      "desc": "Lignes SMT sous contrôle ESD produisant convertisseurs captifs sol, cartes contrôleur de vol et modules de télémétrie blindés EMI."
     },
-    "dongguan": {
-      "name": "Dongguan",
-      "specialty": "Usinage CNC, Moulage par Injection, Connecteurs",
-      "desc": "La zone de fabrication de précision la plus concentrée au monde. Spécialisée dans les pièces CNC haute tolérance, moules et connecteurs industriels."
+    "cnc": {
+      "name": "Usinage CNC 5 Axes",
+      "specialty": "Alu 7075-T6 · Titane · ±0,01 mm CMM",
+      "desc": "Centres de fraisage et tournage 5 axes internes pour supports moteurs, verrous rapides, nacelles et boîtiers IP55 contrôlés CMM."
     },
-    "suzhou": {
-      "name": "Suzhou",
-      "specialty": "Fibre de Carbone, Composites, Pièces de Précision",
-      "desc": "Le centre des matériaux avancés de la Chine. Leader en fabrication de fibre de carbone, composants de cellule composites et ingénierie mécanique de précision."
+    "composites": {
+      "name": "Composites Fibre de Carbone",
+      "specialty": "Drapage Préimprégné · Autoclave · Monocoque",
+      "desc": "Salles blanches climatisées et autoclaves moulant des cellules industrielles légères en fibre de carbone et mousse époxy."
     },
-    "changzhou": {
-      "name": "Changzhou",
-      "specialty": "Faisceaux de Câbles, Ensembles de Câbles, Batteries",
-      "desc": "Centre de fabrication clé pour faisceaux de câbles, ensembles de câbles et packs batteries de grade EV applicables aux systèmes d'alimentation UAV."
+    "assembly": {
+      "name": "Assemblage & Essais en Vol",
+      "specialty": "Faisceaux PTFE · Enrouleurs Fibre · Vol Réception",
+      "desc": "Baies finales dédiées aux faisceaux aéronautiques, tambours fibre optique aramide, équilibrage dynamique, burn-in et vols d'acceptation."
     }
   },
   "supplyChain": {
-    "eyebrow": "Chaîne d'Approvisionnement",
-    "headline": "Centres de Fabrication\nUAV en Chine",
-    "subtext": "Chaque ville de la ceinture de fabrication de drones en Chine se spécialise dans différentes capacités. Nous savons où trouver la bonne usine pour vos exigences.",
-    "advantage": "L'Avantage Chine",
+    "eyebrow": "Fabrication Interne",
+    "headline": "Lignes & Ateliers\nde Production UAV",
+    "subtext": "Chaque plateforme 100UAV, station captive et charge CND est fabriquée dans nos quatre ateliers internes intégrés — pour un prix direct usine, une itération rapide et zéro intermédiaire.",
+    "advantage": "Pourquoi la Fabrication OEM Directe",
     "advantage1": {
-      "title": "Effet Cluster",
-      "desc": "Les fabricants se regroupent géographiquement, créant des réseaux denses de fournisseurs spécialisés. Une startup de drones à Shenzhen peut prototyper un UAV complet en quelques semaines en utilisant uniquement des fournisseurs locaux."
+      "title": "Intégration Verticale Sous Un Toit",
+      "desc": "Moulage carbone, CNC 5 axes, électronique de puissance et intégration finale travaillent côte à côte en usine — supprimant les écarts de tolérance entre sous-traitants."
     },
     "advantage2": {
-      "title": "Échelle et Rapidité",
-      "desc": "Les usines chinoises peuvent passer du prototype à la production de masse plus rapidement que partout ailleurs dans le monde. Les délais d'outillage, la montée en production et l'efficacité des coûts sont inégalés."
+      "title": "Montée Rapide du Prototype à la Série",
+      "desc": "Notre atelier moules et outillages rapides fait passer votre programme du gel CAD/DFM et des prototypes EVT à la série répétable sur les mêmes lignes calibrées."
     },
     "advantage3": {
-      "title": "Écosystème Complet",
-      "desc": "Des matières premières aux assemblages finis — chaque étape de la chaîne d'approvisionnement existe dans un rayon de 200 km. Aucun autre pays n'offre ce niveau d'intégration de fabrication pour les composants UAV."
+      "title": "Traçabilité Complète & ISO 9001",
+      "desc": "Chaque aéronef, enrouleur haute tension et capteur CND sort avec certificats matières, relevés CMM/AOI et carnet d'essai en vol signé."
     },
     "hubs": {
-      "shenzhen": {
-        "specialty": "Électronique, PCB, capteurs, contrôleurs de vol",
-        "description": "La capitale mondiale de l'électronique grand public et de l'innovation drone. Des milliers de fabricants de PCB, distributeurs de composants et centres de R&D UAV."
+      "avionics": {
+        "name": "Atelier Avionique, Puissance & SMT",
+        "specialty": "400–800 V CC · Contrôle Vol · PCBA · Blindage EMI",
+        "description": "Lignes SMT ESD et électronique haute tension produisant stations captives 6 kW–40 kW, convertisseurs embarqués CC-CC et cartes PCBA contrôlées AOI 100 %."
       },
-      "dongguan": {
-        "specialty": "Usinage CNC, injection plastique, connecteurs",
-        "description": "La zone de fabrication de précision la plus concentrée au monde. Spécialisée dans les pièces CNC haute tolérance, les moules et les connecteurs industriels."
+      "cnc": {
+        "name": "CNC 5 Axes & Outillage de Précision",
+        "specialty": "Alu 7075-T6 · Titane · Moules · ±0,01 mm CMM",
+        "description": "Centres CNC 5 axes internes réalisant pièces structurales, verrous rapides de nacelles, bras CND ultrasons et boîtiers étanches validés sur CMM."
       },
-      "suzhou": {
-        "specialty": "Fibre de carbone, composites, assemblage de précision",
-        "description": "Base de composites et d'assemblage de précision pour les programmes aérospatiaux et UAV, avec une forte capacité de drapage en autoclave."
+      "composites": {
+        "name": "Laboratoire Composites Carbone & Cellules",
+        "specialty": "Préimprégné T700/T800 · Autoclave · Monocoque",
+        "description": "Salles climatisées de drapage préimprégné, stockage réfrigéré tracé par lot et autoclaves moulant des cellules haute rigidité contrôlées par ultrasons."
       },
-      "changzhou": {
-        "specialty": "Moteurs, ESC, systèmes de propulsion",
-        "description": "Le cluster propulsion : bobinage de moteurs brushless, assemblage d'ESC et outillage d'hélices concentrés dans une même ceinture industrielle."
+      "assembly": {
+        "name": "Centre Faisceaux, Propulsion & Essais Vol",
+        "specialty": "Faisceaux PTFE · Enrouleurs Fibre · Vol Réception",
+        "description": "Lignes finales pour faisceaux aéronautiques, tambours fibre optique renforcés aramide, équilibrage moteurs/hélices, burn-in thermique et essais en vol."
       }
     },
-    "sourcingTitle": "Comment nous sourçons sur toute la ceinture",
-    "sourcingLead": "Un programme UAV touche généralement trois ou quatre villes plutôt qu'une seule, car le meilleur drapage carbone, le meilleur contrôleur de vol et le meilleur bobinage moteur sont rarement dans le même parc industriel. Nous séquençons le travail pour que chaque pièce soit chiffrée par le fournisseur qui la maîtrise réellement.",
-    "sourcingStep1Title": "Revue des exigences.",
-    "sourcingStep1Body": "Nomenclature, coût unitaire cible, volume annuel prévu et périmètre de certification — cela décide quels pôles sont seulement candidats.",
-    "sourcingStep2Title": "Liste restreinte de fournisseurs.",
-    "sourcingStep2Body": "Trois à cinq usines par famille de composants, évaluées sur la capacité de procédé et non sur le seul prix.",
-    "sourcingStep3Title": "Échantillon et audit.",
-    "sourcingStep3Body": "Des échantillons physiques mesurés au plan, plus un contrôle sur site de la ligne qui exécutera votre commande.",
-    "sourcingStep4Title": "Lot pilote.",
-    "sourcingStep4Body": "Un petit lot de production avant le volume complet, pour que les problèmes d'outillage apparaissent tant qu'ils coûtent peu.",
-    "verifyTitle": "Ce qu'il faut vérifier avant de s'engager",
-    "verifyLead": "La plupart des échecs d'approvisionnement sont des échecs documentaires, pas industriels. Voici les quatre contrôles qui les détectent tôt.",
-    "verify1Title": "Données de capabilité procédé.",
-    "verify1Body": "Le Cpk sur les dimensions critiques, pas une affirmation de brochure sur les tolérances.",
-    "verify2Title": "Traçabilité matière.",
-    "verify2Body": "Le lot de préimprégné et la fibre sont traçables jusqu'au producteur, avec les relevés de stockage au congélateur.",
-    "verify3Title": "Rapports d'inspection.",
-    "verify3Body": "Inspection de première pièce et en cours de fabrication au plan, signée et datée.",
-    "verify4Title": "Conformité export et usage final.",
-    "verify4Body": "Si le composant relève du contrôle des exportations, et quelle déclaration d'usage final l'usine exigera de vous."
+    "sourcingTitle": "Notre Séquence de Production en 4 Étapes",
+    "sourcingLead": "Parce que moulage, usinage, électronique et essais en vol dépendent d'une seule direction industrielle, votre programme suit une chaîne transparente du plan à l'expédition.",
+    "sourcingStep1Title": "DFM et gel technique.",
+    "sourcingStep1Body": "Nos ingénieurs mécanique et électronique valident CAD, masse utile, indice IP et exigences normatives avant de lancer l'outillage.",
+    "sourcingStep2Title": "Outillage interne et prototype EVT.",
+    "sourcingStep2Body": "Moules composites, gabarits CNC et planches faisceaux sont réalisés en interne pour livrer des prototypes EVT mesurables en quelques semaines.",
+    "sourcingStep3Title": "Lot pilote et qualification vol.",
+    "sourcingStep3Body": "Une présérie valide tolérances répétables, stabilité 400–800 V CC et précision de la charge utile en conditions réelles de vol.",
+    "sourcingStep4Title": "Production série et burn-in.",
+    "sourcingStep4Body": "Fabrication série ISO 9001 avec lots tracés, suivi SPC continu et 100 % de tests puissance et réception en vol avant mise en caisse.",
+    "verifyTitle": "Jalons Internes de Contrôle Qualité",
+    "verifyLead": "La qualité est vérifiée directement à chaque poste de nos lignes — attestée par des rapports signés associés à chaque numéro de série.",
+    "verify1Title": "Capabilité procédé et données CMM.",
+    "verify1Body": "Interfaces CNC critiques et alésages contrôlés sur CMM avec indices Cpk réels, loin des simples promesses de catalogue.",
+    "verify2Title": "Traçabilité matières et préimprégnés.",
+    "verify2Body": "Chaque rouleau préimprégné, billette 7075-T6 et lot de cellules est tracé jusqu'au certificat métallurgique ou matière.",
+    "verify3Title": "FAI, AOI et rodage pleine charge.",
+    "verify3Body": "Inspection premier article (FAI), contrôle optique AOI sur PCBA et burn-in thermique continu pleine charge sur stations captives.",
+    "verify4Title": "Réception vol et conformité export.",
+    "verify4Body": "Chaque UAV et charge utile valide un protocole de vol signé accompagné des dossiers CE, RoHS, UN38.3 et export."
   },
   "about": {
-    "eyebrow": "À propos",
-    "headline": "Connecter les Programmes\nUAV Mondiaux\nà la Fabrication Chinoise",
-    "mission": "Notre Mission",
-    "missionText1": "100UAV a été fondée pour résoudre un problème critique : les entreprises UAV mondiales ont besoin d'accéder à l'écosystème inégalé de fabrication de composants de drones en Chine, mais gérer des dizaines de relations fournisseurs dans différentes villes, langues et normes de qualité est impossible sans expertise locale.",
-    "missionText2": "Nous sommes votre bureau d'ingénierie, équipe qualité et gestion de chaîne d'approvisionnement sur le terrain en Chine — vous offrant un point de contact unique pour des milliers de fournisseurs qualifiés à Shenzhen, Dongguan, Suzhou et Changzhou.",
-    "difference": "Ce Qui Nous Distingue",
+    "eyebrow": "À propos de 100UAV",
+    "headline": "Fabricant Industriel\nIntégré de Drones &\nCharges Utiles",
+    "mission": "Notre Mission Industrielle",
+    "missionText1": "Fondé en 2018, 100UAV est un fabricant dédié aux plateformes UAV industrielles et charges utiles de mission. Plutôt que de sous-traiter en ordre dispersé, nous avons réuni en interne le moulage carbone, la CNC 5 axes, l'électronique haute tension et les essais en vol.",
+    "missionText2": "Nos équipes produisent aujourd'hui directement des multirotors forte charge, VTOL voilure fixe, stations captives 400–800 V CC et charges CND éolien/solaire pour OEMs, intégrateurs et flottes mondiales.",
+    "difference": "Pourquoi Choisir Notre Usine",
     "differenceItems": [
-      "Plus de 500 usines qualifiées dans notre réseau d'approvisionnement",
-      "Équipe sur le terrain dans tous les principaux centres de fabrication",
-      "Expertise en ingénierie pour traduire vos spécifications en production",
-      "Contrôle qualité rigoureux avec inspection sur site",
-      "Point de contact unique — sans barrière linguistique, sans friction de fuseau horaire",
-      "Consolidation multi-fournisseurs pour une logistique sans faille"
+      "Quatre ateliers internes intégrés verticalement sous ISO 9001",
+      "Lien direct avec nos ingénieurs DFM, composites et avionique",
+      "Moulage carbone autoclave et CNC 5 axes précision ±0,01 mm",
+      "Lignes spécialisées puissance captive 6 kW–40 kW et charges CND",
+      "Traçabilité complète par lot : CMM, AOI, burn-in et procès-verbal de vol",
+      "Zéro marge d'intermédiaire et fabrication OEM/ODM flexible"
     ],
-    "team": "Notre Équipe",
-    "teamText": "Notre équipe rassemble des professionnels ayant de l'expérience dans des entreprises leaders en UAV, électronique et chaîne d'approvisionnement. Nous combinons une connaissance approfondie de la fabrication avec une expertise commerciale internationale pour combler le fossé entre les programmes mondiaux de drones et les usines chinoises.",
-    "clientsTitle": "Avec qui nous travaillons",
-    "clientsLead": "Nos clients sont des entreprises UAV qui ont dépassé la relation avec un fournisseur unique sans être prêtes à ouvrir leur propre bureau en Chine.",
+    "team": "Notre Équipe Ingénierie & Production",
+    "teamText": "Nos spécialistes composites aéronautiques, usineurs CNC 5 axes, ingénieurs puissance et pilotes d'essai travaillent sur un site unique, garantissant des cycles courts et une validation matérielle immédiate.",
+    "clientsTitle": "Pour Qui Nous Produisons",
+    "clientsLead": "Nous fabriquons pour des marques de drones, intégrateurs et exploitants exigeant responsabilité directe d'usine et régularité en série.",
     "clients": [
-      "Fabricants de drones sourçant cellules, propulsion et charges utiles en volume de production.",
-      "Programmes de défense et de sécurité publique exigeant une traçabilité documentée et une certification d'utilisateur final.",
-      "Fabricants de drones agricoles et d'inspection arbitrant entre coût unitaire et durée de vie sur le terrain.",
-      "Distributeurs de composants ajoutant des gammes UAV sans stock ni outillage."
+      "OEMs UAV commandant cellules carbone, faisceaux et groupes propulsifs sur mesure.",
+      "Intégrateurs éolien offshore, solaire PV et réseaux déployant stations captives et CND.",
+      "Flottes secours, incendie et logistique opérant des multirotors lourds IP55.",
+      "Acteurs robotique aérienne passant des prototypes EVT à la série récurrente."
     ],
-    "processTitle": "Comment se déroule une mission",
-    "processLead": "La plupart des programmes démarrent sur un seul composant et s'étendent dès que le premier envoi passe l'inspection.",
+    "processTitle": "Déroulement d'un Programme Usine",
+    "processLead": "La plupart des partenariats OEM débutent par une revue technique ou un lot pilote avant de passer en cadence série planifiée.",
     "process": [
       {
         "step": "01",
-        "title": "Périmètre et faisabilité",
-        "body": "Nous examinons plans et volumes, confirmons les procédés disponibles dans le réseau et identifions les facteurs de coût avant de chiffrer."
+        "title": "Revue CAD et DFM",
+        "body": "Nos ingénieurs étudient plans, masse utile et environnement pour optimiser fabricabilité et coût avant outillage."
       },
       {
         "step": "02",
-        "title": "Qualification fournisseur",
-        "body": "Les usines candidates sont auditées sur les équipements, la capacité et le système qualité ; seuls les sites qualifiés reçoivent la demande."
+        "title": "Outillage et prototypes internes",
+        "body": "Fabrication en atelier des moules carbone et montages CNC puis livraison de prototypes EVT avec rapports CMM."
       },
       {
         "step": "03",
-        "title": "Échantillons et approbation",
-        "body": "Les échantillons partent avec rapports dimensionnels et certificats matière. La production ne démarre qu'après approbation écrite."
+        "title": "Banc et qualification en vol",
+        "body": "Chaque échantillon passe CMM, burn-in thermique et essais en vol. La série démarre uniquement après votre validation écrite."
       },
       {
         "step": "04",
-        "title": "Production et inspection",
-        "body": "Nous supervisons la série sur site, réalisons l'inspection AQL avant emballage et groupons les commandes multi-fournisseurs."
+        "title": "Série et expédition directe",
+        "body": "Production ISO 9001 avec traçabilité lots, réception finale, caisse export sur mesure et expédition directe."
       }
     ]
   },
   "contact": {
-    "eyebrow": "Contact",
-    "headline": "Dites-Nous\nCe Dont Vous Avez Besoin",
-    "subtext": "Envoyez-nous vos exigences. Nous répondons sous 24 heures avec une présélection de fournisseurs et une proposition de sourcing.",
-    "contactInfo": "Coordonnées",
-    "emailLabel": "E-mail",
+    "eyebrow": "Contact Direct Usine",
+    "headline": "Demander un Devis\nDirect d'Usine",
+    "subtext": "Envoyez vos plans CAD, spécifications charges utiles ou volumes visés. Nos ingénieurs répondent sous 24 h avec avis DFM et tarif usine.",
+    "contactInfo": "Coordonnées de l'Usine",
+    "emailLabel": "Ventes Ingénierie",
     "whatsappLabel": "WhatsApp",
-    "locationLabel": "Localisation",
-    "form_title": "Demande de Devis",
+    "locationLabel": "Site Industriel",
+    "form_title": "RFQ Direct Usine",
     "company": "Entreprise",
     "companyPlaceholder": "Nom de votre entreprise",
     "phone": "Téléphone",
     "phonePlaceholder": "+1 (786) 408-2951",
-    "submit": "ENVOYER LE DEVIS",
-    "formTitle": "Formulaire de demande",
+    "submit": "ENVOYER LA RFQ USINE",
+    "formTitle": "Formulaire RFQ Usine",
     "name": "Nom *",
     "namePlaceholder": "Nom complet",
     "email": "E-mail *",
     "phoneWhatsapp": "Téléphone / WhatsApp",
-    "serviceNeeded": "Service souhaité",
-    "selectService": "Choisissez un service...",
-    "serviceComponents": "Sourcing de composants UAV",
-    "serviceMechanical": "Pièces mécaniques et structures",
-    "servicePayload": "Systèmes d'intégration de charge utile",
-    "serviceGround": "Équipements de soutien au sol",
-    "serviceSupplierQual": "Qualification et gestion des fournisseurs",
-    "serviceMultiple": "Plusieurs services / autre",
+    "serviceNeeded": "Périmètre de Fabrication",
+    "selectService": "Choisir un périmètre...",
+    "serviceComponents": "Avionique, Puissance & Faisceaux",
+    "serviceMechanical": "CNC 5 Axes & Cellules Carbone",
+    "servicePayload": "Intégration Charges Utiles & CND",
+    "serviceGround": "Stations Sol & Systèmes Captifs",
+    "serviceSupplierQual": "Ingénierie OEM/ODM & QA Vol",
+    "serviceMultiple": "Plateforme UAV Complète / OEM Sur Mesure",
     "message": "Exigences *",
-    "messagePlaceholder": "Nomenclature, volumes cibles, tolérances, périmètre de certification...",
-    "submitRfq": "ENVOYER LA DEMANDE",
-    "reachUs": "Nous joindre directement",
-    "chatWithUs": "Discutez avec nous",
-    "responseTime": "Délai de réponse",
-    "within24": "Sous 24 heures",
-    "responseBody": "Chaque demande est examinée par un ingénieur, pas par une boîte commerciale.",
-    "projectDetails": "Détails du projet *",
-    "projectPlaceholder": "Décrivez votre composant, assemblage ou exigences de projet. Indiquez les quantités, spécifications et délais si disponibles.",
-    "rfqTitle": "Que joindre à votre demande",
-    "rfqLead": "Une demande complète ramène la recherche de fournisseurs de plusieurs semaines à quelques jours. Les cinq points ci-dessous couvrent ce que nos ingénieurs sourcing demandent sur presque tous les programmes UAV.",
+    "messagePlaceholder": "Modèle, CAD/BOM, volume annuel, tolérances, conformité...",
+    "submitRfq": "ENVOYER LA RFQ USINE",
+    "reachUs": "Joindre Notre Usine Directement",
+    "chatWithUs": "Discuter avec nos ingénieurs",
+    "responseTime": "Réponse Ingénierie",
+    "within24": "Sous 24 Heures",
+    "responseBody": "Chaque RFQ est analysée directement par notre bureau d'ingénierie usine pour revue DFM et chiffrage.",
+    "projectDetails": "Détails du Projet *",
+    "projectPlaceholder": "Décrivez plateforme UAV, kit captif, charge CND ou besoin OEM/ODM, avec quantités et calendrier souhaité.",
+    "rfqTitle": "Éléments Utiles Pour Votre RFQ Usine",
+    "rfqLead": "Un dossier clair permet à nos méthodes de retourner une analyse DFM et un devis usine précis sous 24 heures.",
     "rfqItems": [
-      "Références, plans ou fichiers 3D de chaque composant — STEP, IGES ou un PDF coté conviennent.",
-      "Volume annuel cible et quantité de première commande, pour que le prix reflète le palier auquel vous achèterez réellement.",
-      "Exigences de matériau et de procédé : nuance d'alliage, classe de tolérance, état de surface, revêtement ou anodisation.",
-      "Documents de conformité que le programme doit porter — CE, FCC, RoHS, REACH ou documentation de conformité export.",
-      "Destination de livraison et date requise, y compris si vous avez besoin de conditions FOB, CIF ou DDP."
+      "Modèle visé ou fichiers CAD 3D / plans cotés (STEP, IGES ou PDF) pour pièces OEM.",
+      "Quantité pilote et volume annuel estimé pour chiffrer outillages et paliers série.",
+      "Exigences matériaux et environnement : carbone (T700/T800), alliage, tolérances et IP.",
+      "Besoins énergie, masse et interfaces charge utile (captif 400–800 V CC, MAVLink, fibre optique).",
+      "Pays de destination, certifications (CE, FCC, RoHS, UN38.3) et Incoterms (EXW, FOB, CIF, DDP)."
     ],
-    "processTitle": "Comment se déroule le traitement d'une demande",
-    "processLead": "Chaque demande suit les mêmes quatre étapes. Un ingénieur sourcing nommé vous est attribué à la deuxième et vous accompagne jusqu'à la livraison.",
+    "processTitle": "Traitement de Votre RFQ en Usine",
+    "processLead": "Chaque demande suit quatre étapes directes avec un ingénieur projet dédié dès le premier jour.",
     "process": [
       {
         "step": "01",
-        "title": "Revue de la demande",
-        "body": "Nous lisons la demande, signalons les éléments manquants et confirmons le périmètre sous un jour ouvré."
+        "title": "Analyse technique & DFM",
+        "body": "Nos ingénieurs examinent plans et cahier des charges, lèvent les ambiguïtés et confirment la faisabilité sous 24 h."
       },
       {
         "step": "02",
-        "title": "Recherche de fournisseurs",
-        "body": "Votre ingénieur présélectionne des usines qualifiées de notre réseau audité et demande les devis en parallèle."
+        "title": "Devis direct usine",
+        "body": "Tarification transparente EXW/FOB/DDP couvrant outillages, prototypes EVT et délais série par paliers."
       },
       {
         "step": "03",
-        "title": "Échantillons et validation",
-        "body": "Les échantillons de préproduction partent avec des rapports d'inspection ; les contrôles dimensionnels et fonctionnels précèdent la série."
+        "title": "Prototype & réception",
+        "body": "Les unités présérie sont livrées avec relevés CMM/AOI, données burn-in et procès-verbal d'essai en vol."
       },
       {
         "step": "04",
-        "title": "Production et logistique",
-        "body": "Nous supervisons la série, organisons l'inspection avant expédition et remettons le fret groupé à votre transitaire ou au nôtre."
+        "title": "Série & expédition directe",
+        "body": "Fabrication ISO 9001 sur nos lignes avec traçabilité complète, caisses export et envoi international direct."
       }
     ],
-    "emailPlaceholder": "achats@votreentreprise.fr",
-    "validationError": "Veuillez renseigner tous les champs obligatoires avec une adresse e-mail professionnelle valide.",
-    "submittedNotice": "Demande validée. Pour une étude technique immédiate, écrivez-nous ou contactez-nous sur WhatsApp."
+    "emailPlaceholder": "engineering@votreentreprise.com",
+    "validationError": "Veuillez remplir tous les champs requis avec un e-mail professionnel valide.",
+    "submittedNotice": "Brouillon RFQ validé. Pour une revue immédiate, écrivez directement à notre ingénierie d'usine."
   },
   "blog": {
-    "eyebrow": "Perspectives",
-    "headline": "Centre de Connaissances\nChaîne d'Approvisionnement UAV",
-    "subtext": "Avis d'experts sur l'écosystème de fabrication de drones en Chine, stratégies d'approvisionnement et gestion de la qualité.",
-    "readMore": "Lire l'Article",
+    "eyebrow": "Notes d'Ingénierie Usine",
+    "headline": "Fabrication Industrielle\nde Drones & Méthodes",
+    "subtext": "Retours techniques de nos ateliers composites, CNC, électronique de puissance et essais en vol.",
+    "readMore": "Lire l'article",
     "published": "Publié",
-    "indexSubtext": "Analyses d'experts sur l'écosystème de fabrication de drones en Chine, les stratégies de sourcing et la gestion de la qualité.",
-    "topicsTitle": "Ce dont nous parlons",
-    "topicsLead": "Chaque article part d'un travail réellement mené sur un programme : les décisions de sourcing, les constats d'inspection, les structures de coûts. Il n'y a ici aucun contenu marketing générique.",
+    "indexSubtext": "Guides pratiques issus de notre usine sur la fabrication verticale d'UAV, le moulage carbone en autoclave et la qualité ISO 9001.",
+    "topicsTitle": "Sujets Traités Par Nos Ingénieurs",
+    "topicsLead": "Chaque article reflète notre travail réel en atelier : outillages, courbes de cuisson, stations captives haute tension et normes d'inspection.",
     "topics": [
-      "Structure de la chaîne d'approvisionnement : quelle ville chinoise fabrique quel composant UAV et pourquoi la géographie pèse sur les délais.",
-      "Stratégie de sourcing : comment qualifier une usine, structurer une demande de prix et comparer des offres qui ne portent pas sur le même périmètre.",
-      "Contrôle qualité : points d'inspection, échantillonnage AQL et documentation nécessaire à la traçabilité.",
-      "Matériaux et procédés : drapage carbone, tolérances CNC, anodisation et traitement de surface des pièces de structure.",
-      "Logistique et conformité : groupage, documents d'exportation et certification d'utilisateur final pour les articles contrôlés."
+      "Fabrication verticale UAV : comment l'intégration composites, CNC et avionique supprime les dérives dimensionnelles.",
+      "Choix d'usine OEM/ODM : vérifier le parc machines, les indices Cpk et les bancs d'essai réels.",
+      "Contrôle qualité interne : réception matières, jalons CMM/AOI, burn-in et carnets de vol.",
+      "Cellules fibre de carbone : préimprégnés T700/T800, autoclave vs compression et taux de porosité.",
+      "Puissance captive & CND : thermique 400–800 V CC, fibre optique anti-EMI et étanchéité IP55."
     ],
-    "startTitle": "Par où commencer",
-    "startLead": "Si vous débutez en sourcing depuis la Chine, lisez ces trois articles dans l'ordre. Ensemble, ils couvrent l'écosystème, le processus de sourcing et les contrôles qualité qui décident de la réussite d'un programme.",
+    "startTitle": "Ordre de Lecture Conseillé",
+    "startLead": "Si vous préparez un programme OEM UAV ou évaluez une production directe usine, commencez par ces trois guides.",
     "start": [
       {
         "n": "01",
-        "title": "Guide Complet de la Chaîne d'Approvisionnement UAV en Chine",
-        "body": "Commencez par la carte : quelles régions se spécialisent dans quoi et comment les niveaux de fournisseurs s'articulent."
+        "title": "Fabrication verticale d'UAV : des composites aux essais en vol",
+        "body": "Comment quatre ateliers intégrés sous un toit maîtrisent tolérances, fiabilité et délais."
       },
       {
         "n": "02",
-        "title": "5 Stratégies pour S'Approvisionner en Composants de Drones en Chine",
-        "body": "Puis le processus : qualifier les fournisseurs, structurer les demandes et comparer des offres équivalentes."
+        "title": "5 critères d'ingénierie pour choisir un fabricant OEM d'UAV",
+        "body": "Les équipements, rapports Cpk et moyens d'essai à contrôler avant de lancer un moule."
       },
       {
         "n": "03",
-        "title": "Contrôle Qualité : Un Cadre Pratique",
-        "body": "Enfin les contrôles : quoi inspecter, quand, et quels documents vous protègent en douane et sur le terrain."
+        "title": "Contrôle qualité interne UAV : du matériau au vol d'acceptation",
+        "body": "Comment traçabilité, SPC, CMM et vols de réception sécurisent la fiabilité terrain."
       }
     ],
     "read": "Lire",
     "readArticle": "Lire l'article",
-    "backToInsights": "Retour aux articles",
-    "ctaTitle": "Besoin de composants UAV fabriqués en Chine ?",
-    "ctaBody": "Envoyez une demande : nous vous mettons en relation avec des fournisseurs qualifiés sous 48 heures.",
-    "ctaButton": "Envoyer la demande"
+    "backToInsights": "Retour aux Notes d'Ingénierie",
+    "ctaTitle": "Besoin d'une Fabrication Directe Usine ?",
+    "ctaBody": "Envoyez vos plans ou spécifications — nos ingénieurs d'usine vous répondent sous 24 heures.",
+    "ctaButton": "Demander un Devis Usine"
   },
   "common": {
-    "backToHome": "Retour à l'Accueil",
-    "notFound": "Page non trouvée",
-    "notFoundDesc": "La page que vous recherchez n'existe pas ou a été déplacée.",
+    "backToHome": "Retour à l'accueil",
+    "notFound": "Page introuvable",
+    "notFoundDesc": "La page demandée n'existe pas ou a été déplacée.",
     "error404": "[ERREUR 404]",
     "ctaRfq": "Demander un Devis",
-    "ctaContact": "Contactez-Nous",
+    "ctaContact": "Contact",
     "notFoundTitle": "Page introuvable",
-    "notFoundBody": "La page que vous cherchez n'existe pas ou a été déplacée.",
+    "notFoundBody": "La page demandée n'existe pas ou a été déplacée.",
     "notFoundCta": "Retour à l'accueil",
     "switchLanguage": "Changer de langue",
-    "toggleMenu": "Ouvrir le menu"
+    "toggleMenu": "Basculer le menu"
   },
   "seo": {
-    "homeTitle": "100UAV — Partenaire Chaîne d'Approvisionnement UAV Chine",
-    "homeDesc": "Partenaire industriel en Chine pour stations captives fibre optique, charges NDT éolien/solaire, composants UAV et contrôle qualité.",
-    "servicesTitle": "Services Supply Chain UAV & Intégration Capteurs | 100UAV",
-    "servicesDesc": "Sourcing de composants UAV, usinage CNC, fibre de carbone, charges NDT et audits qualité ISO 9001 sur site en Chine.",
-    "supplyChainTitle": "Pôles Industriels UAV en Chine & Réseau Usines | 100UAV",
-    "supplyChainDesc": "Découvrez les pôles UAV chinois : Shenzhen électronique, Dongguan CNC, Suzhou fibre de carbone et Changzhou faisceaux et énergie.",
-    "aboutTitle": "À Propos de 100UAV — Partenaire Supply Chain UAV Chine",
-    "aboutDesc": "Comment 100UAV relie vos programmes de drones industriels aux usines auditées de Shenzhen, Dongguan, Suzhou et Changzhou.",
-    "contactTitle": "Contacter 100UAV — Demande de Devis (RFQ) UAV",
-    "contactDesc": "Contactez sales@100uav.com ou WhatsApp +1 (786) 408-2951 pour stations captives, charges NDT et sourcing UAV. Réponse sous 24 h.",
-    "blogTitle": "Guides Supply Chain & Ingénierie UAV en Chine | 100UAV",
-    "blogDesc": "Analyses techniques sur l'écosystème drone chinois, le sourcing composants, la fibre de carbone et le contrôle qualité AQL.",
-    "productsTitle": "Drones Industriels, Stations Captives & NDT | 100UAV",
-    "productsDesc": "Fiches techniques : stations captives fibre 100 m, jauges ultrasons NDT éolien, nacelles thermiques 640×512 et multirotors lourds."
+    "homeTitle": "100UAV — Fabricant Industriel de Drones et Charges",
+    "homeDesc": "Fabricant OEM direct de drones industriels, stations captives, charges CND éolien/solaire, cellules carbone et CNC 5 axes.",
+    "servicesTitle": "Capacités de Fabrication OEM UAV & QA | 100UAV",
+    "servicesDesc": "SMT puissance interne, CNC 5 axes, cellules carbone autoclave, intégration CND et essais en vol ISO 9001.",
+    "supplyChainTitle": "Ateliers & Lignes de Fabrication UAV | 100UAV",
+    "supplyChainDesc": "Découvrez nos quatre ateliers intégrés : avionique SMT, CNC 5 axes, composites carbone autoclave et centre d'essais vol.",
+    "aboutTitle": "À propos de 100UAV — Fabricant Direct de Drones",
+    "aboutDesc": "Comment 100UAV conçoit et fabrique en interne drones lourds, stations captives et charges CND sous ISO 9001.",
+    "contactTitle": "Contact 100UAV — Devis Direct Usine UAV (RFQ)",
+    "contactDesc": "Contactez l'ingénierie usine 100UAV : sales@100uav.com ou WhatsApp +1 (786) 408-2951 pour kits captifs, CND et OEM.",
+    "blogTitle": "Notes d'Ingénierie & Fabrication UAV | 100UAV",
+    "blogDesc": "Guides d'usine sur la fabrication verticale UAV, le moulage carbone autoclave, le choix OEM et le contrôle ISO 9001.",
+    "productsTitle": "Drones Industriels, Captifs & Charges CND | 100UAV",
+    "productsDesc": "Fiches usine TetherCore 100 m fibre optique, charges CND ultrasons éolien, nacelles thermiques et drones forte charge."
   },
   "legal": {
     "eyebrow": "Mentions légales",
     "privacyTitle": "Politique de Confidentialité",
-    "privacyMetaDesc": "Politique de confidentialité de 100UAV — comment nous collectons, utilisons et protégeons vos informations.",
-    "privacyIntro": "100UAV (« nous » ou « notre ») s'engage à protéger votre vie privée. Cette politique explique comment nous collectons, utilisons et protégeons les informations lorsque vous utilisez notre site ou envoyez une demande.",
-    "privacyCollectTitle": "Informations collectées",
-    "privacyCollectBody": "Nous collectons les informations que vous fournissez volontairement via nos formulaires de demande et nos canaux de contact : nom, adresse e-mail, raison sociale, numéro de téléphone et détails du projet.",
-    "privacyUseTitle": "Utilisation des informations",
-    "privacyUseBody": "Nous utilisons vos informations uniquement pour répondre à vos demandes, fournir nos services de chaîne d'approvisionnement et communiquer sur vos projets. Nous ne vendons ni ne partageons vos informations avec des tiers à des fins marketing.",
+    "privacyMetaDesc": "Politique de confidentialité 100UAV — collecte, utilisation et protection de vos données.",
+    "privacyIntro": "100UAV s'engage à protéger votre vie privée. Cette politique décrit la gestion des informations transmises via notre site ou nos demandes RFQ usine.",
+    "privacyCollectTitle": "Données Collectées",
+    "privacyCollectBody": "Nous collectons les données fournies volontairement via nos formulaires RFQ et canaux de contact : nom, e-mail, société, téléphone et cahier des charges.",
+    "privacyUseTitle": "Utilisation des Données",
+    "privacyUseBody": "Vos informations servent exclusivement à répondre aux demandes techniques, assurer la fabrication OEM/ODM directe et suivre vos projets. Aucune vente ni partage commercial à des tiers.",
     "privacyContactTitle": "Contact",
-    "privacyContactBody": "Pour toute question sur cette politique, écrivez-nous à sales@100uav.com.",
+    "privacyContactBody": "Pour toute question relative à la confidentialité, écrivez à sales@100uav.com.",
     "termsTitle": "Conditions d'Utilisation",
-    "termsMetaDesc": "Conditions d'utilisation de 100UAV — règles d'usage de notre site et de nos services.",
-    "termsIntro": "En accédant au site de 100UAV et en l'utilisant, vous acceptez les présentes conditions d'utilisation.",
-    "termsUseTitle": "Utilisation du site",
-    "termsUseBody": "Ce site présente nos services de chaîne d'approvisionnement UAV. Tout le contenu est informatif. Nous nous réservons le droit de le modifier à tout moment.",
-    "termsIpTitle": "Propriété intellectuelle",
-    "termsIpBody": "L'ensemble du contenu de ce site, y compris les textes, graphiques et éléments de design, est la propriété de 100UAV et protégé par les lois applicables en matière de propriété intellectuelle.",
-    "termsLiabilityTitle": "Limitation de responsabilité",
-    "termsLiabilityBody": "100UAV ne saurait être tenue responsable des dommages résultant de l'utilisation ou de l'impossibilité d'utiliser ce site ou nos services.",
+    "termsMetaDesc": "Conditions d'utilisation du site web et des services industriels de 100UAV.",
+    "termsIntro": "En accédant au site web de 100UAV, vous acceptez les présentes conditions d'utilisation.",
+    "termsUseTitle": "Utilisation du Site",
+    "termsUseBody": "Ce site présente nos plateformes UAV industrielles, charges utiles et capacités de fabrication OEM/ODM. Le contenu peut être mis à jour à tout moment.",
+    "termsIpTitle": "Propriété Intellectuelle",
+    "termsIpBody": "Tous les textes, visuels et designs de ce site sont la propriété de 100UAV et protégés par le droit applicable.",
+    "termsLiabilityTitle": "Limitation de Responsabilité",
+    "termsLiabilityBody": "100UAV ne saurait être tenu responsable des dommages résultant de l'utilisation ou de l'indisponibilité de ce site.",
     "termsContactTitle": "Contact",
-    "termsContactBody": "Pour toute question sur ces conditions, écrivez-nous à sales@100uav.com."
+    "termsContactBody": "Pour toute question concernant ces conditions, contactez sales@100uav.com."
   },
   "products": {
-    "eyebrow": "Produits",
-    "headline": "Plateformes UAV\net charges utiles",
-    "subtext": "Spécifications techniques des plateformes UAV fournies par 100UAV : multiréacteurs de forte charge, aile fixe VTOL, captives, d'inspection en cage, aile tandem et intercepteurs.",
+    "eyebrow": "Catalogue Usine",
+    "headline": "Plateformes UAV\n& Charges Utiles",
+    "subtext": "Spécifications directes d'usine des plateformes industrielles 100UAV — multirotors forte charge, VTOL voilure fixe, stations captives, inspection en cage et charges CND.",
     "all": "Tous",
-    "specs": "Spécifications techniques",
-    "applications": "Applications typiques",
-    "selection": "Guide de sélection",
-    "related": "Produits associés",
-    "requestQuote": "Demander un devis",
-    "sourceNote": "Note de source",
-    "ctaTitle": "Besoin d'un devis plateforme ?",
-    "ctaBody": "Envoyez vos exigences et nous répondrons sous 24 heures avec la disponibilité, les options de configuration et les prix.",
-    "ctaButton": "Envoyer RFQ",
+    "specs": "Spécifications Techniques",
+    "applications": "Applications Types",
+    "selection": "Guide de Sélection",
+    "related": "Produits Associés",
+    "requestQuote": "Demander un Devis Usine",
+    "sourceNote": "Note d'ingénierie",
+    "ctaTitle": "Besoin d'un devis direct usine ?",
+    "ctaBody": "Transmettez vos besoins mission et nos ingénieurs d'usine répondent sous 24 h avec délais, personnalisation OEM et tarifs directs.",
+    "ctaButton": "Demander un Devis Usine",
     "series": {
-      "xeno": "Multirotor lourd",
-      "rylen": "Aile fixe VTOL",
-      "teso": "UAV captif",
-      "sphere": "Inspection en cage",
-      "raze": "Aile tandem / aile fixe",
-      "dart": "Aile fixe / intercepteur",
-      "tether-power": "Alimentation & Fibre Captive",
-      "ndt-payloads": "Charges NDT Éolien & Solaire"
+      "xeno": "Multirotor Forte Charge",
+      "rylen": "VTOL Voilure Fixe",
+      "teso": "Drone Captif",
+      "sphere": "Inspection Intérieure en Cage",
+      "raze": "Aile Tandem / Voilure Fixe",
+      "dart": "Voilure Fixe / Intercepteur",
+      "tether-power": "Puissance Captive & Fibre",
+      "ndt-payloads": "Charges CND Éolien & Solaire"
     }
   },
   "featuredSystems": {
-    "eyebrow": "Systèmes Industriels Spécialisés",
-    "headline": "Alimentation Captive &\nCharges NDT Éolien\net Solaire",
-    "subtext": "Sous-systèmes industriels conçus pour le vol captif 24/7 sur fibre optique, la mesure d'épaisseur par ultrasons en mer et la thermographie solaire radiométrique.",
-    "viewAll": "Voir Tout le Catalogue",
+    "eyebrow": "Systèmes Industriels Internes",
+    "headline": "Puissance Captive &\nCharges CND Éolien\n& Solaire",
+    "subtext": "Sous-systèmes industriels conçus et fabriqués en usine pour vol stationnaire 24/7, contrôle d'épaisseur par ultrasons en éolien offshore et thermographie radiométrique solaire PV.",
+    "viewAll": "Voir le Catalogue Complet",
     "inspectSpecs": "Fiche Technique",
-    "faqEyebrow": "Aide à la Sélection Technique",
+    "faqEyebrow": "Vérification Rapide Ingénierie",
     "faq": [
       {
-        "q": "Comment un câble captif 400–800 V CC à fibre optique réduit-il la masse embarquée ?",
-        "a": "La transmission en haute tension 400–800 V CC divise le courant par 8 à 12 par rapport au 48 V, permettant de fournir 6 kW continus à 100 m via un câble aramide de 3,6 mm avec télémétrie optique insensible aux EMI."
+        "q": "Comment un câble optique 400–800 V CC réduit-il la pénalité de masse sur le drone ?",
+        "a": "Élever la tension sol à 400–800 V CC réduit le courant de 8 à 12 fois par rapport au 48 V, permettant à un câble aramide de 3,6 mm à double fibre optique de fournir 6 kW en continu à 100 m avec une masse minimale et une télémétrie 100 % immune aux EMI."
       },
       {
-        "q": "Quels drones peuvent emporter la charge ultrasons AeroNDT-UT10 ?",
-        "a": "Avec 1,45 kg incluant son bras carbone amorti et son micro-doseur de gel 50 mL, AeroNDT-UT10 s'intègre sur les multirotors d'inspection de 10 à 30 kg (Beaufort 6) via interface rapide ou support CNC."
+        "q": "Quelles plateformes UAV peuvent emporter la sonde ultrasonore AeroNDT-UT10 ?",
+        "a": "Pesant 1,45 kg avec son bras carbone amorti et son distributeur automatique de gel 50 mL, AeroNDT-UT10 s'intègre sur les multirotors d'inspection de 10–30 kg (Beaufort 6) via queue d'aronde standard ou support CNC usiné en interne."
       },
       {
-        "q": "La nacelle HelioScan-IR640 fournit-elle des images R-JPEG radiométriques ?",
-        "a": "Oui. Son capteur VOx 640×512 (<= 40 mK NETD, ±2 °C) enregistre des clichés R-JPEG radiométriques synchronisés avec le zoom optique 30× 4K et les coordonnées GPS du télémètre 1 200 m."
+        "q": "HelioScan-IR640 exporte-t-il des images R-JPEG radiométriques pour les audits solaires PV ?",
+        "a": "Oui. Son capteur VOx non refroidi 640×512 (<= 40 mK NETD, précision ±2 °C) enregistre des fichiers R-JPEG radiométriques par pixel avec clichés synchronisés 48 MP / 4K zoom 30× et coordonnées GPS par télémètre laser 1 200 m."
       }
     ]
   },
   "quickInquiry": {
-    "triggerLabel": "Devis Rapide",
-    "buttonAria": "Ouvrir la carte de contact rapide 100UAV",
-    "badge": "Bureau Technique",
-    "title": "Lancer une Demande UAV",
-    "subtitle": "Échangez directement avec nos ingénieurs à Shenzhen pour stations captives, charges NDT ou consolidation de nomenclature.",
-    "emailLabel": "Ventes & Ingénierie",
-    "sla": "Réponse sous 24 h",
-    "rfqLink": "Formulaire RFQ",
-    "close": "Fermer la fenêtre"
+    "triggerLabel": "RFQ Usine",
+    "buttonAria": "Ouvrir la fiche de demande directe usine 100UAV",
+    "badge": "Bureau Ingénierie Usine",
+    "title": "Démarrer une RFQ UAV Industrielle",
+    "subtitle": "Parlez directement à nos ingénieurs d'usine pour stations captives, charges CND ou fabrication OEM.",
+    "emailLabel": "Ventes Ingénierie Usine",
+    "sla": "Réponse sous 24h",
+    "rfqLink": "Formulaire RFQ Complet",
+    "close": "Fermer la demande rapide"
   }
 }

@@ -2,8 +2,8 @@
   "crumbs": {
     "home": "Accueil",
     "products": "Produits",
-    "services": "Services",
-    "supplyChain": "Chaîne d’approvisionnement",
+    "services": "Capacités",
+    "supplyChain": "Fabrication",
     "blog": "Blog",
     "about": "À propos",
     "contact": "Contact"
@@ -11,96 +11,96 @@
   "categories": {
     "tether-power": {
       "name": "Série TetherCore",
-      "label": "Alimentation & Fibre Captive",
-      "desc": "Stations d'alimentation au sol pour drones captifs et kits câble fibre optique 100 m pour vol continu 24/7 et télémétrie Gigabit sans interférence."
+      "label": "Puissance Captive & Fibre",
+      "desc": "Stations sol d'alimentation captive industrielle et kits fibre optique 100 m pour vol 24/7 et télémétrie Gigabit immune aux EMI."
     },
     "ndt-payloads": {
-      "name": "Charges NDT & Thermiques",
-      "label": "Charges NDT Éolien & Solaire",
-      "desc": "Jauges d'épaisseur par ultrasons (UT) embarquées et nacelles thermiques radiométriques 640×512 / 4K pour l'inspection éolienne offshore et photovoltaïque."
+      "name": "Charges CND & Thermiques",
+      "label": "Charges CND Éolien & Solaire",
+      "desc": "Jauges ultrasonores d'épaisseur (UT) embarquées et nacelles thermiques radiométriques 640×512 / 4K pour inspection éolienne offshore et solaire PV."
     },
     "xeno": {
       "name": "Série Xeno",
-      "label": "Multirotor de grande capacite",
-      "desc": "UAV multirotors de grande capacite et à longue autonomie pour le transport de marchandises, dotés de cellules monoblocs en fibre de carbone et mousse époxy, destinés à la logistique, à la livraison de fournitures d’urgence, à la lutte contre les incendies et aux relevés aériens."
+      "label": "Multirotor Forte Charge",
+      "desc": "Drones multirotors lourds longue autonomie à cellule monocoque carbone/mousse époxy pour logistique, secours, incendie et cartographie."
     },
     "rylen": {
       "name": "Série Rylen",
-      "label": "Aile fixe VTOL",
-      "desc": "UAV à aile fixe VTOL et à longue autonomie, à décollage et atterrissage verticaux, destinés aux relevés, à la cartographie, à la surveillance de sécurité et à la reconnaissance d’urgence."
+      "label": "VTOL Voilure Fixe",
+      "desc": "Drones VTOL à voilure fixe longue autonomie pour topographie, cartographie, surveillance et reconnaissance d'urgence."
     },
     "teso": {
       "name": "Série Teso",
-      "label": "UAV captif",
-      "desc": "Plateformes d’UAV captifs alimentées par une unité au sol de 40 kW en courant continu, assurant un éclairage continu pendant plus de 12 heures, le relais de communications et une surveillance sur 24 heures."
+      "label": "Drone Captif",
+      "desc": "Plateformes captives alimentées par station sol 40 kW CC pour plus de 12 h d'éclairage, relais télécoms et surveillance continue."
     },
     "sphere": {
       "name": "Série Sphere",
-      "label": "Inspection en intérieur avec cage de protection",
-      "desc": "UAV d’inspection à quatre rotors carénés et cage de protection, conçu pour les espaces confinés sans signal GPS, tels que les ponts, les tunnels et les réseaux de canalisations souterraines."
+      "label": "Inspection Intérieure en Cage",
+      "desc": "Drone quadrirotor caréné en cage pour inspection en milieu confiné sans GPS : ponts, tunnels et réseaux souterrains."
     },
     "raze": {
       "name": "Série Raze",
-      "label": "Ailes en tandem / Aile fixe",
-      "desc": "Systèmes à aile fixe, à ailes en tandem ou à aile delta, destinés à la reconnaissance de longue autonomie et aux missions de précision."
+      "label": "Aile Tandem / Voilure Fixe",
+      "desc": "Systèmes à aile tandem et aile delta pour reconnaissance longue durée et missions de précision."
     },
     "dart": {
       "name": "Série Dart",
-      "label": "Aile fixe / Intercepteur",
-      "desc": "UAV léger de reconnaissance à aile fixe et intercepteur anti-drone à grande vitesse."
+      "label": "Voilure Fixe / Intercepteur",
+      "desc": "Drone léger de reconnaissance à voilure fixe et intercepteur haute vitesse."
     }
   },
   "serviceOfferings": [
     {
-      "name": "Approvisionnement en composants de drones",
-      "description": "Approvisionnement en composants d’UAV — contrôleurs de vol, contrôleurs électroniques de vitesse (ESC), moteurs, hélices, batteries et connecteurs — auprès d’usines qualifiées de Shenzhen et du Guangdong, avec regroupement des expéditions et inspection avant expédition.",
-      "serviceType": "Approvisionnement en composants d’UAV"
+      "name": "Avionique, Puissance & Faisceaux",
+      "description": "Assemblage SMT interne, faisceaux aéronautiques PTFE/silicone, électronique captive 400–800 V CC et packs batteries avec AOI 100 % et burn-in.",
+      "serviceType": "Fabrication avionique et puissance UAV"
     },
     {
-      "name": "Assistance en ingénierie pour UAV",
-      "description": "Assistance en ingénierie pour les programmes de drones, comprenant la revue de conception des cellules, la rationalisation des nomenclatures, la substitution de composants et les itérations de prototypes avec des partenaires industriels chinois.",
-      "serviceType": "Assistance en ingénierie pour UAV"
+      "name": "CNC 5 Axes & Cellules Carbone",
+      "description": "Usinage CNC 5 axes en aluminium 7075-T6 et titane et cellules industrielles en fibre de carbone cuites en autoclave avec contrôle CMM.",
+      "serviceType": "Fabrication CNC et composites UAV"
     },
     {
-      "name": "Gestion de la chaîne d’approvisionnement",
-      "description": "Gestion de bout en bout de la chaîne d’approvisionnement en UAV, couvrant la qualification des fournisseurs, le regroupement des commandes d’achat, la planification de la production et la documentation d’exportation pour les fabricants de drones établis hors de Chine.",
-      "serviceType": "Gestion de la chaîne d’approvisionnement en UAV"
+      "name": "Intégration Charges Utiles & CND",
+      "description": "Intégration mécanique, électrique et logicielle de nacelles thermiques radiométriques 640×512, sondes CND ultrasons et charges stabilisées en usine.",
+      "serviceType": "Intégration charges utiles et CND UAV"
     },
     {
-      "name": "Contrôle qualité et inspection",
-      "description": "Contrôle qualité avant expédition des composants de drones, comprenant l’inspection à réception, les essais fonctionnels et le signalement des défauts avant que les marchandises ne quittent la Chine.",
-      "serviceType": "Contrôle qualité des UAV"
+      "name": "Stations Sol & Systèmes Captifs",
+      "description": "Fabrication interne de stations captives 6 kW à 40 kW CC, enrouleurs fibre optique automatiques, consoles GCS durcies et rails de lancement.",
+      "serviceType": "Fabrication équipements sol UAV"
     },
     {
-      "name": "Représentation pour l’approvisionnement en Chine",
-      "description": "Un interlocuteur unique sur place en Chine pour les entreprises internationales du secteur des drones ayant besoin de visites d’usines, de négociations tarifaires et de gestion des relations fournisseurs, sans ouvrir de bureau local.",
-      "serviceType": "Représentation pour l’approvisionnement en Chine"
+      "name": "Ingénierie OEM/ODM & QA Vol",
+      "description": "Fabrication OEM/ODM complète de l'étude DFM et prototypes EVT à la production ISO 9001, rodage pleine charge, essais en vol et expédition directe.",
+      "serviceType": "Fabrication OEM/ODM UAV"
     }
   ],
   "org": {
-    "description": "Accédez à l’ensemble de l’écosystème chinois de fabrication d’UAV grâce à un partenaire unique. Composants, ingénierie, approvisionnement et contrôle qualité pour les programmes de drones du monde entier.",
+    "description": "Fabricant industriel OEM/ODM intégré verticalement produisant en interne plateformes UAV forte charge, stations captives, charges CND éolien/solaire et pièces CNC 5 axes.",
     "knowsAbout": [
-      "Gestion de la chaîne d’approvisionnement en UAV",
-      "Approvisionnement en composants de drones",
-      "Fabrication de cellules en fibre de carbone",
-      "Assemblage de drones FPV",
-      "Contrôle qualité et inspection des UAV",
-      "Logistique d’exportation depuis la Chine pour les pièces de drones"
+      "Fabrication OEM de drones industriels",
+      "Cellules fibre de carbone en autoclave",
+      "Usinage CNC 5 axes aéronautique",
+      "Stations sol d'alimentation captive UAV",
+      "Charges CND inspection éolienne et solaire",
+      "Assurance qualité ISO 9001 et essais en vol UAV"
     ],
-    "slogan": "Votre partenaire pour la chaîne d’approvisionnement en UAV en Chine"
+    "slogan": "Fabricant Industriel de Drones et Charges Utiles"
   },
   "serviceCatalog": {
-    "name": "Services de chaîne d’approvisionnement en UAV en Chine",
-    "description": "Un partenaire unique pour l’ensemble de l’écosystème chinois de fabrication d’UAV : approvisionnement en composants, assistance en ingénierie, gestion de la chaîne d’approvisionnement, contrôle qualité et représentation en Chine pour les programmes internationaux de drones.",
-    "catalogName": "Services de chaîne d’approvisionnement en UAV",
-    "priceNote": "Sur demande uniquement — contactez 100UAV pour connaître les tarifs et les délais."
+    "name": "Capacités de Fabrication Interne 100UAV",
+    "description": "Fabrication OEM/ODM directe et intégrée verticalement pour programmes UAV industriels : avionique et puissance captive, CNC 5 axes, cellules autoclave, intégration CND et QA vol ISO 9001.",
+    "catalogName": "Capacités Internes de Fabrication UAV",
+    "priceNote": "Devis direct usine sur demande — contactez 100UAV pour tarifs et délais."
   },
   "itemLists": {
-    "uavPlatforms": "Plateformes d’UAV",
-    "supplyChainServices": "Services de chaîne d’approvisionnement en UAV",
-    "manufacturingHubs": "Pôles de fabrication d’UAV en Chine",
-    "manufacturingSpecialty": "Spécialité de fabrication",
-    "china": "Chine"
+    "uavPlatforms": "Plateformes UAV Fabriquées en Usine",
+    "supplyChainServices": "Capacités Internes de Fabrication UAV",
+    "manufacturingHubs": "Ateliers Internes de Production 100UAV",
+    "manufacturingSpecialty": "Spécialité d'atelier",
+    "china": "Usine Interne"
   },
-  "location": "Shenzhen, Guangdong, China"
+  "location": "Site Industriel UAV ISO 9001"
 }

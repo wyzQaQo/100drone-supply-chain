@@ -2,105 +2,105 @@
   "crumbs": {
     "home": "Startseite",
     "products": "Produkte",
-    "services": "Leistungen",
-    "supplyChain": "Lieferkette",
-    "blog": "Fachwissen",
+    "services": "Kompetenzen",
+    "supplyChain": "Fertigung",
+    "blog": "Blog",
     "about": "Über uns",
     "contact": "Kontakt"
   },
   "categories": {
     "tether-power": {
       "name": "TetherCore-Serie",
-      "label": "Fesseldrohnen-Strom & Glasfaser",
-      "desc": "Industrielle Bodenstromstationen und 100-m-Glasfaser-Tether-Kits für unterbrechungsfreien 24/7-Dauerflug und EMV-sichere Gigabit-Telemetrie."
+      "label": "Tether-Strom & Daten",
+      "desc": "Industrielle Fesseldrohnen-Bodenstromstationen und 100-m-Glasfaser-Tether-Kits für 24/7-Dauerflug und EMV-störsichere Gigabit-Telemetrie."
     },
     "ndt-payloads": {
-      "name": "ZfP- & Wärmebild-Nutzlasten",
+      "name": "NDT- & Thermo-Nutzlasten",
       "label": "Wind- & Solar-NDT-Nutzlasten",
-      "desc": "Drohnengestützte Ultraschall-Wanddickenmessgeräte (UT) und radiometrische 640×512-Wärmebild-/4K-Gimbals für Offshore-Windkraft und Solarparks."
+      "desc": "Fliegende Ultraschall-Wanddickenmessgeräte (UT) und radiometrische 640×512-Wärmebild-/4K-Optikgimbals für Offshore-Wind- und PV-Inspektionen."
     },
     "xeno": {
       "name": "Xeno-Serie",
-      "label": "Schwerlast-Multirotor",
-      "desc": "Schwerlast-Multirotor-Transportdrohnen mit einteiliger Carbon-/Epoxid-Zelle für Logistik, Notfallversorgung, Brandbekämpfung und Luftvermessung."
+      "label": "Schwerlast-Multicopter",
+      "desc": "Schwerlast-Multicopter mit einteiliger Carbonfaser-/Epoxidschaum-Zelle für Logistik, Notfallversorgung, Brandbekämpfung und Vermessung."
     },
     "rylen": {
       "name": "Rylen-Serie",
-      "label": "VTOL-Flächenflugzeug",
-      "desc": "Langstrecken-VTOL-Flächenflugdrohnen für Vermessung, Kartierung, Infrastrukturüberwachung und Einsatzaufklärung."
+      "label": "VTOL-Starrflügler",
+      "desc": "Langstrecken-VTOL-Starrflügler für Kartierung, Vermessung, Sicherheitsüberwachung und Einsatzaufklärung."
     },
     "teso": {
       "name": "Teso-Serie",
-      "label": "Kabelgebundene UAV-Systeme",
-      "desc": "Fesseldrohnen mit 40-kW-Gleichstrom-Bodenstation für über 12 Stunden Dauerbeleuchtung, Funkrelais und 24-Stunden-Überwachung."
+      "label": "Tether-Drohne",
+      "desc": "Kabelgebundene UAV-Plattformen mit 40-kW-DC-Bodenstromversorgung für 12+ Stunden Dauerbeleuchtung, Funkrelais und 24-Stunden-Überwachung."
     },
     "sphere": {
       "name": "Sphere-Serie",
       "label": "Käfig-Innenrauminspektion",
-      "desc": "Geschützte Quadrocopter-Inspektionsdrohne mit Schutzkäfig für GNSS-freie Innenräume wie Brücken, Tunnel und Rohrleitungen."
+      "desc": "Geschützte Vierrotor-Inspektionsdrohne für GPS-freie Engräume wie Brücken, Tunnel und unterirdische Rohrleitungen."
     },
     "raze": {
       "name": "Raze-Serie",
-      "label": "Tandem- & Flächenflügel",
-      "desc": "Tandemflügel- und Deltaflügel-Plattformen für Langstrecken-Inspektion, Datenerfassung und Sonderaufgaben."
+      "label": "Tandem-/Starrflügler",
+      "desc": "Tandem- und Deltaflügel-Systeme für Langzeitaufklärung und präzise Spezialaufgaben."
     },
     "dart": {
       "name": "Dart-Serie",
-      "label": "Leichtbau-Flächenflügel",
-      "desc": "Leichte Flächenflugdrohne für schnelle Geländeerfassung und Hochgeschwindigkeits-Abfangplattform für Luftraumsicherheit."
+      "label": "Starrflügler / Abfang-UAV",
+      "desc": "Leichter Aufklärungs-Starrflügler und Hochgeschwindigkeits-Abfangdrohne."
     }
   },
   "serviceOfferings": [
     {
-      "name": "Beschaffung von UAV-Komponenten",
-      "description": "Beschaffung von Flugsteuerungen, ESCs, Motoren, Propellern, Akkupacks und Industriesteckverbindern aus geprüften Werken in Shenzhen und Guangdong inklusive Konsolidierung und Vorversandprüfung.",
-      "serviceType": "UAV-Komponentenbeschaffung"
+      "name": "Avionik-, Leistungs- & Kabelbaumfertigung",
+      "description": "Eigene SMT-Bestückung, luftfahrttaugliche PTFE/Silikon-Kabelbäume, 400–800 V DC Tether-Leistungselektronik und Akkupack-Integration mit 100 % AOI und Burn-in.",
+      "serviceType": "UAV-Avionik- und Leistungselektronikfertigung"
     },
     {
-      "name": "UAV-Engineering-Unterstützung",
-      "description": "Technische Begleitung für Drohnenprogramme: Zellendesign-Review, Stücklistenoptimierung, Bauteilesubstitution und Prototypen-Iteration mit Fertigungspartnern in China.",
-      "serviceType": "UAV-Engineering"
+      "name": "5-Achs-CNC & Carbon-Flugzellen",
+      "description": "Direktfertigung von 5-Achs-CNC-Bauteilen aus 7075-T6-Aluminium und Titan sowie Autoklav-Carbonfaser-Flugzellen mit CMM-Prüfung.",
+      "serviceType": "UAV-CNC- und Verbundwerkstofffertigung"
     },
     {
-      "name": "Supply-Chain-Management",
-      "description": "Durchgängiges UAV-Lieferkettenmanagement mit Lieferantenqualifizierung, Bestellkonsolidierung, Produktionssteuerung und Exportdokumentation für internationale Hersteller.",
-      "serviceType": "UAV-Supply-Chain-Management"
+      "name": "Nutzlast- & NDT-Systemintegration",
+      "description": "Mechanische, elektrische und Firmware-Integration radiometrischer 640×512-Thermogimbals, fliegender Ultraschall-NDT-Sonden und stabilisierter Missionssensorik im Werk.",
+      "serviceType": "UAV-Nutzlast- und NDT-Integration"
     },
     {
-      "name": "Qualitätskontrolle und Inspektion",
-      "description": "Qualitätssicherung vor dem Versand: Wareneingangsprüfung, Funktionsprüfungen und lückenlose Prüfberichte vor Warenausgang aus China.",
-      "serviceType": "UAV-Qualitätskontrolle"
+      "name": "Bodenstationen & Tether-Systeme",
+      "description": "Eigenfertigung von 6 kW bis 40 kW DC-Tether-Bodenstromstationen, automatischen Glasfaser-Tetherwinden, robusten Bodenleitständen und Startschienen.",
+      "serviceType": "UAV-Bodenausrüstungsfertigung"
     },
     {
-      "name": "Einkaufsvertretung vor Ort in China",
-      "description": "Ein zentraler Ansprechpartner vor Ort in China für internationale UAV-Unternehmen — Werksbesuche, Preisverhandlungen und Lieferantenbetreuung ohne eigene Niederlassung.",
-      "serviceType": "Einkaufsvertretung China"
+      "name": "OEM/ODM-Engineering & Flug-QS",
+      "description": "Durchgängige OEM/ODM-Drohnenfertigung von DFM-Prüfung und EVT-Musterbau bis ISO-9001-Serienproduktion, Burn-in, Abnahmeflug und Direktversand.",
+      "serviceType": "OEM/ODM-UAV-Fertigung"
     }
   ],
   "org": {
-    "description": "Direkter Zugang zu Chinas UAV-Fertigungsökosystem über einen Partner: Fesseldrohnen-Stromstationen, Wind-/Solar-NDT-Nutzlasten, Komponenten und Qualitätskontrolle.",
+    "description": "Vertikal integrierter OEM/ODM-Hersteller industrieller UAV-Plattformen, Tether-Bodenstromstationen, Offshore-Wind- & Solar-NDT-Nutzlasten sowie 5-Achs-CNC-Baugruppen aus Eigenfertigung.",
     "knowsAbout": [
-      "UAV-Supply-Chain-Management",
-      "Industrielle Fesseldrohnen-Stromversorgung und Glasfaser-Tether",
-      "Ultraschall-NDT- und Wärmebild-Nutzlasten für Wind- und Solarparks",
-      "Beschaffung von Drohnenkomponenten in China",
-      "Carbonfaser-Strukturbauteile für UAV",
-      "Qualitätskontrolle und Exportlogistik für Drohnensysteme"
+      "Industrielle UAV-OEM-Fertigung",
+      "Autoklav-Carbonfaser-Flugzellenbau",
+      "5-Achs-CNC-Luftfahrtzerspanung",
+      "Tether-UAV-Bodenstromstationen",
+      "Offshore-Wind- und Solar-NDT-Drohnennutzlasten",
+      "ISO-9001-UAV-Qualitätssicherung und Abnahmeflüge"
     ],
-    "slogan": "Ihr Partner für die UAV-Lieferkette in China"
+    "slogan": "Industrieller UAV- & Nutzlasthersteller"
   },
   "serviceCatalog": {
-    "name": "UAV-Lieferketten-Dienstleistungen in China",
-    "description": "Ein zentraler Partner für Chinas UAV-Fertigungsökosystem: Komponentenbeschaffung, Engineering, Lieferantenqualifizierung, Qualitätskontrolle und Exportkonsolidierung.",
-    "catalogName": "UAV-Supply-Chain-Leistungen",
-    "priceNote": "Auf Anfrage — kontaktieren Sie 100UAV für Preise und Lieferzeiten."
+    "name": "100UAV Werksfertigungskompetenzen",
+    "description": "Vertikal integrierte direkte OEM/ODM-Fertigung für industrielle UAV-Programme: Avionik & Tether-Leistungselektronik, 5-Achs-CNC, Autoklav-Carbonzellen, NDT-Nutzlastintegration und ISO-9001-Flug-QS.",
+    "catalogName": "Werksseitige UAV-Fertigungskompetenzen",
+    "priceNote": "Direktes Werksangebot auf Anfrage — kontaktieren Sie 100UAV für Preise und Lieferzeiten."
   },
   "itemLists": {
-    "uavPlatforms": "UAV-Plattformen & Nutzlasten",
-    "supplyChainServices": "UAV-Lieferketten-Leistungen",
-    "manufacturingHubs": "Chinas UAV-Fertigungszentren",
-    "manufacturingSpecialty": "Fertigungsschwerpunkt",
-    "china": "China"
+    "uavPlatforms": "Werksgefertigte UAV-Plattformen",
+    "supplyChainServices": "Werksseitige UAV-Fertigungskompetenzen",
+    "manufacturingHubs": "100UAV Eigenfertigungs-Werkstätten",
+    "manufacturingSpecialty": "Werkstattkompetenz",
+    "china": "Eigenes Werk"
   },
-  "location": "Shenzhen, Guangdong, China"
+  "location": "ISO-9001 Industrie-UAV-Werk"
 }

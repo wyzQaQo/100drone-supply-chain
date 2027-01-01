@@ -34,7 +34,7 @@ const ICONS = {
  * sections.
  */
 const KEYS: Record<string, { title: string; subtitle: string; desc: string; features: string }> = {
-  "components-sourcing": {
+  "avionics-power": {
     title: "componentsSourcing",
     subtitle: "componentsSubtitle",
     desc: "componentsDesc",
@@ -58,7 +58,7 @@ const KEYS: Record<string, { title: string; subtitle: string; desc: string; feat
     desc: "groundDesc",
     features: "groundFeatures",
   },
-  "supplier-qualification": {
+  "oem-quality-assurance": {
     title: "supplierQual",
     subtitle: "supplierQualSubtitle",
     desc: "supplierQualDesc",

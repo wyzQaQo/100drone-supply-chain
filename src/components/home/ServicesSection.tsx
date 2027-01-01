@@ -10,11 +10,11 @@ import { Headline } from "@/components/ui/Headline";
 
 /** Service id -> keys in the `services` namespace. */
 const SERVICE_KEYS: Record<string, { title: string; subtitle: string; desc: string; features: string }> = {
-  "components-sourcing": { title: "componentsSourcing", subtitle: "componentsSubtitle", desc: "componentsDesc", features: "componentsFeatures" },
+  "avionics-power": { title: "componentsSourcing", subtitle: "componentsSubtitle", desc: "componentsDesc", features: "componentsFeatures" },
   "mechanical-parts": { title: "mechanicalParts", subtitle: "mechanicalSubtitle", desc: "mechanicalDesc", features: "mechanicalFeatures" },
   "payload-integration": { title: "payloadIntegration", subtitle: "payloadSubtitle", desc: "payloadDesc", features: "payloadFeatures" },
   "ground-support": { title: "groundSupport", subtitle: "groundSubtitle", desc: "groundDesc", features: "groundFeatures" },
-  "supplier-qualification": { title: "supplierQual", subtitle: "supplierQualSubtitle", desc: "supplierQualDesc", features: "supplierQualFeatures" },
+  "oem-quality-assurance": { title: "supplierQual", subtitle: "supplierQualSubtitle", desc: "supplierQualDesc", features: "supplierQualFeatures" },
 };
 
 const SERVICE_ICONS = {

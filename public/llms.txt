@@ -1,18 +1,18 @@
-# 100UAV — China UAV Supply Chain Partner
+# 100UAV — Industrial UAV & Payload Manufacturer
 
-> 100UAV is a China-based industrial UAV supply chain partner sourcing drone airframes, tethered UAV ground power stations & fiber-optic tether kits, offshore wind & solar NDT inspection payloads, connectors, wiring harnesses, and engineering quality control from vetted factories in Shenzhen, Dongguan, Suzhou, and Changzhou.
+> 100UAV is a vertically integrated OEM/ODM industrial UAV manufacturer building heavy-lift carbon-fiber drone platforms, 400–800 V DC tethered UAV ground power stations, offshore wind & solar NDT inspection payloads, aerospace wire harnesses, and 5-axis CNC hardware directly in-house.
 
-100UAV operates as a single point of contact for international industrial drone companies buying from Chinese manufacturers. Services cover supplier qualification, component sourcing, tethered power & NDT payload integration, engineering support, pre-shipment quality control, and consolidated export logistics.
+100UAV operates four integrated production workshops under one ISO 9001 roof: Avionics & Power Electronics (SMT/PCBA), 5-Axis CNC & Precision Tooling, Carbon-Fiber Composites & Autoclave Airframe Molding, and Final Assembly & Flight Acceptance Testing.
 
 ## Core pages
 
-- [100UAV — China UAV Supply Chain Partner](https://100uav.com/): Overview of sourcing, tethered UAV power systems, NDT payloads, and quality control.
-- [UAV Platforms & Payloads](https://100uav.com/products): Full technical catalog including TetherCore-100F tethered ground power station, AeroNDT-UT10 ultrasonic wind inspection payload, HelioScan-IR640 radiometric thermal gimbal, and heavy-lift / VTOL platforms.
-- [Services](https://100uav.com/services): Component sourcing, mechanical structures, payload integration, ground support equipment, and supplier qualification.
-- [Supply Chain](https://100uav.com/supply-chain): China's four UAV manufacturing hubs (Shenzhen, Dongguan, Suzhou, Changzhou) and sourcing verification workflow.
-- [About](https://100uav.com/about): Company operating model and engineering workflow.
-- [Blog](https://100uav.com/blog): Technical guides on UAV sourcing, carbon fiber fabrication, and quality control.
-- [Contact](https://100uav.com/contact): RFQ intake form and direct engineering contact details.
+- [100UAV — Industrial UAV & Payload Manufacturer](https://100uav.com/): Overview of in-house manufacturing capabilities, tethered UAV power systems, NDT payloads, and OEM/ODM flight QA.
+- [UAV Platforms & Payloads](https://100uav.com/products): Full factory catalog including TetherCore-100F tethered ground power station, AeroNDT-UT10 ultrasonic wind inspection payload, HelioScan-IR640 radiometric thermal gimbal, and heavy-lift / VTOL platforms.
+- [Services](https://100uav.com/services): Avionics & power electronics production, 5-axis CNC & composite airframes, payload & NDT integration, ground support stations, and OEM/ODM engineering & flight QA.
+- [Manufacturing](https://100uav.com/supply-chain): In-house production workshops, vertical integration workflow, quality inspection gates, and factory-built UAV catalog.
+- [About](https://100uav.com/about): Direct factory engineering philosophy, production capabilities, and ISO 9001 workflow.
+- [Blog](https://100uav.com/blog): Factory engineering guides on vertical UAV manufacturing, carbon-fiber autoclave processes, and in-house quality control.
+- [Contact](https://100uav.com/contact): Direct factory RFQ intake form and engineering desk contact details.
 
 ## Featured Industrial Blue-Ocean Systems
 
@@ -28,4 +28,4 @@ Published in English (`/`), German (`/de`), Spanish (`/es`), French (`/fr`), Por
 
 - Email: sales@100uav.com
 - WhatsApp: +1 (786) 408-2951 (https://wa.me/17864082951)
-- Location: Shenzhen, Guangdong, China
+- Facility: ISO 9001 Industrial UAV Facility

@@ -1,11 +1,11 @@
 {
   "site": {
     "name": "100UAV",
-    "tagline": "China UAV Supply Chain Partner"
+    "tagline": "Industrial UAV & Payload Manufacturer"
   },
   "nav": {
-    "services": "Services",
-    "supplyChain": "Supply Chain",
+    "services": "Capabilities",
+    "supplyChain": "Manufacturing",
     "about": "About",
     "blog": "Blog",
     "contact": "Contact",
@@ -13,491 +13,495 @@
     "products": "Products"
   },
   "hero": {
-    "eyebrow": "China UAV Supply Chain Partner",
-    "headline": "Access China's\nUAV Manufacturing\nEcosystem",
-    "subtext": "Components, Connectors, Wiring Harnesses, Payload Integration, Ground Support Equipment and Engineering Support — all through a single partner.",
-    "cta_primary": "Submit RFQ",
-    "cta_secondary": "Explore Services",
-    "key_message": "One Contact. Thousands of Chinese UAV Suppliers."
+    "eyebrow": "ISO 9001 Direct UAV & Payload Manufacturer",
+    "headline": "Precision UAV\nPlatforms &\nOEM Manufacturing",
+    "subtext": "In-house manufacturing of heavy-lift carbon-fiber UAV airframes, 400–800 V DC tethered ground power stations, wind & solar NDT payloads, and 5-axis CNC subsystems — built and flight-tested on our own production lines.",
+    "cta_primary": "Request Factory Quote",
+    "cta_secondary": "Explore Capabilities",
+    "key_message": "Direct From Our Factory Floor. Engineered, Built & Flight-Tested In-House."
   },
   "whyChina": {
-    "eyebrow": "Why China",
-    "headline": "The World's Most Complete\nDrone Manufacturing Ecosystem",
-    "subtext": "China produces the majority of the world's commercial drone components and possesses one of the most complete UAV manufacturing ecosystems — from electronics and connectors to airframes and payload integration."
+    "eyebrow": "In-House Manufacturing",
+    "headline": "Vertically Integrated\nUAV Production\nUnder One Roof",
+    "subtext": "From carbon-fiber prepreg layup and 5-axis CNC machining to high-voltage tethered power electronics and acceptance flight testing, every critical subsystem is manufactured and verified directly in our facility."
   },
   "stats": {
-    "suppliers": "Qualified Suppliers",
-    "components": "Components Sourced",
-    "countries": "Countries Served",
-    "delivery": "On-Time Delivery"
+    "suppliers": "In-House Production Cells",
+    "components": "Flight & Load Tested",
+    "countries": "Countries Delivered",
+    "delivery": "On-Time Factory Dispatch"
   },
   "services": {
-    "eyebrow": "What We Do",
-    "headline": "Your Engineering\nOffice in China",
-    "subtext": "We don't just source parts — we are your supply chain team, quality team, and engineering team on the ground in China.",
-    "inquire": "Inquire",
-    "componentsSourcing": "UAV Components Sourcing",
-    "componentsSubtitle": "CONNECTORS · WIRING · RF · ANTENNAS · BATTERIES",
-    "componentsDesc": "Access thousands of qualified Chinese component manufacturers through a single point of contact. We source, qualify, and consolidate connectors, wiring harnesses, RF components, antennas, and power systems.",
+    "eyebrow": "Direct Factory Capabilities",
+    "headline": "In-House Production\nFrom Raw Material\nto Flight Test",
+    "subtext": "No trading desks or third-party handoffs — you work directly with the engineers and workshops building your UAV airframes, power stations, and mission payloads.",
+    "inquire": "Request Quote",
+    "componentsSourcing": "Avionics, Power & Harness Production",
+    "componentsSubtitle": "PCBA · WIRE HARNESS · TETHER POWER · BATTERIES",
+    "componentsDesc": "In-house SMT assembly, custom aerospace PTFE/silicone wiring harnesses, 400–800 V DC tethered power electronics, and high-discharge battery pack integration with 100% AOI and load burn-in.",
     "componentsFeatures": [
-      "High-reliability industrial-grade connectors",
-      "Custom wiring harness design & production",
-      "RF components: antennas, amplifiers, filters",
-      "Li-Po / Li-Ion battery pack sourcing",
-      "Component consolidation & logistics"
+      "ESD-controlled SMT & industrial PCBA production",
+      "Custom PTFE/silicone aerospace wiring harnesses",
+      "400–800 V DC tethered power & fiber-optic reel assemblies",
+      "High-rate Li-Po / Li-Ion smart battery pack integration",
+      "100% automated optical inspection (AOI) & load burn-in"
     ],
-    "mechanicalParts": "Mechanical Parts & Structures",
-    "mechanicalSubtitle": "CNC · CARBON FIBER · AIRFRAME · MOLDS",
-    "mechanicalDesc": "Precision mechanical components manufactured to your specifications. From CNC-machined aluminum parts to carbon fiber airframe structures.",
+    "mechanicalParts": "5-Axis CNC & Composite Airframes",
+    "mechanicalSubtitle": "CNC · CARBON FIBER · AUTOCLAVE · TOOLING",
+    "mechanicalDesc": "Direct factory manufacturing of precision structural hardware — from ±0.01 mm 5-axis CNC aluminum and titanium brackets to one-piece carbon-fiber airframes cured in our autoclave lab.",
     "mechanicalFeatures": [
-      "5-axis CNC machining (aluminum, titanium, steel)",
-      "Carbon fiber layup & fabrication",
-      "Injection molding for production volumes",
-      "Airframe structural components",
-      "Rapid prototyping & small-batch production"
+      "5-axis CNC machining (7075-T6 aluminum, titanium, stainless)",
+      "Prepreg carbon-fiber layup & autoclave airframe molding",
+      "In-house mold fabrication & rapid fixture tooling",
+      "Hard anodizing, sealing & IP55 environmental protection",
+      "CMM dimensional inspection & ultrasonic composite NDT"
     ],
-    "payloadIntegration": "Payload Integration Systems",
-    "payloadSubtitle": "EO/IR · GIMBAL · CAMERA · SENSOR",
-    "payloadDesc": "Integrate sophisticated payloads into your UAV platforms. We source gimbals, cameras, EO/IR sensors, and ensure seamless mechanical and electrical integration.",
+    "payloadIntegration": "Payload & NDT System Integration",
+    "payloadSubtitle": "EO/IR · THERMAL · ULTRASONIC NDT · GIMBAL",
+    "payloadDesc": "Mechanical, electrical, and firmware integration of radiometric 640×512 thermal gimbals, airborne ultrasonic thickness (UT) probes, and mission sensors directly on our assembly floor.",
     "payloadFeatures": [
-      "EO/IR gimbal systems (2-axis & 3-axis)",
-      "High-resolution camera integration",
-      "Thermal imaging payloads",
-      "Custom payload mounting solutions",
-      "Flight controller compatibility verification"
+      "2-axis & 3-axis stabilized EO/IR thermal gimbals",
+      "Airborne ultrasonic thickness (UT) NDT contact booms",
+      "Custom CNC quick-release mounts & vibration isolation",
+      "MAVLink / SDK telemetry & power-bus integration",
+      "Bench calibration & live flight payload validation"
     ],
-    "groundSupport": "Ground Support Equipment",
-    "groundSubtitle": "LAUNCH · GROUND STATION · TEST · MAINTENANCE",
-    "groundDesc": "Complete ground support solutions including launch systems, ground control stations, test equipment, and maintenance tools for professional UAV operations.",
+    "groundSupport": "Ground Support & Tether Stations",
+    "groundSubtitle": "TETHER BOX · GCS · LAUNCH · TEST RIGS",
+    "groundDesc": "Complete ground infrastructure manufactured in-house, including 6 kW–40 kW tethered ground power stations, rugged ground control consoles, launch rails, and field maintenance kits.",
     "groundFeatures": [
-      "Pneumatic & rail launch systems",
-      "Portable ground control stations",
-      "Field test & diagnostic equipment",
-      "Transport cases & field kits",
-      "Maintenance & repair tooling"
+      "6 kW to 40 kW DC tethered ground power stations",
+      "Automated tension-controlled fiber-optic tether reels",
+      "Rugged portable ground control stations (GCS)",
+      "Pneumatic & rail launch systems for fixed-wing UAVs",
+      "Custom flight cases, spare kits & bench test rigs"
     ],
-    "supplierQual": "Supplier Qualification & Management",
-    "supplierQualSubtitle": "AUDIT · INSPECT · QUALIFY · SHIP",
-    "supplierQualDesc": "Your engineering and quality team in China. We find, audit, and qualify factories, conduct inspections, and manage the entire procurement-to-shipment process.",
+    "supplierQual": "OEM/ODM Engineering & Flight QA",
+    "supplierQualSubtitle": "DFM · ISO 9001 · FLIGHT TEST · EXPORT",
+    "supplierQualDesc": "End-to-end OEM and ODM manufacturing from CAD/DFM review and EVT prototyping to ISO 9001 serial production, full-load burn-in, acceptance flight testing, and direct global dispatch.",
     "supplierQualFeatures": [
-      "Factory identification & capability matching",
-      "On-site factory audits (ISO 9001 quality management & process capability)",
-      "Pre-shipment inspection & testing",
-      "Quality documentation & traceability",
-      "Export logistics & customs clearance"
+      "Direct factory DFM review & structural weight optimization",
+      "ISO 9001 documented lot & material traceability",
+      "First-article inspection (FAI) & in-process SPC control",
+      "Full-load environmental burn-in & flight acceptance logs",
+      "Custom export crating & direct international factory dispatch"
     ],
-    "needService": "Need this service?",
-    "needServiceBody": "Send us your requirements and we'll match you with qualified suppliers within 48 hours.",
-    "submitRfq": "Submit RFQ"
+    "needService": "Ready to build with our factory?",
+    "needServiceBody": "Send us your CAD drawings or platform specs and our engineering team will respond with DFM feedback and direct factory pricing within 24 hours.",
+    "submitRfq": "Request Factory Quote"
   },
   "process": {
-    "eyebrow": "How It Works",
-    "headline": "From Inquiry to\nDelivery in 5 Steps",
+    "eyebrow": "Production Workflow",
+    "headline": "From CAD Drawing to\nFlight-Tested Delivery\nin 5 Steps",
     "steps": [
       {
         "number": "01",
-        "title": "Requirements Definition",
-        "desc": "You send us your component specifications, drawings, and quality requirements.",
+        "title": "DFM & Spec Review",
+        "desc": "Our factory engineers review your STEP drawings, payload budget, and operating envelope to lock tolerances and materials.",
         "details": [
-          "Technical specifications review",
-          "Target cost analysis",
-          "Timeline planning"
+          "CAD & GD&T feasibility review",
+          "Material & layup selection",
+          "Target build schedule"
         ]
       },
       {
         "number": "02",
-        "title": "Supplier Matching",
-        "desc": "We match your requirements against 500+ qualified suppliers in our network.",
+        "title": "Tooling & EVT Prototype",
+        "desc": "We machine fixtures and composite molds in-house and build functional engineering samples for bench validation.",
         "details": [
-          "Capability matching",
-          "Supplier shortlisting",
-          "RFQ distribution"
+          "In-house CNC & mold tooling",
+          "Carbon airframe & harness build",
+          "Functional EVT prototype"
         ]
       },
       {
         "number": "03",
-        "title": "Audit & Qualification",
-        "desc": "On-site factory audits, sample validation, and capability verification.",
+        "title": "Validation & Flight Test",
+        "desc": "Every prototype clears CMM dimensional checks, full-load power testing, and flight qualification before series release.",
         "details": [
-          "ISO 9001 & process audit",
-          "Production line inspection",
-          "Sample validation"
+          "CMM & AOI first-article check",
+          "Load & thermal stress testing",
+          "Flight qualification report"
         ]
       },
       {
         "number": "04",
-        "title": "Production & QC",
-        "desc": "Manufacturing with in-line quality control and pre-shipment inspection.",
+        "title": "Serial Production & QC",
+        "desc": "Controlled ISO 9001 production across our composites, CNC, and avionics workshops with in-process SPC and 100% burn-in.",
         "details": [
-          "Milestone tracking",
-          "In-line inspection",
-          "Pre-shipment QC"
+          "Lot & prepreg traceability",
+          "In-process SPC monitoring",
+          "100% power & telemetry burn-in"
         ]
       },
       {
         "number": "05",
-        "title": "Consolidation & Shipping",
-        "desc": "Multi-supplier consolidation, export documentation, and global logistics.",
+        "title": "Acceptance & Direct Dispatch",
+        "desc": "Every system ships with signed flight-acceptance logs, material certificates, custom crating, and direct factory delivery.",
         "details": [
-          "Multi-supplier consolidation",
-          "Export documentation",
-          "Global logistics"
+          "Signed flight-acceptance log",
+          "Export compliance & crating",
+          "Direct global factory dispatch"
         ]
       }
     ],
-    "subtext": "Five steps. One point of contact. Zero supply chain headaches."
+    "subtext": "Five controlled stages. One factory roof. Direct engineering accountability."
   },
   "clients": {
-    "eyebrow": "Who We Serve",
-    "headline": "Built for\nDrone Programs\nat Every Scale",
-    "subtext": "From prototype-stage startups to government-scale programs — our supply chain services scale with you.",
+    "eyebrow": "Who We Build For",
+    "headline": "Factory Production for\nIndustrial UAV Programs\nat Every Scale",
+    "subtext": "From custom EVT prototypes to recurring fleet deliveries — our production lines scale directly with your program.",
     "tier1": {
-      "title": "Drone Startups & Brands",
-      "desc": "From prototype to production. We help drone startups navigate China's manufacturing ecosystem, reducing time-to-market and development costs.",
+      "title": "Drone OEMs & Brands",
+      "desc": "Private-label and custom-engineered airframes, power modules, and sub-assemblies manufactured directly on our production floor with zero middleman markup.",
       "examples": [
-        "Commercial drone brands",
-        "Consumer drone startups",
-        "Niche application developers"
+        "Industrial & commercial UAV brands",
+        "Tethered & inspection drone developers",
+        "Specialized payload manufacturers"
       ]
     },
     "tier2": {
       "title": "System Integrators",
-      "desc": "For companies building complete UAV solutions. We source components, manage sub-assembly supply chains, and ensure system-level compatibility.",
+      "desc": "Flight-ready industrial platforms, 400–800 V DC tethered power stations, and calibrated wind/solar NDT payloads delivered with mechanical CAD and SDK integration support.",
       "examples": [
-        "Commercial & utility system integrators",
-        "Industrial UAV solution providers",
-        "Government project contractors"
+        "Offshore wind & solar PV inspection integrators",
+        "Grid, pipeline & infrastructure contractors",
+        "Industrial aerial robotics solution providers"
       ]
     },
     "tier3": {
-      "title": "Enterprise & Government",
-      "desc": "Scaled procurement for large programs. Dedicated supply chain management, quality assurance, and long-term manufacturing partnerships.",
+      "title": "Enterprise & Public-Safety Fleets",
+      "desc": "Direct factory fleet manufacturing for continuous field operations, backed by long-term spare-parts continuity, lot-level traceability, and lifecycle engineering support.",
       "examples": [
-        "Police & border patrol programs",
-        "Energy inspection fleets",
-        "Agricultural UAV operations"
+        "Emergency response & firefighting fleets",
+        "Energy & utility inspection operators",
+        "High-altitude logistics & aerial survey teams"
       ]
     },
-    "typical": "Typical Clients"
+    "typical": "Typical Programs"
   },
   "oneContact": {
-    "eyebrow": "Your China Operations Team",
-    "headline": "One Contact.\nFull Supply Chain.",
-    "subtext": "We are not a sourcing agent. We are your dedicated engineering office, quality team, and supply chain management on the ground in China. One relationship replaces dozens of supplier relationships.",
+    "eyebrow": "Direct OEM Factory",
+    "headline": "Direct From Factory.\nZero Middlemen.",
+    "subtext": "Talk directly to the engineers running the CNC spindles, autoclave molds, and flight-test bays building your UAV hardware. Direct factory pricing, direct DFM control, and full lot traceability.",
     "bullets": [
-      "One point of contact for 500+ qualified suppliers",
-      "Engineering expertise to translate your specs into production",
-      "On-site quality control at every manufacturing hub",
-      "Multi-supplier consolidation for seamless logistics"
+      "Four vertically integrated workshops under one ISO 9001 roof",
+      "Direct engineer-to-engineer DFM and custom OEM/ODM modification",
+      "In-house CMM, AOI, ultrasonic NDT, and 100% power burn-in",
+      "Pre-delivery flight acceptance testing with signed test logs"
     ],
-    "heroHeadline": "One Contact.\nThousands of Chinese\nUAV Suppliers.",
-    "heroSubtext": "Stop managing dozens of supplier relationships across different factories, cities, and languages. Let 100UAV be your single point of contact for China's entire UAV manufacturing ecosystem.",
+    "heroHeadline": "Direct From Factory.\nEngineered & Built\nIn-House.",
+    "heroSubtext": "Skip brokers and multi-tier markups. Partner directly with an ISO 9001 industrial UAV manufacturer running in-house composites, 5-axis CNC, power electronics, and flight-test lines.",
     "props": [
       {
-        "title": "Your Engineering Office",
-        "desc": "Technical translation, design review, and engineering support on the ground in China."
+        "title": "In-House Engineering",
+        "desc": "Direct CAD/DFM review, custom airframe tooling, and payload integration with our factory R&D team."
       },
       {
-        "title": "Your Quality Team",
-        "desc": "On-site audits, in-line inspections, and pre-shipment quality verification."
+        "title": "Own Production Lines",
+        "desc": "Autoclave carbon molding, 5-axis CNC machining, SMT power electronics, and aerospace wire-harness assembly."
       },
       {
-        "title": "Your Supply Chain Team",
-        "desc": "Supplier management, production tracking, consolidation, and logistics."
+        "title": "100% Acceptance Testing",
+        "desc": "Every aircraft, tether station, and NDT payload passes load burn-in, CMM/AOI checks, and flight verification."
       }
     ],
-    "cta": "Start Your RFQ"
+    "cta": "Request Direct Factory Quote"
   },
   "contactHome": {
-    "eyebrow": "Let's Talk",
-    "headline": "Ready to Access\nChina's\nDrone Supply Chain?",
-    "subtext": "Send us your requirements. We'll respond within 24 hours with a preliminary supplier match and sourcing proposal.",
-    "form_title": "Quick RFQ",
+    "eyebrow": "Direct Engineering Desk",
+    "headline": "Start Your Direct\nFactory UAV\nProject",
+    "subtext": "Send us your CAD files, payload specs, or target platform volume. Our factory engineering team responds within 24 hours with DFM feedback and direct pricing.",
+    "form_title": "Direct Factory RFQ",
     "name": "Name",
     "namePlaceholder": "Your name",
     "email": "Email",
     "emailPlaceholder": "engineering@yourcompany.com",
-    "message": "What do you need?",
-    "messagePlaceholder": "Describe your component, assembly, or project requirements...",
-    "submit": "Send Inquiry",
+    "message": "Project specifications",
+    "messagePlaceholder": "Describe your UAV platform, tethered power system, NDT payload, or OEM/ODM build requirements...",
+    "submit": "Send Factory RFQ",
     "emailContact": "sales@100uav.com",
     "whatsapp": "WhatsApp",
     "validationError": "Please complete all required fields with a valid business email before submitting.",
-    "submittedNotice": "RFQ draft validated. For immediate engineering review, email or message us directly."
+    "submittedNotice": "RFQ draft validated. For immediate factory engineering review, email or message us directly."
   },
   "footer": {
-    "tagline": "Connecting global UAV programs with China's complete manufacturing ecosystem. One contact. Thousands of suppliers.",
-    "operational": "OPERATIONAL",
+    "tagline": "Direct OEM/ODM manufacturer of industrial UAV platforms, tethered ground power stations, and wind/solar NDT payloads. Engineered and flight-tested in-house.",
+    "operational": "PRODUCTION ACTIVE",
     "est": "EST.",
     "navigate": "NAVIGATE",
     "services": [
-      "UAV Components Sourcing",
-      "Mechanical Parts & Structures",
-      "Payload Integration Systems",
-      "Ground Support Equipment",
-      "Supplier Qualification & Management"
+      "Avionics, Power & Harness Production",
+      "5-Axis CNC & Composite Airframes",
+      "Payload & NDT System Integration",
+      "Ground Support & Tether Stations",
+      "OEM/ODM Engineering & Flight QA"
     ],
     "contact": "CONTACT",
     "copyright": "ALL RIGHTS RESERVED.",
     "privacy": "PRIVACY",
     "terms": "TERMS",
-    "brandTag": "Supply Chain",
-    "servicesHeading": "SERVICES",
-    "contactHeading": "CONTACT",
-    "blurb": "Connecting global UAV programs with China's complete manufacturing ecosystem. One contact. Thousands of suppliers.",
+    "brandTag": "OEM Factory",
+    "servicesHeading": "CAPABILITIES",
+    "contactHeading": "DIRECT FACTORY",
+    "blurb": "Direct OEM/ODM manufacturer of industrial UAV platforms, tethered ground power stations, and wind/solar NDT payloads. Built and flight-tested in-house.",
     "rights": "All rights reserved.",
     "toggleMenu": "Toggle menu"
   },
   "hubs": {
-    "shenzhen": {
-      "name": "Shenzhen",
-      "specialty": "Electronics, PCB, Sensors, Flight Controllers",
-      "desc": "The global capital of consumer electronics and drone innovation. Home to thousands of PCB manufacturers, component distributors, and UAV R&D centers."
+    "avionics": {
+      "name": "Avionics, Power & SMT",
+      "specialty": "400–800 V DC Power · Flight Control · PCBA · AOI",
+      "desc": "ESD-controlled SMT lines producing tethered ground power converters, flight-control carrier boards, and EMI-shielded telemetry modules."
     },
-    "dongguan": {
-      "name": "Dongguan",
-      "specialty": "CNC Machining, Injection Molding, Connectors",
-      "desc": "The world's most concentrated precision manufacturing zone. Specializes in high-tolerance CNC parts, molds, and industrial connectors."
+    "cnc": {
+      "name": "5-Axis CNC Machining",
+      "specialty": "7075-T6 Aluminum · Titanium · ±0.01 mm CMM",
+      "desc": "In-house 5-axis milling and turning cells fabricating motor mounts, payload locks, gimbal frames, and IP55 housings verified on CMM."
     },
-    "suzhou": {
-      "name": "Suzhou",
-      "specialty": "Carbon Fiber, Composites, Precision Parts",
-      "desc": "China's advanced materials hub. Leading in carbon fiber fabrication, composite airframe components, and precision mechanical engineering."
+    "composites": {
+      "name": "Carbon-Fiber Composites",
+      "specialty": "Prepreg Layup · Autoclave · One-Piece Airframes",
+      "desc": "Climate-controlled layup cleanrooms and autoclave curing lines molding lightweight carbon-fiber and epoxy-foam industrial UAV airframes."
     },
-    "changzhou": {
-      "name": "Changzhou",
-      "specialty": "Wiring Harnesses, Cable Assemblies, Batteries",
-      "desc": "Key manufacturing center for wiring harnesses, cable assemblies, and EV-grade battery packs applicable to UAV power systems."
+    "assembly": {
+      "name": "Assembly & Flight Test",
+      "specialty": "Aerospace Harnesses · Fiber Reels · Acceptance Flight",
+      "desc": "Dedicated integration bays for PTFE wire harnesses, fiber-optic tether spooling, dynamic thrust balancing, burn-in, and flight acceptance."
     }
   },
   "supplyChain": {
-    "eyebrow": "Supply Chain",
-    "headline": "China's UAV\nManufacturing Hubs",
-    "subtext": "Each city in China's drone manufacturing belt specializes in different capabilities. We know where to find the right factory for your requirements.",
-    "advantage": "The China Advantage",
+    "eyebrow": "In-House Manufacturing",
+    "headline": "Vertical UAV Production\nLines & Workshops",
+    "subtext": "Every 100UAV platform, tethered power station, and NDT payload is built across four integrated in-house workshops — giving you direct factory pricing, rapid engineering iteration, and zero middleman handoffs.",
+    "advantage": "Why Direct OEM Manufacturing",
     "advantage1": {
-      "title": "Cluster Effect",
-      "desc": "Manufacturers cluster geographically, creating dense networks of specialized suppliers. A Shenzhen drone startup can prototype a complete UAV within weeks using local suppliers alone."
+      "title": "Vertical Integration Under One Roof",
+      "desc": "Airframe composite molding, 5-axis CNC hardware, power electronics, and final payload integration run side by side inside our facility — eliminating cross-vendor tolerance stack-ups and communication delays."
     },
     "advantage2": {
-      "title": "Scale & Speed",
-      "desc": "Chinese factories can scale from prototype to mass production faster than anywhere else in the world. Tooling lead times, production ramp-up, and cost-efficiency are unmatched."
+      "title": "Rapid Prototype-to-Series Scaling",
+      "desc": "Our in-house mold shop and rapid-tooling cells take custom UAV programs from CAD/DFM freeze and EVT prototypes directly into repeatable serial production on the same calibrated lines."
     },
     "advantage3": {
-      "title": "Complete Ecosystem",
-      "desc": "From raw materials to finished assemblies — every step of the supply chain exists within a 200km radius. No other country offers this level of manufacturing integration for UAV components."
+      "title": "Full Lot Traceability & ISO 9001",
+      "desc": "Every aircraft, high-voltage tether reel, and NDT sensor assembly leaves our floor with serial-linked material certificates, CMM/AOI inspection records, and signed acceptance flight logs."
     },
     "hubs": {
-      "shenzhen": {
-        "specialty": "Electronics, PCB, Sensors, Flight Controllers",
-        "description": "The global capital of consumer electronics and drone innovation. Home to thousands of PCB manufacturers, component distributors, and UAV R&D centers."
+      "avionics": {
+        "name": "Avionics, Power & SMT Workshop",
+        "specialty": "400–800 V DC Power · Flight Control · PCBA · EMI Shielding",
+        "description": "ESD-controlled SMT assembly and high-voltage power electronics lines building 6 kW–40 kW tethered ground power stations, airborne DC-DC modules, flight-control carrier boards, and 100% AOI-verified PCBA assemblies."
       },
-      "dongguan": {
-        "specialty": "CNC Machining, Injection Molding, Connectors",
-        "description": "The world's most concentrated precision manufacturing zone. Specializes in high-tolerance CNC parts, molds, and industrial connectors."
+      "cnc": {
+        "name": "5-Axis CNC & Precision Tooling",
+        "specialty": "7075-T6 Aluminum · Titanium · Mold Tooling · ±0.01 mm CMM",
+        "description": "In-house 5-axis CNC machining centers fabricating structural joints, quick-release gimbal mounts, ultrasonic NDT contact booms, and waterproof enclosures verified on coordinate measuring machines (CMM)."
       },
-      "suzhou": {
-        "specialty": "Carbon Fiber, Composites, Precision Assembly",
-        "description": "A composites and precision-assembly base serving aerospace and UAV programmes, with a deep bench of autoclave and layup capacity."
+      "composites": {
+        "name": "Carbon-Fiber Composites & Airframe Lab",
+        "specialty": "T700/T800 Prepreg · Autoclave Curing · One-Piece Airframes",
+        "description": "Climate-controlled prepreg layup rooms, freezer-tracked resin storage, and autoclave curing lines molding high-stiffness carbon-fiber and epoxy-foam airframes with ultrasonic void and weight verification."
       },
-      "changzhou": {
-        "specialty": "Motors, ESCs, Propulsion Systems",
-        "description": "The propulsion cluster: brushless motor winding, ESC assembly and propeller tooling concentrated in one industrial belt."
+      "assembly": {
+        "name": "Harness, Propulsion & Flight Test Center",
+        "specialty": "PTFE Wire Harnesses · Fiber Tether Spooling · Acceptance Flight",
+        "description": "Final assembly lines for custom aerospace wire harnesses, aramid-reinforced fiber-optic tether drums, dynamic motor/propeller balancing, thermal burn-in, and pre-delivery flight acceptance testing."
       }
     },
-    "sourcingTitle": "How We Source Across the Belt",
-    "sourcingLead": "A UAV programme usually touches three or four cities rather than one, because the best carbon layup, the best flight controller and the best motor winding rarely sit in the same industrial park. We sequence the work so each part is quoted by the suppliers who actually specialise in it.",
-    "sourcingStep1Title": "Requirements review.",
-    "sourcingStep1Body": "BOM, target unit cost, expected annual volume and certification scope — this decides which hubs are even candidates.",
-    "sourcingStep2Title": "Supplier shortlist.",
-    "sourcingStep2Body": "Three to five factories per component family, screened on process capability rather than on price alone.",
-    "sourcingStep3Title": "Sample and audit.",
-    "sourcingStep3Body": "Physical samples measured against the drawing, plus an on-site check of the line that will run your order.",
-    "sourcingStep4Title": "Pilot run.",
-    "sourcingStep4Body": "A small production batch before full volume, so tooling problems surface while they are still cheap.",
-    "verifyTitle": "What to Verify Before You Commit",
-    "verifyLead": "Most sourcing failures are documentation failures, not manufacturing failures. These are the four checks that catch them early.",
-    "verify1Title": "Process capability data.",
-    "verify1Body": "Cpk on the critical dimensions, not a brochure claim about tolerances.",
-    "verify2Title": "Material traceability.",
-    "verify2Body": "Prepreg batch and fibre are accountable back to the mill, with storage records for the freezer.",
-    "verify3Title": "Inspection reports.",
-    "verify3Body": "First-article and in-process inspection against the drawing, signed and dated.",
-    "verify4Title": "Export and end-use compliance.",
-    "verify4Body": "Whether the component falls under export control, and what end-use declaration the factory will require from you."
+    "sourcingTitle": "Our 4-Stage Factory Production Sequence",
+    "sourcingLead": "Because airframe molding, precision machining, power electronics, and flight testing all operate under our own engineering management, your program follows one transparent build sequence from drawing to dispatch.",
+    "sourcingStep1Title": "DFM & engineering freeze.",
+    "sourcingStep1Body": "Our mechanical and electrical engineers audit your CAD, payload weight budget, IP rating, and compliance targets before cutting metal or molds.",
+    "sourcingStep2Title": "In-house tooling & EVT build.",
+    "sourcingStep2Body": "Composite molds, CNC fixtures, and harness boards are fabricated on our floor to deliver measurable EVT prototypes in weeks rather than quarters.",
+    "sourcingStep3Title": "Pilot run & flight qualification.",
+    "sourcingStep3Body": "A controlled pilot batch validates repeatable tolerances, 400–800 V DC tether stability, and mission payload accuracy under live flight conditions.",
+    "sourcingStep4Title": "Serial production & burn-in.",
+    "sourcingStep4Body": "ISO 9001 serial manufacturing with lot-tracked materials, continuous SPC checks, and 100% power and flight-acceptance testing before crating.",
+    "verifyTitle": "In-House Quality & Inspection Gates",
+    "verifyLead": "Quality is verified directly at every workstation on our production line — backed by signed inspection records shipped with every serial number.",
+    "verify1Title": "Process capability & CMM data.",
+    "verify1Body": "Critical CNC interfaces and structural bores are measured on CMM with documented Cpk data rather than unverified catalog claims.",
+    "verify2Title": "Raw material & prepreg traceability.",
+    "verify2Body": "Every carbon prepreg roll, 7075-T6 billet, and battery cell lot is tracked by batch number and freezer/storage log back to the mill certificate.",
+    "verify3Title": "FAI, AOI & full-load burn-in.",
+    "verify3Body": "First-article inspection (FAI), automated optical inspection on PCBA, and continuous full-load thermal burn-in on all tethered power stations.",
+    "verify4Title": "Flight acceptance & export compliance.",
+    "verify4Body": "Every finished UAV and payload clears a documented acceptance test protocol alongside full CE, RoHS, UN38.3, and destination export documentation."
   },
   "about": {
-    "eyebrow": "About",
-    "headline": "Connecting Global\nUAV Programs With\nChina's Manufacturing",
-    "mission": "Our Mission",
-    "missionText1": "100UAV was founded to solve a critical problem: global UAV companies need access to China's unmatched drone component manufacturing ecosystem, but managing dozens of supplier relationships across different cities, languages, and quality standards is impossible without local expertise.",
-    "missionText2": "We are your engineering office, quality team, and supply chain management on the ground in China — giving you one point of contact for thousands of qualified suppliers across Shenzhen, Dongguan, Suzhou, and Changzhou.",
-    "difference": "What Sets Us Apart",
+    "eyebrow": "About 100UAV",
+    "headline": "Vertically Integrated\nIndustrial UAV &\nPayload Manufacturer",
+    "mission": "Our Factory Mission",
+    "missionText1": "100UAV was founded in 2018 as a dedicated industrial UAV and mission-payload manufacturer. Rather than brokering third-party parts across fragmented shops, we built vertically integrated workshops covering carbon-fiber airframe molding, 5-axis CNC machining, high-voltage power electronics, and flight testing.",
+    "missionText2": "Today our engineering and production teams manufacture heavy-lift multirotors, long-endurance VTOL fixed-wing platforms, 400–800 V DC tethered ground power stations, and offshore wind & solar NDT payloads directly for global OEMs, system integrators, and enterprise fleets.",
+    "difference": "Why Partners Choose Our Factory",
     "differenceItems": [
-      "500+ qualified factories in our supply network",
-      "On-the-ground team in all major manufacturing hubs",
-      "Engineering expertise to translate your specs into production",
-      "Rigorous quality control with on-site inspection",
-      "Single point of contact — no language barrier, no timezone friction",
-      "Multi-supplier consolidation for seamless logistics"
+      "Four vertically integrated in-house workshops under one ISO 9001 system",
+      "Direct factory engineering desk — speak straight to DFM and avionics engineers",
+      "Autoclave carbon-fiber molding & ±0.01 mm 5-axis CNC precision hardware",
+      "Specialized in-house lines for 6 kW–40 kW tethered power & NDT payloads",
+      "Full lot traceability with CMM, AOI, burn-in, and signed flight-acceptance logs",
+      "Zero middleman markup with flexible OEM/ODM private-label manufacturing"
     ],
-    "team": "Our Team",
-    "teamText": "Our team brings together professionals with experience in leading UAV, electronics, and supply chain companies. We combine deep manufacturing knowledge with international business expertise to bridge the gap between global drone programs and China's factory floor.",
-    "clientsTitle": "Who We Work With",
-    "clientsLead": "Our clients are UAV companies that have outgrown single-supplier relationships but are not ready to open their own China office.",
+    "team": "Our Engineering & Production Team",
+    "teamText": "Our team combines aerospace composite technicians, 5-axis CNC machinists, power-electronics engineers, and flight-test pilots working on the same campus. That direct floor-to-engineer link keeps lead times tight and ensures every revision is validated in hardware before serial shipment.",
+    "clientsTitle": "Who We Manufacture For",
+    "clientsLead": "We build for industrial drone brands, integrators, and operators who require direct factory accountability, repeatable tolerances, and long-term production continuity.",
     "clients": [
-      "Drone OEMs sourcing airframes, propulsion and payload hardware at production volume.",
-      "Enterprise, energy, and public-safety programs that require documented quality traceability.",
-      "Agricultural and inspection drone makers balancing unit cost against field service life.",
-      "Component distributors adding UAV lines without holding inventory or tooling."
+      "UAV OEMs ordering custom-tooled carbon airframes, harnesses, and propulsion sub-assemblies.",
+      "Offshore wind, solar PV, and utility integrators deploying tethered power stations and NDT payloads.",
+      "Emergency response, firefighting, and logistics fleets requiring IP55 heavy-lift multirotors.",
+      "Commercial aerial robotics companies scaling from EVT prototypes to recurring serial batches."
     ],
-    "processTitle": "How an Engagement Runs",
-    "processLead": "Most programs start with a single component and expand once the first shipment clears inspection.",
+    "processTitle": "How a Factory Program Runs",
+    "processLead": "Most OEM partnerships start with an engineering review or pilot platform order and scale smoothly into scheduled serial production.",
     "process": [
       {
         "step": "01",
-        "title": "Scope and feasibility",
-        "body": "We review drawings and volumes, confirm which processes are available in-network, and flag cost drivers before quoting."
+        "title": "CAD & DFM engineering review",
+        "body": "Our factory engineers evaluate your drawings, payload envelope, and operating targets to optimize manufacturability and cost before tooling."
       },
       {
         "step": "02",
-        "title": "Supplier qualification",
-        "body": "Candidate factories are audited on equipment, capacity and quality system; only qualified sites receive the RFQ."
+        "title": "In-house tooling & prototyping",
+        "body": "We cut CNC fixtures and composite molds directly in our workshop and assemble functional EVT prototypes with full dimensional reports."
       },
       {
         "step": "03",
-        "title": "Sampling and approval",
-        "body": "Samples ship with dimensional reports and material certificates. Production starts only after written approval."
+        "title": "Bench & flight qualification",
+        "body": "Every sample passes CMM verification, thermal load burn-in, and live flight testing. Serial production starts only after your written sign-off."
       },
       {
         "step": "04",
-        "title": "Production and inspection",
-        "body": "We supervise the run on site, run AQL inspection before packing, and consolidate multi-supplier orders for shipment."
+        "title": "Serial build & direct dispatch",
+        "body": "We execute ISO 9001 serial production with lot traceability, final acceptance testing, custom export crating, and direct factory delivery."
       }
     ]
   },
   "contact": {
-    "eyebrow": "Contact",
-    "headline": "Tell Us What\nYou Need",
-    "subtext": "Send us your requirements. We'll respond within 24 hours with a preliminary supplier match and sourcing proposal.",
-    "contactInfo": "Contact Information",
-    "emailLabel": "Email",
+    "eyebrow": "Direct Factory Contact",
+    "headline": "Request a Direct\nFactory Quote",
+    "subtext": "Send us your CAD drawings, payload specifications, or target platform volume. Our factory engineering team responds within 24 hours with DFM feedback and direct pricing.",
+    "contactInfo": "Factory Contact Information",
+    "emailLabel": "Engineering Sales",
     "whatsappLabel": "WhatsApp",
-    "locationLabel": "Location",
-    "form_title": "Request for Quotation",
+    "locationLabel": "Facility",
+    "form_title": "Direct Factory RFQ",
     "company": "Company",
     "companyPlaceholder": "Your company name",
     "phone": "Phone",
     "phonePlaceholder": "+1 (786) 408-2951",
-    "submit": "SUBMIT RFQ",
-    "formTitle": "RFQ Form",
+    "submit": "SUBMIT FACTORY RFQ",
+    "formTitle": "Direct Factory RFQ Form",
     "name": "Name *",
     "namePlaceholder": "Full name",
     "email": "Email *",
     "phoneWhatsapp": "Phone / WhatsApp",
-    "serviceNeeded": "Service Needed",
-    "selectService": "Select a service...",
-    "serviceComponents": "UAV Components Sourcing",
-    "serviceMechanical": "Mechanical Parts & Structures",
-    "servicePayload": "Payload Integration Systems",
-    "serviceGround": "Ground Support Equipment",
-    "serviceSupplierQual": "Supplier Qualification & Management",
-    "serviceMultiple": "Multiple Services / Other",
+    "serviceNeeded": "Manufacturing Scope",
+    "selectService": "Select manufacturing scope...",
+    "serviceComponents": "Avionics, Power & Harness Production",
+    "serviceMechanical": "5-Axis CNC & Composite Airframes",
+    "servicePayload": "Payload & NDT System Integration",
+    "serviceGround": "Ground Support & Tether Stations",
+    "serviceSupplierQual": "OEM/ODM Engineering & Flight QA",
+    "serviceMultiple": "Complete UAV Platform / Custom OEM",
     "message": "Requirements *",
-    "messagePlaceholder": "BOM, target volumes, tolerances, certification scope...",
-    "submitRfq": "SUBMIT RFQ",
-    "reachUs": "Reach Us Directly",
-    "chatWithUs": "Chat with us",
-    "responseTime": "Response Time",
+    "messagePlaceholder": "Platform model, CAD/BOM specs, target volume, tolerances, compliance scope...",
+    "submitRfq": "SUBMIT FACTORY RFQ",
+    "reachUs": "Reach Our Factory Directly",
+    "chatWithUs": "Chat with engineers",
+    "responseTime": "Engineering Response",
     "within24": "Within 24 Hours",
-    "responseBody": "Every RFQ is reviewed by an engineer, not a sales inbox.",
+    "responseBody": "Every RFQ goes directly to our factory engineering desk for DFM and production review.",
     "projectDetails": "Project Details *",
-    "projectPlaceholder": "Describe your component, assembly, or project requirements. Include quantities, specifications, and timeline if available.",
-    "rfqTitle": "What to Include in Your RFQ",
-    "rfqLead": "A complete request shortens supplier matching from weeks to days. The five items below cover what our sourcing engineers ask for on almost every UAV program.",
+    "projectPlaceholder": "Describe your UAV platform, tethered power kit, NDT payload, or OEM/ODM build requirements, including quantities and target delivery schedule.",
+    "rfqTitle": "What to Include in Your Factory RFQ",
+    "rfqLead": "A clear engineering brief lets our production planners return an accurate DFM review and factory quote within 24 hours.",
     "rfqItems": [
-      "Part numbers, drawings or 3D files for every component in scope — STEP, IGES or a dimensioned PDF all work.",
-      "Target annual volume and first-order quantity, so quoted pricing reflects the tier you will actually buy at.",
-      "Material and process requirements: alloy grade, tolerance class, surface finish, and any coating or anodizing spec.",
-      "Compliance documents the program must carry — CE, FCC, RoHS, REACH, or destination import/export compliance documentation.",
-      "Delivery destination and required date, including whether you need FOB, CIF or DDP terms."
+      "Target platform model or 3D CAD / dimensioned drawings (STEP, IGES, or PDF) for custom OEM hardware.",
+      "Pilot batch quantity and projected annual volume so tooling amortization and serial pricing are accurate.",
+      "Material, structural, and environmental specs: carbon grade (T700/T800), alloy, tolerance class, and IP rating.",
+      "Payload power, weight, and data interface requirements (400–800 V DC tether, MAVLink, fiber-optic telemetry).",
+      "Destination country, compliance needs (CE, FCC, RoHS, UN38.3), and preferred Incoterms (EXW, FOB, CIF, DDP)."
     ],
-    "processTitle": "How the RFQ Process Works",
-    "processLead": "Every inquiry follows the same four stages. You get a named sourcing engineer at stage two and keep them through delivery.",
+    "processTitle": "How Your Factory RFQ Progresses",
+    "processLead": "Every inquiry moves through four direct engineering stages with a dedicated project engineer assigned from day one.",
     "process": [
       {
         "step": "01",
-        "title": "Intake review",
-        "body": "We read the RFQ, flag anything missing, and confirm scope within one business day."
+        "title": "Engineering intake & DFM",
+        "body": "Our engineers review your specs or drawings, clarify tolerances or interfaces, and confirm feasibility within 24 hours."
       },
       {
         "step": "02",
-        "title": "Supplier matching",
-        "body": "Your engineer shortlists qualified factories from our audited network and requests quotes in parallel."
+        "title": "Direct factory quotation",
+        "body": "We issue transparent EXW/FOB/DDP factory pricing covering tooling, EVT samples, and tiered serial production lead times."
       },
       {
         "step": "03",
-        "title": "Sample and validation",
-        "body": "Pre-production samples ship with inspection reports; dimensional and functional checks run before mass production."
+        "title": "Prototype & acceptance test",
+        "body": "Pre-production units ship with CMM/AOI inspection records, load burn-in data, and flight-test verification."
       },
       {
         "step": "04",
-        "title": "Production and logistics",
-        "body": "We supervise the run, arrange pre-shipment inspection, and hand off consolidated freight to your forwarder or ours."
+        "title": "Serial build & direct shipping",
+        "body": "ISO 9001 production runs on our lines with lot traceability, custom export crating, and direct international dispatch."
       }
     ],
     "emailPlaceholder": "engineering@yourcompany.com",
     "validationError": "Please complete all required fields with a valid business email before submitting.",
-    "submittedNotice": "RFQ draft validated. For immediate engineering review, email or message us directly."
+    "submittedNotice": "RFQ draft validated. For immediate factory engineering review, email or message us directly."
   },
   "blog": {
-    "eyebrow": "Insights",
-    "headline": "UAV Supply Chain\nKnowledge Center",
-    "subtext": "Expert insights on China's drone manufacturing ecosystem, procurement strategies, and quality management.",
+    "eyebrow": "Factory Engineering Notes",
+    "headline": "Industrial UAV\nManufacturing Insights",
+    "subtext": "Technical notes from our composite, CNC, power-electronics, and flight-test workshops on building reliable industrial UAV systems.",
     "readMore": "Read Article",
     "published": "Published",
-    "indexSubtext": "Expert analysis on China's drone manufacturing ecosystem, sourcing strategies, and supply chain management.",
-    "topicsTitle": "What We Write About",
-    "topicsLead": "Every article is written from work we have actually done on a program — the sourcing decisions, the inspection findings, the cost structures. There is no generic marketing content here.",
+    "indexSubtext": "Hands-on engineering guides from our factory floor covering vertical UAV manufacturing, carbon-fiber autoclave processes, and ISO 9001 quality control.",
+    "topicsTitle": "What Our Engineers Write About",
+    "topicsLead": "Every article comes directly from production engineering work on our own shop floor — tooling decisions, composite curing curves, high-voltage tether design, and inspection standards.",
     "topics": [
-      "Supply chain structure: which Chinese city makes which UAV component, and why the geography matters to lead time.",
-      "Sourcing strategy: how to qualify a factory, structure an RFQ, and compare quotes that are not quoting the same scope.",
-      "Quality control: inspection points, AQL sampling, and the documentation a program needs for traceability.",
-      "Materials and processes: carbon fiber layup, CNC tolerances, anodizing and surface treatment for airframe parts.",
-      "Logistics and compliance: consolidation, export documentation, and end-user certification for controlled items."
+      "Vertical UAV manufacturing: how integrated composite, CNC, and avionics lines eliminate tolerance stack-ups.",
+      "OEM/ODM engineering selection: evaluating factory equipment, Cpk data, and real test benches before tooling.",
+      "In-house quality control: incoming material verification, CMM/AOI gates, burn-in aging, and flight-acceptance logs.",
+      "Carbon-fiber airframe processes: T700/T800 prepreg, autoclave vs. compression molding, and void-content targets.",
+      "Tethered power & NDT integration: 400–800 V DC thermal design, fiber-optic EMI immunity, and IP55 environmental sealing."
     ],
-    "startTitle": "Where to Start",
-    "startLead": "If you are new to sourcing from China, read these three in order. Together they cover the ecosystem, the sourcing process and the quality controls that decide whether a program succeeds.",
+    "startTitle": "Recommended Reading Order",
+    "startLead": "If you are planning a custom OEM UAV program or evaluating direct factory production, start with these three engineering notes.",
     "start": [
       {
         "n": "01",
-        "title": "The Complete Guide to China's UAV Supply Chain",
-        "body": "Start here for the map: which regions specialize in what, and how the tiers of suppliers connect."
+        "title": "Inside Vertical UAV Manufacturing: From Composites to Flight Test",
+        "body": "How four integrated workshops under one roof control airframe tolerances, power reliability, and lead time."
       },
       {
         "n": "02",
-        "title": "5 Strategies for Sourcing Drone Components",
-        "body": "Then the process: qualifying suppliers, structuring RFQs and comparing like-for-like quotes."
+        "title": "5 Engineering Criteria for Selecting an OEM UAV Manufacturer",
+        "body": "The exact technical records, tooling capability, and test infrastructure to verify before locking a factory partner."
       },
       {
         "n": "03",
-        "title": "Quality Control: A Practical Framework",
-        "body": "Finally the controls: what to inspect, when, and which documents protect you at customs and in the field."
+        "title": "In-House UAV Quality Control: From Material to Flight Acceptance",
+        "body": "How incoming traceability, SPC, CMM inspection, and acceptance flight testing protect field reliability."
       }
     ],
     "read": "Read",
     "readArticle": "Read Article",
-    "backToInsights": "Back to Insights",
-    "ctaTitle": "Need UAV Components from China?",
-    "ctaBody": "Submit an RFQ and we'll match you with qualified suppliers within 48 hours.",
-    "ctaButton": "Submit RFQ"
+    "backToInsights": "Back to Engineering Notes",
+    "ctaTitle": "Need Direct Factory UAV Production?",
+    "ctaBody": "Send your drawings or platform specs and our factory engineering team will respond within 24 hours.",
+    "ctaButton": "Request Factory Quote"
   },
   "common": {
     "backToHome": "Return Home",
     "notFound": "Page not found",
     "notFoundDesc": "The page you're looking for doesn't exist or has been moved.",
     "error404": "[ERROR 404]",
-    "ctaRfq": "Submit RFQ",
+    "ctaRfq": "Request Factory Quote",
     "ctaContact": "Contact Us",
     "notFoundTitle": "Page not found",
     "notFoundBody": "The page you're looking for doesn't exist or has been moved.",
@@ -506,37 +510,37 @@
     "toggleMenu": "Toggle menu"
   },
   "seo": {
-    "homeTitle": "100UAV — Industrial UAV Supply Chain Partner China",
-    "homeDesc": "China UAV supply chain partner for tethered drone ground power stations, offshore wind & solar NDT payloads, components, and QC.",
-    "servicesTitle": "UAV Supply Chain Services & Payload Integration | 100UAV",
-    "servicesDesc": "UAV components sourcing, CNC & carbon structures, tethered power systems, NDT payload integration, and on-site ISO 9001 factory QC.",
-    "supplyChainTitle": "China UAV Manufacturing Hubs & Supply Network | 100UAV",
-    "supplyChainDesc": "Explore China's UAV hubs: Shenzhen electronics, Dongguan CNC, Suzhou carbon fiber, and Changzhou power harnesses & batteries.",
-    "aboutTitle": "About 100UAV — Your China UAV Supply Chain Partner",
-    "aboutDesc": "How 100UAV connects global industrial drone programs with audited Chinese factories across Shenzhen, Dongguan, Suzhou, and Changzhou.",
-    "contactTitle": "Contact 100UAV — Submit Industrial UAV RFQ",
-    "contactDesc": "Contact 100UAV at sales@100uav.com or WhatsApp +1 (786) 408-2951 for tethered power kits, NDT payloads, and UAV component RFQs.",
-    "blogTitle": "UAV Supply Chain Insights & Engineering Guides | 100UAV",
-    "blogDesc": "Engineering guides on China's drone ecosystem, carbon fiber fabrication, supplier qualification, and AQL quality control.",
+    "homeTitle": "100UAV — Industrial UAV & Payload Manufacturer",
+    "homeDesc": "Direct OEM industrial UAV manufacturer building tethered drone power stations, wind & solar NDT payloads, carbon airframes, and 5-axis CNC.",
+    "servicesTitle": "OEM UAV Manufacturing Capabilities & QA | 100UAV",
+    "servicesDesc": "In-house SMT power electronics, 5-axis CNC machining, autoclave carbon airframes, NDT payload integration, and ISO 9001 flight QA.",
+    "supplyChainTitle": "In-House UAV Manufacturing Lines & Factory | 100UAV",
+    "supplyChainDesc": "Explore 100UAV's four integrated factory workshops: avionics & power SMT, 5-axis CNC, autoclave carbon composites, and flight testing.",
+    "aboutTitle": "About 100UAV — Direct Industrial UAV Manufacturer",
+    "aboutDesc": "How 100UAV engineers and builds heavy-lift UAVs, tethered power stations, and wind/solar NDT payloads in-house under ISO 9001.",
+    "contactTitle": "Contact 100UAV — Direct Factory UAV RFQ",
+    "contactDesc": "Contact 100UAV factory engineers at sales@100uav.com or WhatsApp +1 (786) 408-2951 for tethered power kits, NDT payloads, and OEM RFQs.",
+    "blogTitle": "Industrial UAV Manufacturing Engineering Notes | 100UAV",
+    "blogDesc": "Factory engineering guides on vertical UAV manufacturing, carbon-fiber autoclave molding, OEM selection, and ISO 9001 flight QC.",
     "productsTitle": "Industrial UAV Platforms, Tethered Power & NDT | 100UAV",
-    "productsDesc": "Technical specs for TetherCore 100m fiber tethered power stations, wind ultrasonic NDT payloads, thermal gimbals, and heavy-lift UAVs."
+    "productsDesc": "Factory specs for TetherCore 100m fiber tethered power stations, wind ultrasonic NDT payloads, thermal gimbals, and heavy-lift UAVs."
   },
   "legal": {
     "eyebrow": "Legal",
     "privacyTitle": "Privacy Policy",
     "privacyMetaDesc": "100UAV privacy policy — how we collect, use, and protect your information.",
-    "privacyIntro": "100UAV (\"we,\" \"our,\" or \"us\") is committed to protecting your privacy. This policy explains how we collect, use, and safeguard information when you use our website or submit inquiries.",
+    "privacyIntro": "100UAV (\"we,\" \"our,\" or \"us\") is committed to protecting your privacy. This policy explains how we collect, use, and safeguard information when you use our website or submit factory RFQs.",
     "privacyCollectTitle": "Information We Collect",
-    "privacyCollectBody": "We collect information you voluntarily provide through our RFQ forms and contact methods: name, email address, company name, phone number, and project details.",
+    "privacyCollectBody": "We collect information you voluntarily provide through our RFQ forms and contact methods: name, email address, company name, phone number, and project specifications.",
     "privacyUseTitle": "How We Use Information",
-    "privacyUseBody": "We use your information solely to respond to your inquiries, provide supply chain services, and communicate about your projects. We do not sell or share your information with third parties for marketing purposes.",
+    "privacyUseBody": "We use your information solely to respond to your engineering inquiries, provide direct OEM/ODM manufacturing services, and communicate about your projects. We do not sell or share your information with third parties for marketing purposes.",
     "privacyContactTitle": "Contact",
     "privacyContactBody": "For questions about this policy, contact us at sales@100uav.com.",
     "termsTitle": "Terms of Service",
-    "termsMetaDesc": "100UAV terms of service — conditions for using our website and services.",
+    "termsMetaDesc": "100UAV terms of service — conditions for using our website and manufacturing services.",
     "termsIntro": "By accessing and using the 100UAV website, you agree to these terms of service.",
     "termsUseTitle": "Use of Website",
-    "termsUseBody": "This website provides information about our UAV supply chain services. All content is for informational purposes. We reserve the right to modify content at any time.",
+    "termsUseBody": "This website provides information about our industrial UAV platforms, payloads, and OEM/ODM manufacturing capabilities. All content is for informational purposes. We reserve the right to modify content at any time.",
     "termsIpTitle": "Intellectual Property",
     "termsIpBody": "All content on this website, including text, graphics, and design, is the property of 100UAV and protected by applicable intellectual property laws.",
     "termsLiabilityTitle": "Limitation of Liability",
@@ -545,19 +549,19 @@
     "termsContactBody": "For questions about these terms, contact us at sales@100uav.com."
   },
   "products": {
-    "eyebrow": "Products",
+    "eyebrow": "Factory Catalog",
     "headline": "UAV Platforms\n& Payloads",
-    "subtext": "Translated technical specifications for the UAV platforms supplied through 100UAV — heavy-lift multirotors, VTOL fixed-wing, tethered, caged inspection, tandem-wing and interceptor platforms.",
+    "subtext": "Direct factory specifications for 100UAV industrial platforms — heavy-lift multirotors, VTOL fixed-wing, tethered power stations, caged inspection, and wind/solar NDT payload systems.",
     "all": "All",
     "specs": "Technical Specifications",
     "applications": "Typical Applications",
     "selection": "Selection Guide",
     "related": "Related Products",
-    "requestQuote": "Request a Quote",
-    "sourceNote": "Source note",
-    "ctaTitle": "Need a platform quote?",
-    "ctaBody": "Send your requirements and we will respond within 24 hours with platform availability, configuration options and pricing.",
-    "ctaButton": "Submit RFQ",
+    "requestQuote": "Request Factory Quote",
+    "sourceNote": "Engineering note",
+    "ctaTitle": "Need a direct factory quote?",
+    "ctaBody": "Send your mission requirements and our factory engineering team will respond within 24 hours with lead times, OEM customization options, and direct pricing.",
+    "ctaButton": "Request Factory Quote",
     "series": {
       "xeno": "Heavy-Lift Multirotor",
       "rylen": "VTOL Fixed-Wing",
@@ -570,9 +574,9 @@
     }
   },
   "featuredSystems": {
-    "eyebrow": "Industrial Blue-Ocean Systems",
+    "eyebrow": "In-House Industrial Systems",
     "headline": "Tethered Power &\nWind / Solar NDT\nPayloads",
-    "subtext": "Purpose-built industrial subsystems engineered for 24/7 tethered station-keeping, offshore wind ultrasonic thickness gauging, and radiometric solar PV thermography.",
+    "subtext": "Purpose-built industrial subsystems engineered and manufactured in-house for 24/7 tethered station-keeping, offshore wind ultrasonic thickness gauging, and radiometric solar PV thermography.",
     "viewAll": "View Full Catalog",
     "inspectSpecs": "Technical Specs",
     "faqEyebrow": "Engineering Selection Quick-Check",
@@ -583,7 +587,7 @@
       },
       {
         "q": "What UAV platforms can carry the AeroNDT-UT10 ultrasonic thickness payload?",
-        "a": "At 1.45 kg including its spring-damped carbon contact boom and 50 mL auto-gel dispenser, AeroNDT-UT10 integrates onto 10–30 kg wind-resistant inspection multirotors (Beaufort 6) via standard dovetail or custom CNC brackets."
+        "a": "At 1.45 kg including its spring-damped carbon contact boom and 50 mL auto-gel dispenser, AeroNDT-UT10 integrates onto 10–30 kg wind-resistant inspection multirotors (Beaufort 6) via standard dovetail or custom CNC brackets machined in-house."
       },
       {
         "q": "Does HelioScan-IR640 support radiometric R-JPEG export for solar PV audits?",
@@ -592,12 +596,12 @@
     ]
   },
   "quickInquiry": {
-    "triggerLabel": "Quick RFQ",
-    "buttonAria": "Open 100UAV quick inquiry card",
-    "badge": "Direct Engineering Desk",
+    "triggerLabel": "Factory RFQ",
+    "buttonAria": "Open 100UAV direct factory inquiry card",
+    "badge": "Direct Factory Desk",
     "title": "Start an Industrial UAV RFQ",
-    "subtitle": "Speak directly with our Shenzhen sourcing engineers for tethered power kits, wind/solar NDT payloads, or BOM consolidation.",
-    "emailLabel": "Engineering Sales",
+    "subtitle": "Speak directly with our factory engineers for tethered power stations, wind/solar NDT payloads, or custom OEM UAV manufacturing.",
+    "emailLabel": "Factory Engineering Sales",
     "sla": "Reply within 24h",
     "rfqLink": "Full RFQ Form",
     "close": "Close quick inquiry"

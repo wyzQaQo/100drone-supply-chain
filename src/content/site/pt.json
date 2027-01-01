@@ -2,105 +2,105 @@
   "crumbs": {
     "home": "Início",
     "products": "Produtos",
-    "services": "Serviços",
-    "supplyChain": "Cadeia de suprimentos",
+    "services": "Capacidades",
+    "supplyChain": "Fabricação",
     "blog": "Blog",
-    "about": "Sobre nós",
+    "about": "Sobre",
     "contact": "Contato"
   },
   "categories": {
     "tether-power": {
       "name": "Série TetherCore",
-      "label": "Energia e Fibra Cativa",
-      "desc": "Estações terrestres de energia para UAVs cativos e kits de cabo de fibra óptica de 100 m para voo contínuo 24/7 e telemetria Gigabit imune a interferências."
+      "label": "Potência Cativa e Fibra",
+      "desc": "Estações de solo de potência cativa industrial e kits de fibra óptica de 100 m para voo 24/7 e telemetria Gigabit imune a EMI."
     },
     "ndt-payloads": {
       "name": "Cargas NDT e Térmicas",
       "label": "Cargas NDT Eólica e Solar",
-      "desc": "Medidores ultrassônicos de espessura (UT) embarcados e gimbals térmicos radiométricos 640×512 / 4K para inspeção eólica offshore e usinas solares FV."
+      "desc": "Medidores ultrassônicos de espessura (UT) embarcados e gimbals térmicos radiométricos 640×512 / 4K para inspeção eólica offshore e solar PV."
     },
     "xeno": {
       "name": "Série Xeno",
-      "label": "Multirrotor de grande capacidade",
-      "desc": "UAVs multirrotores de carga de grande capacidade e longa autonomia, com fuselagens monobloco de fibra de carbono e espuma epóxi, para logística, entrega de suprimentos de emergência, combate a incêndios e levantamentos aéreos."
+      "label": "Multirrotor Carga Pesada",
+      "desc": "UAVs multirrotores pesados de longa autonomia com fuselagem monocoque carbono/espuma epóxi para logística, emergências, incêndios e topografia."
     },
     "rylen": {
       "name": "Série Rylen",
-      "label": "Asa fixa VTOL",
-      "desc": "UAVs de asa fixa VTOL de longa autonomia, com decolagem e pouso verticais, para levantamentos, mapeamento, monitoramento de segurança e reconhecimento de emergência."
+      "label": "VTOL Asa Fixa",
+      "desc": "UAVs VTOL de asa fixa de longa duração para mapeamento, levantamento, monitoramento e reconhecimento de emergência."
     },
     "teso": {
       "name": "Série Teso",
-      "label": "UAV cativo",
-      "desc": "Plataformas de UAV cativo alimentadas por uma unidade de energia em solo de 40 kW em corrente contínua, para iluminação contínua por mais de 12 horas, retransmissão de comunicações e monitoramento 24 horas."
+      "label": "UAV Cativo",
+      "desc": "Plataformas cativas alimentadas por unidade terrestre de 40 kW CC para mais de 12 horas de iluminação, relé de comunicações e vigilância contínua."
     },
     "sphere": {
       "name": "Série Sphere",
-      "label": "Inspeção em ambientes internos com gaiola de proteção",
-      "desc": "UAV de inspeção com gaiola de proteção e quatro rotores carenados, para espaços confinados sem sinal de GPS, como pontes, túneis e redes de tubulação subterrâneas."
+      "label": "Inspeção Interna em Gaiola",
+      "desc": "UAV quadrirotor entubado em gaiola para inspeção em espaços confinados sem GPS como pontes, túneis e tubulações subterrâneas."
     },
     "raze": {
       "name": "Série Raze",
-      "label": "Asas em tandem / Asa fixa",
-      "desc": "Sistemas de asa fixa com asas em tandem e asa delta para reconhecimento de longa autonomia e missões de precisão."
+      "label": "Asa Tandem / Asa Fixa",
+      "desc": "Sistemas de asa tandem e asa delta para reconhecimento de longo alcance e missões de precisão."
     },
     "dart": {
       "name": "Série Dart",
-      "label": "Asa fixa / Interceptador",
-      "desc": "UAV leve de asa fixa para reconhecimento e interceptador antidrone de alta velocidade."
+      "label": "Asa Fixa / Interceptor",
+      "desc": "UAV leve de reconhecimento de asa fixa e interceptor de alta velocidade."
     }
   },
   "serviceOfferings": [
     {
-      "name": "Aquisição de componentes para drones",
-      "description": "Aquisição de componentes para UAVs — controladores de voo, controladores eletrônicos de velocidade (ESCs), motores, hélices, baterias e conectores — de fábricas avaliadas em Shenzhen e Guangdong, com consolidação de remessas e inspeção pré-embarque.",
-      "serviceType": "Aquisição de componentes para UAVs"
+      "name": "Aviônica, Potência e Chicotes",
+      "description": "Montagem SMT interna, chicotes aeroespaciais PTFE/silicone, eletrônica cativa 400–800 V CC e pacotes de baterias com AOI 100 % e burn-in.",
+      "serviceType": "Fabricação de aviônica e potência UAV"
     },
     {
-      "name": "Suporte de engenharia para UAVs",
-      "description": "Suporte de engenharia para programas de drones, incluindo revisão do projeto da fuselagem, racionalização da lista de materiais, substituição de componentes e aprimoramento iterativo de protótipos com parceiros de fabricação chineses.",
-      "serviceType": "Suporte de engenharia para UAVs"
+      "name": "CNC 5 Eixos e Fuselagens de Carbono",
+      "description": "Usinagem CNC 5 eixos em alumínio 7075-T6 e titânio junto a fuselagens industriais de fibra de carbono curadas em autoclave e checadas por CMM.",
+      "serviceType": "Fabricação CNC e compósitos UAV"
     },
     {
-      "name": "Gestão da cadeia de suprimentos",
-      "description": "Gestão completa da cadeia de suprimentos de UAVs, abrangendo qualificação de fornecedores, consolidação de pedidos de compra, programação da produção e documentação de exportação para fabricantes de drones fora da China.",
-      "serviceType": "Gestão da cadeia de suprimentos de UAVs"
+      "name": "Integração de Cargas Úteis e NDT",
+      "description": "Integração mecânica, elétrica e de firmware de gimbals térmicos radiométricos 640×512, sondas ultrassônicas NDT e cargas estabilizadas na planta.",
+      "serviceType": "Integração de cargas úteis e NDT UAV"
     },
     {
-      "name": "Controle de qualidade e inspeção",
-      "description": "Controle de qualidade pré-embarque de componentes para drones, incluindo inspeção de recebimento, testes funcionais e relatórios de defeitos antes de as mercadorias saírem da China.",
-      "serviceType": "Controle de qualidade de UAVs"
+      "name": "Estações de Solo e Sistemas Cativos",
+      "description": "Fabricação interna de estações cativas 6 kW a 40 kW CC, carretéis automáticos de fibra óptica, consoles GCS robustos e trilhos de lançamento.",
+      "serviceType": "Fabricação de equipamentos de solo UAV"
     },
     {
-      "name": "Representação para aquisição de suprimentos na China",
-      "description": "Atuação como ponto de contato único na China para empresas internacionais de drones que precisam de visitas a fábricas, negociação de preços e gestão do relacionamento com fornecedores sem abrir um escritório local.",
-      "serviceType": "Representação para aquisição de suprimentos na China"
+      "name": "Engenharia OEM/ODM e QA de Voo",
+      "description": "Fabricação OEM/ODM integral desde revisão DFM e protótipos EVT até produção ISO 9001, burn-in, ensaios em voo e despacho direto.",
+      "serviceType": "Fabricação OEM/ODM de UAV"
     }
   ],
   "org": {
-    "description": "Acesse todo o ecossistema de fabricação de UAVs da China por meio de um único parceiro. Componentes, engenharia, aquisição de suprimentos e controle de qualidade para programas globais de drones.",
+    "description": "Fabricante OEM/ODM verticalmente integrado de UAV industriais em fibra de carbono, estações cativas de energia, cargas NDT eólica/solar e peças CNC 5 eixos em fábrica própria.",
     "knowsAbout": [
-      "Gestão da cadeia de suprimentos de UAVs",
-      "Aquisição de componentes para drones",
-      "Fabricação de fuselagens de fibra de carbono",
-      "Montagem de drones FPV",
-      "Controle de qualidade e inspeção de UAVs",
-      "Logística de exportação de peças para drones da China"
+      "Fabricação OEM de UAV industriais",
+      "Fuselagens de fibra de carbono em autoclave",
+      "Usinagem CNC aeroespacial de 5 eixos",
+      "Estações de solo de potência cativa UAV",
+      "Cargas NDT para inspeção eólica e solar",
+      "Garantia de qualidade ISO 9001 e ensaios em voo UAV"
     ],
-    "slogan": "Seu parceiro na cadeia de suprimentos de UAVs da China"
+    "slogan": "Fabricante Industrial de UAV e Cargas Úteis"
   },
   "serviceCatalog": {
-    "name": "Serviços da cadeia de suprimentos de UAVs da China",
-    "description": "Um único parceiro para todo o ecossistema chinês de fabricação de UAVs: aquisição de componentes, suporte de engenharia, gestão da cadeia de suprimentos, controle de qualidade e representação na China para programas internacionais de drones.",
-    "catalogName": "Serviços da cadeia de suprimentos de UAVs",
-    "priceNote": "Somente sob consulta — entre em contato com a 100UAV para obter preços e prazos de entrega."
+    "name": "Capacidades de Fabricação Interna 100UAV",
+    "description": "Fabricação OEM/ODM direta e integrada verticalmente para programas UAV industriais: aviônica e potência cativa, CNC 5 eixos, fuselagens em autoclave, integração NDT e QA de voo ISO 9001.",
+    "catalogName": "Capacidades Internas de Fabricação UAV",
+    "priceNote": "Orçamento direto de fábrica sob consulta — contate a 100UAV para preços e prazos."
   },
   "itemLists": {
-    "uavPlatforms": "Plataformas de UAVs",
-    "supplyChainServices": "Serviços da cadeia de suprimentos de UAVs",
-    "manufacturingHubs": "Polos de fabricação de UAVs na China",
-    "manufacturingSpecialty": "Especialidade de fabricação",
-    "china": "China"
+    "uavPlatforms": "Plataformas UAV Fabricadas na Planta",
+    "supplyChainServices": "Capacidades Internas de Fabricação UAV",
+    "manufacturingHubs": "Oficinas Próprias de Produção 100UAV",
+    "manufacturingSpecialty": "Especialidade da oficina",
+    "china": "Planta Própria"
   },
-  "location": "Shenzhen, Guangdong, China"
+  "location": "Planta Industrial UAV ISO 9001"
 }

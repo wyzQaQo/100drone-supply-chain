@@ -6,20 +6,20 @@ import "./globals.css";
  * 确保包括阿拉伯语 dir="rtl" 在内的全部海外语种具备合法语言声明。
  */
 export const metadata: Metadata = {
-  title: "100UAV — Industrial UAV Supply Chain Partner",
+  title: "100UAV — Industrial UAV & Payload Manufacturer",
   description:
-    "China UAV manufacturing partner for tethered drone power stations, wind & solar NDT payloads, components, and quality control.",
+    "Direct industrial UAV manufacturer building tethered drone power stations, wind & solar NDT payloads, carbon-fiber airframes, and 5-axis CNC subsystems in-house.",
   keywords: [
-    "China UAV supply chain",
-    "tethered UAV ground power station",
+    "industrial UAV manufacturer",
+    "tethered UAV ground power station manufacturer",
     "wind turbine NDT drone payload",
-    "drone components sourcing",
-    "UAV manufacturing partner China",
+    "carbon fiber drone airframe factory",
+    "OEM UAV manufacturer",
   ].join(", "),
   openGraph: {
-    title: "100UAV — Industrial UAV Supply Chain Partner",
+    title: "100UAV — Industrial UAV & Payload Manufacturer",
     description:
-      "China UAV manufacturing partner for tethered drone power stations, wind & solar NDT payloads, and industrial components.",
+      "Direct industrial UAV manufacturer building tethered drone power stations, wind & solar NDT payloads, and carbon-fiber airframes in-house.",
     type: "website",
     locale: "en_US",
   },

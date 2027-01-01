@@ -2,13 +2,12 @@
 
 import { useRef } from "react";
 import { motion, useScroll, useTransform } from "motion/react";
-import { MANUFACTURING_HUBS, STATS } from "@/lib/constants";
+import { PRODUCTION_WORKSHOPS, STATS } from "@/lib/constants";
 import { CountUp } from "@/components/ui/CountUp";
 import { useTranslations } from "next-intl";
 import { Headline } from "@/components/ui/Headline";
 
 const STAT_KEYS = ["suppliers", "components", "countries", "delivery"];
-const HUB_KEYS = ["shenzhen", "dongguan", "suzhou", "changzhou"];
 
 export function WhyChina() {
   const ref = useRef<HTMLElement>(null);
@@ -55,7 +54,7 @@ export function WhyChina() {
           </motion.p>
         </div>
 
-        {/* Stats */}
+        {/* Factory Stats */}
         <motion.div
           style={{ opacity, y }}
           className="grid grid-cols-2 md:grid-cols-4 gap-6 md:gap-8 mb-24"
@@ -80,11 +79,11 @@ export function WhyChina() {
           ))}
         </motion.div>
 
-        {/* Manufacturing Hubs */}
+        {/* In-House Production Workshops */}
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">
-          {MANUFACTURING_HUBS.map((hub, i) => (
+          {PRODUCTION_WORKSHOPS.map((workshop, i) => (
             <motion.div
-              key={hub.city}
+              key={workshop.id}
               initial={{ opacity: 0, y: 30 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
@@ -94,14 +93,14 @@ export function WhyChina() {
               <div className="flex items-center gap-2 mb-3">
                 <span className="w-1.5 h-1.5 rounded-full bg-[#00D4FF] group-hover:shadow-[0_0_10px_#00D4FF] transition-shadow" />
                 <h3 className="font-bold text-lg tracking-tight text-white/80 group-hover:text-white transition-colors">
-                  {th(`${HUB_KEYS[i]}.name`)}
+                  {th(`${workshop.id}.name`)}
                 </h3>
               </div>
-              <p className="font-mono text-[10px] uppercase tracking-[0.1em] text-[#00D4FF]/40 mb-3">
-                {th(`${HUB_KEYS[i]}.specialty`)}
+              <p className="font-mono text-[10px] uppercase tracking-[0.1em] text-[#00D4FF]/45 mb-3">
+                {th(`${workshop.id}.specialty`)}
               </p>
-              <p className="text-white/30 text-sm leading-relaxed">
-                {th(`${HUB_KEYS[i]}.desc`)}
+              <p className="text-white/35 text-sm leading-relaxed">
+                {th(`${workshop.id}.desc`)}
               </p>
             </motion.div>
           ))}

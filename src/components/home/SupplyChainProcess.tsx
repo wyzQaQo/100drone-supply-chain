@@ -1,52 +1,52 @@
 "use client";
 
-import { useRef, useEffect } from "react";
-import { motion, useScroll, useTransform, useInView } from "motion/react";
+import { useRef } from "react";
+import { motion, useScroll, useInView } from "motion/react";
 import { useTranslations } from "next-intl";
 import { Headline } from "@/components/ui/Headline";
 
 const STEPS = [
   {
     number: "01",
-    title: "Define Requirements",
+    title: "DFM & Spec Review",
     description:
-      "Tell us what you need — components, assemblies, or complete systems. We translate your specifications into a sourcing brief.",
-    details: ["Technical specifications review", "Target cost analysis", "Timeline planning"],
+      "Send us your CAD models, payload budget, and operating envelope. Our factory engineers review manufacturability and lock tolerances.",
+    details: ["CAD & GD&T feasibility review", "Material & layup selection", "Target build schedule"],
   },
   {
     number: "02",
-    title: "Match Suppliers",
+    title: "Tooling & EVT Prototype",
     description:
-      "We tap into our network of 500+ qualified factories across Shenzhen, Dongguan, Suzhou, and Changzhou to find the right partners.",
-    details: ["Capability matching", "Supplier shortlisting", "RFQ distribution"],
+      "We cut CNC fixtures and composite molds directly in-house and build functional engineering samples for rapid bench validation.",
+    details: ["In-house CNC & mold tooling", "Carbon airframe & harness build", "Functional EVT prototype"],
   },
   {
     number: "03",
-    title: "Audit & Qualify",
+    title: "Validation & Flight Test",
     description:
-      "On-site factory audits, quality system reviews, and capability verification. We ensure suppliers meet your standards before production.",
-    details: ["ISO 9001 & process audit", "Production line inspection", "Sample validation"],
+      "Every prototype undergoes CMM dimensional verification, full-load power stress testing, and flight qualification against your acceptance plan.",
+    details: ["CMM & AOI first-article check", "Load & thermal stress testing", "Flight qualification report"],
   },
   {
     number: "04",
-    title: "Production & QC",
+    title: "Serial Production & QC",
     description:
-      "We manage production milestones, conduct in-line and pre-shipment inspections, and ensure quality documentation.",
-    details: ["Milestone tracking", "In-line inspection", "Pre-shipment QC"],
+      "Controlled ISO 9001 production across our composites, CNC, and avionics workshops with continuous in-process SPC and 100% burn-in.",
+    details: ["Lot & prepreg traceability", "In-process SPC monitoring", "100% power & telemetry burn-in"],
   },
   {
     number: "05",
-    title: "Consolidate & Ship",
+    title: "Factory Acceptance & Dispatch",
     description:
-      "We consolidate shipments from multiple suppliers, handle export documentation, and manage logistics to your destination.",
-    details: ["Multi-supplier consolidation", "Export documentation", "Global logistics"],
+      "Each unit ships with signed flight-acceptance logs, material certificates, custom export crating, and direct factory delivery worldwide.",
+    details: ["Signed flight-acceptance log", "Export compliance & crating", "Direct global factory dispatch"],
   },
 ];
 
 export function SupplyChainProcess() {
   const ref = useRef<HTMLElement>(null);
   const t = useTranslations("process");
-  const { scrollYProgress } = useScroll({
+  useScroll({
     target: ref,
     offset: ["start end", "end start"],
   });

@@ -3,26 +3,12 @@ import { siteCopy } from "@/lib/site-l10n";
 import { routing } from "@/i18n/routing";
 
 /**
- * JSON-LD builders for 100UAV.
- *
- * The site shipped with no structured data at all, so answer engines had to
- * infer the business model from prose. These builders describe the entity
- * (Organization + WebSite), the service catalogue (Service + OfferCatalog),
- * and the page-level breadcrumbs, which is the minimum for an AI system to
- * answer "who is this company and what do they sell" without guessing.
+ * JSON-LD builders for 100UAV — positioned as a vertically integrated
+ * direct OEM/ODM industrial UAV and payload manufacturer.
  */
 
 const BASE_URL = SITE.url;
 
-/**
- * Absolute URL for a locale + path under `localePrefix: "as-needed"`.
- *
- * English lives at `/services`, not `/en/services` — the latter 307-redirects.
- * Every @id and url below was built as `${BASE_URL}/${locale}${path}`, so the
- * entire JSON-LD graph on English pages pointed at redirecting URLs. A graph
- * whose node identities are redirects is a graph an answer engine has to
- * resolve before it can merge, so the prefix is rebuilt here instead.
- */
 function localeUrl(locale: string, path = ""): string {
   const prefix = locale === "en" ? "" : `/${locale}`;
   return `${BASE_URL}${prefix}${path}` || BASE_URL;
@@ -58,8 +44,6 @@ export function organizationSchema(locale = "en"): object {
     ],
     address: {
       "@type": "PostalAddress",
-      addressLocality: "Shenzhen",
-      addressRegion: "Guangdong",
       addressCountry: "CN",
     },
     areaServed: {
@@ -75,8 +59,6 @@ export function webSiteSchema(locale: string): object {
   return {
     "@context": "https://schema.org",
     "@type": "WebSite",
-    // Locale-scoped: url and inLanguage differ per locale, so a single shared
-    // @id would declare four different documents to be the same entity.
     "@id": `${localeUrl(locale)}#website`,
     url: localeUrl(locale),
     name: SITE.name,
@@ -102,45 +84,43 @@ export interface ServiceOffering {
 }
 
 /**
- * The five supply-chain services. Kept here rather than in constants.ts
- * because the copy is tuned for machine extraction (each description is a
- * standalone sentence stating what the service does and who it is for).
+ * The five direct in-house manufacturing capabilities of 100UAV.
  */
 export const SERVICE_OFFERINGS: ServiceOffering[] = [
   {
-    name: "Drone Component Sourcing",
+    name: "Avionics, Power & Harness Production",
     description:
-      "Sourcing of UAV components — flight controllers, ESCs, motors, propellers, batteries, and connectors — from vetted Shenzhen and Guangdong factories, with consolidated shipping and pre-shipment inspection.",
+      "In-house SMT PCBA assembly, custom aerospace PTFE/silicone wire harnesses, 400–800 V DC tethered power electronics, and high-discharge battery pack integration with 100% AOI and burn-in testing.",
     path: "/services",
-    serviceType: "UAV component sourcing",
+    serviceType: "UAV avionics and power manufacturing",
   },
   {
-    name: "UAV Engineering Support",
+    name: "5-Axis CNC & Composite Airframes",
     description:
-      "Engineering support for drone programs including airframe design review, bill-of-materials rationalisation, component substitution, and prototype iteration with Chinese manufacturing partners.",
+      "Direct factory 5-axis CNC machining of 7075-T6 aluminum and titanium hardware alongside autoclave-cured carbon-fiber and epoxy-foam industrial UAV airframes verified by CMM.",
     path: "/services",
-    serviceType: "UAV engineering support",
+    serviceType: "UAV CNC and composite airframe manufacturing",
   },
   {
-    name: "Supply Chain Management",
+    name: "Payload & NDT System Integration",
     description:
-      "End-to-end UAV supply chain management covering supplier qualification, purchase order consolidation, production scheduling, and export documentation for drone manufacturers outside China.",
+      "In-house mechanical, electrical, and firmware integration of radiometric 640×512 thermal gimbals, airborne ultrasonic thickness (UT) NDT probes, and stabilized mission payloads.",
+    path: "/services",
+    serviceType: "UAV payload and NDT integration",
+  },
+  {
+    name: "Ground Support & Tether Stations",
+    description:
+      "In-house fabrication of 6 kW to 40 kW DC tethered UAV ground power stations, automated fiber-optic tether reels, rugged ground control consoles, and launch rails.",
     path: "/supply-chain",
-    serviceType: "UAV supply chain management",
+    serviceType: "UAV ground support equipment manufacturing",
   },
   {
-    name: "Quality Control and Inspection",
+    name: "OEM/ODM Engineering & Flight QA",
     description:
-      "Pre-shipment quality control for drone components, including incoming inspection, functional testing, and defect reporting before goods leave China.",
+      "End-to-end OEM/ODM drone manufacturing from DFM drawing review and EVT prototyping through ISO 9001 serial production, full-load burn-in, acceptance flight testing, and direct export dispatch.",
     path: "/services",
-    serviceType: "UAV quality control",
-  },
-  {
-    name: "China Sourcing Representation",
-    description:
-      "Acting as a single on-the-ground contact in China for international drone companies that need factory visits, price negotiation, and supplier relationship management without opening a local office.",
-    path: "/services",
-    serviceType: "China sourcing representation",
+    serviceType: "OEM ODM UAV manufacturing",
   },
 ];
 
@@ -154,7 +134,8 @@ export function serviceCatalogSchema(locale: string): object {
     description: sc.serviceCatalog.description,
     provider: { "@id": `${BASE_URL}/#organization` },
     areaServed: { "@type": "Place", name: "Worldwide" },
-    serviceType: sc.serviceOfferings[0]?.serviceType ?? "UAV supply chain services",
+    serviceType:
+      sc.serviceOfferings[0]?.serviceType ?? "Industrial UAV OEM manufacturing",
     url: localeUrl(locale, "/services"),
     hasOfferCatalog: {
       "@type": "OfferCatalog",
@@ -190,11 +171,6 @@ export function breadcrumbSchema(locale: string, crumbs: Crumb[]): object {
   };
 }
 
-/**
- * BlogPosting for the blog article routes. Author is the organization rather
- * than a fabricated person — Google's guidance requires the author to be a
- * real, verifiable entity.
- */
 export function blogPostingSchema(input: {
   locale: string;
   slug: string;
@@ -221,11 +197,6 @@ export function blogPostingSchema(input: {
   };
 }
 
-/**
- * Product node for a platform detail page. Price is intentionally absent:
- * every platform is quoted on enquiry, so the offer states availability and a
- * free-text price note rather than a fabricated number.
- */
 export function productSchema(input: {
   locale: string;
   slug: string;
@@ -245,6 +216,7 @@ export function productSchema(input: {
     description: input.description,
     category: input.category,
     brand: { "@type": "Brand", name: SITE.name },
+    manufacturer: { "@id": `${BASE_URL}/#organization` },
     url,
     ...(input.image ? { image: `${BASE_URL}${input.image}` } : {}),
     offers: {
@@ -261,18 +233,6 @@ export function productSchema(input: {
   };
 }
 
-/**
- * ItemList for a hub page.
- *
- * The site-wide Service graph in the layout names the five offerings once, on
- * every page, which tells an answer engine what the company does but not which
- * of those things *this* page is about. An ItemList on /services and
- * /supply-chain makes the page's own contents enumerable and gives each child
- * a stable @id the article and breadcrumb graphs can point at.
- *
- * `items` are already-built schema nodes (Service, Place, …) so the list does
- * not have to know what kind of thing it is listing.
- */
 export function itemListSchema(input: {
   locale: string;
   path: string;
@@ -296,7 +256,6 @@ export function itemListSchema(input: {
   };
 }
 
-/** The five offerings as standalone Service nodes, for use inside an ItemList. */
 export function serviceNodes(locale: string): object[] {
   const sc = siteCopy(locale);
   return SERVICE_OFFERINGS.map((service, i) => {
@@ -329,5 +288,4 @@ export function faqSchema(
   };
 }
 
-/** Convenience list of nav paths, used by the llms.txt generator and sitemap. */
 export const SITE_PATHS = NAV_ITEMS.map((item) => item.href);

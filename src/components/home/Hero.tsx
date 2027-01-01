@@ -73,7 +73,7 @@ export function Hero() {
       ctx.lineWidth = 1;
       ctx.stroke();
 
-      // Scattered dots (supplier nodes)
+      // Scattered dots (flight telemetry nodes)
       const dotCount = 40;
       for (let i = 0; i < dotCount; i++) {
         const seed = i * 137.5;

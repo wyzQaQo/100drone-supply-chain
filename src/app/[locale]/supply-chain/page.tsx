@@ -1,8 +1,7 @@
 import type { Metadata } from "next";
 import { constructMetadata } from "@/lib/metadata";
-import { getMessages } from "next-intl/server";
-import { MANUFACTURING_HUBS, SITE } from "@/lib/constants";
-import { getTranslations } from "next-intl/server";
+import { getMessages, getTranslations } from "next-intl/server";
+import { PRODUCTION_WORKSHOPS, SITE } from "@/lib/constants";
 import { Link } from "@/i18n/routing";
 import { Headline } from "@/components/ui/Headline";
 import { localizedProduct } from "@/lib/products-l10n";
@@ -12,15 +11,23 @@ import { breadcrumbSchema, itemListSchema } from "@/lib/structured-data";
 import { siteCopy } from "@/lib/site-l10n";
 
 type Prod = {
-  slug: string; model: string; series: string; name: string; subtitle: string;
-  image: string; imageAlt: string; imageW: number; imageH: number;
+  slug: string;
+  model: string;
+  series: string;
+  name: string;
+  subtitle: string;
+  image: string;
+  imageAlt: string;
+  imageW: number;
+  imageH: number;
 };
 
-export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ locale: string }>;
+}): Promise<Metadata> {
   const { locale } = await params;
-  // The `seo` namespace in src/i18n/messages/*.json already held translated
-  // titles and descriptions, but this page passed English literals, so all six
-  // locales rendered the same English metadata.
   const t = (await getMessages({ locale })) as { seo: Record<string, string> };
   return constructMetadata({
     locale,
@@ -30,7 +37,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
   });
 }
 
-export default async function SupplyChainPage({
+export default async function ManufacturingPage({
   params,
 }: {
   params: Promise<{ locale: string }>;
@@ -44,35 +51,22 @@ export default async function SupplyChainPage({
 
   return (
     <div className="pt-24 pb-16">
-      {/* Each manufacturing hub is a real place with a distinct capability, so
-          the page enumerates them as Place nodes. Without this the four cities
-          were only prose, and an answer engine asked "where in China are drone
-          carbon-fibre parts made" had no structured entity to quote. */}
+      {/* 结构化输出 100UAV 自有四大核心制造车间能力，明确实体为垂直整合源头工厂而非中介采购平台 */}
       <StructuredData
         data={[
           itemListSchema({
             locale,
             path: "/supply-chain",
             name: sc.itemLists.manufacturingHubs,
-            items: MANUFACTURING_HUBS.map((hub) => {
-              const ck = hub.city.toLowerCase();
-              return {
-                "@type": "Place",
-                "@id": `${SITE.url}/${locale === "en" ? "" : locale + "/"}supply-chain#${ck}`,
-                name: `${hub.city}, ${sc.itemLists.china}`,
-                description: t(`hubs.${ck}.description`),
-                address: {
-                  "@type": "PostalAddress",
-                  addressLocality: hub.city,
-                  addressCountry: "CN",
-                },
-                additionalProperty: {
-                  "@type": "PropertyValue",
-                  name: sc.itemLists.manufacturingSpecialty,
-                  value: t(`hubs.${ck}.specialty`),
-                },
-              };
-            }),
+            items: PRODUCTION_WORKSHOPS.map((workshop) => ({
+              "@type": "Service",
+              "@id": `${SITE.url}/${locale === "en" ? "" : locale + "/"}supply-chain#${workshop.id}`,
+              name: t(`hubs.${workshop.id}.name`),
+              description: t(`hubs.${workshop.id}.description`),
+              serviceType: t(`hubs.${workshop.id}.specialty`),
+              provider: { "@id": `${SITE.url}/#organization` },
+              areaServed: { "@type": "Place", name: "Worldwide" },
+            })),
           }),
           breadcrumbSchema(locale, [
             { name: sc.crumbs.home, path: "" },
@@ -94,39 +88,46 @@ export default async function SupplyChainPage({
           </p>
         </div>
 
-        {/* Hub cards */}
+        {/* In-House Workshop Cards */}
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-24">
-          {MANUFACTURING_HUBS.map((hub) => (
+          {PRODUCTION_WORKSHOPS.map((workshop, idx) => (
             <div
-              key={hub.city}
+              key={workshop.id}
               className="p-8 md:p-10 border border-white/[0.06] bg-white/[0.01] hover:border-[#00D4FF]/15 transition-all duration-500"
             >
-              <div className="flex items-center gap-3 mb-4">
-                <span className="w-2 h-2 rounded-full bg-[#00D4FF] shadow-[0_0_10px_#00D4FF]" />
-                <h2 className="font-bold text-2xl text-white/80">{hub.city}</h2>
+              <div className="flex items-center justify-between gap-3 mb-4">
+                <div className="flex items-center gap-3">
+                  <span className="w-2 h-2 rounded-full bg-[#00D4FF] shadow-[0_0_10px_#00D4FF]" />
+                  <h2 className="font-bold text-2xl text-white/85">
+                    {t(`hubs.${workshop.id}.name`)}
+                  </h2>
+                </div>
+                <span className="font-mono text-[10px] tracking-[0.2em] text-white/25">
+                  0{idx + 1}
+                </span>
               </div>
-              <p className="font-mono text-[10px] uppercase tracking-[0.12em] text-[#00D4FF]/40 mb-4">
-                {t(`hubs.${hub.city.toLowerCase()}.specialty`)}
+              <p className="font-mono text-[10px] uppercase tracking-[0.12em] text-[#00D4FF]/50 mb-4">
+                {t(`hubs.${workshop.id}.specialty`)}
               </p>
-              <p className="text-white/30 text-base leading-relaxed">
-                {t(`hubs.${hub.city.toLowerCase()}.description`)}
+              <p className="text-white/40 text-base leading-relaxed">
+                {t(`hubs.${workshop.id}.description`)}
               </p>
             </div>
           ))}
         </div>
 
-        {/* Advantage summary */}
+        {/* Direct Factory Advantage Summary */}
         <div className="border border-white/[0.06] bg-white/[0.01] p-8 md:p-12">
-          <h2 className="font-bold text-xl text-white/70 mb-4">
+          <h2 className="font-bold text-xl text-white/75 mb-6">
             {t("advantage")}
           </h2>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
             {(["advantage1", "advantage2", "advantage3"] as const).map((key) => (
               <div key={key}>
-                <h3 className="font-mono text-[10px] uppercase tracking-[0.15em] text-[#00D4FF]/50 mb-2">
+                <h3 className="font-mono text-[10px] uppercase tracking-[0.15em] text-[#00D4FF]/60 mb-2">
                   {t(`${key}.title`)}
                 </h3>
-                <p className="text-white/35 text-sm leading-relaxed">
+                <p className="text-white/40 text-sm leading-relaxed">
                   {t(`${key}.desc`)}
                 </p>
               </div>
@@ -134,9 +135,7 @@ export default async function SupplyChainPage({
           </div>
         </div>
 
-        {/* Platforms grid. The supply-chain network sources these UAV platforms;
-            linking them here restores the product listing on this page and gives
-            each product route a second on-page entry point. */}
+        {/* In-House Built Platforms & Payloads Grid */}
         <div className="cv-auto mt-24">
           <div className="mb-12">
             <span className="font-mono text-[10px] uppercase tracking-[0.22em] text-[#00D4FF]/60">
@@ -182,8 +181,8 @@ export default async function SupplyChainPage({
           </div>
           <div className="mt-16 border border-white/[0.06] bg-white/[0.01] p-8 md:p-12 flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
             <div>
-              <h2 className="font-bold text-xl text-white/70 mb-2">{pt("ctaTitle")}</h2>
-              <p className="text-white/35 text-sm leading-relaxed max-w-xl">{pt("ctaBody")}</p>
+              <h2 className="font-bold text-xl text-white/75 mb-2">{pt("ctaTitle")}</h2>
+              <p className="text-white/40 text-sm leading-relaxed max-w-xl">{pt("ctaBody")}</p>
             </div>
             <Link
               href="/contact"
@@ -194,38 +193,35 @@ export default async function SupplyChainPage({
           </div>
         </div>
 
-        {/* Sourcing sequence. The hub cards say where the factories are; this
-            says what a buyer actually does with that, in the order they do it.
-            It is also the section that lifts the page past the 300-word floor
-            every locale sat below. */}
+        {/* Factory Production Sequence & In-House Quality Gates */}
         <div className="mt-24 grid grid-cols-1 lg:grid-cols-2 gap-12">
           <div>
-            <h2 className="font-bold text-2xl text-white/70 mb-6">
+            <h2 className="font-bold text-2xl text-white/75 mb-6">
               {t("sourcingTitle")}
             </h2>
-            <p className="text-white/35 leading-relaxed mb-6">
+            <p className="text-white/40 leading-relaxed mb-6">
               {t("sourcingLead")}
             </p>
-            <ol className="space-y-4 text-white/35 leading-relaxed list-decimal list-inside">
+            <ol className="space-y-4 text-white/40 leading-relaxed list-decimal list-inside">
               {[1, 2, 3, 4].map((n) => (
                 <li key={n}>
-                  <span className="text-white/60">{t(`sourcingStep${n}Title`)}</span>{" "}
+                  <span className="text-white/70">{t(`sourcingStep${n}Title`)}</span>{" "}
                   {t(`sourcingStep${n}Body`)}
                 </li>
               ))}
             </ol>
           </div>
           <div>
-            <h2 className="font-bold text-2xl text-white/70 mb-6">
+            <h2 className="font-bold text-2xl text-white/75 mb-6">
               {t("verifyTitle")}
             </h2>
-            <p className="text-white/35 leading-relaxed mb-6">
+            <p className="text-white/40 leading-relaxed mb-6">
               {t("verifyLead")}
             </p>
-            <ul className="space-y-4 text-white/35 leading-relaxed list-disc list-inside">
+            <ul className="space-y-4 text-white/40 leading-relaxed list-disc list-inside">
               {[1, 2, 3, 4].map((n) => (
                 <li key={n}>
-                  <span className="text-white/60">{t(`verify${n}Title`)}</span>{" "}
+                  <span className="text-white/70">{t(`verify${n}Title`)}</span>{" "}
                   {t(`verify${n}Body`)}
                 </li>
               ))}

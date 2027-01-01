@@ -4,6 +4,7 @@ import { motion } from "motion/react";
 import { STATS } from "@/lib/constants";
 import { useTranslations } from "next-intl";
 import { Headline } from "@/components/ui/Headline";
+import { InlineLinkText } from "@/components/ui/InlineLinkText";
 
 const STAT_KEYS = ["suppliers", "components", "countries", "delivery"];
 
@@ -31,10 +32,10 @@ export function AboutClient() {
         >
           <h2 className="font-bold text-xl text-white/70 mb-4">{t("mission")}</h2>
           <p className="text-white/40 text-base leading-relaxed">
-            {t("missionText1")}
+            <InlineLinkText text={t("missionText1")} />
           </p>
           <p className="text-white/40 text-base leading-relaxed mt-4">
-            {t("missionText2")}
+            <InlineLinkText text={t("missionText2")} />
           </p>
         </motion.div>
         <motion.div
@@ -107,7 +108,7 @@ export function AboutClient() {
         <div>
           <h2 className="font-bold text-xl text-white/70 mb-4">{t("processTitle")}</h2>
           <p className="text-white/40 text-base leading-relaxed mb-5">
-            {t("processLead")}
+            <InlineLinkText text={t("processLead")} />
           </p>
           <ol className="space-y-5">
             {(t.raw("process") as { step: string; title: string; body: string }[]).map((s) => (

@@ -25,8 +25,8 @@ export const BLOG_POSTS: Record<
     date: "2025-11-15",
     tags: ["Manufacturing", "Engineering"],
     excerpt:
-      "How vertically integrated in-house workshops control airframe tolerances, tethered power reliability, and OEM lead times without multi-vendor handoffs.",
-    content: `Building flight-critical industrial UAV platforms requires tight alignment between composite structures, CNC metal interfaces, high-voltage power electronics, and final flight calibration. [TetherCore-100F (TC-GPS100F) 系留供电站](/products/tether-gps-100f) When those stages are split across unrelated workshops, small dimensional or electrical mismatches compound into months of rework.
+      "How vertically integrated in-house workshops control airframe tolerances, tethered power reliability, and OEM lead times without multi-vendor handoffs. [TetherCore-100F (TC-GPS100F) tethered power station](/products/tether-gps-100f)",
+    content: `Building flight-critical industrial UAV platforms requires tight alignment between composite structures, CNC metal interfaces, high-voltage power electronics, and final flight calibration. [Teso-60 (BT-XL60) tethered multirotor](/products/teso-60) When those stages are split across unrelated workshops, small dimensional or electrical mismatches compound into months of rework.
 
 ## The Four Integrated Workshops Under One Roof
 
@@ -88,10 +88,10 @@ Share your STEP drawings, mission payload mass, operating environment, and targe
     date: "2025-10-28",
     tags: ["OEM/ODM", "Engineering"],
     excerpt:
-      "How industrial drone teams verify real factory equipment, Cpk capability, composite traceability, and flight-test infrastructure before locking production.",
-    content: `Selecting an OEM/ODM manufacturing partner for an industrial UAV platform is an engineering decision, not a catalog price comparison. [Teso-30 系留多旋翼 (BT-XL30)](/products/teso-30) Five concrete technical checks separate a vertically integrated factory from a brokered trading desk.
+      "How industrial drone teams verify real factory equipment, Cpk capability, composite traceability, and flight-test infrastructure before locking production. [Teso-30 (BT-XL30) tethered multirotor](/products/teso-30)",
+    content: `Selecting an OEM/ODM manufacturing partner for an industrial UAV platform is an engineering decision, not a catalog price comparison. [Xeno-30 (BT-Q30) heavy-lift multirotor](/products/xeno-30) Five concrete technical checks separate a vertically integrated factory from a brokered trading desk.
 
-## 1. [Xeno-30 重型多旋翼 (BT-Q30)](/products/xeno-30) Verify In-House Equipment & Core Processes
+## 1. Verify In-House Equipment & Core Processes
 
 Before releasing tooling funds, confirm which critical operations happen on the factory's own floor:
 - Dedicated 5-axis CNC spindles and CMM inspection rooms
@@ -132,8 +132,8 @@ For a custom-tooled industrial UAV platform or NDT payload, plan six to eight we
     date: "2025-10-10",
     tags: ["Quality Control", "Manufacturing"],
     excerpt:
-      "Inside our three-stage ISO 9001 factory inspection framework covering incoming materials, CMM/AOI process gates, burn-in, and flight acceptance logs.",
-    content: `Reliability in offshore wind inspection, firefighting logistics, and 24/7 tethered operations is engineered on the factory floor long before an aircraft reaches the field. [Teso-60 系留多旋翼 (BT-XL60)](/products/teso-60) Our ISO 9001 quality system enforces three mandatory inspection stages on every serial build.
+      "Inside our three-stage ISO 9001 factory inspection framework covering incoming materials, CMM/AOI process gates, burn-in, and flight acceptance logs. [Teso-60 (BT-XL60) tethered multirotor](/products/teso-60)",
+    content: `Reliability in offshore wind inspection, firefighting logistics, and 24/7 tethered operations is engineered on the factory floor long before an aircraft reaches the field. [TetherCore-100F (TC-GPS100F) tethered power station](/products/tether-gps-100f) Our ISO 9001 quality system enforces three mandatory inspection stages on every serial build.
 
 ## The Three-Stage Factory QC Framework
 
@@ -185,8 +185,8 @@ Every finished aircraft, ground power station, and payload leaves our facility w
     date: "2025-09-22",
     tags: ["Manufacturing", "Industry"],
     excerpt:
-      "Why running composite airframes, 5-axis CNC, power electronics, and flight-test bays inside one factory beats fragmented subcontracting for industrial UAV programs.",
-    content: `Industrial UAV platforms—especially heavy-lift multirotors, 400–800 V DC tethered systems, and airborne NDT inspection payloads—operate at the intersection of aerospace structures, high-voltage power conversion, and precision optics. [Xeno-100 重型多旋翼 (BT-Q100)](/products/xeno-100) Building them reliably demands tight vertical integration.
+      "Why running composite airframes, 5-axis CNC, power electronics, and flight-test bays inside one factory beats fragmented subcontracting for industrial UAV programs. [Xeno-100 (BT-Q100) heavy-lift multirotor](/products/xeno-100)",
+    content: `Industrial UAV platforms—especially heavy-lift multirotors, 400–800 V DC tethered systems, and airborne NDT inspection payloads—operate at the intersection of aerospace structures, high-voltage power conversion, and precision optics. [Teso-100 (BT-XL100) tethered multirotor](/products/teso-100) Building them reliably demands tight vertical integration.
 
 ## Why Fragmented Assembly Breaks Down
 
@@ -216,8 +216,8 @@ Many industrial drone programs start with 10 to 50 units per year—far too spec
     date: "2025-09-05",
     tags: ["Materials", "Manufacturing"],
     excerpt:
-      "An engineering guide from our composites lab covering T700/T800 prepreg layup, autoclave curing, void limits, and mold design for industrial UAV airframes.",
-    content: `Carbon-fiber composites define the payload capacity, wind resistance, and fatigue life of modern industrial UAVs. [Rylen-50 VTOL 固定翼 (BT-V50)](/products/rylen-50) Choosing the right layup method, fiber grade, and curing cycle directly governs both flight performance and unit economics.
+      "An engineering guide from our composites lab covering T700/T800 prepreg layup, autoclave curing, void limits, and mold design for industrial UAV airframes. [Rylen-50 (BT-V50) VTOL fixed-wing](/products/rylen-50)",
+    content: `Carbon-fiber composites define the payload capacity, wind resistance, and fatigue life of modern industrial UAVs. [Xeno-100 (BT-Q100) heavy-lift multirotor](/products/xeno-100) Choosing the right layup method, fiber grade, and curing cycle directly governs both flight performance and unit economics.
 
 ## Structural Airframe Families We Mold In-House
 
@@ -268,162 +268,162 @@ export const LOCALIZED_POST_META: Record<
     "china-uav-supply-chain-guide": {
       title: "Vertikale UAV-Fertigung: Carbon bis Flugtest",
       excerpt:
-        "Wie vier integrierte Eigenwerkstätten Maßhaltigkeit, Hochvolt-Tether-Zuverlässigkeit und OEM-Lieferzeiten ohne Zwischenhändler sichern.",
+        "Wie vier integrierte Eigenwerkstätten Maßhaltigkeit, Hochvolt-Tether-Zuverlässigkeit und OEM-Lieferzeiten ohne Zwischenhändler sichern. [TetherCore-100F (TC-GPS100F) Fesseldrohnen-Bodenstation](/de/products/tether-gps-100f)",
     },
     "drone-component-sourcing-strategy": {
       title: "5 Kriterien für die Wahl eines OEM-UAV-Werks",
       excerpt:
-        "Wie Industriekunden Maschinenpark, Cpk-Daten, Werkstoffrückverfolgbarkeit und Flugtest-Infrastruktur vor Produktionsstart prüfen.",
+        "Wie Industriekunden Maschinenpark, Cpk-Daten, Werkstoffrückverfolgbarkeit und Flugtest-Infrastruktur vor Produktionsstart prüfen. [Teso-30 Fesseldrohne (BT-XL30)](/de/products/teso-30)",
     },
     "quality-control-uav-manufacturing": {
       title: "Werks-QS bei UAV: Material bis Abnahmeflug",
       excerpt:
-        "Einblick in unser dreistufiges ISO-9001-Prüfsystem von der Wareneingangskontrolle über CMM/AOI und Burn-in bis zum Flugprotokoll.",
+        "Einblick in unser dreistufiges ISO-9001-Prüfsystem von der Wareneingangskontrolle über CMM/AOI und Burn-in bis zum Flugprotokoll. [Teso-60 Fesseldrohne (BT-XL60)](/de/products/teso-60)",
     },
     "vertical-uav-manufacturing-architecture": {
       title: "Vertikale Integration in der UAV-Fertigung",
       excerpt:
-        "Warum eigene Carbon-, 5-Achs-CNC-, Leistungselektronik- und Flugtestlinien fragmentierten Untervergaben klar überlegen sind.",
+        "Warum eigene Carbon-, 5-Achs-CNC-, Leistungselektronik- und Flugtestlinien fragmentierten Untervergaben klar überlegen sind. [Xeno-100 Schwerlast-Multirotor (BT-Q100)](/de/products/xeno-100)",
     },
     "carbon-fiber-drone-parts-china": {
       title: "Carbonfaser-UAV-Zellen: Prepreg & Autoklav",
       excerpt:
-        "Praxisleitfaden aus unserem Verbundwerkstoff-Labor zu T700/T800-Prepreg, Autoklav-Aushärtung, Porenanteil und Formenbau.",
+        "Praxisleitfaden aus unserem Verbundwerkstoff-Labor zu T700/T800-Prepreg, Autoklav-Aushärtung, Porenanteil und Formenbau. [Rylen-50 VTOL-Starrflügler (BT-V50)](/de/products/rylen-50)",
     },
   },
   es: {
     "china-uav-supply-chain-guide": {
       title: "Fabricación vertical UAV: compuestos a vuelo",
       excerpt:
-        "Cómo cuatro talleres propios integrados garantizan tolerancias, potencia cautiva fiable y plazos OEM sin intermediarios.",
+        "Cómo cuatro talleres propios integrados garantizan tolerancias, potencia cautiva fiable y plazos OEM sin intermediarios. [estación de potencia TetherCore-100F (TC-GPS100F)](/es/products/tether-gps-100f)",
     },
     "drone-component-sourcing-strategy": {
       title: "5 criterios para elegir una fábrica OEM UAV",
       excerpt:
-        "Cómo validar maquinaria propia, datos Cpk, trazabilidad de compuestos e infraestructura de pruebas de vuelo antes de fabricar.",
+        "Cómo validar maquinaria propia, datos Cpk, trazabilidad de compuestos e infraestructura de pruebas de vuelo antes de fabricar. [Teso-30 UAV de anclaje (BT-XL30)](/es/products/teso-30)",
     },
     "quality-control-uav-manufacturing": {
       title: "Control de calidad interno y vuelo UAV",
       excerpt:
-        "Nuestro marco ISO 9001 en tres etapas: materiales entrantes, inspección CMM/AOI, burn-in de carga completa y vuelo de aceptación.",
+        "Nuestro marco ISO 9001 en tres etapas: materiales entrantes, inspección CMM/AOI, burn-in de carga completa y vuelo de aceptación. [Teso-60 UAV de anclaje (BT-XL60)](/es/products/teso-60)",
     },
     "vertical-uav-manufacturing-architecture": {
       title: "Integración vertical en manufactura UAV",
       excerpt:
-        "Por qué unir compuestos, CNC de 5 ejes, electrónica de potencia y pruebas de vuelo en una sola planta supera la subcontratación.",
+        "Por qué unir compuestos, CNC de 5 ejes, electrónica de potencia y pruebas de vuelo en una sola planta supera la subcontratación. [Xeno-100 multirrotor de carga pesada (BT-Q100)](/es/products/xeno-100)",
     },
     "carbon-fiber-drone-parts-china": {
       title: "Fuselajes UAV de carbono: prepreg y autoclave",
       excerpt:
-        "Guía de ingeniería de nuestro laboratorio de compuestos sobre prepreg T700/T800, curado en autoclave y diseño de moldes.",
+        "Guía de ingeniería de nuestro laboratorio de compuestos sobre prepreg T700/T800, curado en autoclave y diseño de moldes. [Rylen-50 VTOL ala fija (BT-V50)](/es/products/rylen-50)",
     },
   },
   fr: {
     "china-uav-supply-chain-guide": {
       title: "Fabrication verticale UAV : carbone au vol",
       excerpt:
-        "Comment quatre ateliers intégrés sous un même toit maîtrisent tolérances, stations captives et délais OEM sans intermédiaires.",
+        "Comment quatre ateliers intégrés sous un même toit maîtrisent tolérances, stations captives et délais OEM sans intermédiaires. [station d'alimentation TetherCore-100F (TC-GPS100F)](/fr/products/tether-gps-100f)",
     },
     "drone-component-sourcing-strategy": {
       title: "5 critères pour choisir une usine OEM UAV",
       excerpt:
-        "Comment vérifier le parc machines, les données Cpk, la traçabilité composites et les bancs d'essai en vol avant l'outillage.",
+        "Comment vérifier le parc machines, les données Cpk, la traçabilité composites et les bancs d'essai en vol avant l'outillage. [Teso-30 drone captif (BT-XL30)](/fr/products/teso-30)",
     },
     "quality-control-uav-manufacturing": {
       title: "Contrôle qualité interne et vol UAV",
       excerpt:
-        "Notre système ISO 9001 en trois étapes : contrôle matière, CMM/AOI, rodage pleine charge et procès-verbal d'essai en vol.",
+        "Notre système ISO 9001 en trois étapes : contrôle matière, CMM/AOI, rodage pleine charge et procès-verbal d'essai en vol. [Teso-60 drone captif (BT-XL60)](/fr/products/teso-60)",
     },
     "vertical-uav-manufacturing-architecture": {
       title: "Intégration verticale en production UAV",
       excerpt:
-        "Pourquoi réunir composites, CNC 5 axes, électronique de puissance et essais en vol en interne surpasse la sous-traitance.",
+        "Pourquoi réunir composites, CNC 5 axes, électronique de puissance et essais en vol en interne surpasse la sous-traitance. [Xeno-100 multirotor forte charge (BT-Q100)](/fr/products/xeno-100)",
     },
     "carbon-fiber-drone-parts-china": {
       title: "Cellules UAV carbone : préimprégné & autoclave",
       excerpt:
-        "Guide technique de notre atelier composites sur les grades T700/T800, la cuisson autoclave et la conception des moules.",
+        "Guide technique de notre atelier composites sur les grades T700/T800, la cuisson autoclave et la conception des moules. [Rylen-50 VTOL voilure fixe (BT-V50)](/fr/products/rylen-50)",
     },
   },
   pt: {
     "china-uav-supply-chain-guide": {
       title: "Fabricação vertical UAV: carbono ao voo",
       excerpt:
-        "Como quatro oficinas próprias integradas controlam tolerâncias, energia cativa confiável e prazos OEM sem intermediários.",
+        "Como quatro oficinas próprias integradas controlam tolerâncias, energia cativa confiável e prazos OEM sem intermediários. [estação de alimentação TetherCore-100F (TC-GPS100F)](/pt/products/tether-gps-100f)",
     },
     "drone-component-sourcing-strategy": {
       title: "5 critérios para escolher fábrica OEM UAV",
       excerpt:
-        "Como verificar máquinas próprias, dados Cpk, rastreabilidade de compósitos e infraestrutura de ensaio em voo antes de produzir.",
+        "Como verificar máquinas próprias, dados Cpk, rastreabilidade de compósitos e infraestrutura de ensaio em voo antes de produzir. [Teso-30 UAV de amarração (BT-XL30)](/pt/products/teso-30)",
     },
     "quality-control-uav-manufacturing": {
       title: "Controle de qualidade interno e voo UAV",
       excerpt:
-        "Nosso processo ISO 9001 em três fases: inspeção de entrada, CMM/AOI, burn-in em carga plena e teste de aceitação em voo.",
+        "Nosso processo ISO 9001 em três fases: inspeção de entrada, CMM/AOI, burn-in em carga plena e teste de aceitação em voo. [Teso-60 UAV de amarração (BT-XL60)](/pt/products/teso-60)",
     },
     "vertical-uav-manufacturing-architecture": {
       title: "Integração vertical na fabricação UAV",
       excerpt:
-        "Por que reunir compósitos, CNC 5 eixos, eletrônica de potência e ensaios em voo na mesma fábrica supera a terceirização.",
+        "Por que reunir compósitos, CNC 5 eixos, eletrônica de potência e ensaios em voo na mesma fábrica supera a terceirização. [Xeno-100 multirrotor de carga pesada (BT-Q100)](/pt/products/xeno-100)",
     },
     "carbon-fiber-drone-parts-china": {
       title: "Fuselagens UAV carbono: prepreg e autoclave",
       excerpt:
-        "Guia técnico do nosso laboratório de compósitos sobre prepreg T700/T800, cura em autoclave, porosidade e projeto de moldes.",
+        "Guia técnico do nosso laboratório de compósitos sobre prepreg T700/T800, cura em autoclave, porosidade e projeto de moldes. [Rylen-50 VTOL asa fixa (BT-V50)](/pt/products/rylen-50)",
     },
   },
   ru: {
     "china-uav-supply-chain-guide": {
       title: "Вертикальное производство БПЛА: цех и полёт",
       excerpt:
-        "Как четыре собственных цеха под одной крышей обеспечивают точность, надёжность привязного питания и сроки OEM без посредников.",
+        "Как четыре собственных цеха под одной крышей обеспечивают точность, надёжность привязного питания и сроки OEM без посредников. [станция питания TetherCore-100F (TC-GPS100F)](/ru/products/tether-gps-100f)",
     },
     "drone-component-sourcing-strategy": {
       title: "5 критериев выбора OEM-завода БПЛА",
       excerpt:
-        "Как проверить станочный парк, данные Cpk, прослеживаемость углепластика и лётную базу до запуска оснастки.",
+        "Как проверить станочный парк, данные Cpk, прослеживаемость углепластика и лётную базу до запуска оснастки. [Teso-30 привязной БПЛА (BT-XL30)](/ru/products/teso-30)",
     },
     "quality-control-uav-manufacturing": {
       title: "Заводской ОТК БПЛА и приёмочный полёт",
       excerpt:
-        "Трёхступенчатая система ISO 9001: входной контроль, измерения КИМ/AOI, прогон под полной нагрузкой и лётный протокол.",
+        "Трёхступенчатая система ISO 9001: входной контроль, измерения КИМ/AOI, прогон под полной нагрузкой и лётный протокол. [Teso-60 привязной БПЛА (BT-XL60)](/ru/products/teso-60)",
     },
     "vertical-uav-manufacturing-architecture": {
       title: "Вертикальная интеграция выпуска БПЛА",
       excerpt:
-        "Почему собственные цеха композитов, 5-осевой ЧПУ, силовой электроники и лётных испытаний превосходят разрозненный аутсорсинг.",
+        "Почему собственные цеха композитов, 5-осевой ЧПУ, силовой электроники и лётных испытаний превосходят разрозненный аутсорсинг. [Xeno-100 тяжёлый мультиротор (BT-Q100)](/ru/products/xeno-100)",
     },
     "carbon-fiber-drone-parts-china": {
       title: "Углепластик для БПЛА: препрег и автоклав",
       excerpt:
-        "Инженерное руководство нашего композитного цеха по препрегам T700/T800, автоклавному формованию и проектированию оснастки.",
+        "Инженерное руководство нашего композитного цеха по препрегам T700/T800, автоклавному формованию и проектированию оснастки. [Rylen-50 конвертоплан (BT-V50)](/ru/products/rylen-50)",
     },
   },
   ar: {
     "china-uav-supply-chain-guide": {
       title: "التصنيع المتكامل للطائرات: من الكربون للطيران",
       excerpt:
-        "كيف تضمن أربع ورش تصنيع داخلية تحت سقف واحد دقة التفاوتات وموثوقية أنظمة الطاقة المربوطة ومواعيد التسليم دون وسطاء.",
+        "كيف تضمن أربع ورش تصنيع داخلية تحت سقف واحد دقة التفاوتات وموثوقية أنظمة الطاقة المربوطة ومواعيد التسليم دون وسطاء. [محطة طاقة TetherCore-100F (TC-GPS100F)](/ar/products/tether-gps-100f)",
     },
     "drone-component-sourcing-strategy": {
       title: "5 معايير لاختيار مصنع OEM للطائرات دون طيار",
       excerpt:
-        "كيف تتحقق من المعدات الداخلية وبيانات Cpk وتتبّع المواد المركّبة وبنية اختبارات الطيران قبل بدء التصنيع.",
+        "كيف تتحقق من المعدات الداخلية وبيانات Cpk وتتبّع المواد المركّبة وبنية اختبارات الطيران قبل بدء التصنيع. [Teso-30 طائرة مربوطة (BT-XL30)](/ar/products/teso-30)",
     },
     "quality-control-uav-manufacturing": {
       title: "ضبط الجودة الداخلي واختبار طيران UAV",
       excerpt:
-        "إطار ISO 9001 من ثلاث مراحل: فحص المواد الواردة، وقياسات CMM/AOI، والاختبار بالحمل الكامل، وسجل قبول الطيران.",
+        "إطار ISO 9001 من ثلاث مراحل: فحص المواد الواردة، وقياسات CMM/AOI، والاختبار بالحمل الكامل، وسجل قبول الطيران. [Teso-60 طائرة مربوطة (BT-XL60)](/ar/products/teso-60)",
     },
     "vertical-uav-manufacturing-architecture": {
       title: "التكامل الرأسي في تصنيع الطائرات الصناعية",
       excerpt:
-        "لماذا يتفوّق دمج هياكل الكربون والتشغيل الخماسي CNC وإلكترونيات القدرة واختبارات الطيران داخل مصنع واحد على التعاقد المجزأ.",
+        "لماذا يتفوّق دمج هياكل الكربون والتشغيل الخماسي CNC وإلكترونيات القدرة واختبارات الطيران داخل مصنع واحد على التعاقد المجزأ. [Xeno-100 طائرة متعددة المراوح (BT-Q100)](/ar/products/xeno-100)",
     },
     "carbon-fiber-drone-parts-china": {
       title: "هياكل الكربون للطائرات: البريبريغ والأوتوكلاف",
       excerpt:
-        "دليل هندسي من مختبر المركّبات لدينا حول درجات T700/T800 والمعالجة بالأوتوكلاف ونسبة الفراغات وتصميم القوالب.",
+        "دليل هندسي من مختبر المركّبات لدينا حول درجات T700/T800 والمعالجة بالأوتوكلاف ونسبة الفراغات وتصميم القوالب. [Rylen-50 طائرة VTOL ثابتة الجناح (BT-V50)](/ar/products/rylen-50)",
     },
   },
 };

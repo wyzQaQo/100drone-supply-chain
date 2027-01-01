@@ -5,6 +5,7 @@ import { getMessages } from "next-intl/server";
 import { formatDate } from "@/lib/utils";
 import { getTranslations } from "next-intl/server";
 import { Headline } from "@/components/ui/Headline";
+import { InlineLinkText, stripInlineLinks } from "@/components/ui/InlineLinkText";
 import { BLOG_POSTS, localizedPost, localizedTag } from "@/lib/blog-posts";
 
 function ArrowRight({ size = 12 }: { size?: number }) {
@@ -53,7 +54,10 @@ export default async function BlogPage({
             <Headline text={t("headline")} />
           </h1>
           <p className="mt-6 text-white/40 max-w-xl text-lg leading-relaxed">
-            {t("indexSubtext")}
+            <InlineLinkText text={t("indexSubtext")} />
+          </p>
+          <p className="mt-4 text-white/40 max-w-xl text-base leading-relaxed">
+            <InlineLinkText text={t("subtext")} />
           </p>
         </div>
 
@@ -77,7 +81,7 @@ export default async function BlogPage({
               {localizedPost(POSTS[0], locale).title}
             </h2>
             <p className="mt-4 text-white/30 text-base leading-relaxed max-w-2xl">
-              {localizedPost(POSTS[0], locale).excerpt}
+              {stripInlineLinks(localizedPost(POSTS[0], locale).excerpt)}
             </p>
             <div className="mt-6 flex items-center gap-2 font-mono text-[10px] uppercase tracking-[0.15em] text-[#00D4FF]/40 group-hover:text-[#00D4FF]/70 transition-colors">
               {t("readArticle")} <ArrowRight size={12} />
@@ -104,7 +108,7 @@ export default async function BlogPage({
                 {localizedPost(post, locale).title}
               </h2>
               <p className="mt-2 text-white/25 text-sm leading-relaxed line-clamp-3">
-                {localizedPost(post, locale).excerpt}
+                {stripInlineLinks(localizedPost(post, locale).excerpt)}
               </p>
               <div className="mt-auto pt-4 flex items-center gap-1.5 font-mono text-[10px] uppercase tracking-[0.15em] text-[#00D4FF]/30 group-hover:text-[#00D4FF]/60 transition-colors">
                 {t("read")} <ArrowRight size={10} />

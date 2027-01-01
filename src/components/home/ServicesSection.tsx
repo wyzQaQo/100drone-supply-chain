@@ -7,6 +7,7 @@ import { Link } from "@/i18n/routing";
 import { SERVICES } from "@/lib/constants";
 import { useTranslations } from "next-intl";
 import { Headline } from "@/components/ui/Headline";
+import { InlineLinkText } from "@/components/ui/InlineLinkText";
 
 /** Service id -> keys in the `services` namespace. */
 const SERVICE_KEYS: Record<string, { title: string; subtitle: string; desc: string; features: string }> = {
@@ -57,7 +58,7 @@ export function ServicesSection() {
             transition={{ delay: 0.1 }}
             className="mt-4 text-white/40 max-w-xl text-lg"
           >
-            {t("subtext")}
+            <InlineLinkText text={t("subtext")} />
           </motion.p>
         </div>
 
@@ -95,7 +96,7 @@ export function ServicesSection() {
                 {t(SERVICE_KEYS[service.id].subtitle)}
               </p>
               <p className="text-white/30 text-sm leading-relaxed mb-6 flex-1">
-                {t(SERVICE_KEYS[service.id].desc)}
+                <InlineLinkText text={t(SERVICE_KEYS[service.id].desc)} />
               </p>
               <ul className="space-y-2 mb-6">
                 {(t.raw(SERVICE_KEYS[service.id].features) as string[]).map((f) => (
@@ -147,7 +148,7 @@ export function ServicesSection() {
                     {t(SERVICE_KEYS[service.id].subtitle)}
                   </p>
                   <p className="text-white/30 text-sm leading-relaxed mb-4">
-                    {t(SERVICE_KEYS[service.id].desc)}
+                    <InlineLinkText text={t(SERVICE_KEYS[service.id].desc)} />
                   </p>
                 </div>
                 <div>

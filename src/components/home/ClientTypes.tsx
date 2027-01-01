@@ -5,6 +5,7 @@ import { motion, useInView } from "motion/react";
 import { CLIENT_TIERS } from "@/lib/constants";
 import { useTranslations } from "next-intl";
 import { Headline } from "@/components/ui/Headline";
+import { InlineLinkText } from "@/components/ui/InlineLinkText";
 
 export function ClientTypes() {
   const ref = useRef<HTMLElement>(null);
@@ -39,7 +40,7 @@ export function ClientTypes() {
             transition={{ delay: 0.1 }}
             className="mt-4 text-white/40 max-w-xl text-lg"
           >
-            {t("subtext")}
+            <InlineLinkText text={t("subtext")} />
           </motion.p>
         </div>
 

@@ -6,6 +6,7 @@ import { ArrowRight, Envelope, WhatsappLogo } from "@phosphor-icons/react";
 import { SITE } from "@/lib/constants";
 import { useTranslations } from "next-intl";
 import { Headline } from "@/components/ui/Headline";
+import { InlineLinkText } from "@/components/ui/InlineLinkText";
 
 export function ContactCTA() {
   const ref = useRef<HTMLElement>(null);
@@ -56,7 +57,7 @@ export function ContactCTA() {
               transition={{ delay: 0.1 }}
               className="mt-6 text-white/40 text-lg leading-relaxed max-w-md"
             >
-              {t("subtext")}
+              <InlineLinkText text={t("subtext")} />
             </motion.p>
 
             {/* Contact methods */}
@@ -141,7 +142,7 @@ export function ContactCTA() {
               </div>
 
               <p className="form-invalid-hint text-xs text-[#E61919]" role="alert">
-                {t("validationError")}
+                <InlineLinkText text={t("validationError")} />
               </p>
 
               {submitted && (

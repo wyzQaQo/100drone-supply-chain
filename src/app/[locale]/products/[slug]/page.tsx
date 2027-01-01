@@ -9,6 +9,7 @@ import { SITE } from "@/lib/constants";
 import { localizedProduct } from "@/lib/products-l10n";
 import { siteCopy } from "@/lib/site-l10n";
 import productsData from "@/data/products.json";
+import { InlineLinkText, stripInlineLinks } from "@/components/ui/InlineLinkText";
 
 type Prod = {
   slug: string; model: string; series: string; name: string; subtitle: string;
@@ -36,11 +37,11 @@ export async function generateMetadata({
   const p = localizedProduct(raw, locale);
   const sc = siteCopy(locale);
   const cat = CATEGORIES.find((c) => c.slug === p.series);
-  const seriesLabel = sc.categories[p.series]?.label ?? (cat ? cat.label : p.subtitle);
+  const seriesLabel = sc.categories[p.series]?.label ?? (cat ? cat.label : stripInlineLinks(p.subtitle));
   const title = pickMetadataTitle(
     [
-      `${p.name} (${p.model}) — ${p.subtitle} | ${SITE.name}`,
-      `${p.name} — ${p.subtitle} | ${SITE.name}`,
+      `${p.name} (${p.model}) — ${stripInlineLinks(p.subtitle)} | ${SITE.name}`,
+      `${p.name} — ${stripInlineLinks(p.subtitle)} | ${SITE.name}`,
       `${p.name} (${p.model}) — ${seriesLabel} | ${SITE.name}`,
       `${p.name} — ${seriesLabel} | ${SITE.name}`,
       `${p.name} (${p.model}) | ${SITE.name}`,
@@ -52,7 +53,7 @@ export async function generateMetadata({
     prefix: "/products",
     slug: p.slug,
     title,
-    description: p.blurb,
+    description: stripInlineLinks(p.blurb),
     ogImage: `${SITE.url}${p.image}`,
   });
 }
@@ -73,7 +74,7 @@ export default async function ProductDetailPage({
   const related = PRODUCTS.filter((x) => x.series === p.series && x.slug !== p.slug)
     .slice(0, 3)
     .map((r) => localizedProduct(r, locale));
-  const seriesLabel = sc.categories[p.series]?.label ?? (cat ? cat.label : p.subtitle);
+  const seriesLabel = sc.categories[p.series]?.label ?? (cat ? cat.label : stripInlineLinks(p.subtitle));
 
   return (
     <div className="pt-24 pb-16">
@@ -85,7 +86,7 @@ export default async function ProductDetailPage({
             name: p.name,
             model: p.model,
             category: seriesLabel,
-            description: p.blurb,
+            description: stripInlineLinks(p.blurb),
             image: p.image,
           }),
           breadcrumbSchema(locale, [
@@ -135,8 +136,8 @@ export default async function ProductDetailPage({
             <h1 className="mt-3 font-black text-3xl md:text-5xl leading-[1.05] tracking-[-0.02em] uppercase">
               {p.name}
             </h1>
-            <p className="mt-2 text-white/45 text-lg">{p.subtitle}</p>
-            <p className="mt-6 text-white/40 leading-relaxed">{p.summary}</p>
+            <p className="mt-2 text-white/45 text-lg"><InlineLinkText text={p.subtitle} /></p>
+            <p className="mt-6 text-white/40 leading-relaxed"><InlineLinkText text={p.summary} /></p>
 
             <div className="mt-8 flex flex-wrap gap-3">
               <Link
@@ -157,7 +158,7 @@ export default async function ProductDetailPage({
 
             {p.note && (
               <p className="mt-6 border-s-2 border-amber-400/50 ps-4 text-amber-200/70 text-sm leading-relaxed">
-                {p.note}
+                <InlineLinkText text={p.note} />
               </p>
             )}
           </div>
@@ -200,7 +201,7 @@ export default async function ProductDetailPage({
         {p.selection && (
           <section className="mt-14 max-w-3xl">
             <h2 className="font-bold text-xl text-white/70 mb-3">{t("selection")}</h2>
-            <p className="text-white/35 leading-relaxed">{p.selection}</p>
+            <p className="text-white/35 leading-relaxed"><InlineLinkText text={p.selection} /></p>
           </section>
         )}
 
@@ -244,7 +245,7 @@ export default async function ProductDetailPage({
                   <div className="p-4">
                     <p className="font-mono text-[10px] uppercase tracking-[0.15em] text-[#00D4FF]/50">{r.model}</p>
                     <h3 className="mt-1 font-semibold text-white/75 group-hover:text-white transition-colors">{r.name}</h3>
-                    <p className="text-white/30 text-xs mt-1">{r.subtitle}</p>
+                    <p className="text-white/30 text-xs mt-1">{stripInlineLinks(r.subtitle)}</p>
                   </div>
                 </Link>
               ))}
@@ -256,7 +257,7 @@ export default async function ProductDetailPage({
         <section className="mt-16 border border-white/[0.06] bg-white/[0.01] p-8 md:p-12 flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
           <div>
             <h2 className="font-bold text-xl text-white/70 mb-2">{t("ctaTitle")}</h2>
-            <p className="text-white/35 text-sm leading-relaxed max-w-xl">{t("ctaBody")}</p>
+            <p className="text-white/35 text-sm leading-relaxed max-w-xl"><InlineLinkText text={t("ctaBody")} /></p>
           </div>
           <Link
             href="/contact"

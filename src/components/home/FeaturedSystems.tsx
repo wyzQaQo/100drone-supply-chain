@@ -3,6 +3,7 @@ import { Link } from "@/i18n/routing";
 import { localizedProduct } from "@/lib/products-l10n";
 import productsData from "@/data/products.json";
 import { Headline } from "@/components/ui/Headline";
+import { InlineLinkText, stripInlineLinks } from "@/components/ui/InlineLinkText";
 
 type Prod = {
   slug: string;
@@ -53,7 +54,7 @@ export async function FeaturedSystems({ locale }: { locale: string }) {
               <Headline text={t("headline")} />
             </h2>
             <p className="mt-4 text-white/45 max-w-2xl text-base md:text-lg leading-relaxed">
-              {t("subtext")}
+              <InlineLinkText text={t("subtext")} />
             </p>
           </div>
           <Link
@@ -66,42 +67,45 @@ export async function FeaturedSystems({ locale }: { locale: string }) {
 
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
           {featured.map((p) => (
-            <Link
+            <div
               key={p.slug}
-              href={`/products/${p.slug}`}
               className="uav-card-container group border border-white/[0.08] bg-white/[0.015] hover:border-[#00D4FF]/35 hover:bg-white/[0.03] transition-all duration-300 flex flex-col"
             >
-              <div className="relative bg-white/[0.03] overflow-hidden border-b border-white/[0.05]">
-                {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img
-                  src={p.image}
-                  alt={p.imageAlt}
-                  width={p.imageW}
-                  height={p.imageH}
-                  loading="lazy"
-                  decoding="async"
-                  className="w-full aspect-[16/10] object-cover transition-transform duration-500 group-hover:scale-[1.03]"
-                />
-              </div>
-              <div className="p-6 flex flex-col flex-1">
-                <p className="font-mono text-[10px] uppercase tracking-[0.15em] text-[#00D4FF]/70">
-                  {pt(`series.${p.series}`)} · {p.model}
-                </p>
-                <h3 className="uav-card-title mt-2 font-bold text-lg text-white/90 group-hover:text-[#00D4FF] transition-colors">
-                  {p.name}
-                </h3>
-                <p className="mt-1 text-white/50 text-sm leading-snug">
-                  {p.subtitle}
+              <Link href={`/products/${p.slug}`} className="flex flex-col flex-1">
+                <div className="relative bg-white/[0.03] overflow-hidden border-b border-white/[0.05]">
+                  {/* eslint-disable-next-line @next/next/no-img-element */}
+                  <img
+                    src={p.image}
+                    alt={p.imageAlt}
+                    width={p.imageW}
+                    height={p.imageH}
+                    loading="lazy"
+                    decoding="async"
+                    className="w-full aspect-[16/10] object-cover transition-transform duration-500 group-hover:scale-[1.03]"
+                  />
+                </div>
+                <div className="p-6 pb-0 flex flex-col flex-1">
+                  <p className="font-mono text-[10px] uppercase tracking-[0.15em] text-[#00D4FF]/70">
+                    {pt(`series.${p.series}`)} · {p.model}
+                  </p>
+                  <h3 className="uav-card-title mt-2 font-bold text-lg text-white/90 group-hover:text-[#00D4FF] transition-colors">
+                    {p.name}
+                  </h3>
+                </div>
+              </Link>
+              <div className="px-6 pt-1 pb-6 flex flex-col flex-1">
+                <p className="text-white/50 text-sm leading-snug">
+                  <InlineLinkText text={p.subtitle} />
                 </p>
                 <p className="mt-3 text-white/35 text-xs leading-relaxed flex-1">
-                  {p.blurb}
+                  {stripInlineLinks(p.blurb)}
                 </p>
                 <div className="mt-5 pt-4 border-t border-white/[0.06] flex items-center justify-between font-mono text-[10px] uppercase tracking-[0.14em] text-[#00D4FF]/70 group-hover:text-[#00D4FF]">
                   <span>{t("inspectSpecs")}</span>
                   <span aria-hidden="true">→</span>
                 </div>
               </div>
-            </Link>
+            </div>
           ))}
         </div>
 

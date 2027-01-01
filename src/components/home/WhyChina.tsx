@@ -6,6 +6,7 @@ import { PRODUCTION_WORKSHOPS, STATS } from "@/lib/constants";
 import { CountUp } from "@/components/ui/CountUp";
 import { useTranslations } from "next-intl";
 import { Headline } from "@/components/ui/Headline";
+import { InlineLinkText } from "@/components/ui/InlineLinkText";
 
 const STAT_KEYS = ["suppliers", "components", "countries", "delivery"];
 
@@ -50,7 +51,7 @@ export function WhyChina() {
             transition={{ delay: 0.2 }}
             className="mt-6 text-white/40 max-w-2xl mx-auto text-lg leading-relaxed"
           >
-            {t("subtext")}
+            <InlineLinkText text={t("subtext")} />
           </motion.p>
         </div>
 

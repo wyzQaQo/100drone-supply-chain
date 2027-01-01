@@ -21,7 +21,7 @@ export const BLOG_POSTS: Record<
 > = {
   "china-uav-supply-chain-guide": {
     slug: "china-uav-supply-chain-guide",
-    title: "Inside Vertical UAV Manufacturing: From Composites to Flight Test",
+    title: "Vertical UAV Manufacturing: Composites to Flight",
     date: "2025-11-15",
     tags: ["Manufacturing", "Engineering"],
     excerpt:
@@ -84,7 +84,7 @@ Share your STEP drawings, mission payload mass, operating environment, and targe
   },
   "drone-component-sourcing-strategy": {
     slug: "drone-component-sourcing-strategy",
-    title: "5 Engineering Criteria for Selecting an OEM UAV Manufacturer",
+    title: "5 Engineering Criteria for an OEM UAV Factory",
     date: "2025-10-28",
     tags: ["OEM/ODM", "Engineering"],
     excerpt:
@@ -128,7 +128,7 @@ For a custom-tooled industrial UAV platform or NDT payload, plan six to eight we
   },
   "quality-control-uav-manufacturing": {
     slug: "quality-control-uav-manufacturing",
-    title: "In-House UAV Quality Control: From Material to Flight Acceptance",
+    title: "In-House UAV Quality Control & Flight Acceptance",
     date: "2025-10-10",
     tags: ["Quality Control", "Manufacturing"],
     excerpt:
@@ -181,7 +181,7 @@ Every finished aircraft, ground power station, and payload leaves our facility w
   },
   "vertical-uav-manufacturing-architecture": {
     slug: "vertical-uav-manufacturing-architecture",
-    title: "Vertical Integration in Industrial UAV Manufacturing: Why In-House Production Wins",
+    title: "Why Vertical Integration Wins in UAV Production",
     date: "2025-09-22",
     tags: ["Manufacturing", "Industry"],
     excerpt:
@@ -212,7 +212,7 @@ Many industrial drone programs start with 10 to 50 units per year—far too spec
   },
   "carbon-fiber-drone-parts-china": {
     slug: "carbon-fiber-drone-parts-china",
-    title: "Carbon-Fiber UAV Airframe Manufacturing: Prepreg, Autoclave & Tolerances",
+    title: "Carbon-Fiber UAV Airframes: Prepreg & Autoclave",
     date: "2025-09-05",
     tags: ["Materials", "Manufacturing"],
     excerpt:
@@ -266,162 +266,162 @@ export const LOCALIZED_POST_META: Record<
 > = {
   de: {
     "china-uav-supply-chain-guide": {
-      title: "Vertikale UAV-Fertigung: Vom Faserverbund bis zum Flugtest",
+      title: "Vertikale UAV-Fertigung: Carbon bis Flugtest",
       excerpt:
         "Wie vier integrierte Eigenwerkstätten Maßhaltigkeit, Hochvolt-Tether-Zuverlässigkeit und OEM-Lieferzeiten ohne Zwischenhändler sichern.",
     },
     "drone-component-sourcing-strategy": {
-      title: "5 technische Kriterien für die Wahl eines OEM-UAV-Herstellers",
+      title: "5 Kriterien für die Wahl eines OEM-UAV-Werks",
       excerpt:
         "Wie Industriekunden Maschinenpark, Cpk-Daten, Werkstoffrückverfolgbarkeit und Flugtest-Infrastruktur vor Produktionsstart prüfen.",
     },
     "quality-control-uav-manufacturing": {
-      title: "Werksseitige UAV-Qualitätskontrolle bis zum Abnahmeflug",
+      title: "Werks-QS bei UAV: Material bis Abnahmeflug",
       excerpt:
         "Einblick in unser dreistufiges ISO-9001-Prüfsystem von der Wareneingangskontrolle über CMM/AOI und Burn-in bis zum Flugprotokoll.",
     },
     "vertical-uav-manufacturing-architecture": {
-      title: "Vertikale Integration in der industriellen UAV-Produktion",
+      title: "Vertikale Integration in der UAV-Fertigung",
       excerpt:
         "Warum eigene Carbon-, 5-Achs-CNC-, Leistungselektronik- und Flugtestlinien fragmentierten Untervergaben klar überlegen sind.",
     },
     "carbon-fiber-drone-parts-china": {
-      title: "Carbonfaser-UAV-Zellen: Prepreg, Autoklav und Toleranzen",
+      title: "Carbonfaser-UAV-Zellen: Prepreg & Autoklav",
       excerpt:
         "Praxisleitfaden aus unserem Verbundwerkstoff-Labor zu T700/T800-Prepreg, Autoklav-Aushärtung, Porenanteil und Formenbau.",
     },
   },
   es: {
     "china-uav-supply-chain-guide": {
-      title: "Fabricación vertical de UAV: de compuestos a pruebas de vuelo",
+      title: "Fabricación vertical UAV: compuestos a vuelo",
       excerpt:
         "Cómo cuatro talleres propios integrados garantizan tolerancias, potencia cautiva fiable y plazos OEM sin intermediarios.",
     },
     "drone-component-sourcing-strategy": {
-      title: "5 criterios de ingeniería para elegir un fabricante OEM de UAV",
+      title: "5 criterios para elegir una fábrica OEM UAV",
       excerpt:
         "Cómo validar maquinaria propia, datos Cpk, trazabilidad de compuestos e infraestructura de pruebas de vuelo antes de fabricar.",
     },
     "quality-control-uav-manufacturing": {
-      title: "Control de calidad interno en UAV: del material al vuelo final",
+      title: "Control de calidad interno y vuelo UAV",
       excerpt:
         "Nuestro marco ISO 9001 en tres etapas: materiales entrantes, inspección CMM/AOI, burn-in de carga completa y vuelo de aceptación.",
     },
     "vertical-uav-manufacturing-architecture": {
-      title: "Integración vertical en la fabricación industrial de UAV",
+      title: "Integración vertical en manufactura UAV",
       excerpt:
         "Por qué unir compuestos, CNC de 5 ejes, electrónica de potencia y pruebas de vuelo en una sola planta supera la subcontratación.",
     },
     "carbon-fiber-drone-parts-china": {
-      title: "Fuselajes UAV de fibra de carbono: prepreg, autoclave y tolerancias",
+      title: "Fuselajes UAV de carbono: prepreg y autoclave",
       excerpt:
         "Guía de ingeniería de nuestro laboratorio de compuestos sobre prepreg T700/T800, curado en autoclave y diseño de moldes.",
     },
   },
   fr: {
     "china-uav-supply-chain-guide": {
-      title: "Fabrication verticale d'UAV : des composites aux essais en vol",
+      title: "Fabrication verticale UAV : carbone au vol",
       excerpt:
         "Comment quatre ateliers intégrés sous un même toit maîtrisent tolérances, stations captives et délais OEM sans intermédiaires.",
     },
     "drone-component-sourcing-strategy": {
-      title: "5 critères d'ingénierie pour choisir un fabricant OEM d'UAV",
+      title: "5 critères pour choisir une usine OEM UAV",
       excerpt:
         "Comment vérifier le parc machines, les données Cpk, la traçabilité composites et les bancs d'essai en vol avant l'outillage.",
     },
     "quality-control-uav-manufacturing": {
-      title: "Contrôle qualité interne UAV : du matériau au vol d'acceptation",
+      title: "Contrôle qualité interne et vol UAV",
       excerpt:
         "Notre système ISO 9001 en trois étapes : contrôle matière, CMM/AOI, rodage pleine charge et procès-verbal d'essai en vol.",
     },
     "vertical-uav-manufacturing-architecture": {
-      title: "Intégration verticale dans la fabrication industrielle de drones",
+      title: "Intégration verticale en production UAV",
       excerpt:
         "Pourquoi réunir composites, CNC 5 axes, électronique de puissance et essais en vol en interne surpasse la sous-traitance.",
     },
     "carbon-fiber-drone-parts-china": {
-      title: "Cellules UAV en fibre de carbone : préimprégné, autoclave et tolérances",
+      title: "Cellules UAV carbone : préimprégné & autoclave",
       excerpt:
         "Guide technique de notre atelier composites sur les grades T700/T800, la cuisson autoclave et la conception des moules.",
     },
   },
   pt: {
     "china-uav-supply-chain-guide": {
-      title: "Fabricação vertical de UAV: de compósitos ao teste de voo",
+      title: "Fabricação vertical UAV: carbono ao voo",
       excerpt:
         "Como quatro oficinas próprias integradas controlam tolerâncias, energia cativa confiável e prazos OEM sem intermediários.",
     },
     "drone-component-sourcing-strategy": {
-      title: "5 critérios de engenharia para escolher um fabricante OEM de UAV",
+      title: "5 critérios para escolher fábrica OEM UAV",
       excerpt:
         "Como verificar máquinas próprias, dados Cpk, rastreabilidade de compósitos e infraestrutura de ensaio em voo antes de produzir.",
     },
     "quality-control-uav-manufacturing": {
-      title: "Controle de qualidade interno em UAV: do material ao voo final",
+      title: "Controle de qualidade interno e voo UAV",
       excerpt:
         "Nosso processo ISO 9001 em três fases: inspeção de entrada, CMM/AOI, burn-in em carga plena e teste de aceitação em voo.",
     },
     "vertical-uav-manufacturing-architecture": {
-      title: "Integração vertical na fabricação industrial de UAV",
+      title: "Integração vertical na fabricação UAV",
       excerpt:
         "Por que reunir compósitos, CNC 5 eixos, eletrônica de potência e ensaios em voo na mesma fábrica supera a terceirização.",
     },
     "carbon-fiber-drone-parts-china": {
-      title: "Fuselagens UAV em fibra de carbono: prepreg, autoclave e tolerâncias",
+      title: "Fuselagens UAV carbono: prepreg e autoclave",
       excerpt:
         "Guia técnico do nosso laboratório de compósitos sobre prepreg T700/T800, cura em autoclave, porosidade e projeto de moldes.",
     },
   },
   ru: {
     "china-uav-supply-chain-guide": {
-      title: "Вертикальное производство БПЛА: от композитов до лётных испытаний",
+      title: "Вертикальное производство БПЛА: цех и полёт",
       excerpt:
         "Как четыре собственных цеха под одной крышей обеспечивают точность, надёжность привязного питания и сроки OEM без посредников.",
     },
     "drone-component-sourcing-strategy": {
-      title: "5 инженерных критериев выбора OEM-производителя БПЛА",
+      title: "5 критериев выбора OEM-завода БПЛА",
       excerpt:
         "Как проверить станочный парк, данные Cpk, прослеживаемость углепластика и лётную базу до запуска оснастки.",
     },
     "quality-control-uav-manufacturing": {
-      title: "Заводской контроль качества БПЛА: от сырья до приёмочного полёта",
+      title: "Заводской ОТК БПЛА и приёмочный полёт",
       excerpt:
         "Трёхступенчатая система ISO 9001: входной контроль, измерения КИМ/AOI, прогон под полной нагрузкой и лётный протокол.",
     },
     "vertical-uav-manufacturing-architecture": {
-      title: "Вертикальная интеграция в промышленном производстве БПЛА",
+      title: "Вертикальная интеграция выпуска БПЛА",
       excerpt:
         "Почему собственные цеха композитов, 5-осевой ЧПУ, силовой электроники и лётных испытаний превосходят разрозненный аутсорсинг.",
     },
     "carbon-fiber-drone-parts-china": {
-      title: "Углепластиковые планеры БПЛА: препрег, автоклав и допуски",
+      title: "Углепластик для БПЛА: препрег и автоклав",
       excerpt:
         "Инженерное руководство нашего композитного цеха по препрегам T700/T800, автоклавному формованию и проектированию оснастки.",
     },
   },
   ar: {
     "china-uav-supply-chain-guide": {
-      title: "التصنيع المتكامل للطائرات دون طيار: من المركّبات إلى اختبارات الطيران",
+      title: "التصنيع المتكامل للطائرات: من الكربون للطيران",
       excerpt:
         "كيف تضمن أربع ورش تصنيع داخلية تحت سقف واحد دقة التفاوتات وموثوقية أنظمة الطاقة المربوطة ومواعيد التسليم دون وسطاء.",
     },
     "drone-component-sourcing-strategy": {
-      title: "5 معايير هندسية لاختيار مصنع OEM للطائرات دون طيار",
+      title: "5 معايير لاختيار مصنع OEM للطائرات دون طيار",
       excerpt:
         "كيف تتحقق من المعدات الداخلية وبيانات Cpk وتتبّع المواد المركّبة وبنية اختبارات الطيران قبل بدء التصنيع.",
     },
     "quality-control-uav-manufacturing": {
-      title: "ضبط الجودة الداخلي في تصنيع الطائرات دون طيار حتى اختبار الطيران",
+      title: "ضبط الجودة الداخلي واختبار طيران UAV",
       excerpt:
         "إطار ISO 9001 من ثلاث مراحل: فحص المواد الواردة، وقياسات CMM/AOI، والاختبار بالحمل الكامل، وسجل قبول الطيران.",
     },
     "vertical-uav-manufacturing-architecture": {
-      title: "التكامل الرأسي في التصنيع الصناعي للطائرات دون طيار",
+      title: "التكامل الرأسي في تصنيع الطائرات الصناعية",
       excerpt:
         "لماذا يتفوّق دمج هياكل الكربون والتشغيل الخماسي CNC وإلكترونيات القدرة واختبارات الطيران داخل مصنع واحد على التعاقد المجزأ.",
     },
     "carbon-fiber-drone-parts-china": {
-      title: "تصنيع هياكل الطائرات من ألياف الكربون: البريبريغ والأوتوكلاف والتفاوتات",
+      title: "هياكل الكربون للطائرات: البريبريغ والأوتوكلاف",
       excerpt:
         "دليل هندسي من مختبر المركّبات لدينا حول درجات T700/T800 والمعالجة بالأوتوكلاف ونسبة الفراغات وتصميم القوالب.",
     },

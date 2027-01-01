@@ -1,11 +1,11 @@
 {
   "dart-5-bt-d5": {
     "subtitle": "Interceptador de alta velocidade",
-    "summary": "O Dart-5 (BT-D5) é uma plataforma interceptadora inteligente, leve e altamente manobrável, projetada para segurança de baixa altitude, destinada à interceptação inteligente de alvos UAV de baixa altitude. [UAV de reconhecimento Dart1 (BT-D1)](/pt/products/dart1-bt-d1) Possui decolagem e pouso vertical, aproximação em alta velocidade, navegação visual monocular e eliminação terminal em modo duplo (captura por rede / impacto). Pode identificar, rastrear e interceptar rapidamente pequenos UAVs de asa rotativa e asa fixa. A fuselagem é modular com interfaces padronizadas para suportar implantação rápida e expansão de missão.",
+    "summary": "O Dart-5 (BT-D5) é uma plataforma interceptadora inteligente, leve e altamente manobrável, projetada para segurança de baixa altitude, destinada à interceptação inteligente de alvos UAV de baixa altitude. Possui decolagem e pouso vertical, aproximação em alta velocidade, navegação visual monocular e eliminação terminal em modo duplo (captura por rede / impacto). Pode identificar, rastrear e interceptar rapidamente pequenos UAVs de asa rotativa e asa fixa. A fuselagem é modular com interfaces padronizadas para suportar implantação rápida e expansão de missão.",
     "blurb": "Dart-5 (BT-D5) interceptador de alta velocidade: <=5 kg, 360 km/h de velocidade máxima, >=3 km de raio de combate, IP55, VTOL. Especificações diretas de fábrica.",
     "imageAlt": "Drone interceptador de alta velocidade Dart-5 BT-D5 com carga útil de captura por rede",
     "figcaption": "Interceptador antidrone Dart-5 (BT-D5), 360 km/h, raio de combate de 3 km",
-    "selection": "O Dart-5 é o interceptador antidrone: até 5 kg, velocidade máxima de 360 km/h, raio de combate de pelo menos 3 km, alvos a 25 m/s, decolagem vertical, navegação GNSS mais inercial e modos de captura por rede ou impacto com pelo menos 80% de sucesso em um único disparo. [sistema de asa Raze-2 (BT-X2)](/pt/products/raze-2) Escolha-o onde pequenos drones intrusos devem ser parados, não apenas detectados.",
+    "selection": "O Dart-5 é o interceptador antidrone: até 5 kg, velocidade máxima de 360 km/h, raio de combate de pelo menos 3 km, alvos a 25 m/s, decolagem vertical, navegação GNSS mais inercial e modos de captura por rede ou impacto com pelo menos 80% de sucesso em um único disparo. Escolha-o onde pequenos drones intrusos devem ser parados, não apenas detectados.",
     "specs": [
       {
         "label": "Modelo do produto",
@@ -74,11 +74,11 @@
   },
   "dart1-bt-d1": {
     "subtitle": "UAV leve de asa fixa",
-    "summary": "O Dart1 (BT-D1) é um sistema de UAV elétrico de asa fixa, leve e de elevada manobrabilidade, moldado integralmente em espuma compósita de alta resistência/material compósito. [interceptor Dart-5 antidrone (BT-D5)](/pt/products/dart-5-bt-d5) Oferece transporte por uma única pessoa, lançamento rápido à mão/por catapulta, elevada adaptabilidade ambiental e voo autônomo confiável.",
+    "summary": "O Dart1 (BT-D1) é um sistema de UAV elétrico de asa fixa, leve e de elevada manobrabilidade, moldado integralmente em espuma compósita de alta resistência/material compósito. Oferece transporte por uma única pessoa, lançamento rápido à mão/por catapulta, elevada adaptabilidade ambiental e voo autônomo confiável.",
     "blurb": "UAV leve de asa fixa Dart1 (BT-D1): MTOW de 3 kg, envergadura de 1,500 mm, velocidade de cruzeiro de 45–65 km/h, teto de voo de 5,000 m, IP55. Especificações diretas de fábrica.",
     "imageAlt": "Drone leve de reconhecimento de asa fixa Dart1 BT-D1 com lançamento à mão",
     "figcaption": "UAV leve de reconhecimento de asa fixa Dart1 (BT-D1), MTOW de 3 kg",
-    "selection": "O Dart1 é um UAV de reconhecimento de 3 kg com lançamento à mão ou por catapulta: envergadura de 1,500 mm, velocidade de cruzeiro de 45-65 km/h / máxima de 80 km/h, autonomia superior a 1 hora, alcance superior a 5 km, teto de voo de 5,000 m, comunicações de 100 km e IP55. [Raze-180 asa fixa de longa autonomia (BT-X180)](/pt/products/raze-180) Escolha-o para reconhecimento avançado e avaliação de desastres em operações nas quais um único soldado o transporta e lança.",
+    "selection": "O Dart1 é um UAV de reconhecimento de 3 kg com lançamento à mão ou por catapulta: envergadura de 1,500 mm, velocidade de cruzeiro de 45-65 km/h / máxima de 80 km/h, autonomia superior a 1 hora, alcance superior a 5 km, teto de voo de 5,000 m, comunicações de 100 km e IP55. Escolha-o para reconhecimento avançado e avaliação de desastres em operações nas quais um único soldado o transporta e lança.",
     "specs": [
       {
         "label": "Modelo do produto",
@@ -174,11 +174,11 @@
   },
   "raze-10": {
     "subtitle": "Municao merodeadora de médio alcance com asas em tandem",
-    "summary": "O Raze-10 (BT-X10) é um sistema de munição merodeadora elétrico de médio alcance e alta velocidade, com asas em tandem, construído em compósito de fibra de carbono para oferecer alta resistência e baixo peso. [Raze-180 asa fixa de longa autonomia (BT-X180)](/pt/products/raze-180) Permite lançamento rápido por tubo ou catapulta e oferece capacidade de penetração em alta velocidade, longa autonomia e ataque com carga útil pesada. Pode ser lançado a partir de plataformas terrestres, veículos e navios.",
+    "summary": "O Raze-10 (BT-X10) é um sistema de munição merodeadora elétrico de médio alcance e alta velocidade, com asas em tandem, construído em compósito de fibra de carbono para oferecer alta resistência e baixo peso. Permite lançamento rápido por tubo ou catapulta e oferece capacidade de penetração em alta velocidade, longa autonomia e ataque com carga útil pesada. Pode ser lançado a partir de plataformas terrestres, veículos e navios.",
     "blurb": "Municao merodeadora Raze-10 (BT-X10) de médio alcance com asas em tandem: MTOW de 10 kg, carga útil de 2.5 kg, velocidade de cruzeiro de 130 km/h, teto de 2,500 m, de -40 a +60 C. Especificações diretas de fábrica.",
     "imageAlt": "Municao merodeadora Raze-10 BT-X10 com asas em tandem e carga útil de 2.5 kg",
     "figcaption": "Sistema Raze-10 (BT-X10) de médio alcance com asas em tandem e carga útil de 2.5 kg",
-    "selection": "O Raze-10 é o sistema de médio alcance com asas em tandem: MTOW de 10 kg, carga útil de reconhecimento ou ogiva de 2.5 kg, velocidade de cruzeiro de 130 km/h, velocidade de ataque de pelo menos 170 km/h, tempo de permanência em voo de 30 minutos, teto de 2,500 m e temperatura de operação de -40 a +60 C. [interceptor Dart-5 antidrone (BT-D5)](/pt/products/dart-5-bt-d5) Escolha este sistema para apoio de fogo de médio alcance e avaliação de danos de combate.",
+    "selection": "O Raze-10 é o sistema de médio alcance com asas em tandem: MTOW de 10 kg, carga útil de reconhecimento ou ogiva de 2.5 kg, velocidade de cruzeiro de 130 km/h, velocidade de ataque de pelo menos 170 km/h, tempo de permanência em voo de 30 minutos, teto de 2,500 m e temperatura de operação de -40 a +60 C. Escolha este sistema para apoio de fogo de médio alcance e avaliação de danos de combate.",
     "specs": [
       {
         "label": "Nome do produto / modelo",
@@ -254,11 +254,11 @@
   },
   "raze-180": {
     "subtitle": "UAV de asa fixa",
-    "summary": "O Raze-180 (BT-X180) é um sistema UAV de asa fixa de longa autonomia, elevada capacidade de carga útil e múltiplas missões, fabricado em planta pela 100UAV. [sistema de asa Raze-10 (BT-X10)](/pt/products/raze-10) Utiliza uma configuração de asa voadora em delta e uma estrutura leve de fibra de carbono, com propulsão por motor aeronáutico a pistão e lançamento assistido por foguete. Foi concebido para missões de longa autonomia, com capacidade de adaptação a grandes altitudes, operação contínua e expansão modular da carga útil, podendo operar de dia e de noite em ambientes complexos.",
+    "summary": "O Raze-180 (BT-X180) é um sistema UAV de asa fixa de longa autonomia, elevada capacidade de carga útil e múltiplas missões, fabricado em planta pela 100UAV. Utiliza uma configuração de asa voadora em delta e uma estrutura leve de fibra de carbono, com propulsão por motor aeronáutico a pistão e lançamento assistido por foguete. Foi concebido para missões de longa autonomia, com capacidade de adaptação a grandes altitudes, operação contínua e expansão modular da carga útil, podendo operar de dia e de noite em ambientes complexos.",
     "blurb": "UAV de asa fixa de longa autonomia Raze-180 (BT-X180): 200 kg de MTOW, 50 kg de carga útil, 14 h de autonomia, teto de 5,000 m, alcance de ≥2,400 km. Especificações diretas de fábrica.",
     "imageAlt": "Drone de asa fixa de longa autonomia Raze-180 BT-X180 com 200 kg de MTOW",
     "figcaption": "Raze-180 (BT-X180) de asa fixa e longa autonomia, 14 h de autonomia, 2,400 km de alcance",
-    "selection": "O Raze-180 é a plataforma de asa fixa de longa autonomia: 200 kg de MTOW, 50 kg de carga útil, velocidade de cruzeiro de 180 km/h, 14 h de autonomia, alcance de pelo menos 2,400 km, teto de 5,000 m, motor a pistão BE-52EFI com injeção de combustível e lançamento assistido por foguete. [UAV de reconhecimento Dart1 (BT-D1)](/pt/products/dart1-bt-d1) Escolha esta plataforma para patrulhamento de fronteiras, vigilância de longo alcance e ataque de precisão.",
+    "selection": "O Raze-180 é a plataforma de asa fixa de longa autonomia: 200 kg de MTOW, 50 kg de carga útil, velocidade de cruzeiro de 180 km/h, 14 h de autonomia, alcance de pelo menos 2,400 km, teto de 5,000 m, motor a pistão BE-52EFI com injeção de combustível e lançamento assistido por foguete. Escolha esta plataforma para patrulhamento de fronteiras, vigilância de longo alcance e ataque de precisão.",
     "specs": [
       {
         "label": "Nome do produto / modelo",
@@ -353,11 +353,11 @@
   },
   "raze-2": {
     "subtitle": "Municao merodeadora com asas em tandem",
-    "summary": "O Raze-2 (BT-X2) é um sistema leve de munição merodeadora elétrica com asas em tandem, altamente manobrável e construído em compósito de fibra de carbono. [sistema de asa Raze-10 (BT-X10)](/pt/products/raze-10) Oferece lançamento rápido por tubo/catapulta, penetração em alta velocidade, longa autonomia, baixo custo e capacidade de missões em enxame. Permite o lançamento a partir de plataformas individuais, montadas em veículos e de lançamento aéreo.",
+    "summary": "O Raze-2 (BT-X2) é um sistema leve de munição merodeadora elétrica com asas em tandem, altamente manobrável e construído em compósito de fibra de carbono. Oferece lançamento rápido por tubo/catapulta, penetração em alta velocidade, longa autonomia, baixo custo e capacidade de missões em enxame. Permite o lançamento a partir de plataformas individuais, montadas em veículos e de lançamento aéreo.",
     "blurb": "Municao merodeadora Raze-2 (BT-X2) com asas em tandem: MTOW de 2 kg, carga útil de 0.5 kg, velocidade de cruzeiro de 150 km/h, teto de voo de 2,000 m, compósito de fibra de carbono. Especificações diretas de fábrica.",
     "imageAlt": "Municao merodeadora Raze-2 BT-X2 com asas em tandem e velocidade de cruzeiro de 150 km/h",
     "figcaption": "Municao merodeadora Raze-2 (BT-X2) com asas em tandem, MTOW de 2 kg",
-    "selection": "O Raze-2 é a plataforma Raze mais leve: MTOW de 2 kg, carga útil de 0.5 kg, velocidade de cruzeiro de 150 km/h, velocidade de ataque de pelo menos 180 km/h, autonomia de voo de espera de 10 minutos e teto de voo de 2,000 m, com lançamento por tubo ou ejeção, navegação autônoma e guiamento terminal. [interceptor Dart-5 antidrone (BT-D5)](/pt/products/dart-5-bt-d5) Escolha-o para apoio aproximado no nível de pelotão e designação de alvos.",
+    "selection": "O Raze-2 é a plataforma Raze mais leve: MTOW de 2 kg, carga útil de 0.5 kg, velocidade de cruzeiro de 150 km/h, velocidade de ataque de pelo menos 180 km/h, autonomia de voo de espera de 10 minutos e teto de voo de 2,000 m, com lançamento por tubo ou ejeção, navegação autônoma e guiamento terminal. Escolha-o para apoio aproximado no nível de pelotão e designação de alvos.",
     "specs": [
       {
         "label": "Modelo do produto",
@@ -429,11 +429,11 @@
   },
   "rylen-15": {
     "subtitle": "UAV de asa fixa VTOL de longa autonomia",
-    "summary": "O Rylen / Série Rylen é um sistema UAV de asa fixa com decolagem e pouso verticais (VTOL) de longa autonomia, projetado e fabricado em planta pela 100UAV Fabricado com material ultraleve de fibra de carbono e um projeto aerodinâmico otimizado, oferece construção leve, alta resistência, longa autonomia e elevada portabilidade para levantamentos, monitoramento de segurança e comunicações de emergência. [Rylen-20 VTOL asa fixa (BT-V20)](/pt/products/rylen-20)",
+    "summary": "O Rylen / Série Rylen é um sistema UAV de asa fixa com decolagem e pouso verticais (VTOL) de longa autonomia, projetado e fabricado em planta pela 100UAV Fabricado com material ultraleve de fibra de carbono e um projeto aerodinâmico otimizado, oferece construção leve, alta resistência, longa autonomia e elevada portabilidade para levantamentos, monitoramento de segurança e comunicações de emergência.",
     "blurb": "UAV de asa fixa VTOL Rylen-15 (BT-V15): 15 kg de MTOW, 2.5 kg de carga útil, autonomia de 3 h sem carga / 2 h com carga completa, teto de 7,000 m, IP55. Especificações diretas de fábrica.",
     "imageAlt": "Drone de levantamento Rylen-15 BT-V15 de asa fixa VTOL e longa autonomia",
     "figcaption": "Rylen-15 (BT-V15) de asa fixa VTOL, envergadura de 2,400 mm, autonomia de 3 h",
-    "selection": "O Rylen-15 é o modelo de asa fixa VTOL mais leve da série Rylen: 15 kg de MTOW, 2.5 kg de carga útil, autonomia de 3 h sem carga / 2 h com carga completa, velocidade de cruzeiro de 85 km/h, envergadura de 2,400 mm, teto de 7,000 m, resistência ao vento de nível 6 e IP55. [Xeno-30 multirrotor de carga pesada (BT-Q30)](/pt/products/xeno-30) Escolha este modelo para levantamentos, mapeamento e monitoramento em que a portabilidade e a longa autonomia são essenciais.",
+    "selection": "O Rylen-15 é o modelo de asa fixa VTOL mais leve da série Rylen: 15 kg de MTOW, 2.5 kg de carga útil, autonomia de 3 h sem carga / 2 h com carga completa, velocidade de cruzeiro de 85 km/h, envergadura de 2,400 mm, teto de 7,000 m, resistência ao vento de nível 6 e IP55. Escolha este modelo para levantamentos, mapeamento e monitoramento em que a portabilidade e a longa autonomia são essenciais.",
     "specs": [
       {
         "label": "Nome do produto / modelo",
@@ -513,11 +513,11 @@
   },
   "rylen-20": {
     "subtitle": "UAV de asa fixa VTOL de longa autonomia",
-    "summary": "O Rylen-20 é uma plataforma de asa fixa VTOL de longa autonomia da série Rylen, fabricada em planta pela 100UAV, que utiliza uma fuselagem monobloco moldada em espuma epóxi. [Rylen-50 VTOL asa fixa (BT-V50)](/pt/products/rylen-50) Oferece até 8 horas de autonomia e destina-se a missões de levantamento, mapeamento e monitoramento.",
+    "summary": "O Rylen-20 é uma plataforma de asa fixa VTOL de longa autonomia da série Rylen, fabricada em planta pela 100UAV, que utiliza uma fuselagem monobloco moldada em espuma epóxi. Oferece até 8 horas de autonomia e destina-se a missões de levantamento, mapeamento e monitoramento.",
     "blurb": "UAV de asa fixa VTOL Rylen-20 (BT-V20): MTOW de 22 kg, carga útil de 3 kg, autonomia de 8 h sem carga / 6.5 h com 3 kg, teto de voo de 7000 m, velocidade máxima de 120 km/h. Especificações diretas de fábrica.",
     "imageAlt": "UAV de asa fixa VTOL de longa autonomia Rylen-20 BT-V20 em voo",
     "figcaption": "Rylen-20 (BT-V20) de asa fixa VTOL, autonomia de 8 h sem carga, envergadura de 3,700 mm",
-    "selection": "O Rylen-20 equilibra autonomia e velocidade: MTOW de 22 kg, carga útil de 3 kg, 6.5 h com 3 kg ou 8 h sem carga, velocidade de cruzeiro de 72 km/h / máxima de 120 km/h, envergadura de 3,700 mm, teto de voo de 7,000 m e resistência ao vento de nível 6. [Xeno-60 multirrotor de carga pesada (BT-Q60)](/pt/products/xeno-60) Escolha-o para missões de patrulha e monitoramento que exigem várias horas de voo.",
+    "selection": "O Rylen-20 equilibra autonomia e velocidade: MTOW de 22 kg, carga útil de 3 kg, 6.5 h com 3 kg ou 8 h sem carga, velocidade de cruzeiro de 72 km/h / máxima de 120 km/h, envergadura de 3,700 mm, teto de voo de 7,000 m e resistência ao vento de nível 6. Escolha-o para missões de patrulha e monitoramento que exigem várias horas de voo.",
     "specs": [
       {
         "label": "Nome do produto / modelo",
@@ -601,11 +601,11 @@
   },
   "rylen-50": {
     "subtitle": "UAV de asa fixa VTOL",
-    "summary": "O Rylen-50 é uma plataforma de asa fixa VTOL com maior capacidade de carga da série Rylen, fabricada em planta pela 100UAV, com fuselagem monobloco moldada em espuma epóxi e capacidade de carga útil de missão de 15 kg para missões de mapeamento, vigilância e retransmissão de comunicações. [Rylen-20 VTOL asa fixa (BT-V20)](/pt/products/rylen-20)",
+    "summary": "O Rylen-50 é uma plataforma de asa fixa VTOL com maior capacidade de carga da série Rylen, fabricada em planta pela 100UAV, com fuselagem monobloco moldada em espuma epóxi e capacidade de carga útil de missão de 15 kg para missões de mapeamento, vigilância e retransmissão de comunicações.",
     "blurb": "UAV de asa fixa VTOL Rylen-50 (BT-V50): MTOW de 50 kg, carga útil de 15 kg, autonomia de 4 h com 10 kg / 2 h com 15 kg, velocidade máxima de 130 km/h, IP55. Especificações diretas de fábrica.",
     "imageAlt": "Drone de grande porte de asa fixa VTOL Rylen-50 BT-V50 com carga útil de 15 kg",
     "figcaption": "Rylen-50 (BT-V50) de grande porte de asa fixa VTOL, carga útil de 15 kg, velocidade máxima de 130 km/h",
-    "selection": "O Rylen-50 é o maior da série Rylen: MTOW de 50 kg, carga útil de 15 kg, 2 h com 15 kg ou 4 h com 10 kg, velocidade de cruzeiro de 120 km/h / máxima de 130 km/h, envergadura de 3,800 mm, teto de 5,000 m e resistência ao vento de nível 6. [Xeno-100 multirrotor de carga pesada (BT-Q100)](/pt/products/xeno-100) Escolha este modelo para conjuntos de sensores mais pesados e levantamentos de grandes áreas.",
+    "selection": "O Rylen-50 é o maior da série Rylen: MTOW de 50 kg, carga útil de 15 kg, 2 h com 15 kg ou 4 h com 10 kg, velocidade de cruzeiro de 120 km/h / máxima de 130 km/h, envergadura de 3,800 mm, teto de 5,000 m e resistência ao vento de nível 6. Escolha este modelo para conjuntos de sensores mais pesados e levantamentos de grandes áreas.",
     "specs": [
       {
         "label": "Nome do produto / modelo",
@@ -690,11 +690,11 @@
   },
   "sphere-1": {
     "subtitle": "UAV com gaiola de proteção para inspeção em espaços confinados",
-    "summary": "O Sphere-1 (BT-LX1) é um UAV de quatro rotores com gaiola de proteção, projetado para inspeção em espaços fechados. [estação de alimentação TetherCore-100F (TC-GPS100F)](/pt/products/tether-gps-100f) Oferece longa autonomia em voo pairado, capacidade estável de carga útil, forte proteção física e interfaces abertas de expansão, com controlador de voo e sistema de propulsão de alta compatibilidade. Permite a montagem de um estabilizador de câmera, voo de cruzeiro em baixa altitude e aquisição de dados em ambientes sem sinal de GPS.",
+    "summary": "O Sphere-1 (BT-LX1) é um UAV de quatro rotores com gaiola de proteção, projetado para inspeção em espaços fechados. Oferece longa autonomia em voo pairado, capacidade estável de carga útil, forte proteção física e interfaces abertas de expansão, com controlador de voo e sistema de propulsão de alta compatibilidade. Permite a montagem de um estabilizador de câmera, voo de cruzeiro em baixa altitude e aquisição de dados em ambientes sem sinal de GPS.",
     "blurb": "UAV de inspeção Sphere-1 (BT-LX1) com gaiola de proteção: 2.2 kg, 20 min sem carga / 12+ h na versão cativa, proteção dos rotores por dutos, inspeção de espaços confinados sem sinal de GPS. Especificações diretas de fábrica.",
     "imageAlt": "Drone Sphere-1 BT-LX1 com gaiola de proteção para inspeção em ambientes internos sem sinal de GPS",
     "figcaption": "UAV de inspeção Sphere-1 (BT-LX1) com gaiola de proteção, 2.2 kg, proteção dos rotores por dutos",
-    "selection": "O Sphere-1 é um UAV de inspeção de quatro rotores com gaiola de proteção e peso de 2.2 kg: distância entre motores de 450-500 mm, autonomia de 20 min sem carga / 15 min com medidor de espessura de 500 g, 12+ h na versão cativa, resistência ao vento de nível 5 e proteção dos rotores por dutos. [carga AeroNDT-UT10 de ultrassom (NDT-UT10M)](/pt/products/offshore-ndt-ut10) Escolha este modelo para pontes, túneis e redes subterrâneas de tubulações sem sinal de GPS.",
+    "selection": "O Sphere-1 é um UAV de inspeção de quatro rotores com gaiola de proteção e peso de 2.2 kg: distância entre motores de 450-500 mm, autonomia de 20 min sem carga / 15 min com medidor de espessura de 500 g, 12+ h na versão cativa, resistência ao vento de nível 5 e proteção dos rotores por dutos. Escolha este modelo para pontes, túneis e redes subterrâneas de tubulações sem sinal de GPS.",
     "specs": [
       {
         "label": "Nome do produto / modelo",
@@ -749,12 +749,12 @@
   },
   "teso-100": {
     "subtitle": "Sistema de UAV cativo",
-    "summary": "A série Teso é uma plataforma de sistema de UAV cativo fabricado em planta pela 100UAV. [estação de alimentação TetherCore-100F (TC-GPS100F)](/pt/products/tether-gps-100f) O Teso-100 (BT-XL100) é a plataforma cativa de grande capacidade da série, transportando uma carga útil de missão de 60 kg com autonomia de 12+ horas, alimentada através do cabo de conexão por uma unidade de alimentação em solo de 40 kW para manutenção prolongada de posição e operação contínua de cargas úteis pesadas.",
+    "summary": "A série Teso é uma plataforma de sistema de UAV cativo fabricado em planta pela 100UAV. O Teso-100 (BT-XL100) é a plataforma cativa de grande capacidade da série, transportando uma carga útil de missão de 60 kg com autonomia de 12+ horas, alimentada através do cabo de conexão por uma unidade de alimentação em solo de 40 kW para manutenção prolongada de posição e operação contínua de cargas úteis pesadas.",
     "blurb": "UAV cativo Teso-100 (BT-XL100): MTOW de 141 kg, carga útil de 60 kg, autonomia de 12+ h, unidade de alimentação por cabo de 40 kW, IP55. Especificações diretas de fábrica.",
     "imageAlt": "Drone cativo Teso-100 BT-XL100 com estação de alimentação em solo de 40 kW",
     "figcaption": "Drone cativo Teso-100 (BT-XL100) com unidade de alimentação em solo",
     "selection": "O Teso-100 é a plataforma cativa de grande capacidade, com carga útil de 60 kg, MTOW de 141 kg e autonomia de 12+ horas. A unidade em solo de 40 kW, com saída DC de 1,000 V e cabo com resistência à tração de 300 kg, permite executar as tarefas contínuas mais exigentes de iluminação, retransmissão e monitoramento.",
-    "note": "Especificações sujeitas à confirmação final pelo fabricante. [Xeno-100 multirrotor de carga pesada (BT-Q100)](/pt/products/xeno-100)",
+    "note": "Especificações sujeitas à confirmação final pelo fabricante.",
     "specs": [
       {
         "label": "Nome do produto / modelo",
@@ -847,11 +847,11 @@
   },
   "teso-30": {
     "subtitle": "Sistema de UAV cativo",
-    "summary": "A série Teso é uma plataforma de sistema de UAV cativo fabricado em planta pela 100UAV, com fuselagem monobloco moldada em espuma epóxi e projeto aerodinâmico otimizado. [estação de alimentação TetherCore-100F (TC-GPS100F)](/pt/products/tether-gps-100f) Destina-se à iluminação com UAV cativo, comunicações de emergência, limpeza de fachadas de vidro e outros trabalhos aéreos contínuos.",
+    "summary": "A série Teso é uma plataforma de sistema de UAV cativo fabricado em planta pela 100UAV, com fuselagem monobloco moldada em espuma epóxi e projeto aerodinâmico otimizado. Destina-se à iluminação com UAV cativo, comunicações de emergência, limpeza de fachadas de vidro e outros trabalhos aéreos contínuos.",
     "blurb": "UAV cativo Teso-30 (BT-XL30): MTOW de 72 kg, carga útil de 42 kg, autonomia de 12+ h, unidade de alimentação por cabo de 40 kW, IP55. Especificações diretas de fábrica, incluindo a unidade de alimentação em solo.",
     "imageAlt": "Drone cativo Teso-30 BT-XL30 com estação de alimentação em solo de 40 kW",
     "figcaption": "Plataforma cativa Teso-30 (BT-XL30) com unidade em solo de 40 kW e autonomia de 12+ h",
-    "selection": "O Teso-30 é a plataforma cativa de entrada: MTOW de 72 kg, carga útil de 42 kg, autonomia de 12+ h com alimentação por uma unidade em solo de 40 kW a DC 1,000 V, com IP55 e faixa de temperatura de -40 a +60 C. [Xeno-30 multirrotor de carga pesada (BT-Q30)](/pt/products/xeno-30) Escolha esta plataforma para iluminação com UAV cativo, retransmissão de comunicações de emergência e monitoramento de 24 horas em situações que exigem manutenção contínua da posição.",
+    "selection": "O Teso-30 é a plataforma cativa de entrada: MTOW de 72 kg, carga útil de 42 kg, autonomia de 12+ h com alimentação por uma unidade em solo de 40 kW a DC 1,000 V, com IP55 e faixa de temperatura de -40 a +60 C. Escolha esta plataforma para iluminação com UAV cativo, retransmissão de comunicações de emergência e monitoramento de 24 horas em situações que exigem manutenção contínua da posição.",
     "specs": [
       {
         "label": "Nome do produto / modelo",
@@ -941,12 +941,12 @@
   },
   "teso-60": {
     "subtitle": "Sistema de UAV cativo",
-    "summary": "A série Teso é uma plataforma de sistema de UAV cativo fabricado em planta pela 100UAV. [estação de alimentação TetherCore-100F (TC-GPS100F)](/pt/products/tether-gps-100f) O Teso-60 (BT-XL60) é a plataforma cativa de médio porte da série, concebida para operações aéreas persistentes, com fuselagem de fibra de carbono e alumínio, carga útil de missão de 60 kg e autonomia de 12+ horas, alimentada através do cabo de conexão por uma unidade de alimentação em solo de 40 kW.",
+    "summary": "A série Teso é uma plataforma de sistema de UAV cativo fabricado em planta pela 100UAV. O Teso-60 (BT-XL60) é a plataforma cativa de médio porte da série, concebida para operações aéreas persistentes, com fuselagem de fibra de carbono e alumínio, carga útil de missão de 60 kg e autonomia de 12+ horas, alimentada através do cabo de conexão por uma unidade de alimentação em solo de 40 kW.",
     "blurb": "UAV cativo Teso-60 (BT-XL60): MTOW de 141 kg, carga útil de 60 kg, autonomia de 12+ h, unidade de alimentação por cabo de 40 kW, IP55. Especificações diretas de fábrica.",
     "imageAlt": "Drone cativo Teso-60 BT-XL60 com estação de alimentação em solo de 40 kW",
     "figcaption": "Drone cativo Teso-60 (BT-XL60) com unidade de alimentação em solo",
     "selection": "O Teso-60 é a plataforma cativa de médio porte: carga útil de 60 kg e MTOW de 141 kg, com autonomia de 12+ horas. A unidade em solo de 40 kW, com saída DC de 1,000 V e cabo com resistência à tração de 300 kg, permite iluminação persistente, retransmissão de comunicações e monitoramento durante 24 horas em larga escala.",
-    "note": "Especificações sujeitas à confirmação final pelo fabricante. [Xeno-100 multirrotor de carga pesada (BT-Q100)](/pt/products/xeno-100)",
+    "note": "Especificações sujeitas à confirmação final pelo fabricante.",
     "specs": [
       {
         "label": "Nome do produto / modelo",
@@ -1039,11 +1039,11 @@
   },
   "xeno-100": {
     "subtitle": "UAV multirrotor de grande capacidade",
-    "summary": "O Xeno-100 é o multirrotor de grande capacidade com a maior capacidade de carga da série Xeno fabricada pela 100UAV, com uma fuselagem moldada em peça única de fibra de carbono. [Xeno-60 multirrotor de carga pesada (BT-Q60)](/pt/products/xeno-60) Foi projetado para operações logísticas com cargas elevadas e missões industriais exigentes.",
+    "summary": "O Xeno-100 é o multirrotor de grande capacidade com a maior capacidade de carga da série Xeno fabricada pela 100UAV, com uma fuselagem moldada em peça única de fibra de carbono. Foi projetado para operações logísticas com cargas elevadas e missões industriais exigentes.",
     "blurb": "Xeno-100 (BT-Q100): MTOW de 210 kg, carga útil de 100 kg, autonomia de 41 min sem carga / 15 min com carga útil máxima, teto de voo de 7,000 m, IP55. Especificações diretas de fábrica.",
     "imageAlt": "Drone multirrotor de grande capacidade Xeno-100 BT-Q100 com carga útil de 100 kg",
     "figcaption": "Xeno-100 (BT-Q100), modelo de referência de multirrotor de grande capacidade, com carga útil de 100 kg",
-    "selection": "O Xeno-100 é o modelo de maior capacidade da linha Xeno: MTOW de 210 kg, carga útil de 100 kg, autonomia de 41 min sem carga / 15 min com 100 kg, velocidade de cruzeiro de 43 km/h, teto de voo de 7,000 m, resistência ao vento de nível 7 e fuselagem em peça única de fibra de carbono que permite transportar uma caixa de carga com isolamento térmico. [Rylen-50 VTOL asa fixa (BT-V50)](/pt/products/rylen-50) Escolha este modelo para o transporte de suprimentos pesados para áreas de grande altitude, ilhas ou regiões afetadas por desastres.",
+    "selection": "O Xeno-100 é o modelo de maior capacidade da linha Xeno: MTOW de 210 kg, carga útil de 100 kg, autonomia de 41 min sem carga / 15 min com 100 kg, velocidade de cruzeiro de 43 km/h, teto de voo de 7,000 m, resistência ao vento de nível 7 e fuselagem em peça única de fibra de carbono que permite transportar uma caixa de carga com isolamento térmico. Escolha este modelo para o transporte de suprimentos pesados para áreas de grande altitude, ilhas ou regiões afetadas por desastres.",
     "specs": [
       {
         "label": "Nome do produto / modelo",
@@ -1124,11 +1124,11 @@
   },
   "xeno-30": {
     "subtitle": "UAV multirrotor de grande capacidade",
-    "summary": "O Xeno / Série Xeno é um UAV multirrotor de grande capacidade, longa autonomia e alto desempenho projetado e fabricado em planta pela 100UAV. [Xeno-60 multirrotor de carga pesada (BT-Q60)](/pt/products/xeno-60) Fabricado com um processo avançado de moldagem de fibra de carbono em peça única, foi projetado para missões exigentes em ambientes complexos — incluindo entrega de suprimentos de emergência, combate a incêndios e resgate, inspeção regional e levantamentos topográficos.",
+    "summary": "O Xeno / Série Xeno é um UAV multirrotor de grande capacidade, longa autonomia e alto desempenho projetado e fabricado em planta pela 100UAV. Fabricado com um processo avançado de moldagem de fibra de carbono em peça única, foi projetado para missões exigentes em ambientes complexos — incluindo entrega de suprimentos de emergência, combate a incêndios e resgate, inspeção regional e levantamentos topográficos.",
     "blurb": "UAV multirrotor de grande capacidade Xeno-30 (BT-Q30): MTOW de 72 kg, carga útil de 30 kg, autonomia sem carga de 70 min, IP55, de -40 a +60 C. Especificações diretas de fábrica.",
     "imageAlt": "Drone multirrotor de carga Xeno-30 BT-Q30 com carga útil de 30 kg",
     "figcaption": "Multirrotor de grande capacidade Xeno-30 (BT-Q30), carga útil de 30 kg",
-    "selection": "O Xeno-30 é a plataforma de entrada de grande capacidade (MTOW de 72 kg, carga útil de 30 kg, velocidade de cruzeiro de 43 km/h, IP55). [Rylen-20 VTOL asa fixa (BT-V20)](/pt/products/rylen-20)",
+    "selection": "O Xeno-30 é a plataforma de entrada de grande capacidade (MTOW de 72 kg, carga útil de 30 kg, velocidade de cruzeiro de 43 km/h, IP55).",
     "specs": [
       {
         "label": "Nome do produto / modelo",
@@ -1218,11 +1218,11 @@
   },
   "xeno-60": {
     "subtitle": "UAV multirrotor de grande capacidade",
-    "summary": "O Xeno-60 é uma plataforma multirrotor de grande capacidade e longa autonomia da série Xeno fabricada pela 100UAV, construída em fibra de carbono e liga de alumínio. [Xeno-100 multirrotor de carga pesada (BT-Q100)](/pt/products/xeno-100) Foi projetado para entrega de suprimentos de emergência, combate a incêndios e resgate, inspeção regional e missões de levantamento em ambientes complexos.",
+    "summary": "O Xeno-60 é uma plataforma multirrotor de grande capacidade e longa autonomia da série Xeno fabricada pela 100UAV, construída em fibra de carbono e liga de alumínio. Foi projetado para entrega de suprimentos de emergência, combate a incêndios e resgate, inspeção regional e missões de levantamento em ambientes complexos.",
     "blurb": "Xeno-60 (BT-Q60): MTOW de 141 kg, carga útil de 60 kg, autonomia de 71 min sem carga / 31 min com carga útil máxima, teto de voo de 7,000 m, IP55. Especificações diretas de fábrica.",
     "imageAlt": "Drone multirrotor de grande capacidade Xeno-60 BT-Q60 com carga útil de 60 kg",
     "figcaption": "Multirrotor de grande capacidade Xeno-60 (BT-Q60), carga útil de 60 kg, teto de voo de 7,000 m",
-    "selection": "O Xeno-60 oferece maior capacidade que o Xeno-30: MTOW de 141 kg, carga útil de 60 kg, autonomia de 71 min sem carga / 42 min com 30 kg / 31 min com 60 kg, velocidade de cruzeiro de 43 km/h, velocidade máxima de 54 km/h, teto de voo de 7,000 m, resistência ao vento de nível 7 e IP55. [Rylen-50 VTOL asa fixa (BT-V50)](/pt/products/rylen-50) Escolha este modelo quando a carga aumentar para 30-60 kg ou quando as missões exigirem operação em grandes altitudes.",
+    "selection": "O Xeno-60 oferece maior capacidade que o Xeno-30: MTOW de 141 kg, carga útil de 60 kg, autonomia de 71 min sem carga / 42 min com 30 kg / 31 min com 60 kg, velocidade de cruzeiro de 43 km/h, velocidade máxima de 54 km/h, teto de voo de 7,000 m, resistência ao vento de nível 7 e IP55. Escolha este modelo quando a carga aumentar para 30-60 kg ou quando as missões exigirem operação em grandes altitudes.",
     "specs": [
       {
         "label": "Nome do produto / modelo",
@@ -1307,12 +1307,12 @@
   },
   "tether-gps-100f": {
     "subtitle": "Estação Terrestre de Energia e Kit de Fibra Óptica de 100 m para UAV Cativo",
-    "summary": "A TetherCore-100F (TC-GPS100F) é uma estação terrestre portátil de 6 kW equipada com carretel motorizado de 100 m de cabo cativo com reforço em aramida e fibra óptica. [Teso-30 UAV de amarração (BT-XL30)](/pt/products/teso-30) Transmitindo 400–800 V CC regulados junto a fibra óptica monomodo de núcleo duplo, garante voo estacionário contínuo 24/7 e telemetria Gigabit imune a interferências eletromagnéticas.",
+    "summary": "A TetherCore-100F (TC-GPS100F) é uma estação terrestre portátil de 6 kW equipada com carretel motorizado de 100 m de cabo cativo com reforço em aramida e fibra óptica. Transmitindo 400–800 V CC regulados junto a fibra óptica monomodo de núcleo duplo, garante voo estacionário contínuo 24/7 e telemetria Gigabit imune a interferências eletromagnéticas.",
     "blurb": "TetherCore-100F (TC-GPS100F): 6 kW contínuos / 8 kW pico, cabo de fibra óptica Kevlar de 100 m, link Ethernet 1 Gbps, maleta IP54.",
     "imageAlt": "Estação terrestre de energia TetherCore-100F para drone cativo industrial com guincho automático e multirotor",
     "figcaption": "Estação terrestre TetherCore-100F (TC-GPS100F) de 6 kW e kit de fibra óptica de 100 m",
     "selection": "Escolha a TetherCore-100F quando um multirotor industrial (8–35 kg MTOW) precisar de horas de operação contínua e telemetria óptica de alta largura de banda a partir de gerador ou rede monofásica 220 V. Para cargas acima de 30 kg, utilize as plataformas trifásicas Teso-60 ou Teso-100 de 40 kW.",
-    "note": "O módulo DC-DC embarcado (12S / 14S / 18S) e os conectores ópticos são configurados para o chicote da sua aeronave antes do embarque. [Xeno-60 multirrotor de carga pesada (BT-Q60)](/pt/products/xeno-60)",
+    "note": "O módulo DC-DC embarcado (12S / 14S / 18S) e os conectores ópticos são configurados para o chicote da sua aeronave antes do embarque.",
     "specs": [
       {
         "label": "Modelo do produto",
@@ -1380,12 +1380,12 @@
   },
   "offshore-ndt-ut10": {
     "subtitle": "Carga Útil Ultrassônica NDT para Turbinas Eólicas Offshore e Estruturas de Aço",
-    "summary": "A AeroNDT-UT10 (NDT-UT10M) é uma carga útil embarcada de medição ultrassônica de espessura por contato (UT) desenvolvida para torres eólicas offshore, peças de transição, longarinas compostas de pás e tanques industriais. [gimbal HelioScan-IR640 de duplo sensor (HS-IR640T)](/pt/products/solar-ir-dual640) Seu braço de carbono amortecido com microdosador automático de acoplante entrega leituras A-scan repetíveis sem andaimes ou acesso por cordas.",
+    "summary": "A AeroNDT-UT10 (NDT-UT10M) é uma carga útil embarcada de medição ultrassônica de espessura por contato (UT) desenvolvida para torres eólicas offshore, peças de transição, longarinas compostas de pás e tanques industriais. Seu braço de carbono amortecido com microdosador automático de acoplante entrega leituras A-scan repetíveis sem andaimes ou acesso por cordas.",
     "blurb": "AeroNDT-UT10 (NDT-UT10M): medidor ultrassônico 2,25/5 MHz (1,0–250 mm em aço, ±0,05 mm), 1,45 kg, IP55 marítimo.",
     "imageAlt": "Drone industrial de inspeção em voo equipado com o braço de sonda ultrassônica NDT AeroNDT-UT10",
     "figcaption": "Carga útil ultrassônica NDT AeroNDT-UT10 (NDT-UT10M) operando em multirotor de inspeção",
     "selection": "Escolha a AeroNDT-UT10 quando equipes de integridade estrutural precisarem de medições quantitativas de espessura ou registros A-scan em altura ou em ambiente marítimo. Compatível com UAVs de inspeção de 10–30 kg e fornecida com suportes CNC sob medida.",
-    "note": "A frequência do transdutor (2,25 MHz / 5 MHz / opção seca EMAT) e o engate mecânico são ajustados à sua aeronave. [estação de alimentação TetherCore-100F (TC-GPS100F)](/pt/products/tether-gps-100f)",
+    "note": "A frequência do transdutor (2,25 MHz / 5 MHz / opção seca EMAT) e o engate mecânico são ajustados à sua aeronave.",
     "specs": [
       {
         "label": "Modelo do produto",
@@ -1449,12 +1449,12 @@
   },
   "solar-ir-dual640": {
     "subtitle": "Gimbal Dual Térmico Radiométrico e Óptico 4K para Inspeção Solar FV e Eólica",
-    "summary": "O HelioScan-IR640 (HS-IR640T) integra um núcleo térmico radiométrico LWIR de 640 × 512 (NETD <= 40 mK), câmera óptica de 48 MP / 4K com zoom óptico 30× e telêmetro a laser Classe 1 de 1.200 m em um gimbal FOC de 3 eixos com 820 g. [carga AeroNDT-UT10 de ultrassom (NDT-UT10M)](/pt/products/offshore-ndt-ut10) Desenvolvido para termografia de usinas solares FV e auditoria de erosão em pás eólicas.",
+    "summary": "O HelioScan-IR640 (HS-IR640T) integra um núcleo térmico radiométrico LWIR de 640 × 512 (NETD <= 40 mK), câmera óptica de 48 MP / 4K com zoom óptico 30× e telêmetro a laser Classe 1 de 1.200 m em um gimbal FOC de 3 eixos com 820 g. Desenvolvido para termografia de usinas solares FV e auditoria de erosão em pás eólicas.",
     "blurb": "HelioScan-IR640 (HS-IR640T): térmica radiométrica 640×512 (<=40 mK), zoom óptico 30× 4K, LRF 1.200 m, gimbal 3 eixos IP54 de 820 g.",
     "imageAlt": "Gimbal de inspeção aérea HelioScan-IR640 de 3 eixos com sensor térmico radiométrico e câmera óptica 4K",
     "figcaption": "Gimbal 3 eixos HelioScan-IR640 (HS-IR640T) térmico radiométrico 640×512 e óptico 4K",
     "selection": "Escolha o HelioScan-IR640 para inspeção térmica sem contato e documentação visual de alta ampliação em usinas fotovoltaicas, parques eólicos e linhas de transmissão. Compatível com plataformas VTOL Rylen e multirotores industriais.",
-    "note": "Disponível com lente térmica de germânio de 13 mm ou 19 mm e documentação aberta MAVLink / SDK. [Rylen-20 VTOL asa fixa (BT-V20)](/pt/products/rylen-20)",
+    "note": "Disponível com lente térmica de germânio de 13 mm ou 19 mm e documentação aberta MAVLink / SDK.",
     "specs": [
       {
         "label": "Modelo do produto",

@@ -15,7 +15,7 @@
   "hero": {
     "eyebrow": "ISO-9001 Direkthersteller für Industrie-UAV",
     "headline": "Präzisions-UAV-\nPlattformen &\nOEM-Fertigung",
-    "subtext": "Eigenfertigung von Schwerlast-Carbon-Flugzellen, 400–800 V DC Fesseldrohnen-Bodenstationen, Wind- & Solar-NDT-Nutzlasten sowie 5-Achs-CNC-Baugruppen — direkt auf unseren Produktionslinien gebaut und flugerprobt. [Xeno-60 Schwerlast-Multirotor (BT-Q60)](/de/products/xeno-60) [TetherCore-100F (TC-GPS100F) Fesseldrohnen-Bodenstation](/de/products/tether-gps-100f)",
+    "subtext": "Eigenfertigung von Schwerlast-Carbon-Flugzellen, 400–800 V DC Fesseldrohnen-Bodenstationen, Wind- & Solar-NDT-Nutzlasten sowie 5-Achs-CNC-Baugruppen — direkt auf unseren Produktionslinien gebaut und flugerprobt.",
     "cta_primary": "Werksangebot anfordern",
     "cta_secondary": "Kompetenzen ansehen",
     "key_message": "Direkt ab Werk. Im Haus entwickelt, gefertigt und flugerprobt."
@@ -34,11 +34,11 @@
   "services": {
     "eyebrow": "Direkte Werkskompetenzen",
     "headline": "Eigenproduktion vom\nRohmaterial bis zum\nAbnahmeflug",
-    "subtext": "Kein Zwischenhandel und keine externen Übergaben — Sie arbeiten direkt mit den Ingenieuren und Werkstätten, die Ihre Flugzellen, Bodenstationen und Nutzlasten bauen. [Xeno-60 Schwerlast-Multirotor (BT-Q60)](/de/products/xeno-60) [TetherCore-100F (TC-GPS100F) Fesseldrohnen-Bodenstation](/de/products/tether-gps-100f)",
+    "subtext": "Kein Zwischenhandel und keine externen Übergaben — Sie arbeiten direkt mit den Ingenieuren und Werkstätten, die Ihre Flugzellen, Bodenstationen und Nutzlasten bauen.",
     "inquire": "Angebot anfordern",
     "componentsSourcing": "Avionik-, Leistungs- & Kabelbaumfertigung",
     "componentsSubtitle": "PCBA · KABELBÄUME · TETHER-POWER · AKKUS",
-    "componentsDesc": "Eigene SMT-Bestückung, luftfahrttaugliche PTFE/Silikon-Kabelbäume, 400–800 V DC Fesseldrohnen-Leistungselektronik und Hochstrom-Akkupacks mit 100 % AOI und Dauerlast-Burn-in. [Teso-60 Fesseldrohne (BT-XL60)](/de/products/teso-60) [TetherCore-100F (TC-GPS100F) Fesseldrohnen-Bodenstation](/de/products/tether-gps-100f)",
+    "componentsDesc": "Eigene SMT-Bestückung, luftfahrttaugliche PTFE/Silikon-Kabelbäume, 400–800 V DC Fesseldrohnen-Leistungselektronik und Hochstrom-Akkupacks mit 100 % AOI und Dauerlast-Burn-in.",
     "componentsFeatures": [
       "ESD-geschützte SMT- & Industrie-PCBA-Fertigung",
       "Maßgeschneiderte PTFE/Silikon-Kabelbäume",
@@ -48,7 +48,7 @@
     ],
     "mechanicalParts": "5-Achs-CNC & Carbon-Flugzellen",
     "mechanicalSubtitle": "CNC · CARBONFASER · AUTOKLAV · FORMENBAU",
-    "mechanicalDesc": "Direktfertigung hochpräziser Strukturbauteile — von 5-Achs-CNC-Aluminium- und Titanteilen (±0,01 mm) bis zu einteiligen Carbonfaser-Flugzellen aus unserem Autoklav-Labor. [Rylen-50 VTOL-Starrflügler (BT-V50)](/de/products/rylen-50) [Xeno-100 Schwerlast-Multirotor (BT-Q100)](/de/products/xeno-100)",
+    "mechanicalDesc": "Direktfertigung hochpräziser Strukturbauteile — von 5-Achs-CNC-Aluminium- und Titanteilen (±0,01 mm) bis zu einteiligen Carbonfaser-Flugzellen aus unserem Autoklav-Labor.",
     "mechanicalFeatures": [
       "5-Achs-CNC-Bearbeitung (7075-T6 Alu, Titan, Edelstahl)",
       "Prepreg-Carbon-Layup & Autoklav-Zellenbau",
@@ -58,7 +58,7 @@
     ],
     "payloadIntegration": "Nutzlast- & NDT-Systemintegration",
     "payloadSubtitle": "EO/IR · THERMO · ULTRASCHALL-NDT · GIMBAL",
-    "payloadDesc": "Mechanische, elektrische und Firmware-Integration radiometrischer 640×512-Wärmebildgimbals, fliegender Ultraschall-Wanddickenmesser (UT) und Missionssensorik direkt in unserer Montage. [AeroNDT-UT10 Ultraschall-Dickenmesslast (NDT-UT10M)](/de/products/offshore-ndt-ut10) [HelioScan-IR640 Doppel-Sensor-Wärmebildgimbal (HS-IR640T)](/de/products/solar-ir-dual640)",
+    "payloadDesc": "Mechanische, elektrische und Firmware-Integration radiometrischer 640×512-Wärmebildgimbals, fliegender Ultraschall-Wanddickenmesser (UT) und Missionssensorik direkt in unserer Montage.",
     "payloadFeatures": [
       "2- und 3-Achs-stabilisierte EO/IR-Thermogimbals",
       "Fliegende Ultraschall-NDT-Tastarme (UT)",
@@ -68,7 +68,7 @@
     ],
     "groundSupport": "Bodenstationen & Tether-Systeme",
     "groundSubtitle": "TETHER-BOX · GCS · START · PRÜFSTÄNDE",
-    "groundDesc": "Komplette Bodeninfrastruktur aus eigener Fertigung: 6 kW–40 kW DC-Fesseldrohnen-Bodenstationen, robuste Leitstände (GCS), Startkatapulte und Feld-Wartungskits. [Teso-100 Fesseldrohne (BT-XL100)](/de/products/teso-100) [TetherCore-100F (TC-GPS100F) Fesseldrohnen-Bodenstation](/de/products/tether-gps-100f)",
+    "groundDesc": "Komplette Bodeninfrastruktur aus eigener Fertigung: 6 kW–40 kW DC-Fesseldrohnen-Bodenstationen, robuste Leitstände (GCS), Startkatapulte und Feld-Wartungskits.",
     "groundFeatures": [
       "6 kW bis 40 kW DC-Tether-Bodenstromstationen",
       "Zugkraftgeregelte Glasfaser-Tetherwinden",
@@ -78,7 +78,7 @@
     ],
     "supplierQual": "OEM/ODM-Engineering & Flug-QS",
     "supplierQualSubtitle": "DFM · ISO 9001 · FLUGTEST · EXPORT",
-    "supplierQualDesc": "Durchgängige OEM/ODM-Fertigung von der CAD/DFM-Prüfung und EVT-Bemusterung bis zur ISO-9001-Serienproduktion, Volllast-Burn-in, Abnahmeflug und Direktversand ab Werk. [TetherCore-100F (TC-GPS100F) Fesseldrohnen-Bodenstation](/de/products/tether-gps-100f) [Xeno-60 Schwerlast-Multirotor (BT-Q60)](/de/products/xeno-60)",
+    "supplierQualDesc": "Durchgängige OEM/ODM-Fertigung von der CAD/DFM-Prüfung und EVT-Bemusterung bis zur ISO-9001-Serienproduktion, Volllast-Burn-in, Abnahmeflug und Direktversand ab Werk.",
     "supplierQualFeatures": [
       "Werksseitige DFM-Analyse & Gewichtsoptimierung",
       "Dokumentierte Chargen- & Materialrückverfolgbarkeit nach ISO 9001",
@@ -273,7 +273,7 @@
   "supplyChain": {
     "eyebrow": "Eigenfertigung",
     "headline": "Vertikale UAV-Linien\n& eigene Werkstätten",
-    "subtext": "Jede 100UAV-Plattform, Tether-Bodenstation und NDT-Nutzlast entsteht in vier integrierten Eigenwerkstätten — für direkte Werkspreise, schnelle Iterationen und null Zwischenhändler. [Xeno-60 Schwerlast-Multirotor (BT-Q60)](/de/products/xeno-60) [TetherCore-100F (TC-GPS100F) Fesseldrohnen-Bodenstation](/de/products/tether-gps-100f)",
+    "subtext": "Jede 100UAV-Plattform, Tether-Bodenstation und NDT-Nutzlast entsteht in vier integrierten Eigenwerkstätten — für direkte Werkspreise, schnelle Iterationen und null Zwischenhändler.",
     "advantage": "Warum direkte OEM-Fertigung",
     "advantage1": {
       "title": "Vertikale Integration unter einem Dach",
@@ -291,26 +291,26 @@
       "avionics": {
         "name": "Avionik-, Leistungs- & SMT-Werkstatt",
         "specialty": "400–800 V DC Power · Flugsteuerung · PCBA · EMV-Schirmung",
-        "description": "ESD-geschützte SMT-Bestückung und Hochvolt-Leistungselektronik-Linien für 6 kW–40 kW Tether-Bodenstationen, Bord-DC/DC-Wandler und 100 % AOI-geprüfte Leiterplatten. [Teso-60 Fesseldrohne (BT-XL60)](/de/products/teso-60) [TetherCore-100F (TC-GPS100F) Fesseldrohnen-Bodenstation](/de/products/tether-gps-100f)"
+        "description": "ESD-geschützte SMT-Bestückung und Hochvolt-Leistungselektronik-Linien für 6 kW–40 kW Tether-Bodenstationen, Bord-DC/DC-Wandler und 100 % AOI-geprüfte Leiterplatten."
       },
       "cnc": {
         "name": "5-Achs-CNC & Präzisionsformenbau",
         "specialty": "7075-T6 Alu · Titan · Formenbau · ±0,01 mm CMM",
-        "description": "Eigene 5-Achs-Bearbeitungszentren für Strukturknoten, Schnellwechsel-Gimbalaufnahmen, Ultraschall-NDT-Tastarme und wasserdichte Gehäuse mit CMM-Vermessung. [Rylen-50 VTOL-Starrflügler (BT-V50)](/de/products/rylen-50) [Xeno-100 Schwerlast-Multirotor (BT-Q100)](/de/products/xeno-100)"
+        "description": "Eigene 5-Achs-Bearbeitungszentren für Strukturknoten, Schnellwechsel-Gimbalaufnahmen, Ultraschall-NDT-Tastarme und wasserdichte Gehäuse mit CMM-Vermessung."
       },
       "composites": {
         "name": "Carbonfaser- & Flugzellenlabor",
         "specialty": "T700/T800 Prepreg · Autoklav · Einteilige Flugzellen",
-        "description": "Klimatisierte Prepreg-Layup-Räume, tiefgekühlte Harzlagerung mit Chargenprotokoll und Autoklav-Linien mit Ultraschall-Porenprüfung und Gewichtskontrolle. [Xeno-100 Schwerlast-Multirotor (BT-Q100)](/de/products/xeno-100) [Rylen-50 VTOL-Starrflügler (BT-V50)](/de/products/rylen-50)"
+        "description": "Klimatisierte Prepreg-Layup-Räume, tiefgekühlte Harzlagerung mit Chargenprotokoll und Autoklav-Linien mit Ultraschall-Porenprüfung und Gewichtskontrolle."
       },
       "assembly": {
         "name": "Kabelbaum-, Antriebs- & Flugtestzentrum",
         "specialty": "PTFE-Kabelbäume · Glasfaser-Tether · Abnahmeflug",
-        "description": "Endmontagelinien für luftfahrttaugliche Kabelbäume, Aramid-Glasfaser-Tethertrommeln, dynamisches Motor-/Propellerwuchten, Thermal-Burn-in und Abnahmeflüge. [AeroNDT-UT10 Ultraschall-Dickenmesslast (NDT-UT10M)](/de/products/offshore-ndt-ut10) [HelioScan-IR640 Doppel-Sensor-Wärmebildgimbal (HS-IR640T)](/de/products/solar-ir-dual640)"
+        "description": "Endmontagelinien für luftfahrttaugliche Kabelbäume, Aramid-Glasfaser-Tethertrommeln, dynamisches Motor-/Propellerwuchten, Thermal-Burn-in und Abnahmeflüge."
       }
     },
     "sourcingTitle": "Unser 4-stufiger Werksproduktionsablauf",
-    "sourcingLead": "Da Zellenbau, Zerspanung, Leistungselektronik und Flugtest unter unserer eigenen technischen Leitung laufen, folgt Ihr Projekt einer transparenten Fertigungskette. [Xeno-60 Schwerlast-Multirotor (BT-Q60)](/de/products/xeno-60) [TetherCore-100F (TC-GPS100F) Fesseldrohnen-Bodenstation](/de/products/tether-gps-100f)",
+    "sourcingLead": "Da Zellenbau, Zerspanung, Leistungselektronik und Flugtest unter unserer eigenen technischen Leitung laufen, folgt Ihr Projekt einer transparenten Fertigungskette.",
     "sourcingStep1Title": "DFM- & Engineering-Freeze.",
     "sourcingStep1Body": "Unsere Mechanik- und Elektronikingenieure prüfen CAD, Nutzlastgewicht, IP-Schutzart und Normen vor dem ersten Schnitt.",
     "sourcingStep2Title": "Eigener Formenbau & EVT-Aufbau.",
@@ -320,7 +320,7 @@
     "sourcingStep4Title": "Serienfertigung & Burn-in.",
     "sourcingStep4Body": "ISO-9001-Serienproduktion mit chargenverfolgten Materialien, SPC-Kontrolle sowie 100 % Leistungs- und Flugabnahme vor dem Versand.",
     "verifyTitle": "Werksinterne Qualitäts- & Prüftore",
-    "verifyLead": "Qualität wird direkt an jeder Arbeitsstation unserer Linien verifiziert — belegt durch signierte Prüfprotokolle pro Seriennummer. [Xeno-60 Schwerlast-Multirotor (BT-Q60)](/de/products/xeno-60) [TetherCore-100F (TC-GPS100F) Fesseldrohnen-Bodenstation](/de/products/tether-gps-100f)",
+    "verifyLead": "Qualität wird direkt an jeder Arbeitsstation unserer Linien verifiziert — belegt durch signierte Prüfprotokolle pro Seriennummer.",
     "verify1Title": "Prozessfähigkeit & CMM-Daten.",
     "verify1Body": "Kritische CNC-Passungen und Lagerbohrungen werden per CMM vermessen und mit realen Cpk-Daten dokumentiert.",
     "verify2Title": "Material- & Prepreg-Rückverfolgbarkeit.",
@@ -334,8 +334,8 @@
     "eyebrow": "Über 100UAV",
     "headline": "Vertikal integrierter\nIndustrie-UAV- &\nNutzlasthersteller",
     "mission": "Unsere Werksmission",
-    "missionText1": "100UAV wurde 2018 als spezialisierter Hersteller industrieller UAV-Plattformen und Missionsnutzlasten gegründet. [TetherCore-100F (TC-GPS100F) Fesseldrohnen-Bodenstation](/de/products/tether-gps-100f) [Xeno-100 Schwerlast-Multirotor (BT-Q100)](/de/products/xeno-100) Statt Teile über fragmentierte Betriebe zu vermitteln, betreiben wir eigene Werkstätten für Carbon-Zellenbau, 5-Achs-CNC, Hochvolt-Leistungselektronik und Flugerprobung.",
-    "missionText2": "Heute fertigen unsere Teams Schwerlast-Multicopter, langausdauernde VTOL-Starrflügler, 400–800 V DC Tether-Bodenstationen sowie Wind- und Solar-NDT-Nutzlasten direkt für OEMs, Systemintegratoren und Betreiber weltweit. [HelioScan-IR640 Doppel-Sensor-Wärmebildgimbal (HS-IR640T)](/de/products/solar-ir-dual640) [Rylen-50 VTOL-Starrflügler (BT-V50)](/de/products/rylen-50)",
+    "missionText1": "100UAV wurde 2018 als spezialisierter Hersteller industrieller UAV-Plattformen und Missionsnutzlasten gegründet. Statt Teile über fragmentierte Betriebe zu vermitteln, betreiben wir eigene Werkstätten für Carbon-Zellenbau, 5-Achs-CNC, Hochvolt-Leistungselektronik und Flugerprobung.",
+    "missionText2": "Heute fertigen unsere Teams Schwerlast-Multicopter, langausdauernde VTOL-Starrflügler, 400–800 V DC Tether-Bodenstationen sowie Wind- und Solar-NDT-Nutzlasten direkt für OEMs, Systemintegratoren und Betreiber weltweit.",
     "difference": "Warum Partner unser Werk wählen",
     "differenceItems": [
       "Vier vertikal integrierte Eigenwerkstätten unter einem ISO-9001-System",
@@ -346,9 +346,9 @@
       "Direkte Werkspreise ohne Zwischenhandel für flexible OEM/ODM-Serien"
     ],
     "team": "Unser Engineering- & Fertigungsteam",
-    "teamText": "Verbundwerkstoff-Techniker, 5-Achs-CNC-Zerspaner, Leistungselektronik-Ingenieure und Testpiloten arbeiten auf demselben Werksgelände. [Xeno-60 Schwerlast-Multirotor (BT-Q60)](/de/products/xeno-60) [TetherCore-100F (TC-GPS100F) Fesseldrohnen-Bodenstation](/de/products/tether-gps-100f) So bleiben Durchlaufzeiten kurz und jede Änderung wird direkt in Hardware validiert.",
+    "teamText": "Verbundwerkstoff-Techniker, 5-Achs-CNC-Zerspaner, Leistungselektronik-Ingenieure und Testpiloten arbeiten auf demselben Werksgelände. So bleiben Durchlaufzeiten kurz und jede Änderung wird direkt in Hardware validiert.",
     "clientsTitle": "Für wen wir produzieren",
-    "clientsLead": "Wir fertigen für industrielle Drohnenmarken, Integratoren und Betreiber mit hohen Anforderungen an Maßhaltigkeit und langfristige Serienkonstanz. [Teso-30 Fesseldrohne (BT-XL30)](/de/products/teso-30) [Xeno-60 Schwerlast-Multirotor (BT-Q60)](/de/products/xeno-60)",
+    "clientsLead": "Wir fertigen für industrielle Drohnenmarken, Integratoren und Betreiber mit hohen Anforderungen an Maßhaltigkeit und langfristige Serienkonstanz.",
     "clients": [
       "UAV-OEMs für maßgefertigte Carbon-Flugzellen, Kabelbäume und Antriebsbaugruppen.",
       "Offshore-Wind-, Solar-PV- und Versorgungsintegratoren für Tether-Stationen und NDT-Nutzlasten.",
@@ -356,7 +356,7 @@
       "Anbieter kommerzieller Flugrobotik beim Hochlauf vom EVT-Muster in die Serie."
     ],
     "processTitle": "So läuft ein Werksprojekt ab",
-    "processLead": "Die meisten OEM-Partnerschaften starten mit einer DFM-Prüfung oder Pilotcharge und gehen nahtlos in geplante Serienlieferungen über. [Xeno-30 Schwerlast-Multirotor (BT-Q30)](/de/products/xeno-30) [TetherCore-100F (TC-GPS100F) Fesseldrohnen-Bodenstation](/de/products/tether-gps-100f)",
+    "processLead": "Die meisten OEM-Partnerschaften starten mit einer DFM-Prüfung oder Pilotcharge und gehen nahtlos in geplante Serienlieferungen über.",
     "process": [
       {
         "step": "01",
@@ -383,7 +383,7 @@
   "contact": {
     "eyebrow": "Direktkontakt Werk",
     "headline": "Direktes Werksangebot\nanfordern",
-    "subtext": "Senden Sie uns Ihre CAD-Zeichnungen, Nutzlastspezifikationen oder Zielmengen. [Xeno-60 Schwerlast-Multirotor (BT-Q60)](/de/products/xeno-60) [TetherCore-100F (TC-GPS100F) Fesseldrohnen-Bodenstation](/de/products/tether-gps-100f) Unsere Werksingenieure antworten binnen 24 Stunden mit DFM-Feedback und Werkspreis.",
+    "subtext": "Senden Sie uns Ihre CAD-Zeichnungen, Nutzlastspezifikationen oder Zielmengen. Unsere Werksingenieure antworten binnen 24 Stunden mit DFM-Feedback und Werkspreis.",
     "contactInfo": "Werkskontakt",
     "emailLabel": "Technischer Vertrieb",
     "whatsappLabel": "WhatsApp",
@@ -460,9 +460,9 @@
     "subtext": "Technische Fachbeiträge aus unseren Verbund-, CNC-, Elektronik- und Flugtestwerkstätten für zuverlässige Industriedrohnen.",
     "readMore": "Artikel lesen",
     "published": "Veröffentlicht",
-    "indexSubtext": "Praxisnahe Engineering-Leitfäden direkt aus unserem Werk zu vertikaler UAV-Fertigung, Autoklav-Carbonbau und ISO-9001-Qualitätssicherung. [Xeno-60 Schwerlast-Multirotor (BT-Q60)](/de/products/xeno-60) [TetherCore-100F (TC-GPS100F) Fesseldrohnen-Bodenstation](/de/products/tether-gps-100f)",
+    "indexSubtext": "Praxisnahe Engineering-Leitfäden direkt aus unserem Werk zu vertikaler UAV-Fertigung, Autoklav-Carbonbau und ISO-9001-Qualitätssicherung.",
     "topicsTitle": "Worüber unsere Ingenieure schreiben",
-    "topicsLead": "Jeder Beitrag entsteht direkt aus der Fertigungspraxis in unseren Werkstätten — Werkzeugbau, Aushärtekurven, Hochvolt-Tetherdesign und Prüfnormen. [Xeno-60 Schwerlast-Multirotor (BT-Q60)](/de/products/xeno-60) [TetherCore-100F (TC-GPS100F) Fesseldrohnen-Bodenstation](/de/products/tether-gps-100f)",
+    "topicsLead": "Jeder Beitrag entsteht direkt aus der Fertigungspraxis in unseren Werkstätten — Werkzeugbau, Aushärtekurven, Hochvolt-Tetherdesign und Prüfnormen.",
     "topics": [
       "Vertikale UAV-Fertigung: wie integrierte Verbund-, CNC- und Avionik-Linien Toleranzketten vermeiden.",
       "OEM/ODM-Herstellerwahl: Maschinenpark, Cpk-Daten und reale Prüfstände vor dem Werkzeugbau prüfen.",
@@ -471,7 +471,7 @@
       "Tether-Power & NDT-Integration: 400–800 V DC Thermodesign, Glasfaser-EMV-Schutz und IP55-Dichtung."
     ],
     "startTitle": "Empfohlene Lesereihenfolge",
-    "startLead": "Wenn Sie ein OEM-UAV-Programm planen oder Direktfertigung evaluieren, starten Sie mit diesen drei Engineering-Leitfäden. [Xeno-60 Schwerlast-Multirotor (BT-Q60)](/de/products/xeno-60) [TetherCore-100F (TC-GPS100F) Fesseldrohnen-Bodenstation](/de/products/tether-gps-100f)",
+    "startLead": "Wenn Sie ein OEM-UAV-Programm planen oder Direktfertigung evaluieren, starten Sie mit diesen drei Engineering-Leitfäden.",
     "start": [
       {
         "n": "01",
@@ -551,7 +551,7 @@
   "products": {
     "eyebrow": "Werkskatalog",
     "headline": "UAV-Plattformen\n& Nutzlasten",
-    "subtext": "Direkte Werksspezifikationen für 100UAV-Industrieplattformen — Schwerlast-Multicopter, VTOL-Starrflügler, Tether-Bodenstationen, Käfig-Inspektionsdrohnen und Wind-/Solar-NDT-Nutzlasten. [Xeno-60 Schwerlast-Multirotor (BT-Q60)](/de/products/xeno-60) [TetherCore-100F (TC-GPS100F) Fesseldrohnen-Bodenstation](/de/products/tether-gps-100f)",
+    "subtext": "Direkte Werksspezifikationen für 100UAV-Industrieplattformen — Schwerlast-Multicopter, VTOL-Starrflügler, Tether-Bodenstationen, Käfig-Inspektionsdrohnen und Wind-/Solar-NDT-Nutzlasten.",
     "all": "Alle",
     "specs": "Technische Daten",
     "applications": "Typische Anwendungen",

@@ -55,7 +55,14 @@ export function Navbar() {
       >
         <nav className="max-w-[1400px] mx-auto px-6 h-16 md:h-[68px] flex items-center justify-between">
           {/* Logo */}
-          <Link href="/" className="flex items-center gap-2 group">
+          <Link href="/" className="flex items-center gap-2.5 group">
+            <img
+              src="/logo.svg"
+              alt="100UAV industrial drone logo"
+              width={34}
+              height={34}
+              className="h-8 w-8 shrink-0"
+            />
             <span className="font-black text-xl md:text-2xl tracking-tighter text-[#EAEAEA] group-hover:text-[#00D4FF] transition-colors">
               100
               <span className="text-[#00D4FF] group-hover:text-[#EAEAEA] transition-colors">

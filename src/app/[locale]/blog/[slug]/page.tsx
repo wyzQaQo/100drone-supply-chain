@@ -9,6 +9,7 @@ import { getTranslations } from "next-intl/server";
 import { BLOG_POSTS, localizedPost, localizedTag } from "@/lib/blog-posts";
 import { siteCopy } from "@/lib/site-l10n";
 import MarkdownContent from "@/components/blog/MarkdownContent";
+import { InlineLinkText, stripInlineLinks } from "@/components/ui/InlineLinkText";
 
 function ArrowLeft({ size = 12 }: { size?: number }) {
   return (
@@ -39,7 +40,7 @@ export async function generateMetadata({
     prefix: "/blog",
     slug: post.slug,
     title: post.title,
-    description: post.excerpt,
+    description: stripInlineLinks(post.excerpt),
     type: "article",
     publishedTime: post.date,
   });
@@ -69,7 +70,7 @@ export default async function BlogPostPage({
             locale,
             slug: post.slug,
             headline: post.title,
-            description: post.excerpt,
+            description: stripInlineLinks(post.excerpt),
             datePublished: post.date,
           }),
           breadcrumbSchema(locale, [
@@ -103,7 +104,7 @@ export default async function BlogPostPage({
             {post.title}
           </h1>
           <p className="mt-4 text-white/40 text-lg leading-relaxed">
-            {post.excerpt}
+            <InlineLinkText text={post.excerpt} />
           </p>
         </div>
 

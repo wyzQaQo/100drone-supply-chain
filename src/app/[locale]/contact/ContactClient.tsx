@@ -6,6 +6,7 @@ import { Envelope, WhatsappLogo, MapPin, ArrowRight } from "@phosphor-icons/reac
 import { SITE } from "@/lib/constants";
 import { useTranslations } from "next-intl";
 import { Headline } from "@/components/ui/Headline";
+import { InlineLinkText } from "@/components/ui/InlineLinkText";
 
 export function ContactClient() {
   const t = useTranslations("contact");
@@ -32,7 +33,7 @@ export function ContactClient() {
           <Headline text={t("headline")} />
         </h1>
         <p className="mt-6 text-white/40 max-w-xl text-lg leading-relaxed">
-          {t("subtext")}
+          <InlineLinkText text={t("subtext")} />
         </p>
       </div>
 
@@ -124,7 +125,7 @@ export function ContactClient() {
             </div>
 
             <p className="form-invalid-hint text-xs text-[#E61919]" role="alert">
-              {t("validationError")}
+              <InlineLinkText text={t("validationError")} />
             </p>
 
             {submitted && (
@@ -207,7 +208,7 @@ export function ContactClient() {
               </span>
             </div>
             <p className="text-white/35 text-sm leading-relaxed">
-              {t("responseBody")}
+              <InlineLinkText text={t("responseBody")} />
             </p>
           </div>
         </motion.div>
@@ -219,7 +220,7 @@ export function ContactClient() {
             {t("rfqTitle")}
           </h2>
           <p className="text-white/40 leading-relaxed mb-5">
-            {t("rfqLead")}
+            <InlineLinkText text={t("rfqLead")} />
           </p>
           <ul className="space-y-3">
             {(t.raw("rfqItems") as string[]).map((item) => (
@@ -236,7 +237,7 @@ export function ContactClient() {
             {t("processTitle")}
           </h2>
           <p className="text-white/40 leading-relaxed mb-5">
-            {t("processLead")}
+            <InlineLinkText text={t("processLead")} />
           </p>
           <ol className="space-y-5">
             {(t.raw("process") as { step: string; title: string; body: string }[]).map((s) => (

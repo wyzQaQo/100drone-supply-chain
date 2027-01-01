@@ -4,6 +4,7 @@ import { getMessages, getTranslations } from "next-intl/server";
 import { PRODUCTION_WORKSHOPS, SITE } from "@/lib/constants";
 import { Link } from "@/i18n/routing";
 import { Headline } from "@/components/ui/Headline";
+import { InlineLinkText, stripInlineLinks } from "@/components/ui/InlineLinkText";
 import { localizedProduct } from "@/lib/products-l10n";
 import productsData from "@/data/products.json";
 import { StructuredData } from "@/components/seo/StructuredData";
@@ -62,7 +63,7 @@ export default async function ManufacturingPage({
               "@type": "Service",
               "@id": `${SITE.url}/${locale === "en" ? "" : locale + "/"}supply-chain#${workshop.id}`,
               name: t(`hubs.${workshop.id}.name`),
-              description: t(`hubs.${workshop.id}.description`),
+              description: stripInlineLinks(t(`hubs.${workshop.id}.description`)),
               serviceType: t(`hubs.${workshop.id}.specialty`),
               provider: { "@id": `${SITE.url}/#organization` },
               areaServed: { "@type": "Place", name: "Worldwide" },
@@ -84,7 +85,7 @@ export default async function ManufacturingPage({
             <Headline text={t("headline")} />
           </h1>
           <p className="mt-6 text-white/40 max-w-2xl text-lg leading-relaxed">
-            {t("subtext")}
+            <InlineLinkText text={t("subtext")} />
           </p>
         </div>
 
@@ -110,7 +111,7 @@ export default async function ManufacturingPage({
                 {t(`hubs.${workshop.id}.specialty`)}
               </p>
               <p className="text-white/40 text-base leading-relaxed">
-                {t(`hubs.${workshop.id}.description`)}
+                <InlineLinkText text={t(`hubs.${workshop.id}.description`)} />
               </p>
             </div>
           ))}
@@ -145,44 +146,47 @@ export default async function ManufacturingPage({
               <Headline text={pt("headline")} />
             </h2>
             <p className="mt-5 text-white/40 max-w-2xl text-lg leading-relaxed">
-              {pt("subtext")}
+              <InlineLinkText text={pt("subtext")} />
             </p>
           </div>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
             {cards.map((p) => (
-              <Link
+              <div
                 key={p.slug}
-                href={`/products/${p.slug}`}
                 className="uav-card-container group border border-white/[0.06] bg-white/[0.01] hover:border-[#00D4FF]/25 hover:bg-white/[0.03] transition-all duration-300 flex flex-col"
               >
-                <div className="relative bg-white/[0.02] overflow-hidden">
-                  {/* eslint-disable-next-line @next/next/no-img-element */}
-                  <img
-                    src={p.image}
-                    alt={p.imageAlt}
-                    width={p.imageW}
-                    height={p.imageH}
-                    loading="lazy"
-                    decoding="async"
-                    className="w-full aspect-[16/10] object-cover transition duration-500 group-hover:scale-[1.03]"
-                  />
-                </div>
-                <div className="p-5 flex flex-col gap-1">
-                  <p className="font-mono text-[10px] uppercase tracking-[0.15em] text-[#00D4FF]/50">
-                    {pt(`series.${p.series}`)} · {p.model}
-                  </p>
-                  <h3 className="font-bold text-lg text-white/80 group-hover:text-white transition-colors">
-                    {p.name}
-                  </h3>
-                  <p className="text-white/35 text-sm leading-snug">{p.subtitle}</p>
-                </div>
-              </Link>
+                <Link href={`/products/${p.slug}`} className="flex flex-col flex-1">
+                  <div className="relative bg-white/[0.02] overflow-hidden">
+                    {/* eslint-disable-next-line @next/next/no-img-element */}
+                    <img
+                      src={p.image}
+                      alt={p.imageAlt}
+                      width={p.imageW}
+                      height={p.imageH}
+                      loading="lazy"
+                      decoding="async"
+                      className="w-full aspect-[16/10] object-cover transition duration-500 group-hover:scale-[1.03]"
+                    />
+                  </div>
+                  <div className="p-5 pb-0 flex flex-col gap-1">
+                    <p className="font-mono text-[10px] uppercase tracking-[0.15em] text-[#00D4FF]/50">
+                      {pt(`series.${p.series}`)} · {p.model}
+                    </p>
+                    <h3 className="font-bold text-lg text-white/80 group-hover:text-white transition-colors">
+                      {p.name}
+                    </h3>
+                  </div>
+                </Link>
+                <p className="px-5 pb-5 pt-1 text-white/35 text-sm leading-snug">
+                  <InlineLinkText text={p.subtitle} />
+                </p>
+              </div>
             ))}
           </div>
           <div className="mt-16 border border-white/[0.06] bg-white/[0.01] p-8 md:p-12 flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
             <div>
               <h2 className="font-bold text-xl text-white/75 mb-2">{pt("ctaTitle")}</h2>
-              <p className="text-white/40 text-sm leading-relaxed max-w-xl">{pt("ctaBody")}</p>
+              <p className="text-white/40 text-sm leading-relaxed max-w-xl"><InlineLinkText text={pt("ctaBody")} /></p>
             </div>
             <Link
               href="/contact"

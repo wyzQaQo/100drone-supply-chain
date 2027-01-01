@@ -5,6 +5,7 @@ import { constructMetadata } from "@/lib/metadata";
 import { StructuredData } from "@/components/seo/StructuredData";
 import { breadcrumbSchema, itemListSchema } from "@/lib/structured-data";
 import { Headline } from "@/components/ui/Headline";
+import { InlineLinkText, stripInlineLinks } from "@/components/ui/InlineLinkText";
 import { localizedProduct } from "@/lib/products-l10n";
 import { siteCopy } from "@/lib/site-l10n";
 import productsData from "@/data/products.json";
@@ -67,7 +68,7 @@ export default async function ProductsPage({
                 name: `${p.name} (${p.model})`,
                 sku: p.model,
                 description: lp.blurb,
-                category: lp.subtitle,
+                category: stripInlineLinks(lp.subtitle),
               };
             }),
           }),
@@ -86,7 +87,7 @@ export default async function ProductsPage({
           <h1 className="mt-4 font-black text-3xl md:text-5xl lg:text-6xl leading-[1.05] tracking-[-0.02em] uppercase max-w-4xl">
             <Headline text={t("headline")} />
           </h1>
-          <p className="mt-6 text-white/40 max-w-2xl text-lg leading-relaxed">{t("subtext")}</p>
+          <p className="mt-6 text-white/40 max-w-2xl text-lg leading-relaxed"><InlineLinkText text={t("subtext")} /></p>
         </div>
 
         {/* Category filter */}
@@ -126,33 +127,36 @@ export default async function ProductsPage({
         {/* Grid */}
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
           {cards.map((p) => (
-            <Link
+            <div
               key={p.slug}
-              href={`/products/${p.slug}`}
               className="uav-card-container group border border-white/[0.06] bg-white/[0.01] hover:border-[#00D4FF]/25 hover:bg-white/[0.03] transition-all duration-300 flex flex-col"
             >
-              <div className="relative bg-white/[0.02] overflow-hidden">
-                {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img
-                  src={p.image}
-                  alt={p.imageAlt}
-                  width={p.imageW}
-                  height={p.imageH}
-                  loading="lazy"
-                  decoding="async"
-                  className="w-full aspect-[16/10] object-cover transition duration-500 group-hover:scale-[1.03]"
-                />
-              </div>
-              <div className="p-5 flex flex-col gap-1">
-                <p className="font-mono text-[10px] uppercase tracking-[0.15em] text-[#00D4FF]/50">
-                  {t(`series.${p.series}`)} · {p.model}
-                </p>
-                <h2 className="uav-card-title font-bold text-lg text-white/80 group-hover:text-white transition-colors">
-                  {p.name}
-                </h2>
-                <p className="text-white/35 text-sm leading-snug">{p.subtitle}</p>
-              </div>
-            </Link>
+              <Link href={`/products/${p.slug}`} className="flex flex-col flex-1">
+                <div className="relative bg-white/[0.02] overflow-hidden">
+                  {/* eslint-disable-next-line @next/next/no-img-element */}
+                  <img
+                    src={p.image}
+                    alt={p.imageAlt}
+                    width={p.imageW}
+                    height={p.imageH}
+                    loading="lazy"
+                    decoding="async"
+                    className="w-full aspect-[16/10] object-cover transition duration-500 group-hover:scale-[1.03]"
+                  />
+                </div>
+                <div className="p-5 pb-0 flex flex-col gap-1">
+                  <p className="font-mono text-[10px] uppercase tracking-[0.15em] text-[#00D4FF]/50">
+                    {t(`series.${p.series}`)} · {p.model}
+                  </p>
+                  <h2 className="uav-card-title font-bold text-lg text-white/80 group-hover:text-white transition-colors">
+                    {p.name}
+                  </h2>
+                </div>
+              </Link>
+              <p className="px-5 pb-5 pt-1 text-white/35 text-sm leading-snug">
+                <InlineLinkText text={p.subtitle} />
+              </p>
+            </div>
           ))}
         </div>
 
@@ -160,7 +164,7 @@ export default async function ProductsPage({
         <div className="mt-16 border border-white/[0.06] bg-white/[0.01] p-8 md:p-12 flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
           <div>
             <h2 className="font-bold text-xl text-white/70 mb-2">{t("ctaTitle")}</h2>
-            <p className="text-white/35 text-sm leading-relaxed max-w-xl">{t("ctaBody")}</p>
+            <p className="text-white/35 text-sm leading-relaxed max-w-xl"><InlineLinkText text={t("ctaBody")} /></p>
           </div>
           <Link
             href="/contact"

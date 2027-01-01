@@ -15,7 +15,7 @@
   "hero": {
     "eyebrow": "ISO 9001 Direct UAV & Payload Manufacturer",
     "headline": "Precision UAV\nPlatforms &\nOEM Manufacturing",
-    "subtext": "In-house manufacturing of heavy-lift carbon-fiber UAV airframes, 400–800 V DC tethered ground power stations, wind & solar NDT payloads, and 5-axis CNC subsystems — built and flight-tested on our own production lines.",
+    "subtext": "In-house manufacturing of heavy-lift carbon-fiber UAV airframes, 400–800 V DC tethered ground power stations, wind & solar NDT payloads, and 5-axis CNC subsystems — built and flight-tested on our own production lines. [Xeno-60 (BT-Q60) heavy-lift multirotor](/products/xeno-60) [TetherCore-100F (TC-GPS100F) tethered power station](/products/tether-gps-100f)",
     "cta_primary": "Request Factory Quote",
     "cta_secondary": "Explore Capabilities",
     "key_message": "Direct From Our Factory Floor. Engineered, Built & Flight-Tested In-House."
@@ -34,11 +34,11 @@
   "services": {
     "eyebrow": "Direct Factory Capabilities",
     "headline": "In-House Production\nFrom Raw Material\nto Flight Test",
-    "subtext": "No trading desks or third-party handoffs — you work directly with the engineers and workshops building your UAV airframes, power stations, and mission payloads.",
+    "subtext": "No trading desks or third-party handoffs — you work directly with the engineers and workshops building your UAV airframes, power stations, and mission payloads. [Xeno-60 (BT-Q60) heavy-lift multirotor](/products/xeno-60) [TetherCore-100F (TC-GPS100F) tethered power station](/products/tether-gps-100f)",
     "inquire": "Request Quote",
     "componentsSourcing": "Avionics, Power & Harness Production",
     "componentsSubtitle": "PCBA · WIRE HARNESS · TETHER POWER · BATTERIES",
-    "componentsDesc": "In-house SMT assembly, custom aerospace PTFE/silicone wiring harnesses, 400–800 V DC tethered power electronics, and high-discharge battery pack integration with 100% AOI and load burn-in.",
+    "componentsDesc": "In-house SMT assembly, custom aerospace PTFE/silicone wiring harnesses, 400–800 V DC tethered power electronics, and high-discharge battery pack integration with 100% AOI and load burn-in. [Teso-60 (BT-XL60) tethered multirotor](/products/teso-60) [TetherCore-100F (TC-GPS100F) tethered power station](/products/tether-gps-100f)",
     "componentsFeatures": [
       "ESD-controlled SMT & industrial PCBA production",
       "Custom PTFE/silicone aerospace wiring harnesses",
@@ -273,7 +273,7 @@
   "supplyChain": {
     "eyebrow": "In-House Manufacturing",
     "headline": "Vertical UAV Production\nLines & Workshops",
-    "subtext": "Every 100UAV platform, tethered power station, and NDT payload is built across four integrated in-house workshops — giving you direct factory pricing, rapid engineering iteration, and zero middleman handoffs.",
+    "subtext": "Every 100UAV platform, tethered power station, and NDT payload is built across four integrated in-house workshops — giving you direct factory pricing, rapid engineering iteration, and zero middleman handoffs. [Xeno-60 (BT-Q60) heavy-lift multirotor](/products/xeno-60) [TetherCore-100F (TC-GPS100F) tethered power station](/products/tether-gps-100f)",
     "advantage": "Why Direct OEM Manufacturing",
     "advantage1": {
       "title": "Vertical Integration Under One Roof",
@@ -291,7 +291,7 @@
       "avionics": {
         "name": "Avionics, Power & SMT Workshop",
         "specialty": "400–800 V DC Power · Flight Control · PCBA · EMI Shielding",
-        "description": "ESD-controlled SMT assembly and high-voltage power electronics lines building 6 kW–40 kW tethered ground power stations, airborne DC-DC modules, flight-control carrier boards, and 100% AOI-verified PCBA assemblies."
+        "description": "ESD-controlled SMT assembly and high-voltage power electronics lines building 6 kW–40 kW tethered ground power stations, airborne DC-DC modules, flight-control carrier boards, and 100% AOI-verified PCBA assemblies. [Teso-60 (BT-XL60) tethered multirotor](/products/teso-60) [TetherCore-100F (TC-GPS100F) tethered power station](/products/tether-gps-100f)"
       },
       "cnc": {
         "name": "5-Axis CNC & Precision Tooling",
@@ -334,8 +334,8 @@
     "eyebrow": "About 100UAV",
     "headline": "Vertically Integrated\nIndustrial UAV &\nPayload Manufacturer",
     "mission": "Our Factory Mission",
-    "missionText1": "100UAV was founded in 2018 as a dedicated industrial UAV and mission-payload manufacturer. Rather than brokering third-party parts across fragmented shops, we built vertically integrated workshops covering carbon-fiber airframe molding, 5-axis CNC machining, high-voltage power electronics, and flight testing.",
-    "missionText2": "Today our engineering and production teams manufacture heavy-lift multirotors, long-endurance VTOL fixed-wing platforms, 400–800 V DC tethered ground power stations, and offshore wind & solar NDT payloads directly for global OEMs, system integrators, and enterprise fleets.",
+    "missionText1": "100UAV was founded in 2018 as a dedicated industrial UAV and mission-payload manufacturer. [TetherCore-100F (TC-GPS100F) tethered power station](/products/tether-gps-100f) [Xeno-100 (BT-Q100) heavy-lift multirotor](/products/xeno-100) Rather than brokering third-party parts across fragmented shops, we built vertically integrated workshops covering carbon-fiber airframe molding, 5-axis CNC machining, high-voltage power electronics, and flight testing.",
+    "missionText2": "Today our engineering and production teams manufacture heavy-lift multirotors, long-endurance VTOL fixed-wing platforms, 400–800 V DC tethered ground power stations, and offshore wind & solar NDT payloads directly for global OEMs, system integrators, and enterprise fleets. [HelioScan-IR640 (HS-IR640T) dual-sensor thermal gimbal](/products/solar-ir-dual640) [Rylen-50 (BT-V50) VTOL fixed-wing](/products/rylen-50)",
     "difference": "Why Partners Choose Our Factory",
     "differenceItems": [
       "Four vertically integrated in-house workshops under one ISO 9001 system",
@@ -383,7 +383,7 @@
   "contact": {
     "eyebrow": "Direct Factory Contact",
     "headline": "Request a Direct\nFactory Quote",
-    "subtext": "Send us your CAD drawings, payload specifications, or target platform volume. Our factory engineering team responds within 24 hours with DFM feedback and direct pricing.",
+    "subtext": "Send us your CAD drawings, payload specifications, or target platform volume. [Xeno-60 (BT-Q60) heavy-lift multirotor](/products/xeno-60) [TetherCore-100F (TC-GPS100F) tethered power station](/products/tether-gps-100f) Our factory engineering team responds within 24 hours with DFM feedback and direct pricing.",
     "contactInfo": "Factory Contact Information",
     "emailLabel": "Engineering Sales",
     "whatsappLabel": "WhatsApp",
@@ -414,11 +414,11 @@
     "chatWithUs": "Chat with engineers",
     "responseTime": "Engineering Response",
     "within24": "Within 24 Hours",
-    "responseBody": "Every RFQ goes directly to our factory engineering desk for DFM and production review.",
+    "responseBody": "Every RFQ goes directly to our factory engineering desk for DFM and production review. [Xeno-60 (BT-Q60) heavy-lift multirotor](/products/xeno-60) [TetherCore-100F (TC-GPS100F) tethered power station](/products/tether-gps-100f)",
     "projectDetails": "Project Details *",
     "projectPlaceholder": "Describe your UAV platform, tethered power kit, NDT payload, or OEM/ODM build requirements, including quantities and target delivery schedule.",
     "rfqTitle": "What to Include in Your Factory RFQ",
-    "rfqLead": "A clear engineering brief lets our production planners return an accurate DFM review and factory quote within 24 hours.",
+    "rfqLead": "A clear engineering brief lets our production planners return an accurate DFM review and factory quote within 24 hours. [Xeno-60 (BT-Q60) heavy-lift multirotor](/products/xeno-60) [TetherCore-100F (TC-GPS100F) tethered power station](/products/tether-gps-100f)",
     "rfqItems": [
       "Target platform model or 3D CAD / dimensioned drawings (STEP, IGES, or PDF) for custom OEM hardware.",
       "Pilot batch quantity and projected annual volume so tooling amortization and serial pricing are accurate.",
@@ -451,16 +451,16 @@
       }
     ],
     "emailPlaceholder": "engineering@yourcompany.com",
-    "validationError": "Please complete all required fields with a valid business email before submitting.",
+    "validationError": "Please complete all required fields with a valid business email before submitting. [TetherCore-100F (TC-GPS100F) tethered power station](/products/tether-gps-100f) [Xeno-60 (BT-Q60) heavy-lift multirotor](/products/xeno-60)",
     "submittedNotice": "RFQ draft validated. For immediate factory engineering review, email or message us directly."
   },
   "blog": {
     "eyebrow": "Factory Engineering Notes",
     "headline": "Industrial UAV\nManufacturing Insights",
-    "subtext": "Technical notes from our composite, CNC, power-electronics, and flight-test workshops on building reliable industrial UAV systems.",
+    "subtext": "Technical notes from our composite, CNC, power-electronics, and flight-test workshops on building reliable industrial UAV systems. [AeroNDT-UT10 (NDT-UT10M) ultrasonic thickness gauge payload](/products/offshore-ndt-ut10) [Teso-60 (BT-XL60) tethered multirotor](/products/teso-60)",
     "readMore": "Read Article",
     "published": "Published",
-    "indexSubtext": "Hands-on engineering guides from our factory floor covering vertical UAV manufacturing, carbon-fiber autoclave processes, and ISO 9001 quality control.",
+    "indexSubtext": "Hands-on engineering guides from our factory floor covering vertical UAV manufacturing, carbon-fiber autoclave processes, and ISO 9001 quality control. [Xeno-60 (BT-Q60) heavy-lift multirotor](/products/xeno-60) [TetherCore-100F (TC-GPS100F) tethered power station](/products/tether-gps-100f)",
     "topicsTitle": "What Our Engineers Write About",
     "topicsLead": "Every article comes directly from production engineering work on our own shop floor — tooling decisions, composite curing curves, high-voltage tether design, and inspection standards.",
     "topics": [
@@ -551,7 +551,7 @@
   "products": {
     "eyebrow": "Factory Catalog",
     "headline": "UAV Platforms\n& Payloads",
-    "subtext": "Direct factory specifications for 100UAV industrial platforms — heavy-lift multirotors, VTOL fixed-wing, tethered power stations, caged inspection, and wind/solar NDT payload systems.",
+    "subtext": "Direct factory specifications for 100UAV industrial platforms — heavy-lift multirotors, VTOL fixed-wing, tethered power stations, caged inspection, and wind/solar NDT payload systems. [Xeno-60 (BT-Q60) heavy-lift multirotor](/products/xeno-60) [TetherCore-100F (TC-GPS100F) tethered power station](/products/tether-gps-100f)",
     "all": "All",
     "specs": "Technical Specifications",
     "applications": "Typical Applications",
@@ -560,7 +560,7 @@
     "requestQuote": "Request Factory Quote",
     "sourceNote": "Engineering note",
     "ctaTitle": "Need a direct factory quote?",
-    "ctaBody": "Send your mission requirements and our factory engineering team will respond within 24 hours with lead times, OEM customization options, and direct pricing.",
+    "ctaBody": "Send your mission requirements and our factory engineering team will respond within 24 hours with lead times, OEM customization options, and direct pricing. [TetherCore-100F (TC-GPS100F) tethered power station](/products/tether-gps-100f) [Xeno-60 (BT-Q60) heavy-lift multirotor](/products/xeno-60)",
     "ctaButton": "Request Factory Quote",
     "series": {
       "xeno": "Heavy-Lift Multirotor",
@@ -576,7 +576,7 @@
   "featuredSystems": {
     "eyebrow": "In-House Industrial Systems",
     "headline": "Tethered Power &\nWind / Solar NDT\nPayloads",
-    "subtext": "Purpose-built industrial subsystems engineered and manufactured in-house for 24/7 tethered station-keeping, offshore wind ultrasonic thickness gauging, and radiometric solar PV thermography.",
+    "subtext": "Purpose-built industrial subsystems engineered and manufactured in-house for 24/7 tethered station-keeping, offshore wind ultrasonic thickness gauging, and radiometric solar PV thermography. [AeroNDT-UT10 (NDT-UT10M) ultrasonic thickness gauge payload](/products/offshore-ndt-ut10) [TetherCore-100F (TC-GPS100F) tethered power station](/products/tether-gps-100f)",
     "viewAll": "View Full Catalog",
     "inspectSpecs": "Technical Specs",
     "faqEyebrow": "Engineering Selection Quick-Check",

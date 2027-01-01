@@ -7,6 +7,7 @@ import { ArrowRight } from "@phosphor-icons/react";
 import { SITE } from "@/lib/constants";
 import { useTranslations } from "next-intl";
 import { Headline } from "@/components/ui/Headline";
+import { InlineLinkText } from "@/components/ui/InlineLinkText";
 
 export function Hero() {
   const t = useTranslations("hero");
@@ -161,7 +162,7 @@ export function Hero() {
           transition={{ duration: 0.8, delay: 0.6 }}
           className="mt-6 max-w-3xl mx-auto text-white/40 text-base md:text-lg leading-relaxed"
         >
-          {t("subtext")}
+          <InlineLinkText text={t("subtext")} />
         </motion.p>
 
         {/* CTAs */}

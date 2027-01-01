@@ -5,6 +5,7 @@ import { SERVICES } from "@/lib/constants";
 import { ServiceDetailClient } from "./ServiceDetailClient";
 import { getTranslations } from "next-intl/server";
 import { Headline } from "@/components/ui/Headline";
+import { InlineLinkText } from "@/components/ui/InlineLinkText";
 import { StructuredData } from "@/components/seo/StructuredData";
 import {
   breadcrumbSchema,
@@ -64,7 +65,7 @@ export default async function ServicesPage({
             <Headline text={t("headline")} />
           </h1>
           <p className="mt-6 text-white/40 max-w-2xl text-lg leading-relaxed">
-            {t("subtext")}
+            <InlineLinkText text={t("subtext")} />
           </p>
         </div>
 

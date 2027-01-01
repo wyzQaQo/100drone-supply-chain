@@ -4,6 +4,7 @@ import { motion } from "motion/react";
 import { Link } from "@/i18n/routing";
 import { ArrowRight } from "@phosphor-icons/react";
 import { useTranslations } from "next-intl";
+import { InlineLinkText } from "@/components/ui/InlineLinkText";
 
 interface Service {
   id: string;
@@ -110,7 +111,7 @@ export function ServiceDetailClient({ service }: { service: Service }) {
           </div>
 
           <p className="text-white/40 text-base leading-relaxed mb-8">
-            {description}
+            <InlineLinkText text={description} />
           </p>
 
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
